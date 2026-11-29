@@ -2713,9 +2713,10 @@
       "context": "The researchers focused on the Barnes Ice Cap on Baffin Island in Canada, the last remnant of the vast Laurentide Ice Sheet.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "殘餘；遺跡",
+      "pos": "n.",
+      "reviews": [],
+      "base": "remnant"
     },
     {
       "id": "mx21gyr6m8mg",
@@ -2723,9 +2724,10 @@
       "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "退縮；後退",
+      "pos": "v.",
+      "reviews": [],
+      "base": "retreat"
     },
     {
       "id": "mx21hd0d040z",
