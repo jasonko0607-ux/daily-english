@@ -2680,9 +2680,10 @@
       "context": "The precise timing of the next glaciation has long been an unsettled question, but a new study in the journal Science suggests that, in one corner of the Arctic, the early stages of such a shift may already have been under way before human activity brought them to a halt.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "冰河期來臨；冰川作用",
+      "pos": "n.",
+      "reviews": [],
+      "base": "glaciation"
     }
   ]
 }
