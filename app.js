@@ -121,9 +121,17 @@ class AuthError extends Error {}
 // Reads the word list. With a token it reads the repository directly, so a
 // word marked a moment ago shows up at once; without one it reads the
 // published copy, which can lag a minute behind.
-async function readMarked() {
+// With `allowCached`, a network failure (offline) falls back to the published
+// copy, which the service worker may have stored; saving never does this.
+async function readMarked(allowCached = false) {
   if (getToken()) {
-    const res = await gh("/contents/" + MARKED_PATH + "?ref=main");
+    let res;
+    try {
+      res = await gh("/contents/" + MARKED_PATH + "?ref=main");
+    } catch (e) {
+      if (!allowCached) throw e;
+      return { data: await loadJson(MARKED_PATH), sha: null, cached: true };
+    }
     if (res.status === 404) return { data: { words: [] }, sha: null };
     if (res.status === 401 || res.status === 403) throw new AuthError();
     if (!res.ok) throw new Error("GitHub " + res.status);
@@ -220,6 +228,7 @@ function askToken() {
 async function markWord(text, context, ref) {
   const word = text.trim();
   if (!word) return;
+  if (!navigator.onLine) return toast("離線中，連上網路後再標記「" + word + "」");
   if (!getToken() && !(await askToken())) return;
   toast("儲存中…");
   try {
@@ -267,9 +276,157 @@ async function markWord(text, context, ref) {
   }
 }
 
+// ---------- App shell: tab bar, offline note, service worker ----------
+//
+// Every page loads app.js at the end of <body>, so the shell is set up here
+// once for all pages.
+
+const TABS = [
+  { key: "home", icon: "🏠", label: "首頁", href: "./" },
+  { key: "articles", icon: "📰", label: "文章", href: "archive.html" },
+  { key: "review", icon: "🔁", label: "複習", href: "review.html" },
+  { key: "words", icon: "📒", label: "單字庫", href: "words.html" },
+];
+
+function currentTab() {
+  const page = location.pathname.split("/").pop() || "index.html";
+  if (page === "archive.html" || page === "article.html") return "articles";
+  if (page === "review.html") return "review";
+  if (page === "words.html") return "words";
+  return "home";
+}
+
+function articleCard(date, a) {
+  const card = el("a", "card");
+  card.href = articleUrl(date, a.n);
+  card.append(badge(a.level), el("span", "c", a.category), el("span", "t", a.title));
+  if (a.title_zh) card.append(el("span", "tz", a.title_zh));
+  return card;
+}
+
+function setupShell() {
+  const active = currentTab();
+  const nav = el("nav", "tabbar");
+  nav.setAttribute("aria-label", "主要功能");
+  for (const t of TABS) {
+    const a = el("a", "tab" + (t.key === active ? " on" : ""));
+    a.href = t.href;
+    if (t.key === active) a.setAttribute("aria-current", "page");
+    a.append(el("span", "tab-icon", t.icon), el("span", "tab-label", t.label));
+    nav.append(a);
+  }
+  document.body.append(nav);
+  document.body.classList.add("has-tabbar");
+
+  // An app opened from the home screen has no browser back button, so "back"
+  // links go back in history when the reader came from inside the site.
+  document.querySelectorAll("a.back").forEach((a) => {
+    a.addEventListener("click", (ev) => {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+        ev.preventDefault();
+        history.back();
+      }
+    });
+  });
+
+  const note = el("div", "offline", "離線中 · 顯示上次存下的內容，暫時不能標記單字");
+  note.setAttribute("role", "status");
+  const updateNote = () => (note.hidden = navigator.onLine);
+  updateNote();
+  document.body.prepend(note);
+  window.addEventListener("online", updateNote);
+  window.addEventListener("offline", updateNote);
+
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+}
+
+setupShell();
+
 // ---------- Home ----------
 
-async function renderIndex() {
+function isStandalone() {
+  return navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+}
+
+const INSTALL_HINT_KEY = "de_install_hint_closed";
+
+// On an iPhone in Safari, explains once how to put the site on the home screen.
+function installHint() {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let closed = false;
+  try {
+    closed = localStorage.getItem(INSTALL_HINT_KEY) === "1";
+  } catch (e) {}
+  if (!ios || isStandalone() || closed) return null;
+  const box = el("div", "install-hint");
+  box.append(
+    el("p", null, "📲 想像 App 一樣使用？在 Safari 點下方的「分享」按鈕，再選「加入主畫面」。"),
+    button("mini", "知道了", () => {
+      try {
+        localStorage.setItem(INSTALL_HINT_KEY, "1");
+      } catch (e) {}
+      box.remove();
+    })
+  );
+  return box;
+}
+
+function homeTile(href, icon, title, sub, cls) {
+  const a = link("", href, "tile" + (cls ? " " + cls : ""));
+  a.append(el("span", "tile-icon", icon), el("span", "tile-title", title));
+  if (sub) a.append(el("span", "tile-sub", sub));
+  return a;
+}
+
+async function renderHome() {
+  const main = document.getElementById("main");
+  let days;
+  try {
+    days = await loadJson("data/index.json");
+  } catch (e) {
+    return showError(main, "無法載入文章列表。");
+  }
+  if (!days.length) return showError(main, "還沒有文章，明天早上 8 點見。");
+  const day = days[0];
+  const isToday = day.date === studyDay();
+
+  // Fetch the newest issue in the background, so its three articles and the
+  // review cards are stored for reading offline even before they are opened.
+  loadJson("data/" + day.date + ".json").catch(() => {});
+
+  let words = [];
+  try {
+    words = (await readMarked(true)).data.words || [];
+  } catch (e) {}
+  const learning = words.filter((w) => !isKept(w) && cycleReviews(w) < SCHEDULE.length).length;
+
+  const parts = [];
+  const hint = installHint();
+  if (hint) parts.push(hint);
+
+  parts.push(el("h2", "home-h", (isToday ? "📰 今日文章" : "📰 最新文章") + " · " + day.date));
+  for (const a of day.articles) parts.push(articleCard(day.date, a));
+
+  const tiles = el("div", "tiles");
+  tiles.append(
+    homeTile(reviewUrl(day.date), "🔁", isToday ? "今日複習" : "最新複習",
+      day.reviews ? day.reviews + " 個要複習的字" : "今天沒有要複習的字", "tile-review"),
+    homeTile("words.html", "📒", "我的單字庫",
+      words.length ? words.length + " 個字 · 複習中 " + learning : "還沒有標記的字"),
+    homeTile("archive.html", "🗂", "過去文章", days.length + " 天 · " +
+      days.reduce((n, d) => n + d.articles.length, 0) + " 篇")
+  );
+  parts.push(el("h2", "home-h", "✨ 功能"), tiles);
+
+  main.replaceChildren(...parts);
+}
+
+// ---------- Archive (all past articles) ----------
+
+async function renderArchive() {
   const main = document.getElementById("main");
   let days;
   try {
@@ -280,7 +437,7 @@ async function renderIndex() {
   if (!days.length) return showError(main, "還沒有文章，明天早上 8 點見。");
 
   // Word counts per day come from the published copy; if it is missing the
-  // home page simply shows no word links.
+  // list simply shows no word links.
   const marked = new Map();
   try {
     for (const w of (await loadJson(MARKED_PATH)).words || []) {
@@ -288,28 +445,53 @@ async function renderIndex() {
     }
   } catch (e) {}
 
-  main.replaceChildren();
-  for (const day of days) {
-    const section = el("section", "day");
-    section.append(el("h2", null, day.date));
-    for (const a of day.articles) {
-      const card = el("a", "card");
-      card.href = articleUrl(day.date, a.n);
-      card.append(badge(a.level), el("span", "c", a.category), el("span", "t", a.title));
-      if (a.title_zh) card.append(el("span", "tz", a.title_zh));
-      section.append(card);
+  const counts = new Map();
+  for (const d of days) for (const a of d.articles) counts.set(a.category, (counts.get(a.category) || 0) + 1);
+  const cats = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || a.localeCompare(b));
+  let filter = new URLSearchParams(location.search).get("c") || "all";
+  if (filter !== "all" && !counts.has(filter)) filter = "all";
+
+  const chips = el("div", "chips");
+  chips.setAttribute("role", "group");
+  chips.setAttribute("aria-label", "依分類篩選");
+  const list = el("div");
+
+  function draw() {
+    chips.replaceChildren(...[["all", "全部"], ...cats.map((c) => [c, c + " " + counts.get(c)])].map(([key, label]) => {
+      const b = button("chip" + (key === filter ? " on" : ""), label, () => {
+        filter = key;
+        const url = new URL(location.href);
+        if (key === "all") url.searchParams.delete("c");
+        else url.searchParams.set("c", key);
+        history.replaceState(null, "", url);
+        draw();
+      });
+      b.setAttribute("aria-pressed", String(key === filter));
+      return b;
+    }));
+
+    list.replaceChildren();
+    for (const day of days) {
+      const shown = day.articles.filter((a) => filter === "all" || a.category === filter);
+      if (!shown.length) continue;
+      const section = el("section", "day");
+      section.append(el("h2", null, day.date));
+      for (const a of shown) section.append(articleCard(day.date, a));
+      if (filter === "all" && day.reviews) {
+        const card = link("", reviewUrl(day.date), "card review-card");
+        card.append(el("span", "t", "🔁 複習 · " + day.reviews + " 個你標記過的字"));
+        section.append(card);
+      }
+      if (filter === "all" && marked.get(day.date)) {
+        section.append(link("📒 當天標記的 " + marked.get(day.date) + " 個字 →",
+          "words.html?date=" + encodeURIComponent(day.date), "day-words"));
+      }
+      list.append(section);
     }
-    if (day.reviews) {
-      const card = link("", reviewUrl(day.date), "card review-card");
-      card.append(el("span", "t", "🔁 今日複習 · " + day.reviews + " 個你標記過的字"));
-      section.append(card);
-    }
-    if (marked.get(day.date)) {
-      section.append(link("📒 當天標記的 " + marked.get(day.date) + " 個字 →",
-        "words.html?date=" + encodeURIComponent(day.date), "day-words"));
-    }
-    main.append(section);
   }
+
+  draw();
+  main.replaceChildren(chips, list);
 }
 
 // ---------- Article ----------
@@ -902,7 +1084,13 @@ function emphasize(sentence, word) {
 
 async function renderReview() {
   const main = document.getElementById("main");
-  const date = new URLSearchParams(location.search).get("d") || "";
+  let date = new URLSearchParams(location.search).get("d") || "";
+  // Opened from the tab bar: show the newest issue's review.
+  if (!date) {
+    try {
+      date = ((await loadJson("data/index.json"))[0] || {}).date || "";
+    } catch (e) {}
+  }
   if (!/^[\w-]+$/.test(date)) return showError(main, "找不到這一天的複習。");
   let day;
   try {
@@ -1277,7 +1465,7 @@ async function renderWords() {
     renderTokenBox();
     let data;
     try {
-      ({ data } = await readMarked());
+      ({ data } = await readMarked(true));
     } catch (e) {
       if (e instanceof AuthError) {
         setToken("");
