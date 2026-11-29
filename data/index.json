@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-11-29",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "hsu-hao-hung-xuan-le-cup-go",
+        "title": "Hsu Hao-hung Wins Inaugural Xuan Le Cup for Third Title of 2026",
+        "title_zh": "許皓鋐奪首屆玄樂盃，年度第三冠"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "french-study-chronic-loneliness-dementia",
+        "title": "Long-Term Loneliness Linked to Higher Dementia Risk, French Study Finds",
+        "title_zh": "法國研究：長期孤獨與較高失智風險有關"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Science",
+        "topic": "barnes-ice-cap-failed-ice-age",
+        "title": "Human Warming May Have Cut Short the Arctic's Slide Into a New Ice Age",
+        "title_zh": "人為暖化或已中斷北極邁向新冰期的進程"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "reviews": 25,
     "articles": [

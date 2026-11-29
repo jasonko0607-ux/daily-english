@@ -1,0 +1,548 @@
+{
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "hsu-hao-hung-xuan-le-cup-go",
+      "story_date": "2026-11-27",
+      "title": "Hsu Hao-hung Wins Inaugural Xuan Le Cup for Third Title of 2026",
+      "title_zh": "許皓鋐奪首屆玄樂盃，年度第三冠",
+      "paragraphs": [
+        "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday. He beat Lai Jyun-fu 3-1 in the best-of-five final in Taipei. In the fourth game, Hsu played White and forced Lai to resign after a fight on the right side of the board that decided the match.",
+        "It was Hsu's third title of 2026, after the Taiwan Tengen and the Taiwan Meijin. The win brought his career total to 47 professional titles, a milestone for any player. He received NT$1 million, about US$30,000, while Lai took home NT$400,000. Hsu said he played better than in his two earlier games that week, when he made unnecessary mistakes early on. This time, he judged that White had a clear territorial lead, and he found the position easier to manage.",
+        "The Xuan Le Cup replaces the Taiwan USE Judan, which ran from 2011 to 2025. Hsu won the last eight editions of that event. As the defending champion, he has already qualified for next year's final. The new cup is one of four active domestic Go events with a top prize of at least NT$1 million.",
+        "Hsu has little time to rest, because the tournament timetable is full. In the Go Grandmaster Tournament, he leads Lai 2-0 and needs one more win in Game 3 next Tuesday to claim a fifth straight title. In the National Champion Tournament, he trails 1-0 and must win both remaining games to take an eighth straight title. Hsu has not lost a domestic multi-game final since November 2021."
+      ],
+      "paragraphs_zh": [
+        "25歲的台灣職業圍棋棋士許皓鋐週四奪下首屆玄樂盃冠軍。他在台北舉行的五番棋決賽中以3比1擊敗賴君輔。第四局中，許皓鋐執白，在棋盤右側一場決定整盤勝負的激戰後，逼得賴君輔投子認輸。",
+        "這是許皓鋐2026年的第三個冠軍，先前已拿下台灣天元與台灣名人。這場勝利讓他的職業生涯冠軍總數達到47座，對任何棋士而言都是一個里程碑。他獲得新台幣100萬元（約3萬美元），賴君輔則獲得40萬元。許皓鋐說，他的表現比該週稍早的兩局更好，當時他在開局階段犯了一些不必要的失誤。這一局他判斷白棋在實地上明顯領先，也覺得局面比較容易掌控。",
+        "玄樂盃取代了自2011年舉辦到2025年的台灣USE段位賽。許皓鋐贏得了該賽事最後八屆的冠軍。身為衛冕者，他已取得明年決賽的資格。這項新賽事是目前國內四大圍棋賽事之一，冠軍獎金至少新台幣100萬元。",
+        "許皓鋐幾乎沒有時間休息，因為賽程排得很滿。在棋聖戰中，他以2比0領先賴君輔，只要在下週二的第三局再贏一場，就能奪下連續第五個冠軍。在全國冠軍賽中，他以0比1落後，必須贏下剩下的兩局，才能拿到連續第八個冠軍。許皓鋐自2021年11月以來，還沒有輸過任何一場國內的多局決賽。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sports/202611270005"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inaugural",
+          "pos": "adj.",
+          "zh": "首屆的；就職的",
+          "match": "inaugural",
+          "example": "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday."
+        },
+        {
+          "word": "resign",
+          "pos": "v.",
+          "zh": "（棋類）認輸；辭職",
+          "match": "resign",
+          "example": "In the fourth game, Hsu played White and forced Lai to resign after a fight on the right side of the board that decided the match."
+        },
+        {
+          "word": "territorial",
+          "pos": "adj.",
+          "zh": "領地的；地盤的",
+          "match": "territorial",
+          "example": "This time, he judged that White had a clear territorial lead, and he found the position easier to manage."
+        },
+        {
+          "word": "edition",
+          "pos": "n.",
+          "zh": "（賽事的）屆；版本",
+          "match": "editions",
+          "example": "Hsu won the last eight editions of that event."
+        },
+        {
+          "word": "defending champion",
+          "pos": "phr.",
+          "zh": "衛冕冠軍",
+          "match": "defending champion",
+          "example": "As the defending champion, he has already qualified for next year's final."
+        },
+        {
+          "word": "qualify",
+          "pos": "v.",
+          "zh": "取得資格",
+          "match": "qualified",
+          "example": "As the defending champion, he has already qualified for next year's final."
+        },
+        {
+          "word": "claim",
+          "pos": "v.",
+          "zh": "奪得；取得",
+          "match": "claim",
+          "example": "In the Go Grandmaster Tournament, he leads Lai 2-0 and needs one more win in Game 3 next Tuesday to claim a fifth straight title."
+        },
+        {
+          "word": "trail",
+          "pos": "v.",
+          "zh": "落後",
+          "match": "trails",
+          "example": "In the National Champion Tournament, he trails 1-0 and must win both remaining games to take an eighth straight title."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwrxygessr7o",
+          "word": "milestone",
+          "match": "milestone",
+          "zh": "里程碑",
+          "kind": "review"
+        },
+        {
+          "id": "mws27bxa2x0z",
+          "word": "timetable",
+          "match": "timetable",
+          "zh": "時程表；賽程",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "french-study-chronic-loneliness-dementia",
+      "story_date": "2026-11-17",
+      "title": "Long-Term Loneliness Linked to Higher Dementia Risk, French Study Finds",
+      "title_zh": "法國研究：長期孤獨與較高失智風險有關",
+      "paragraphs": [
+        "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia. Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition. Occasional loneliness, on the other hand, showed no significant link. The results were published in the journal Aging & Mental Health.",
+        "The team used data from PAQUID, a long-running research project that followed 3,777 people over the age of 65 for about 30 years. The participants received home visits every two or three years. At four of these visits, they were asked whether they had felt lonely in the past week. People whose loneliness kept recurring across the visits were counted as chronically lonely.",
+        "Dementia developed in 33.1 percent of the people who were never lonely, compared with 49.1 percent of the chronically lonely group. The 38 percent figure is an adjusted estimate, so it does not match these raw numbers exactly. The adjustment takes other factors into account.",
+        "The authors also note some limits. The chronically lonely group was small, with only 267 people, most of them widowed women, and the range of possible results was wide. Because the study is observational, it shows an association, not proof that loneliness causes dementia. In addition, almost 30 percent of the chronically lonely people did not live alone, so living alone is not a reliable sign of loneliness. Even so, the study adds to a growing body of research on why social connection matters as people grow older."
+      ],
+      "paragraphs_zh": [
+        "一項大型法國研究顯示，長年感到孤獨的年長者，罹患失智症的風險可能較高。研究人員發現，65歲以後的長期孤獨，與罹患失智症的機率高出38%有關。另一方面，偶爾的孤獨則沒有顯示出顯著關聯。研究結果發表於《老化與心理健康》期刊。",
+        "研究團隊使用的是PAQUID的資料，這是一項長期進行的研究計畫，追蹤了3,777名65歲以上的人約30年。參與者每兩、三年會接受一次家訪。在其中四次家訪中，他們被問到過去一週是否感到孤獨。孤獨感在各次家訪中反覆出現的人，被歸類為長期孤獨者。",
+        "從未孤獨的人當中，有33.1%出現失智；長期孤獨組則為49.1%。38%這個數字是經過校正的估計值，因此與這些原始數據並不完全吻合。校正時會把其他因素納入考量。",
+        "作者也指出一些限制。長期孤獨組人數不多，只有267人，其中大多是寡居女性，而且可能結果的範圍很大。由於這項研究屬於觀察性研究，它顯示的是關聯，而不是孤獨會導致失智的證據。此外，長期孤獨者中有近30%並非獨居，因此獨居並不是判斷孤獨的可靠指標。即便如此，這項研究仍為「人們年紀漸長時為何需要社會連結」的研究增添了新的證據。"
+      ],
+      "sources": [
+        {
+          "name": "News-Medical",
+          "url": "https://news-medical.net/news/20261117/Chronic-loneliness-linked-to-3825-higher-risk-of-dementia.aspx"
+        },
+        {
+          "name": "EurekAlert",
+          "url": "https://www.eurekalert.org/news-releases/1152057"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dementia",
+          "pos": "n.",
+          "zh": "失智症",
+          "match": "dementia",
+          "example": "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia."
+        },
+        {
+          "word": "chronic",
+          "pos": "adj.",
+          "zh": "長期的；慢性的",
+          "match": "chronic",
+          "example": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition."
+        },
+        {
+          "word": "occasional",
+          "pos": "adj.",
+          "zh": "偶爾的",
+          "match": "Occasional",
+          "example": "Occasional loneliness, on the other hand, showed no significant link."
+        },
+        {
+          "word": "significant",
+          "pos": "adj.",
+          "zh": "顯著的；重大的",
+          "match": "significant",
+          "example": "Occasional loneliness, on the other hand, showed no significant link."
+        },
+        {
+          "word": "participant",
+          "pos": "n.",
+          "zh": "參與者",
+          "match": "participants",
+          "example": "The participants received home visits every two or three years."
+        },
+        {
+          "word": "adjusted",
+          "pos": "adj.",
+          "zh": "經過校正的",
+          "match": "adjusted",
+          "example": "The 38 percent figure is an adjusted estimate, so it does not match these raw numbers exactly."
+        },
+        {
+          "word": "estimate",
+          "pos": "n.",
+          "zh": "估計值",
+          "match": "estimate",
+          "example": "The 38 percent figure is an adjusted estimate, so it does not match these raw numbers exactly."
+        },
+        {
+          "word": "widowed",
+          "pos": "adj.",
+          "zh": "喪偶的；寡居的",
+          "match": "widowed",
+          "example": "The chronically lonely group was small, with only 267 people, most of them widowed women, and the range of possible results was wide."
+        },
+        {
+          "word": "observational",
+          "pos": "adj.",
+          "zh": "觀察性的",
+          "match": "observational",
+          "example": "Because the study is observational, it shows an association, not proof that loneliness causes dementia."
+        },
+        {
+          "word": "association",
+          "pos": "n.",
+          "zh": "關聯",
+          "match": "association",
+          "example": "Because the study is observational, it shows an association, not proof that loneliness causes dementia."
+        }
+      ],
+      "review": [
+        {
+          "id": "mws25zkjod26",
+          "word": "recurring",
+          "match": "recurring",
+          "zh": "反覆出現的",
+          "kind": "review"
+        },
+        {
+          "id": "mwxq9cgovqyt",
+          "word": "project",
+          "match": "project",
+          "zh": "計畫；專案",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Science",
+      "topic": "barnes-ice-cap-failed-ice-age",
+      "story_date": "2026-11-23",
+      "title": "Human Warming May Have Cut Short the Arctic's Slide Into a New Ice Age",
+      "title_zh": "人為暖化或已中斷北極邁向新冰期的進程",
+      "paragraphs": [
+        "For decades, climate scientists have assumed that Earth's next ice age lay thousands of years in the future. The precise timing of the next glaciation has long been an unsettled question, but a new study in the journal Science suggests that, in one corner of the Arctic, the early stages of such a shift may already have been under way before human activity brought them to a halt.",
+        "The researchers focused on the Barnes Ice Cap on Baffin Island in Canada, the last remnant of the vast Laurentide Ice Sheet. As the ice retreats, it exposes dead plants that were once buried beneath it. By means of radiocarbon dating, the team tested two predictions: that the plants died within the last 3,000 years, and that those nearest the ice edge were the oldest. Both predictions were borne out. The authors conclude that the ice cap began to expand at least a thousand years ago, and possibly around two thousand years ago.",
+        "The growth peaked around 1960 and then reversed, and the ice cap has been shrinking ever since. The study attributes that reversal to warming caused by humans. Nicolás Young, a Columbia University geochemist and the lead author, called it \"a very powerful example of how we have jolted the system.\" Gifford Miller of the University of Colorado was a collaborator on the work.",
+        "It would be easy to overstate what a single ice cap can prove, and the findings concern one region rather than the whole planet. Even so, they challenge earlier research which held that the next ice age would not begin for thousands of years. Ice caps can endure for millennia, yet this one was reversed within decades. That contrast underlines the cumulative force of greenhouse gas emissions, and it suggests that the climate system may be more sensitive than many models assumed."
+      ],
+      "paragraphs_zh": [
+        "數十年來，氣候科學家一直認為，地球下一個冰期還在數千年之後。下一次冰川作用究竟何時開始，長期以來都是懸而未決的問題，但發表於《科學》期刊的一項新研究顯示，在北極的某個角落，這類轉變的早期階段可能早已展開，只是被人類活動所打斷。",
+        "研究人員聚焦於加拿大巴芬島上的巴恩斯冰帽，它是廣大的勞倫泰德冰蓋最後的殘留部分。隨著冰層後退，原本被埋在底下的枯死植物重見天日。研究團隊透過放射性碳定年法檢驗了兩項預測：這些植物是在過去3,000年內死亡的，而且最靠近冰緣的植物年代最久遠。這兩項預測都得到了證實。作者推斷，這座冰帽至少在一千年前就已開始擴張，也可能早在大約兩千年前。",
+        "冰帽的成長在1960年前後達到高峰，隨後逆轉，此後一直在縮小。研究將這種逆轉歸因於人類造成的暖化。論文第一作者、哥倫比亞大學地球化學家尼古拉斯．楊（Nicolás Young）稱這是「我們如何撼動這個系統的一個非常有力的例子」。科羅拉多大學的吉福德．米勒（Gifford Miller）則是這項研究的合作者。",
+        "很容易誇大單一冰帽所能證明的事情，而且這些發現只涉及一個區域，並非整個地球。即便如此，它們仍挑戰了先前的研究，那些研究認為下一個冰期要到數千年後才會開始。冰帽可以存續數千年，但這一座卻在數十年內就被逆轉。這種對比凸顯了溫室氣體排放的累積力量，也顯示氣候系統可能比許多模型所假設的更為敏感。"
+      ],
+      "sources": [
+        {
+          "name": "Yale Environment 360",
+          "url": "https://e360.yale.edu/digest/ice-age-avoided"
+        },
+        {
+          "name": "University of Colorado Boulder INSTAAR",
+          "url": "https://www.colorado.edu/instaar/2026/10/22/failed-ice-age-arctic-ice-was-expanding-centuries-global-warming-stopped-it"
+        },
+        {
+          "name": "The Brighter Side of News",
+          "url": "https://www.thebrighterside.news/post/canadas-barnes-ice-cap-reveals-that-human-caused-climate-change-stopped-the-next-ice-age/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "glaciation",
+          "pos": "n.",
+          "zh": "冰川作用；冰期",
+          "match": "glaciation",
+          "example": "The precise timing of the next glaciation has long been an unsettled question, but a new study in the journal Science suggests that, in one corner of the Arctic, the early stages of such a shift may already have been under way before human activity brought them to a halt."
+        },
+        {
+          "word": "under way",
+          "pos": "phr.",
+          "zh": "進行中",
+          "match": "under way",
+          "example": "The precise timing of the next glaciation has long been an unsettled question, but a new study in the journal Science suggests that, in one corner of the Arctic, the early stages of such a shift may already have been under way before human activity brought them to a halt."
+        },
+        {
+          "word": "remnant",
+          "pos": "n.",
+          "zh": "殘餘部分",
+          "match": "remnant",
+          "example": "The researchers focused on the Barnes Ice Cap on Baffin Island in Canada, the last remnant of the vast Laurentide Ice Sheet."
+        },
+        {
+          "word": "radiocarbon dating",
+          "pos": "n.",
+          "zh": "放射性碳定年法",
+          "match": "radiocarbon dating",
+          "example": "By means of radiocarbon dating, the team tested two predictions: that the plants died within the last 3,000 years, and that those nearest the ice edge were the oldest."
+        },
+        {
+          "word": "borne out",
+          "pos": "phr.",
+          "zh": "被證實",
+          "match": "borne out",
+          "example": "Both predictions were borne out."
+        },
+        {
+          "word": "peak",
+          "pos": "v.",
+          "zh": "達到高峰",
+          "match": "peaked",
+          "example": "The growth peaked around 1960 and then reversed, and the ice cap has been shrinking ever since."
+        },
+        {
+          "word": "reverse",
+          "pos": "v.",
+          "zh": "逆轉",
+          "match": "reversed",
+          "example": "The growth peaked around 1960 and then reversed, and the ice cap has been shrinking ever since."
+        },
+        {
+          "word": "attribute to",
+          "pos": "v.",
+          "zh": "將……歸因於",
+          "match": "attributes",
+          "example": "The study attributes that reversal to warming caused by humans."
+        },
+        {
+          "word": "jolt",
+          "pos": "v.",
+          "zh": "震動；猛烈衝擊",
+          "match": "jolted",
+          "example": "Nicolás Young, a Columbia University geochemist and the lead author, called it \"a very powerful example of how we have jolted the system.\" Gifford Miller of the University of Colorado was a collaborator on the work."
+        },
+        {
+          "word": "collaborator",
+          "pos": "n.",
+          "zh": "合作者",
+          "match": "collaborator",
+          "example": "Nicolás Young, a Columbia University geochemist and the lead author, called it \"a very powerful example of how we have jolted the system.\" Gifford Miller of the University of Colorado was a collaborator on the work."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwtgmx8x1lwt",
+          "word": "cumulative",
+          "match": "cumulative",
+          "zh": "累積的",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgq6fhkv4s",
+          "word": "endure",
+          "match": "endure",
+          "zh": "持續存在；經歷",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgrmcx4ezc",
+          "word": "unsettled",
+          "match": "unsettled",
+          "zh": "懸而未決的",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgn0zitsxx",
+          "word": "overstate",
+          "match": "overstate",
+          "zh": "誇大",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwqlv1ybfa66",
+      "word": "dialogue",
+      "pos": "n.",
+      "zh": "對話；談判",
+      "match": "dialogue",
+      "example": "The two governments agreed to open a dialogue on trade after months of silence.",
+      "example_zh": "兩國政府在沉默數月後同意展開貿易對話。",
+      "context": "They also agreed that \"a nuclear war cannot be won and must never be fought,\" and promised to start a dialogue on reducing nuclear risks.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlvvhm1o42",
+      "word": "abuse",
+      "pos": "v.",
+      "zh": "濫用",
+      "match": "abuse",
+      "example": "Regulators warned that companies must not abuse their market power.",
+      "example_zh": "監管機構警告，企業不得濫用其市場優勢。",
+      "context": "In addition, it said the International Criminal Court and similar bodies must not abuse their jurisdiction.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlw86dxyi4",
+      "word": "sanction",
+      "pos": "n.",
+      "zh": "制裁",
+      "match": "sanctions",
+      "example": "The bank faces new sanctions for breaking export rules.",
+      "example_zh": "這家銀行因違反出口規定而面臨新的制裁。",
+      "context": "The Trump administration has strongly criticized the court and announced new sanctions against it last month.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwtfp4nhe1aa",
+      "word": "site",
+      "pos": "n.",
+      "zh": "場址；據點",
+      "match": "site",
+      "example": "The company chose a coastal site for its new data center.",
+      "example_zh": "該公司選了一處沿海場址興建新的資料中心。",
+      "context": "Between May 2024 and April 2025, these sites used about 68 to 99 terawatt-hours of electricity, depending on the scenario.",
+      "source": "2026-11-23#2"
+    },
+    {
+      "id": "mwtfrolg7xqz",
+      "word": "grid",
+      "pos": "n.",
+      "zh": "電網",
+      "match": "grid",
+      "example": "Heavy demand in the heat wave put pressure on the power grid.",
+      "example_zh": "熱浪期間的龐大需求對電網造成壓力。",
+      "context": "Roughly a quarter of the electricity was drawn from grid regions that are dirtier than average.",
+      "source": "2026-11-23#2"
+    },
+    {
+      "id": "mwtghh125di3",
+      "word": "inflict",
+      "pos": "v.",
+      "zh": "造成（打擊、傷害）",
+      "match": "inflicted",
+      "example": "The storm inflicted heavy losses on farmers across the region.",
+      "example_zh": "這場風暴對全區農民造成了嚴重損失。",
+      "context": "The war involving Iran has inflicted the most severe shock on global oil and gas markets on record, according to the International Energy Agency, which published its latest World Energy Outlook on November 19.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgn6fc3xo6",
+      "word": "strait",
+      "pos": "n.",
+      "zh": "海峽",
+      "match": "strait",
+      "example": "Oil tankers must pass through a narrow strait to reach the open sea.",
+      "example_zh": "油輪必須通過一條狹窄的海峽才能抵達外海。",
+      "context": "The strait normally carries around a fifth of the world's oil and liquefied natural gas, so the sharp fall in traffic has reverberated through every region that depends on imported fuel.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgnonw6pdq",
+      "word": "reverberate",
+      "pos": "v.",
+      "zh": "波及；回響",
+      "match": "reverberate",
+      "example": "The bank's collapse could reverberate through the entire financial system.",
+      "example_zh": "這家銀行的倒閉可能會波及整個金融體系。",
+      "context": "The strait normally carries around a fifth of the world's oil and liquefied natural gas, so the sharp fall in traffic has reverberated through every region that depends on imported fuel.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgofnjmzyh",
+      "word": "cushion the blow",
+      "pos": "phr.",
+      "zh": "減輕衝擊",
+      "match": "cushion the blow",
+      "example": "The government offered tax relief to cushion the blow of higher energy prices.",
+      "example_zh": "政府提供減稅措施，以減輕能源價格上漲的衝擊。",
+      "context": "Earlier this year, the agency coordinated a record release of 400 million barrels from emergency stocks to cushion the blow.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgqcbcea6u",
+      "word": "hasten",
+      "pos": "v.",
+      "zh": "加速；促成",
+      "match": "hasten",
+      "example": "Rising labor costs may hasten the move to automated factories.",
+      "example_zh": "勞動成本上升可能加速轉向自動化工廠。",
+      "context": "Importers that have just endured a supply scare may well hasten the shift toward electrification, efficiency and domestic energy sources.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgqwf7p60w",
+      "word": "rattle",
+      "pos": "v.",
+      "zh": "震撼；使不安",
+      "match": "rattled",
+      "example": "The surprise rate hike rattled investors around the world.",
+      "example_zh": "出乎意料的升息震撼了全球投資人。",
+      "context": "In other words, the very shock that has rattled oil markets could also bring forward the day when demand begins to slide.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mws1utlhik4i",
+      "word": "disclose",
+      "pos": "v.",
+      "zh": "透露；揭露",
+      "match": "disclose",
+      "example": "The firm declined to disclose how much it paid for the start-up.",
+      "example_zh": "該公司拒絕透露收購這家新創公司花了多少錢。",
+      "context": "The franchise has now shifted more than 470 million units worldwide, although its publisher, Take-Two Interactive, has not disclosed a profit figure for the new title.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mwxpnopbjlac",
+      "word": "election",
+      "pos": "n.",
+      "zh": "選舉",
+      "match": "election",
+      "example": "Voter turnout in the local election was higher than expected.",
+      "example_zh": "地方選舉的投票率比預期更高。",
+      "context": "Taiwan will hold nationwide local elections on Saturday, and party leaders spent Wednesday traveling around the island to win last-minute support.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxpns950lgc",
+      "word": "nationwide",
+      "pos": "adj.",
+      "zh": "全國性的",
+      "match": "nationwide",
+      "example": "The retailer launched a nationwide campaign to promote its new app.",
+      "example_zh": "這家零售商推出全國性的活動來推廣新應用程式。",
+      "context": "Taiwan will hold nationwide local elections on Saturday, and party leaders spent Wednesday traveling around the island to win last-minute support.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxqdcc7c3na",
+      "word": "summit",
+      "pos": "n.",
+      "zh": "高峰會",
+      "match": "summit",
+      "example": "Leaders will meet at a two-day summit to discuss climate finance.",
+      "example_zh": "各國領袖將在為期兩天的高峰會上討論氣候融資。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqimlgkoj1",
+      "word": "minister",
+      "pos": "n.",
+      "zh": "部長",
+      "match": "minister",
+      "example": "The finance minister said the budget would be released next week.",
+      "example_zh": "財政部長表示預算案將於下週公布。",
+      "context": "Australia's minister, Chris Bowen, blamed what he called \"unbridgeable red lines\" separating seemingly irreconcilable camps.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqn9qdte9f",
+      "word": "programme",
+      "pos": "n.",
+      "zh": "計畫；方案",
+      "match": "programme",
+      "example": "The company launched a training programme for new engineers.",
+      "example_zh": "該公司為新進工程師推出了一項培訓計畫。",
+      "context": "Delegates did approve decisions on a just transition and on adaptation, and they agreed to continue the climate finance work programme in 2027 and 2028.",
+      "source": "2026-11-26#3"
+    }
+  ]
+}
