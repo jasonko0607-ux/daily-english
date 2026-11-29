@@ -2636,9 +2636,10 @@
       "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
       "article": "2026-11-29#2",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "長期的；慢性的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "chronic"
     }
   ]
 }
