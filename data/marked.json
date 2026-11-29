@@ -2559,9 +2559,10 @@
       "context": "This time, he judged that White had a clear territorial lead, and he found the position easier to manage.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "地盤的；領土的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "territorial"
     },
     {
       "id": "mx20f3nsmyzf",
@@ -2569,9 +2570,10 @@
       "context": "It was Hsu's third title of 2026, after the Taiwan Tengen and the Taiwan Meijin.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "冠軍頭銜；稱號",
+      "pos": "n.",
+      "reviews": [],
+      "base": "title"
     }
   ]
 }
