@@ -2735,9 +2735,10 @@
       "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "在…之下；底下",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "beneath"
     },
     {
       "id": "mx21i9efif5w",
@@ -2745,9 +2746,10 @@
       "context": "Both predictions were borne out.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "證實；應驗",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "bear out"
     }
   ]
 }
