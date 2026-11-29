@@ -2581,9 +2581,10 @@
       "context": "Hsu won the last eight editions of that event.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "屆；版本",
+      "pos": "n.",
+      "reviews": [],
+      "base": "edition"
     },
     {
       "id": "mx20gkbmis0d",
@@ -2591,9 +2592,10 @@
       "context": "As the defending champion, he has already qualified for next year's final.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "取得資格；晉級",
+      "pos": "v.",
+      "reviews": [],
+      "base": "qualify"
     }
   ]
 }
