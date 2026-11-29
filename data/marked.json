@@ -2757,9 +2757,10 @@
       "context": "The authors conclude that the ice cap began to expand at least a thousand years ago, and possibly around two thousand years ago.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "得出結論；斷定",
+      "pos": "v.",
+      "reviews": [],
+      "base": "conclude"
     },
     {
       "id": "mx21m08nnsvx",
@@ -2767,9 +2768,10 @@
       "context": "The study attributes that reversal to warming caused by humans.",
       "article": "2026-11-29#3",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "歸因於；歸咎於",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "attribute to"
     }
   ]
 }
