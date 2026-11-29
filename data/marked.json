@@ -2625,9 +2625,10 @@
       "context": "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia.",
       "article": "2026-11-29#2",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "失智症；癡呆",
+      "pos": "n.",
+      "reviews": [],
+      "base": "dementia"
     }
   ]
 }
