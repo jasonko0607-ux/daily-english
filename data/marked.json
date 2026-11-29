@@ -2548,9 +2548,10 @@
       "context": "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "首次的；首屆的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "inaugural"
     }
   ]
 }
