@@ -7,7 +7,7 @@
 //
 // Bump VERSION when the list of app files changes.
 
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "daily-english-" + VERSION;
 const SHELL = [
   "./",
@@ -16,6 +16,8 @@ const SHELL = [
   "article.html",
   "review.html",
   "words.html",
+  "settings.html",
+  "prefs.js",
   "app.js",
   "style.css",
   "manifest.webmanifest",

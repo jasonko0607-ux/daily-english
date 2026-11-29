@@ -286,13 +286,16 @@ const TABS = [
   { key: "articles", icon: "📰", label: "文章", href: "archive.html" },
   { key: "review", icon: "🔁", label: "複習", href: "review.html" },
   { key: "words", icon: "📒", label: "單字庫", href: "words.html" },
+  { key: "settings", icon: "⚙️", label: "設定", href: "settings.html" },
 ];
+const APP_VERSION = "1.1 · 2026-11-29";
 
 function currentTab() {
   const page = location.pathname.split("/").pop() || "index.html";
   if (page === "archive.html" || page === "article.html") return "articles";
   if (page === "review.html") return "review";
   if (page === "words.html") return "words";
+  if (page === "settings.html") return "settings";
   return "home";
 }
 
@@ -494,6 +497,244 @@ async function renderArchive() {
   main.replaceChildren(chips, list);
 }
 
+// ---------- Settings ----------
+//
+// Grouped like the settings screens of reading and vocabulary apps: look,
+// reading, read-aloud, notifications, sync account, offline storage, about.
+
+// A row of mutually exclusive buttons (like an iOS segmented control).
+function segmented(label, options, value, onChange) {
+  const box = el("div", "seg");
+  box.setAttribute("role", "radiogroup");
+  box.setAttribute("aria-label", label);
+  const draw = (current) => {
+    box.replaceChildren(...options.map(([key, text]) => {
+      const b = button("seg-btn" + (key === current ? " on" : ""), text, () => {
+        draw(key);
+        onChange(key);
+      });
+      b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", String(key === current));
+      return b;
+    }));
+  };
+  draw(value);
+  return box;
+}
+
+function switchInput(label, checked, onChange) {
+  const input = el("input", "switch");
+  input.type = "checkbox";
+  input.setAttribute("role", "switch");
+  input.setAttribute("aria-label", label);
+  input.checked = checked;
+  input.addEventListener("change", () => onChange(input.checked));
+  return input;
+}
+
+// One settings row: title (and optional note) on the left, control on the right
+// or underneath when `stack` is set.
+function settingRow(title, note, control, stack) {
+  const row = el("div", "set-row" + (stack ? " stack" : ""));
+  const text = el("div", "set-text");
+  text.append(el("span", "set-title", title));
+  if (note) text.append(el("span", "set-note", note));
+  row.append(text);
+  if (control) row.append(control);
+  return row;
+}
+
+function settingGroup(title, ...rows) {
+  const g = el("section", "set-group");
+  g.append(el("h2", "set-h", title));
+  const box = el("div", "set-box");
+  box.append(...rows.filter(Boolean));
+  g.append(box);
+  return g;
+}
+
+function formatBytes(n) {
+  if (n < 1024 * 1024) return Math.max(1, Math.round(n / 1024)) + " KB";
+  return (n / 1024 / 1024).toFixed(1) + " MB";
+}
+
+async function renderSettings() {
+  const main = document.getElementById("main");
+  const prefs = loadPrefs();
+
+  // Look
+  const look = settingGroup("🎨 外觀",
+    settingRow("主題", "「自動」跟著 iPhone 的淺色／深色設定", segmented("主題",
+      [["auto", "自動"], ["light", "淺色"], ["dark", "深色"]], prefs.theme, (v) => savePrefs({ theme: v })), true),
+    settingRow("文章字體大小", null, segmented("文章字體大小",
+      [["s", "小"], ["m", "標準"], ["l", "大"], ["xl", "特大"]], prefs.textSize, (v) => savePrefs({ textSize: v })), true)
+  );
+  const sample = el("div", "set-sample body");
+  sample.append(el("p", "en", "Voyager 1 is the first human-made object to travel one light-day from Earth."),
+    el("p", "zh", "航海家1號是第一個距離地球一光日的人造物體。"));
+  look.querySelector(".set-box").append(sample);
+
+  // Reading
+  const reading = settingGroup("📖 閱讀",
+    settingRow("預設展開中文翻譯", "關閉時，每段要點「看翻譯」才會出現",
+      switchInput("預設展開中文翻譯", prefs.showZh, (v) => savePrefs({ showZh: v })))
+  );
+
+  // Read aloud
+  let speech = null;
+  if (tts.supported) {
+    const voiceSel = el("select", "word-select set-select");
+    voiceSel.setAttribute("aria-label", "朗讀語音");
+    const fillVoices = () => {
+      const voices = speechSynthesis.getVoices().filter((v) => /^en/i.test(v.lang))
+        .sort((a, b) => (/en[-_]US/i.test(b.lang) - /en[-_]US/i.test(a.lang)) || a.name.localeCompare(b.name));
+      const auto = el("option", null, "自動選擇（美式英文）");
+      auto.value = "";
+      voiceSel.replaceChildren(auto, ...voices.map((v) => {
+        const o = el("option", null, v.name + "（" + v.lang + "）");
+        o.value = v.name;
+        return o;
+      }));
+      voiceSel.value = voices.some((v) => v.name === loadPrefs().voice) ? loadPrefs().voice : "";
+    };
+    fillVoices();
+    speechSynthesis.addEventListener("voiceschanged", fillVoices);
+    voiceSel.addEventListener("change", () => {
+      savePrefs({ voice: voiceSel.value });
+      pickVoice();
+      speakWord("Hello, this is your daily English news.");
+    });
+
+    speech = settingGroup("🔊 朗讀",
+      settingRow("朗讀速度", null, segmented("朗讀速度",
+        RATES.map((r) => [String(r), r.toFixed(1) + "×"]), String(tts.rate), (v) => {
+          tts.rate = Number(v);
+          try {
+            localStorage.setItem(RATE_KEY, v);
+          } catch (e) {}
+        }), true),
+      settingRow("語音", "iPhone 可在「設定 › 輔助使用 › 朗讀內容 › 聲音」下載更自然的英文語音", voiceSel, true),
+      settingRow("試聽", null, button("btn", "▶ 播放", () => speakWord("Hello, this is your daily English news.")))
+    );
+  }
+
+  // Notifications (planned)
+  const notify = settingGroup("🔔 通知",
+    settingRow("每日新文章通知", "即將推出：每天早上 8 點文章出來時通知你", el("span", "set-soon", "即將推出"))
+  );
+
+  // Sync account
+  const account = settingGroup("☁️ 單字同步",
+    settingRow("GitHub 連結", null, null)
+  );
+  const accountRow = account.querySelector(".set-row");
+  function drawAccount() {
+    const has = !!getToken();
+    accountRow.querySelector(".set-note")?.remove();
+    accountRow.querySelector(".btn")?.remove();
+    accountRow.querySelector(".set-text").append(el("span", "set-note",
+      has ? "✅ 這台裝置已連結，可以標記和刪除單字" : "尚未連結：只能瀏覽，不能標記單字"));
+    accountRow.append(has
+      ? button("btn", "移除金鑰", () => {
+          if (confirm("要移除這台裝置上的金鑰嗎？")) {
+            setToken("");
+            drawAccount();
+          }
+        })
+      : button("btn primary", "設定金鑰", async () => {
+          if (await askToken()) drawAccount();
+        }));
+  }
+  drawAccount();
+
+  // Offline storage
+  const storedNote = el("span", "set-note", "計算中…");
+  async function drawStored() {
+    if (!("caches" in window)) {
+      storedNote.textContent = "這個瀏覽器不支援離線內容";
+      return;
+    }
+    let days = 0;
+    let size = 0;
+    for (const name of await caches.keys()) {
+      if (!name.startsWith("daily-english-")) continue;
+      const cache = await caches.open(name);
+      for (const req of await cache.keys()) {
+        if (/\/data\/\d{4}-\d{2}-\d{2}\.json$/.test(req.url)) days++;
+        const res = await cache.match(req);
+        size += res ? (await res.clone().blob()).size : 0;
+      }
+    }
+    storedNote.textContent = "已存 " + days + " 天的文章 · 約 " + formatBytes(size);
+  }
+  drawStored();
+
+  const download = button("btn", "下載最近 7 天", async () => {
+    if (!navigator.onLine) return toast("離線中，連上網路後再下載");
+    download.disabled = true;
+    try {
+      const days = (await loadJson("data/index.json")).slice(0, 7);
+      let done = 0;
+      for (const d of days) {
+        await loadJson("data/" + d.date + ".json");
+        toast("下載中… " + ++done + "/" + days.length);
+      }
+      await loadJson(MARKED_PATH).catch(() => {});
+      toast("已下載最近 " + days.length + " 天，沒網路也能讀");
+    } catch (e) {
+      toast("下載失敗，請稍後再試");
+    }
+    download.disabled = false;
+    drawStored();
+  });
+  const clear = button("btn danger-btn", "清除", async () => {
+    if (!confirm("要清除這台裝置上存的離線內容嗎？有網路時會再自動存回來。")) return;
+    for (const name of await caches.keys()) if (name.startsWith("daily-english-")) await caches.delete(name);
+    toast("已清除離線內容");
+    drawStored();
+  });
+  const offline = settingGroup("📥 離線內容",
+    settingRow("已存的內容", null, null),
+    settingRow("預先下載", "搭車前先下載，沒訊號時也能讀最近一週的文章與複習卡", download),
+    settingRow("清除離線內容", "內容怪怪的或想釋放空間時使用", clear)
+  );
+  offline.querySelector(".set-text").append(storedNote);
+
+  // About
+  const update = button("btn", "檢查更新", async () => {
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      if (reg) await reg.update();
+    } catch (e) {}
+    location.reload();
+  });
+  const hintBtn = button("btn", "顯示", () => {
+    try {
+      localStorage.removeItem(INSTALL_HINT_KEY);
+    } catch (e) {}
+    location.href = "./";
+  });
+  const reset = button("btn danger-btn", "重設", () => {
+    if (!confirm("要把外觀、閱讀和朗讀設定恢復成預設值嗎？（不會刪除單字或金鑰）")) return;
+    try {
+      localStorage.removeItem(PREFS_KEY);
+      localStorage.removeItem(RATE_KEY);
+    } catch (e) {}
+    location.reload();
+  });
+  const repo = link("GitHub", "https://github.com/" + OWNER + "/" + REPO, "mini");
+  repo.target = "_blank";
+  repo.rel = "noopener";
+  const about = settingGroup("ℹ️ 關於",
+    settingRow("版本", APP_VERSION + (isStandalone() ? " · 主畫面 App" : " · 瀏覽器"), update),
+    settingRow("加入主畫面教學", "再顯示一次首頁的安裝提示", hintBtn),
+    settingRow("原始碼", "文章與單字都存在這個儲存庫", repo),
+    settingRow("重設所有設定", null, reset)
+  );
+
+  main.replaceChildren(look, reading, ...(speech ? [speech] : []), notify, account, offline, about);
+}
+
 // ---------- Article ----------
 
 function escapeRegExp(s) {
@@ -669,7 +910,9 @@ try {
 function pickVoice() {
   const voices = speechSynthesis.getVoices();
   const us = voices.filter((v) => /^en[-_]US$/i.test(v.lang));
+  const wanted = loadPrefs().voice;
   tts.voice =
+    (wanted && voices.find((v) => v.name === wanted)) ||
     us.find((v) => /natural|neural|online/i.test(v.name)) ||
     us.find((v) => /google/i.test(v.name)) ||
     us.find((v) => /samantha|aria|jenny|ava|allison/i.test(v.name)) ||
@@ -994,13 +1237,16 @@ async function renderArticle() {
     if (tts.supported) block.append(buildPlayer(p, para));
     if (zh[i]) {
       const t = el("p", "zh", zh[i]);
-      t.hidden = true;
-      const toggle = button("tbtn", "看翻譯", () => {
-        t.hidden = !t.hidden;
+      t.hidden = !loadPrefs().showZh;
+      const label = () => {
         toggle.textContent = t.hidden ? "看翻譯" : "收起翻譯";
         toggle.setAttribute("aria-expanded", String(!t.hidden));
+      };
+      const toggle = button("tbtn", "", () => {
+        t.hidden = !t.hidden;
+        label();
       });
-      toggle.setAttribute("aria-expanded", "false");
+      label();
       block.append(toggle, t);
     }
     body.append(block);
