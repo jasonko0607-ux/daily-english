@@ -2603,9 +2603,10 @@
       "context": "In the Go Grandmaster Tournament, he leads Lai 2-0 and needs one more win in Game 3 next Tuesday to claim a fifth straight title.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "獲得；宣稱",
+      "pos": "v.",
+      "reviews": [],
+      "base": "claim"
     },
     {
       "id": "mx20ip4qz45f",
@@ -2613,9 +2614,10 @@
       "context": "In the National Champion Tournament, he trails 1-0 and must win both remaining games to take an eighth straight title.",
       "article": "2026-11-29#1",
       "marked_at": "2026-11-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "落後；尾隨",
+      "pos": "v.",
+      "reviews": [],
+      "base": "trail"
     }
   ]
 }
