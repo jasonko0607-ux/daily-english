@@ -1266,7 +1266,7 @@ async function renderArticle() {
   for (const v of a.vocab) {
     const li = document.createElement("li");
     const head = el("div", "head");
-    head.append(el("span", "w", v.word), el("span", "p", v.pos), el("span", "z", v.zh));
+    head.append(el("span", "w", v.word), sayButton(v.word), el("span", "p", v.pos), el("span", "z", v.zh));
     head.append(button("mini", "＋ 標記", () => markWord(v.word, v.example || "", ref)));
     li.append(head);
     if (v.example) li.append(el("p", "e", v.example));
@@ -1289,7 +1289,7 @@ async function renderArticle() {
     for (const r of reviewWords) {
       const li = document.createElement("li");
       const head = el("div", "head");
-      head.append(el("span", "w", r.word), el("span", "z", r.zh));
+      head.append(el("span", "w", r.word), sayButton(r.word), el("span", "z", r.zh));
       li.append(head);
       rlist.append(li);
     }
@@ -1612,7 +1612,7 @@ async function renderWords() {
   function wordItem(w) {
     const li = document.createElement("li");
     const head = el("div", "head");
-    head.append(el("span", "w", w.base || w.word));
+    head.append(el("span", "w", w.base || w.word), sayButton(w.base || w.word));
     if (w.pos) head.append(el("span", "p", w.pos));
     head.append(el("span", w.zh ? "z" : "z pending", w.zh || (isTranslating(w) ? "翻譯中…" : "明早補上翻譯")));
     if (w.priority) {
