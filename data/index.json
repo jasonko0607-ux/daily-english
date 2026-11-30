@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-11-30",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Business",
+        "topic": "wall-street-best-week-since-2022-rebound",
+        "title": "Wall Street Posts Its Best Week in Years After a Painful Slide",
+        "title_zh": "華爾街迎來數年來最佳一週，終結痛苦下挫"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Odd News",
+        "topic": "taipei-zoo-penguin-parade-december",
+        "title": "Taipei Zoo's Penguins Go for a Walk, and Crowds Follow",
+        "title_zh": "台北動物園企鵝出外散步，人潮跟著湧入"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "spain-election-pp-vox-majority",
+        "title": "Spain's Socialists Concede as Center-Right and Far Right Win a Majority",
+        "title_zh": "西班牙社會黨承認敗選，中間偏右與極右派取得過半席次"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "reviews": 25,
     "articles": [

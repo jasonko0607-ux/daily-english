@@ -112,7 +112,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-20",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
       "base": "surpass",
       "priority": 3,
@@ -240,7 +241,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
       "base": "electrification",
       "priority": 2,
@@ -1064,7 +1066,8 @@
       "zh": "期待已久的；盼望已久的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-30"
       ],
       "base": "long-awaited",
       "priority": 2
@@ -1093,7 +1096,8 @@
       "zh": "衝撞；猛撞",
       "pos": "v.",
       "reviews": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-30"
       ],
       "base": "ram",
       "priority": 2
@@ -1137,7 +1141,8 @@
       "zh": "首次上市；初次亮相",
       "pos": "n.",
       "reviews": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-30"
       ],
       "base": "debut",
       "priority": 2
@@ -1151,7 +1156,8 @@
       "zh": "下滑；滑落",
       "pos": "v.",
       "reviews": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-30"
       ],
       "base": "slide",
       "priority": 2
@@ -1180,7 +1186,8 @@
       "zh": "看好的；看漲的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-30"
       ],
       "base": "bullish",
       "priority": 2
@@ -1194,7 +1201,8 @@
       "zh": "在……場外；趁……期間",
       "pos": "phr.",
       "reviews": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-30"
       ],
       "base": "on the sidelines of",
       "priority": 2
@@ -1208,7 +1216,8 @@
       "zh": "之後；隨後",
       "pos": "adv.",
       "reviews": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-30"
       ],
       "base": "afterward",
       "priority": 2
@@ -1222,7 +1231,8 @@
       "zh": "相同的；一模一樣的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-30"
       ],
       "base": "identical",
       "priority": 2
@@ -1251,7 +1261,8 @@
       "zh": "管轄權；司法權",
       "pos": "n.",
       "reviews": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-30"
       ],
       "base": "jurisdiction",
       "priority": 2
@@ -1295,7 +1306,8 @@
       "zh": "遺漏；省略",
       "pos": "n.",
       "reviews": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-30"
       ],
       "base": "omission",
       "priority": 2
@@ -1309,7 +1321,8 @@
       "zh": "探測器；探針",
       "pos": "n.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
       "base": "probe",
       "priority": 2
@@ -1842,7 +1855,9 @@
       "marked_at": "2026-11-24",
       "zh": "敵對行動；衝突",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "hostilities",
       "priority": 2
     },
@@ -1854,7 +1869,9 @@
       "marked_at": "2026-11-24",
       "zh": "煉油廠；精煉廠",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "refinery",
       "priority": 2
     },
@@ -1866,7 +1883,9 @@
       "marked_at": "2026-11-24",
       "zh": "攔截；截獲",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "intercept",
       "priority": 2
     },
@@ -1878,7 +1897,9 @@
       "marked_at": "2026-11-24",
       "zh": "無人機；無人飛行器",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "drone",
       "priority": 2
     },
@@ -1890,7 +1911,9 @@
       "marked_at": "2026-11-24",
       "zh": "平民的；民用的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "civilian",
       "priority": 2
     },
@@ -1902,7 +1925,9 @@
       "marked_at": "2026-11-24",
       "zh": "海事的；海上的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "maritime",
       "priority": 2
     },
@@ -1926,7 +1951,9 @@
       "marked_at": "2026-11-24",
       "zh": "警覺的；警戒的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "vigilant",
       "priority": 2
     },
@@ -1938,7 +1965,9 @@
       "marked_at": "2026-11-24",
       "zh": "調解人；居中斡旋者",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "mediator",
       "priority": 2
     },
@@ -1950,7 +1979,9 @@
       "marked_at": "2026-11-24",
       "zh": "有意的；傾向的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "inclined",
       "priority": 2
     },
@@ -1974,7 +2005,9 @@
       "marked_at": "2026-11-24",
       "zh": "運輸箱；板條箱",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "crate",
       "priority": 2
     },
@@ -1986,7 +2019,9 @@
       "marked_at": "2026-11-24",
       "zh": "加固；增援",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "reinforce",
       "priority": 2
     },
@@ -2010,7 +2045,9 @@
       "marked_at": "2026-11-24",
       "zh": "對應者；職位相當的人",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-11-30"
+      ],
       "base": "counterpart",
       "priority": 2
     },
@@ -2551,7 +2588,8 @@
       "zh": "首次的；首屆的",
       "pos": "adj.",
       "reviews": [],
-      "base": "inaugural"
+      "base": "inaugural",
+      "priority": 2
     },
     {
       "id": "mx20ew64bues",
@@ -2562,7 +2600,8 @@
       "zh": "地盤的；領土的",
       "pos": "adj.",
       "reviews": [],
-      "base": "territorial"
+      "base": "territorial",
+      "priority": 1
     },
     {
       "id": "mx20f3nsmyzf",
@@ -2573,7 +2612,8 @@
       "zh": "冠軍頭銜；稱號",
       "pos": "n.",
       "reviews": [],
-      "base": "title"
+      "base": "title",
+      "priority": 2
     },
     {
       "id": "mx20gec34f4q",
@@ -2584,7 +2624,8 @@
       "zh": "屆；版本",
       "pos": "n.",
       "reviews": [],
-      "base": "edition"
+      "base": "edition",
+      "priority": 2
     },
     {
       "id": "mx20gkbmis0d",
@@ -2595,7 +2636,8 @@
       "zh": "取得資格；晉級",
       "pos": "v.",
       "reviews": [],
-      "base": "qualify"
+      "base": "qualify",
+      "priority": 3
     },
     {
       "id": "mx20iiuewadg",
@@ -2606,7 +2648,8 @@
       "zh": "獲得；宣稱",
       "pos": "v.",
       "reviews": [],
-      "base": "claim"
+      "base": "claim",
+      "priority": 3
     },
     {
       "id": "mx20ip4qz45f",
@@ -2617,7 +2660,8 @@
       "zh": "落後；尾隨",
       "pos": "v.",
       "reviews": [],
-      "base": "trail"
+      "base": "trail",
+      "priority": 2
     },
     {
       "id": "mx20m08rf0u7",
@@ -2628,7 +2672,8 @@
       "zh": "失智症；癡呆",
       "pos": "n.",
       "reviews": [],
-      "base": "dementia"
+      "base": "dementia",
+      "priority": 2
     },
     {
       "id": "mx20nzyajyy8",
@@ -2639,7 +2684,8 @@
       "zh": "長期的；慢性的",
       "pos": "adj.",
       "reviews": [],
-      "base": "chronic"
+      "base": "chronic",
+      "priority": 2
     },
     {
       "id": "mx20svhjls8c",
@@ -2650,7 +2696,8 @@
       "zh": "罹患；發展",
       "pos": "v.",
       "reviews": [],
-      "base": "develop"
+      "base": "develop",
+      "priority": 3
     },
     {
       "id": "mx210zutnxd7",
@@ -2661,7 +2708,8 @@
       "zh": "觀察性的；非實驗性的",
       "pos": "adj.",
       "reviews": [],
-      "base": "observational"
+      "base": "observational",
+      "priority": 1
     },
     {
       "id": "mx2112lk2tom",
@@ -2672,7 +2720,8 @@
       "zh": "喪偶的；寡居的",
       "pos": "adj.",
       "reviews": [],
-      "base": "widow"
+      "base": "widow",
+      "priority": 1
     },
     {
       "id": "mx21d3shci1o",
@@ -2683,7 +2732,8 @@
       "zh": "冰河期來臨；冰川作用",
       "pos": "n.",
       "reviews": [],
-      "base": "glaciation"
+      "base": "glaciation",
+      "priority": 1
     },
     {
       "id": "mx21ejk7s856",
@@ -2694,7 +2744,8 @@
       "zh": "停止；中止",
       "pos": "n.",
       "reviews": [],
-      "base": "halt"
+      "base": "halt",
+      "priority": 2
     },
     {
       "id": "mx21elvnrcdj",
@@ -2705,7 +2756,8 @@
       "zh": "進行中；正在進行",
       "pos": "phr.",
       "reviews": [],
-      "base": "under way"
+      "base": "under way",
+      "priority": 2
     },
     {
       "id": "mx21guic18mz",
@@ -2716,7 +2768,8 @@
       "zh": "殘餘；遺跡",
       "pos": "n.",
       "reviews": [],
-      "base": "remnant"
+      "base": "remnant",
+      "priority": 1
     },
     {
       "id": "mx21gyr6m8mg",
@@ -2727,7 +2780,8 @@
       "zh": "退縮；後退",
       "pos": "v.",
       "reviews": [],
-      "base": "retreat"
+      "base": "retreat",
+      "priority": 2
     },
     {
       "id": "mx21hd0d040z",
@@ -2738,7 +2792,8 @@
       "zh": "在…之下；底下",
       "pos": "adv.",
       "reviews": [],
-      "base": "beneath"
+      "base": "beneath",
+      "priority": 2
     },
     {
       "id": "mx21i9efif5w",
@@ -2749,7 +2804,8 @@
       "zh": "證實；應驗",
       "pos": "phr.",
       "reviews": [],
-      "base": "bear out"
+      "base": "bear out",
+      "priority": 1
     },
     {
       "id": "mx21l3mqcpsr",
@@ -2760,7 +2816,8 @@
       "zh": "得出結論；斷定",
       "pos": "v.",
       "reviews": [],
-      "base": "conclude"
+      "base": "conclude",
+      "priority": 3
     },
     {
       "id": "mx21m08nnsvx",
@@ -2771,7 +2828,8 @@
       "zh": "歸因於；歸咎於",
       "pos": "phr.",
       "reviews": [],
-      "base": "attribute to"
+      "base": "attribute to",
+      "priority": 2
     },
     {
       "id": "mx21mozvlf16",
@@ -2782,7 +2840,8 @@
       "zh": "猛烈衝擊；使劇烈震動",
       "pos": "v.",
       "reviews": [],
-      "base": "jolt"
+      "base": "jolt",
+      "priority": 1
     }
   ]
 }

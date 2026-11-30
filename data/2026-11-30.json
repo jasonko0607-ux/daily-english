@@ -1,0 +1,566 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Business",
+      "topic": "wall-street-best-week-since-2022-rebound",
+      "story_date": "2026-11-29",
+      "title": "Wall Street Posts Its Best Week in Years After a Painful Slide",
+      "title_zh": "華爾街迎來數年來最佳一週，終結痛苦下挫",
+      "paragraphs": [
+        "Wall Street ended a dramatic week with its strongest gains in years. In the five trading days to November 27, the Dow Jones Industrial Average climbed 5.7%, its biggest weekly gain since October 2022. The S&P 500 also rose 5.7%, which was its best week since April 2025, and the Nasdaq Composite gained 6.7%. The Dow's jump surpasses every weekly rise it has recorded in more than three years.",
+        "The rally came right after a painful period. The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high. At one point earlier in November, the S&P 500 slid more than 11% below its October record. Technology shares led the recovery. The tech sector of the S&P 500 rose 7.5%, its best week since May, and Nvidia jumped 20%, its biggest weekly rise since 2023.",
+        "The path was far from smooth. During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session. Not every company shared the good mood, however. On November 23, shares of Anthropic traded below their IPO price, only a short time after the artificial intelligence company's stock market debut. For the month so far, the Nasdaq is still down 5%, the S&P 500 is down 4% and the Dow is down 2%.",
+        "Investors now turn to the labor market. The November jobs report is due on Friday, and economists polled by FactSet expect 85,000 new jobs. A strong report could encourage the Federal Reserve to raise interest rates on December 9, and possibly again early next year. Investors who are bullish on stocks hope for solid hiring without a new shock from the central bank, but last week showed how quickly the mood on Wall Street can change."
+      ],
+      "paragraphs_zh": [
+        "華爾街以數年來最強勁的漲幅，結束了戲劇性的一週。截至11月27日的五個交易日內，道瓊工業指數上漲5.7%，創下自2022年10月以來最大的單週漲幅。標普500指數同樣上漲5.7%，是自2025年4月以來表現最好的一週，那斯達克綜合指數則上漲6.7%。道瓊這波漲幅，超越了它三年多來所有的單週漲幅。",
+        "這波反彈緊接在一段痛苦的時期之後。前一週，三大主要指數都已陷入「修正」區間，也就是較近期高點下跌至少10%。11月稍早，標普500指數一度較10月創下的紀錄高點下滑超過11%。科技股帶領市場復甦。標普500的科技類股上漲7.5%，為自5月以來最佳的一週，輝達則大漲20%，是自2023年以來最大的單週漲幅。",
+        "這條路並不平順。本週期間，道瓊曾抹去1,100點的跌幅並收高，之後又在另一個強勁的交易日中上漲近600點。不過，並非每家公司都分享這份好心情。11月23日，Anthropic的股價跌破發行價，距離這家人工智慧公司股票上市首度亮相只過了很短的時間。截至目前，本月那斯達克仍下跌5%，標普500下跌4%，道瓊下跌2%。",
+        "投資人現在把目光轉向勞動市場。11月就業報告將於週五公布，接受FactSet調查的經濟學家預期新增8萬5千個工作機會。強勁的報告可能促使聯準會在12月9日升息，明年初可能再度升息。看好股市的投資人希望就業穩健成長，同時央行不要再帶來新的衝擊，但上週也顯示華爾街的氣氛可以多麼迅速地轉變。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rally",
+          "pos": "n.",
+          "zh": "（股市）反彈；上漲行情",
+          "match": "rally",
+          "example": "The rally came right after a painful period."
+        },
+        {
+          "word": "correction",
+          "pos": "n.",
+          "zh": "（股市）修正；回檔",
+          "match": "correction",
+          "example": "The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high."
+        },
+        {
+          "word": "recovery",
+          "pos": "n.",
+          "zh": "復甦；回升",
+          "match": "recovery",
+          "example": "Technology shares led the recovery."
+        },
+        {
+          "word": "erase",
+          "pos": "v.",
+          "zh": "抹去；消除",
+          "match": "erased",
+          "example": "During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session."
+        },
+        {
+          "word": "session",
+          "pos": "n.",
+          "zh": "（交易）時段；交易日",
+          "match": "session",
+          "example": "During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session."
+        },
+        {
+          "word": "labor market",
+          "pos": "phr.",
+          "zh": "勞動市場",
+          "match": "labor market",
+          "example": "Investors now turn to the labor market."
+        },
+        {
+          "word": "poll",
+          "pos": "v.",
+          "zh": "民調；調查",
+          "match": "polled",
+          "example": "The November jobs report is due on Friday, and economists polled by FactSet expect 85,000 new jobs."
+        },
+        {
+          "word": "solid",
+          "pos": "adj.",
+          "zh": "穩健的；扎實的",
+          "match": "solid",
+          "example": "Investors who are bullish on stocks hope for solid hiring without a new shock from the central bank, but last week showed how quickly the mood on Wall Street can change."
+        },
+        {
+          "word": "central bank",
+          "pos": "phr.",
+          "zh": "中央銀行",
+          "match": "central bank",
+          "example": "Investors who are bullish on stocks hope for solid hiring without a new shock from the central bank, but last week showed how quickly the mood on Wall Street can change."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwkri3l4xj7e",
+          "word": "surpass",
+          "match": "surpasses",
+          "zh": "超越；超過",
+          "kind": "review"
+        },
+        {
+          "id": "mwp7hvuasat5",
+          "word": "slide",
+          "match": "slid",
+          "zh": "下滑；滑落",
+          "kind": "review"
+        },
+        {
+          "id": "mwp7flmnb6ae",
+          "word": "debut",
+          "match": "debut",
+          "zh": "首次上市；初次亮相",
+          "kind": "review"
+        },
+        {
+          "id": "mwp7rgfzhyla",
+          "word": "bullish",
+          "match": "bullish",
+          "zh": "看好的；看漲的",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Odd News",
+      "topic": "taipei-zoo-penguin-parade-december",
+      "story_date": "2026-11-29",
+      "title": "Taipei Zoo's Penguins Go for a Walk, and Crowds Follow",
+      "title_zh": "台北動物園企鵝出外散步，人潮跟著湧入",
+      "paragraphs": [
+        "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected. That first parade took place on November 19. It lasted 15 minutes and included a talk by a zookeeper. Some visitors arrived as early as 8 a.m., and by 9 a.m. the line stretched from the entrance toward the Maokong Gondola station.",
+        "Because of the strong public interest, the zoo will hold more parades on December 3, 17 and 29. Each day has two sessions, one from 9:30 to 9:45 a.m. and another from 9:45 to 10 a.m. Each session is limited to 80 visitors. Visitors must buy a ticket and then collect a same-day entry sticker at the Penguin House. Entry is first come, first served, and there are no advance reservations.",
+        "The animals in the parade are African penguins. According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods. This also supports foot health, because physical activity lowers the risk of bumblefoot, a foot condition linked to inactivity. Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+        "The idea comes from the king penguin parade at Asahiyama Zoo in Hokkaido, Japan. The weather also matters. The outdoor walk takes place only when the temperature is below 24°C. On warmer days, the zoo will hold an indoor feeding session instead, where keepers explain what the penguins eat. Visitors who hope to see the walk should check the forecast and arrive early."
+      ],
+      "paragraphs_zh": [
+        "台北市立動物園的第一場企鵝遊行吸引了比預期更多的人潮，因此園方將增加更多場次。首場遊行在11月19日舉行，時間為15分鐘，並包含一場保育員的解說。有些民眾早在上午8點就到場，到了9點，排隊人龍已從入口一路延伸到貓空纜車站方向。",
+        "由於民眾反應熱烈，動物園將在12月3日、17日和29日再舉辦遊行。每天有兩個場次，一場是上午9點30分到9點45分，另一場是上午9點45分到10點。每個場次限80位遊客參加。遊客必須先購票，再到企鵝館領取當日入場貼紙。入場採先到先得，不接受事先預約。",
+        "參加遊行的是非洲企鵝。據動物園表示，在戶外行走能讓牠們得到運動與環境豐富化，也能避免牠們長時間站著不動。這也有助於足部健康，因為身體活動能降低罹患趾瘤症的風險，這是一種與缺乏活動有關的足部疾病。工作人員會事先為路線消毒，並訓練企鵝熟悉出入口與周遭環境。",
+        "這個點子來自日本北海道旭山動物園的國王企鵝遊行。天氣也很重要。戶外行走只會在氣溫低於攝氏24度時進行。天氣較熱的日子，動物園將改為舉行室內餵食場次，由保育員說明企鵝吃什麼。想看遊行的遊客，應該先查看天氣預報並提早到場。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202611290012"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "parade",
+          "pos": "n.",
+          "zh": "遊行",
+          "match": "parades",
+          "example": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected."
+        },
+        {
+          "word": "draw a crowd",
+          "pos": "phr.",
+          "zh": "吸引人潮",
+          "match": "drew",
+          "example": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected."
+        },
+        {
+          "word": "session",
+          "pos": "n.",
+          "zh": "場次；時段",
+          "match": "sessions",
+          "example": "Each day has two sessions, one from 9:30 to 9:45 a.m. and another from 9:45 to 10 a.m."
+        },
+        {
+          "word": "reservation",
+          "pos": "n.",
+          "zh": "預約；預訂",
+          "match": "reservations",
+          "example": "Entry is first come, first served, and there are no advance reservations."
+        },
+        {
+          "word": "first come, first served",
+          "pos": "phr.",
+          "zh": "先到先得",
+          "match": "first come, first served",
+          "example": "Entry is first come, first served, and there are no advance reservations."
+        },
+        {
+          "word": "enrichment",
+          "pos": "n.",
+          "zh": "（動物的）環境豐富化；充實",
+          "match": "enrichment",
+          "example": "According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods."
+        },
+        {
+          "word": "inactivity",
+          "pos": "n.",
+          "zh": "不活動；缺乏運動",
+          "match": "inactivity",
+          "example": "This also supports foot health, because physical activity lowers the risk of bumblefoot, a foot condition linked to inactivity."
+        },
+        {
+          "word": "disinfect",
+          "pos": "v.",
+          "zh": "消毒",
+          "match": "disinfect",
+          "example": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings."
+        },
+        {
+          "word": "surroundings",
+          "pos": "n.",
+          "zh": "周遭環境",
+          "match": "surroundings",
+          "example": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings."
+        },
+        {
+          "word": "forecast",
+          "pos": "n.",
+          "zh": "預報",
+          "match": "forecast",
+          "example": "Visitors who hope to see the walk should check the forecast and arrive early."
+        }
+      ],
+      "review": []
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "spain-election-pp-vox-majority",
+      "story_date": "2026-11-29",
+      "title": "Spain's Socialists Concede as Center-Right and Far Right Win a Majority",
+      "title_zh": "西班牙社會黨承認敗選，中間偏右與極右派取得過半席次",
+      "paragraphs": [
+        "Spain's Socialist prime minister, Pedro Sánchez, has conceded defeat after Sunday's general election, which was won by the center-right People's Party (PP). With about 92% of the vote counted, the PP held 134 of the 350 seats, against 115 for the Socialists. The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority. Afterward, Sánchez telephoned the PP leader, Alberto Núñez Feijóo, to congratulate him.",
+        "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era. The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right. Conservative counterparts in France and Poland, where elections are due next year, will be watching closely.",
+        "Housing and the cost of living dominated the campaign, even though the economy looks healthy on paper. Output grew 2.7% in the third quarter from a year earlier, more than twice the euro zone's 1.3%. Yet inflation reached 4.9% in the year to October, and a preliminary November estimate showed it easing only to 4.1%. Home prices nearly doubled in the decade to the second quarter of 2026, according to Eurostat.",
+        "Public anger intensified in September, when an 87-year-old woman died two weeks after being evicted from her Madrid flat, triggering nationwide protests. Sánchez then called a snap election after lawmakers rejected two of his housing decrees. Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+        "Foreign policy may shift as well. Sánchez repeatedly clashed with Donald Trump over defense spending, the war in Gaza and Spain's refusal to let American forces use its bases for operations against Iran. Analysts expect a PP-led government to seek warmer ties with Washington, but Vox, which wants more independence from the European Union, could complicate that effort. Immigration is likely to prove the most contentious issue between the prospective partners."
+      ],
+      "paragraphs_zh": [
+        "西班牙社會黨籍首相桑切斯（Pedro Sánchez）在週日的大選後承認敗選，由中間偏右的人民黨（PP）勝出。在開出約92%選票時，人民黨在350個席次中拿下134席，社會黨為115席。極右派的呼聲黨（Vox）獲得53席，高於2023年的33席，人民黨與呼聲黨合計已取得絕對多數。隨後，桑切斯致電人民黨黨魁費霍（Alberto Núñez Feijóo）表達祝賀。",
+        "若這兩黨組成聯合政府，將是極右派在西班牙現代民主時期首次進入政府。因此，這次結果可說是一場試金石，檢驗歐洲主流保守派是否願意與更右的政黨分享權力。法國與波蘭的保守派同路人明年將舉行選舉，正密切關注局勢。",
+        "住房與生活成本主導了競選期間的討論，儘管從帳面上看，經濟表現良好。第三季產出較去年同期成長2.7%，是歐元區1.3%的兩倍多。然而，截至10月的年通膨率達4.9%，11月的初步估計僅小幅降至4.1%。根據歐盟統計局的資料，在截至2026年第二季的十年間，房價幾乎翻了一倍。",
+        "公眾怒火在9月升高，當時一名87歲的婦人被逐出馬德里的住處後兩週去世，引發全國性抗議。隨後，在國會議員否決了他的兩項住房法令後，桑切斯宣布提前大選。人民黨與呼聲黨都已承諾廢除2023年的住房法，不過呼聲黨還主張讓西班牙公民優先取得補貼住宅。",
+        "外交政策也可能出現轉變。桑切斯曾多次與川普在國防開支、加薩戰爭，以及西班牙拒絕讓美軍使用其基地對伊朗採取行動等議題上起衝突。分析人士預期，由人民黨領導的政府將尋求與華府建立更友好的關係，但呼聲黨希望相對歐盟更為獨立，可能使這項努力複雜化。移民問題很可能成為這兩個潛在夥伴之間最具爭議的議題。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "concede",
+          "pos": "v.",
+          "zh": "承認（敗選）；讓步",
+          "match": "conceded",
+          "example": "Spain's Socialist prime minister, Pedro Sánchez, has conceded defeat after Sunday's general election, which was won by the center-right People's Party (PP)."
+        },
+        {
+          "word": "absolute majority",
+          "pos": "phr.",
+          "zh": "絕對多數",
+          "match": "absolute majority",
+          "example": "The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority."
+        },
+        {
+          "word": "coalition",
+          "pos": "n.",
+          "zh": "聯合政府；聯盟",
+          "match": "coalition",
+          "example": "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era."
+        },
+        {
+          "word": "litmus test",
+          "pos": "phr.",
+          "zh": "試金石",
+          "match": "litmus test",
+          "example": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right."
+        },
+        {
+          "word": "mainstream",
+          "pos": "adj.",
+          "zh": "主流的",
+          "match": "mainstream",
+          "example": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right."
+        },
+        {
+          "word": "on paper",
+          "pos": "phr.",
+          "zh": "從帳面上；理論上",
+          "match": "on paper",
+          "example": "Housing and the cost of living dominated the campaign, even though the economy looks healthy on paper."
+        },
+        {
+          "word": "preliminary",
+          "pos": "adj.",
+          "zh": "初步的",
+          "match": "preliminary",
+          "example": "Yet inflation reached 4.9% in the year to October, and a preliminary November estimate showed it easing only to 4.1%."
+        },
+        {
+          "word": "evict",
+          "pos": "v.",
+          "zh": "驅逐（房客）",
+          "match": "evicted",
+          "example": "Public anger intensified in September, when an 87-year-old woman died two weeks after being evicted from her Madrid flat, triggering nationwide protests."
+        },
+        {
+          "word": "snap election",
+          "pos": "phr.",
+          "zh": "提前大選；臨時選舉",
+          "match": "snap election",
+          "example": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees."
+        },
+        {
+          "word": "repeal",
+          "pos": "v.",
+          "zh": "廢除（法律）",
+          "match": "repeal",
+          "example": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes."
+        },
+        {
+          "word": "subsidized",
+          "pos": "adj.",
+          "zh": "受補貼的",
+          "match": "subsidized",
+          "example": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes."
+        },
+        {
+          "word": "contentious",
+          "pos": "adj.",
+          "zh": "有爭議的",
+          "match": "contentious",
+          "example": "Immigration is likely to prove the most contentious issue between the prospective partners."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwqltxlsiysd",
+          "word": "afterward",
+          "match": "Afterward",
+          "zh": "之後；隨後",
+          "kind": "review"
+        },
+        {
+          "id": "mwubi0oxrvfp",
+          "word": "counterpart",
+          "match": "counterparts",
+          "zh": "同級對應者；同路人",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwp6b3snwk53",
+      "word": "long-awaited",
+      "pos": "adj.",
+      "zh": "期待已久的；盼望已久的",
+      "match": "long-awaited",
+      "example": "The long-awaited trade agreement was finally signed on Friday.",
+      "example_zh": "期待已久的貿易協議終於在週五簽署。",
+      "context": "Southeast Asian leaders and China failed to finish a long-awaited code of conduct for the South China Sea this week.",
+      "source": "2026-11-20#1"
+    },
+    {
+      "id": "mwp6i7q140av",
+      "word": "ram",
+      "pos": "v.",
+      "zh": "衝撞；猛撞",
+      "match": "ramming",
+      "example": "A cargo ship was accused of ramming a smaller fishing boat in heavy fog.",
+      "example_zh": "一艘貨輪被指在濃霧中衝撞一艘較小的漁船。",
+      "context": "In September, Chinese coast guard vessels were accused of ramming Filipino fishing boats near the Spratly Islands.",
+      "source": "2026-11-20#1"
+    },
+    {
+      "id": "mwu9soj0kft9",
+      "word": "hostilities",
+      "pos": "n.",
+      "zh": "敵對行動；衝突",
+      "match": "hostilities",
+      "example": "Oil prices jumped after hostilities in the region intensified.",
+      "example_zh": "該地區衝突升級後，油價大漲。",
+      "context": "Yemen's Houthi movement, which is aligned with Iran, said on Sunday that it had attacked an oil refinery in Saudi Arabia, adding to a weekend of rising hostilities in the Gulf region.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9svug80rm",
+      "word": "refinery",
+      "pos": "n.",
+      "zh": "煉油廠；精煉廠",
+      "match": "refinery",
+      "example": "The refinery shut down two units for emergency repairs.",
+      "example_zh": "該煉油廠因緊急維修關閉了兩個生產單元。",
+      "context": "Yemen's Houthi movement, which is aligned with Iran, said on Sunday that it had attacked an oil refinery in Saudi Arabia, adding to a weekend of rising hostilities in the Gulf region.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9tsxw78rj",
+      "word": "intercept",
+      "pos": "v.",
+      "zh": "攔截；截獲",
+      "match": "intercepted",
+      "example": "Air defenses intercepted several missiles before they reached the capital.",
+      "example_zh": "防空系統在數枚飛彈抵達首都前將其攔截。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9tz13ecmz",
+      "word": "drone",
+      "pos": "n.",
+      "zh": "無人機；無人飛行器",
+      "match": "drone",
+      "example": "The delivery company is testing a drone that can carry small packages.",
+      "example_zh": "這家快遞公司正在測試一款能運送小包裹的無人機。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9v1ne9ynv",
+      "word": "civilian",
+      "pos": "adj.",
+      "zh": "平民的；民用的",
+      "match": "civilian",
+      "example": "The agency warned that civilian flights could be delayed by the storm.",
+      "example_zh": "該機構警告，民用航班可能因風暴而延誤。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vdz98rv2",
+      "word": "maritime",
+      "pos": "adj.",
+      "zh": "海事的；海上的",
+      "match": "maritime",
+      "example": "Maritime insurers raised premiums for ships crossing the region.",
+      "example_zh": "海事保險業者調高了行經該海域船舶的保費。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vupv7c1w",
+      "word": "vigilant",
+      "pos": "adj.",
+      "zh": "警覺的；警戒的",
+      "match": "vigilant",
+      "example": "Investors are urged to stay vigilant against online scams.",
+      "example_zh": "投資人被呼籲對網路詐騙保持警覺。",
+      "context": "They urged ships to stay vigilant.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9x5mkqv8x",
+      "word": "mediator",
+      "pos": "n.",
+      "zh": "調解人；居中斡旋者",
+      "match": "mediators",
+      "example": "Mediators worked through the night to settle the labor dispute.",
+      "example_zh": "調解人整夜努力，以解決這場勞資糾紛。",
+      "context": "Iran says it is open to dialogue and is in contact with mediators, including Qatar.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9xlosvfs1",
+      "word": "inclined",
+      "pos": "adj.",
+      "zh": "有意的；傾向的",
+      "match": "inclined",
+      "example": "The board is inclined to approve the merger if regulators agree.",
+      "example_zh": "若監管機關同意，董事會傾向批准這項合併。",
+      "context": "However, President Donald Trump said in a television interview that he was inclined to order strikes on Tehran next year if no deal is reached.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwuabt9ls2qa",
+      "word": "crate",
+      "pos": "n.",
+      "zh": "運輸箱；板條箱",
+      "match": "crates",
+      "example": "Workers loaded the crates onto a truck bound for the port.",
+      "example_zh": "工人將板條箱裝上開往港口的卡車。",
+      "context": "Because he is a strong adult male, his transport crate was reinforced, and he trained to get used to it.",
+      "source": "2026-11-24#2"
+    },
+    {
+      "id": "mwuabvcqmx0h",
+      "word": "reinforce",
+      "pos": "v.",
+      "zh": "加固；增援",
+      "match": "reinforce",
+      "example": "The company plans to reinforce its supply chain after the disruption.",
+      "example_zh": "公司計畫在這次中斷後強化其供應鏈。",
+      "context": "Because he is a strong adult male, his transport crate was reinforced, and he trained to get used to it.",
+      "source": "2026-11-24#2"
+    },
+    {
+      "id": "mwlxpbegqwzd",
+      "word": "electrification",
+      "pos": "n.",
+      "zh": "電氣化；電動化",
+      "match": "electrification",
+      "example": "Rail electrification is expected to cut fuel costs over the next decade.",
+      "example_zh": "鐵路電氣化預計將在未來十年降低燃料成本。",
+      "context": "The conference presidency says it will build on the COP28 agreement to transition away from fossil fuels in energy systems, but its main focus is electrification.",
+      "source": "2026-11-18#1"
+    },
+    {
+      "id": "mwqltihpd1yf",
+      "word": "on the sidelines of",
+      "pos": "phr.",
+      "zh": "在……場外；趁……期間",
+      "match": "on the sidelines of",
+      "example": "The two ministers met on the sidelines of the trade conference.",
+      "example_zh": "兩位部長趁貿易會議期間私下會面。",
+      "context": "The talks took place on the sidelines of the APEC summit and lasted about 90 minutes.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqltzmzcfqa",
+      "word": "identical",
+      "pos": "adj.",
+      "zh": "相同的；一模一樣的",
+      "match": "identical",
+      "example": "Both firms released identical statements about the data breach.",
+      "example_zh": "兩家公司就資料外洩事件發布了一模一樣的聲明。",
+      "context": "Afterward, the three governments issued identical statements called a \"Heads of State Declaration toward Peace.\" The text was short and general.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlvthjjh5w",
+      "word": "jurisdiction",
+      "pos": "n.",
+      "zh": "管轄權；司法權",
+      "match": "jurisdiction",
+      "example": "The court said it had no jurisdiction over the dispute.",
+      "example_zh": "法院表示對這起爭議沒有管轄權。",
+      "context": "In addition, it said the International Criminal Court and similar bodies must not abuse their jurisdiction.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlxgt2f2en",
+      "word": "omission",
+      "pos": "n.",
+      "zh": "遺漏；省略",
+      "match": "omission",
+      "example": "The omission of key figures from the report drew sharp criticism.",
+      "example_zh": "報告遺漏關鍵數字，引來嚴厲批評。",
+      "context": "This omission underscores how far apart the three powers remain on the most urgent conflicts.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwrxybk307ho",
+      "word": "probe",
+      "pos": "n.",
+      "zh": "探測器；探針",
+      "match": "probe",
+      "example": "The space agency launched a probe to study the outer planets.",
+      "example_zh": "太空總署發射了一枚探測器，研究外圍行星。",
+      "context": "The probe passed the mark at about 5:16 a.m.",
+      "source": "2026-11-22#1"
+    }
+  ]
+}
