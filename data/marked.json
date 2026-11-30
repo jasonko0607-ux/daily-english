@@ -2915,9 +2915,10 @@
       "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "遊行；排隊行進表演",
+      "pos": "n.",
+      "reviews": [],
+      "base": "parade"
     },
     {
       "id": "mx3c4lw3bm6d",
@@ -2925,9 +2926,10 @@
       "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "吸引人群；引來大批觀眾",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "draw a crowd"
     }
   ]
 }
