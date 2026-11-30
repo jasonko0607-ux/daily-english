@@ -2937,9 +2937,10 @@
       "context": "According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "環境豐富化；充實生活",
+      "pos": "n.",
+      "reviews": [],
+      "base": "enrichment"
     },
     {
       "id": "mx3cbuie81x7",
@@ -2947,9 +2948,10 @@
       "context": "This also supports foot health, because physical activity lowers the risk of bumblefoot, a foot condition linked to inactivity.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "足底潰瘍（禽類腳掌疾病）",
+      "pos": "n.",
+      "reviews": [],
+      "base": "bumblefoot"
     },
     {
       "id": "mx3cc5omsdxw",
@@ -2957,9 +2959,10 @@
       "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "消毒；殺菌",
+      "pos": "v.",
+      "reviews": [],
+      "base": "disinfect"
     },
     {
       "id": "mx3cccma4mae",
@@ -2967,9 +2970,10 @@
       "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
       "article": "2026-11-30#2",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "事先；預先",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "beforehand"
     }
   ]
 }
