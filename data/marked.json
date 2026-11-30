@@ -3080,9 +3080,10 @@
       "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
       "article": "2026-11-30#3",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "有補助的；補貼的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "subsidized"
     }
   ]
 }
