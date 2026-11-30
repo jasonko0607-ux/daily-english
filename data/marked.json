@@ -2860,9 +2860,10 @@
       "context": "The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high.",
       "article": "2026-11-30#1",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "股市修正；回檔",
+      "pos": "n.",
+      "reviews": [],
+      "base": "correction"
     },
     {
       "id": "mx39xv0v4ffi",
@@ -2870,9 +2871,10 @@
       "context": "Technology shares led the recovery.",
       "article": "2026-11-30#1",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "反彈；復甦",
+      "pos": "n.",
+      "reviews": [],
+      "base": "recovery"
     }
   ]
 }
