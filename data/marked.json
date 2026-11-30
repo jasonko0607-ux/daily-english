@@ -3102,9 +3102,10 @@
       "context": "Immigration is likely to prove the most contentious issue between the prospective partners.",
       "article": "2026-11-30#3",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "有爭議的；引起爭論的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "contentious"
     },
     {
       "id": "mx3d0mpz2n4r",
@@ -3112,9 +3113,10 @@
       "context": "Immigration is likely to prove the most contentious issue between the prospective partners.",
       "article": "2026-11-30#3",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "未來的；潛在的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "prospective"
     }
   ]
 }
