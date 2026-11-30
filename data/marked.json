@@ -2981,9 +2981,10 @@
       "context": "The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority.",
       "article": "2026-11-30#3",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "絕對多數；過半數",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "absolute majority"
     },
     {
       "id": "mx3cgdsq1wna",
@@ -2991,9 +2992,10 @@
       "context": "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era.",
       "article": "2026-11-30#3",
       "marked_at": "2026-11-30",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "聯合政府；聯盟",
+      "pos": "n.",
+      "reviews": [],
+      "base": "coalition"
     },
     {
       "id": "mx3ch07eg1jq",
