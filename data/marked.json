@@ -1255,7 +1255,15 @@
         "2026-11-29"
       ],
       "base": "dialogue",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-01",
+          "context": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO.",
+          "article": "2026-12-01#3"
+        }
+      ],
+      "cycle_start": "2026-12-01"
     },
     {
       "id": "mwqlvthjjh5w",
