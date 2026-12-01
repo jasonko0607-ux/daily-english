@@ -3358,9 +3358,10 @@
       "context": "Beijing and Chinese companies are responding by prizing efficiency over sheer scale.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "重視；珍視",
+      "pos": "v.",
+      "reviews": [],
+      "base": "prize"
     },
     {
       "id": "mx4t34sr20dc",
@@ -3368,9 +3369,10 @@
       "context": "Beijing and Chinese companies are responding by prizing efficiency over sheer scale.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "純粹的；絕對的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "sheer"
     }
   ]
 }
