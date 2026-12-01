@@ -288,15 +288,118 @@ const TABS = [
   { key: "words", icon: "📒", label: "單字庫", href: "words.html" },
   { key: "settings", icon: "⚙️", label: "設定", href: "settings.html" },
 ];
-const APP_VERSION = "1.1 · 2026-11-29";
+const APP_VERSION = "1.2 · 2026-12-01";
+
+// ---------- Navigation memory ----------
+//
+// While the app stays open, each tab remembers the last page shown in it, and
+// every page its scroll position, open translations / cards and (word list)
+// search text. It is kept in sessionStorage, so closing the app (swiping it
+// away) clears it and the app starts fresh from the home page.
+//
+// An article opened from the word list or the review page carries
+// ?from=words / ?from=review: it then belongs to that tab and gets a link back.
+
+const NAV_KEY = "de_nav";
+const LIST_PAGES = { "archive.html": "articles", "words.html": "words", "review.html": "review" };
+const BACK_LABELS = { articles: "← 文章列表", words: "← 返回單字庫", review: "← 返回複習" };
+
+function navLoad() {
+  try {
+    return JSON.parse(sessionStorage.getItem(NAV_KEY) || "{}") || {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function navUpdate(change) {
+  const nav = navLoad();
+  change(nav);
+  try {
+    sessionStorage.setItem(NAV_KEY, JSON.stringify(nav));
+  } catch (e) {}
+}
+
+function pageFile() {
+  return location.pathname.split("/").pop() || "index.html";
+}
+
+// This page as a link relative to the site, e.g. "article.html?d=…&n=2".
+function pageHref() {
+  return (pageFile() === "index.html" ? "./" : pageFile()) + location.search;
+}
+
+// Key for per-page memory; the same article shares it however it was opened.
+function pageKey() {
+  const params = new URLSearchParams(location.search);
+  params.delete("from");
+  const q = params.toString();
+  return pageFile() + (q ? "?" + q : "");
+}
+
+function fromTab() {
+  const from = new URLSearchParams(location.search).get("from");
+  return from === "words" || from === "review" ? from : null;
+}
 
 function currentTab() {
-  const page = location.pathname.split("/").pop() || "index.html";
-  if (page === "archive.html" || page === "article.html") return "articles";
+  const page = pageFile();
+  if (page === "article.html") return fromTab() || "articles";
+  if (page === "archive.html") return "articles";
   if (page === "review.html") return "review";
   if (page === "words.html") return "words";
   if (page === "settings.html") return "settings";
   return "home";
+}
+
+function recordPage() {
+  navUpdate((nav) => {
+    nav.tabs = nav.tabs || {};
+    nav.tabs[currentTab()] = pageHref();
+    const list = LIST_PAGES[pageFile()];
+    if (list) {
+      nav.lists = nav.lists || {};
+      nav.lists[list] = pageHref();
+    }
+  });
+}
+
+// Scroll is saved only after the page has been drawn and its old position
+// restored, so the empty "Loading…" page never overwrites it.
+let scrollReady = false;
+let scrollTimer = null;
+
+function saveScroll() {
+  if (!scrollReady) return;
+  navUpdate((nav) => {
+    nav.scroll = nav.scroll || {};
+    nav.scroll[pageKey()] = Math.round(window.scrollY);
+  });
+}
+
+// Called by each page once its content is on screen.
+function restoreScroll() {
+  const y = (navLoad().scroll || {})[pageKey()];
+  if (y) requestAnimationFrame(() => window.scrollTo(0, y));
+  scrollReady = true;
+}
+
+// Open/closed state of translations and review cards on this page, by id.
+function openState() {
+  return (navLoad().open || {})[pageKey()] || {};
+}
+
+function setOpen(id, isOpen) {
+  navUpdate((nav) => {
+    nav.open = nav.open || {};
+    const key = pageKey();
+    nav.open[key] = { ...(nav.open[key] || {}), [id]: isOpen };
+  });
+}
+
+// Link to an article that belongs to the word list or review tab.
+function articleFrom(href, from) {
+  return href + "&from=" + from;
 }
 
 function articleCard(date, a) {
@@ -308,28 +411,55 @@ function articleCard(date, a) {
 }
 
 function setupShell() {
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  recordPage();
+  window.addEventListener("scroll", () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(saveScroll, 150);
+  }, { passive: true });
+  // Pages change their own address (filters), so record it again on leaving.
+  window.addEventListener("pagehide", () => {
+    recordPage();
+    saveScroll();
+  });
+
   const active = currentTab();
+  const memory = navLoad().tabs || {};
   const nav = el("nav", "tabbar");
   nav.setAttribute("aria-label", "主要功能");
   for (const t of TABS) {
     const a = el("a", "tab" + (t.key === active ? " on" : ""));
-    a.href = t.href;
-    if (t.key === active) a.setAttribute("aria-current", "page");
+    // Another tab opens where it was left; the current one links to its start.
+    a.href = (t.key !== active && memory[t.key]) || t.href;
+    if (t.key === active) {
+      a.setAttribute("aria-current", "page");
+      a.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        const rootKey = t.href === "./" ? "index.html" : t.href;
+        const atRoot = pageKey() === rootKey && !(t.key === "words" && navLoad().wordsQ);
+        navUpdate((n) => {
+          if (n.tabs) delete n.tabs[t.key];
+          if (n.lists) delete n.lists[t.key];
+          if (n.scroll) delete n.scroll[rootKey];
+          if (t.key === "words") delete n.wordsQ;
+        });
+        if (atRoot) window.scrollTo({ top: 0, behavior: "smooth" });
+        else location.href = t.href;
+      });
+    }
     a.append(el("span", "tab-icon", t.icon), el("span", "tab-label", t.label));
     nav.append(a);
   }
   document.body.append(nav);
   document.body.classList.add("has-tabbar");
 
-  // An app opened from the home screen has no browser back button, so "back"
-  // links go back in history when the reader came from inside the site.
+  // An app opened from the home screen has no browser back button: the
+  // article's back link returns to the list it was opened from, which then
+  // restores its own scroll position.
   document.querySelectorAll("a.back").forEach((a) => {
-    a.addEventListener("click", (ev) => {
-      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
-        ev.preventDefault();
-        history.back();
-      }
-    });
+    const tab = fromTab() || "articles";
+    a.textContent = BACK_LABELS[tab];
+    a.href = (navLoad().lists || {})[tab] || { articles: "archive.html", words: "words.html", review: "review.html" }[tab];
   });
 
   const note = el("div", "offline", "離線中 · 顯示上次存下的內容，暫時不能標記單字");
@@ -425,6 +555,7 @@ async function renderHome() {
   parts.push(el("h2", "home-h", "✨ 功能"), tiles);
 
   main.replaceChildren(...parts);
+  restoreScroll();
 }
 
 // ---------- Archive (all past articles) ----------
@@ -495,6 +626,7 @@ async function renderArchive() {
 
   draw();
   main.replaceChildren(chips, list);
+  restoreScroll();
 }
 
 // ---------- Settings ----------
@@ -733,6 +865,7 @@ async function renderSettings() {
   );
 
   main.replaceChildren(look, reading, ...(speech ? [speech] : []), notify, account, offline, about);
+  restoreScroll();
 }
 
 // ---------- Article ----------
@@ -1230,6 +1363,7 @@ async function renderArticle() {
   const zh = Array.isArray(a.paragraphs_zh) ? a.paragraphs_zh : [];
   const body = el("div", "body");
   const used = new Set();
+  const opened = openState();
   a.paragraphs.forEach((para, i) => {
     const block = el("div", "para");
     const p = buildParagraph(para, items, used);
@@ -1237,7 +1371,7 @@ async function renderArticle() {
     if (tts.supported) block.append(buildPlayer(p, para));
     if (zh[i]) {
       const t = el("p", "zh", zh[i]);
-      t.hidden = !loadPrefs().showZh;
+      t.hidden = "zh" + i in opened ? !opened["zh" + i] : !loadPrefs().showZh;
       const label = () => {
         toggle.textContent = t.hidden ? "看翻譯" : "收起翻譯";
         toggle.setAttribute("aria-expanded", String(!t.hidden));
@@ -1245,6 +1379,7 @@ async function renderArticle() {
       const toggle = button("tbtn", "", () => {
         t.hidden = !t.hidden;
         label();
+        setOpen("zh" + i, !t.hidden);
       });
       label();
       block.append(toggle, t);
@@ -1308,6 +1443,7 @@ async function renderArticle() {
   parts.push(pager);
 
   main.replaceChildren(...parts);
+  restoreScroll();
   setupPopover(items, ref);
   setupSelectionMark(ref);
 }
@@ -1336,6 +1472,8 @@ async function renderReview() {
     try {
       date = ((await loadJson("data/index.json"))[0] || {}).date || "";
     } catch (e) {}
+    // Put the day in the address, so remembered open cards belong to it.
+    if (/^[\w-]+$/.test(date)) history.replaceState(null, "", "review.html?d=" + encodeURIComponent(date));
   }
   if (!/^[\w-]+$/.test(date)) return showError(main, "找不到這一天的複習。");
   let day;
@@ -1362,7 +1500,7 @@ async function renderReview() {
       const li = document.createElement("li");
       const head = el("div", "head");
       head.append(el("span", "w", r.word), sayButton(r.word), el("span", "z", r.zh));
-      head.append(link("第 " + r.n + " 篇 →", articleUrl(day.date, r.n), "mini"));
+      head.append(link("第 " + r.n + " 篇 →", articleFrom(articleUrl(day.date, r.n), "review"), "mini"));
       li.append(head);
       list.append(li);
     }
@@ -1372,31 +1510,37 @@ async function renderReview() {
   if (cards.length) {
     parts.push(el("h2", null, "🃏 複習卡（" + cards.length + "）"));
     const list = el("ul", "vocab cards");
-    for (const c of cards) {
+    const opened = openState();
+    cards.forEach((c, ci) => {
       const li = el("li", "flip");
       const head = el("div", "head");
       head.append(el("span", "w", c.word), sayButton(c.word), el("span", "p", c.pos || ""));
       const back = el("div", "back");
-      back.hidden = true;
+      back.hidden = !opened["card" + ci];
       back.append(el("p", "z", c.zh), el("p", "e-zh", c.example_zh));
       if (c.context) {
         const orig = el("p", "orig", "你標記時的句子：" + c.context);
-        const url = wordRefUrl(c.source);
+        const url = wordRefUrl(c.source, "review");
         if (url) orig.append(" ", link("原文", url));
         back.append(orig);
       }
       const toggle = button("tbtn", "看中文", () => {
         back.hidden = !back.hidden;
+        label();
+        setOpen("card" + ci, !back.hidden);
+      });
+      const label = () => {
         toggle.textContent = back.hidden ? "看中文" : "收起";
         toggle.setAttribute("aria-expanded", String(!back.hidden));
-      });
-      toggle.setAttribute("aria-expanded", "false");
+      };
+      label();
       li.append(head, emphasize(c.example, c.match || c.word), toggle, back);
       list.append(li);
-    }
+    });
     parts.push(list);
   }
   main.replaceChildren(...parts);
+  restoreScroll();
 }
 
 // ---------- My words ----------
@@ -1443,9 +1587,10 @@ function stars(priority) {
   return "★★★".slice(0, priority) + "☆☆☆".slice(0, 3 - priority);
 }
 
-function wordRefUrl(ref) {
+function wordRefUrl(ref, from) {
   const m = /^([\w-]+)#(\d+)$/.exec(ref || "");
-  return m ? articleUrl(m[1], m[2]) : null;
+  if (!m) return null;
+  return from ? articleFrom(articleUrl(m[1], m[2]), from) : articleUrl(m[1], m[2]);
 }
 
 // The id starts with Date.now() in base 36, so it records the exact moment a
@@ -1526,7 +1671,7 @@ async function renderWords() {
     date: new URLSearchParams(location.search).get("date") || "all",
     sort: pref.sort,
     dir: pref.dir,
-    q: "",
+    q: navLoad().wordsQ || "",
   };
   let words = [];
 
@@ -1538,8 +1683,10 @@ async function renderWords() {
   search.type = "search";
   search.placeholder = "🔍 搜尋英文或中文…";
   search.setAttribute("aria-label", "搜尋單字");
+  search.value = state.q;
   search.addEventListener("input", () => {
     state.q = search.value.trim().toLowerCase();
+    navUpdate((n) => (n.wordsQ = state.q));
     draw();
   });
   const dateSel = el("select", "word-select");
@@ -1631,13 +1778,13 @@ async function renderWords() {
     for (const m of w.marks || []) {
       const again = el("p", "e again");
       again.append(el("span", "again-date", "再次遇到 " + m.marked_at + "："), m.context || "");
-      const url = wordRefUrl(m.article);
+      const url = wordRefUrl(m.article, "words");
       if (url) again.append(" ", link("原文", url));
       li.append(again);
     }
     const foot = el("div", "word-foot");
     foot.append(el("span", null, "標記於 " + w.marked_at + " · " + reviewStatus(w)));
-    const url = wordRefUrl(w.article);
+    const url = wordRefUrl(w.article, "words");
     if (url) foot.append(link("原文", url));
     if (getToken()) {
       foot.append(button("mini danger", "刪除", async () => {
@@ -1680,6 +1827,7 @@ async function renderWords() {
       empty.append(el("p", null, "沒有符合的字。"), button("btn", "清除篩選", () => {
         search.value = "";
         state.q = "";
+        navUpdate((n) => delete n.wordsQ);
         setDate("all");
       }));
       main.append(empty);
@@ -1728,6 +1876,7 @@ async function renderWords() {
     tools.hidden = false;
     fillDates();
     draw();
+    if (!scrollReady) restoreScroll();
     schedulePoll();
   }
 
