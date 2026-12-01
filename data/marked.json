@@ -3416,6 +3416,16 @@
       "zh": "",
       "pos": "",
       "reviews": []
+    },
+    {
+      "id": "mx4tbw5g2420",
+      "word": "logistics",
+      "context": "Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips.",
+      "article": "2026-12-01#3",
+      "marked_at": "2026-12-01",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
