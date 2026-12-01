@@ -40,7 +40,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-01"
       ],
       "base": "reliant",
       "priority": 3
@@ -82,7 +83,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-01"
       ],
       "base": "precedent",
       "priority": 3
@@ -97,7 +99,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-01"
       ],
       "base": "downturn",
       "priority": 3
@@ -766,7 +769,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
       "base": "stall",
       "priority": 2,
@@ -903,7 +907,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
       "base": "allege",
       "priority": 2,
@@ -1351,7 +1356,8 @@
       "zh": "軌跡；飛行路徑",
       "pos": "n.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "trajectory",
       "priority": 2
@@ -1389,7 +1395,8 @@
       "zh": "實際上；事實上",
       "pos": "phr.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "in practice",
       "priority": 2
@@ -1403,7 +1410,8 @@
       "zh": "明智的；合理的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "sensible",
       "priority": 2
@@ -1417,7 +1425,8 @@
       "zh": "驚人的；令人敬畏的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "formidable",
       "priority": 2
@@ -1446,7 +1455,8 @@
       "zh": "以主題設計的；主題式的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "themed",
       "priority": 2
@@ -1460,7 +1470,8 @@
       "zh": "直播節目；廣播",
       "pos": "n.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "broadcast",
       "priority": 2
@@ -1474,7 +1485,8 @@
       "zh": "片段；剪輯影片",
       "pos": "n.",
       "reviews": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-01"
       ],
       "base": "clip",
       "priority": 2
@@ -1488,7 +1500,8 @@
       "zh": "提醒；警告",
       "pos": "v.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
       "base": "caution",
       "priority": 2
@@ -1532,7 +1545,8 @@
       "zh": "提名；入圍名單",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-01"
       ],
       "base": "nomination",
       "priority": 2
@@ -2087,7 +2101,9 @@
       "marked_at": "2026-11-26",
       "zh": "集會；造勢活動",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "rally",
       "priority": 2
     },
@@ -2111,7 +2127,9 @@
       "marked_at": "2026-11-26",
       "zh": "現任的；現任者",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "incumbent",
       "priority": 2
     },
@@ -2135,7 +2153,9 @@
       "marked_at": "2026-11-26",
       "zh": "連續紀錄；連勝",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "streak",
       "priority": 2
     },
@@ -2161,7 +2181,9 @@
       "marked_at": "2026-11-26",
       "zh": "同業公會；行業協會；貿易團體",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "trade group",
       "priority": 2
     },
@@ -2187,7 +2209,9 @@
       "marked_at": "2026-11-26",
       "zh": "總括的；涵蓋一切的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "overarching",
       "priority": 2
     },
@@ -2311,7 +2335,9 @@
       "marked_at": "2026-11-28",
       "zh": "由於；預計",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "due to",
       "priority": 3
     },
@@ -2359,7 +2385,9 @@
       "marked_at": "2026-11-28",
       "zh": "商業的；商務的；營利性的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "commercial",
       "priority": 3
     },
@@ -2395,7 +2423,9 @@
       "marked_at": "2026-11-28",
       "zh": "軍隊；軍方的",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "military",
       "priority": 3
     },
@@ -2419,7 +2449,9 @@
       "marked_at": "2026-11-28",
       "zh": "暫停；停飛",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "suspended",
       "priority": 3
     },
@@ -2479,7 +2511,9 @@
       "marked_at": "2026-11-28",
       "zh": "飆升；猛漲",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "soar",
       "priority": 3
     },
@@ -2503,7 +2537,9 @@
       "marked_at": "2026-11-28",
       "zh": "運能；運量；容量",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-01"
+      ],
       "base": "capacity",
       "priority": 3
     },
@@ -2852,7 +2888,8 @@
       "zh": "綜合指數；合成的",
       "pos": "n.",
       "reviews": [],
-      "base": "composite"
+      "base": "composite",
+      "priority": 1
     },
     {
       "id": "mx39xhs4xqbd",
@@ -2863,7 +2900,8 @@
       "zh": "股市修正；回檔",
       "pos": "n.",
       "reviews": [],
-      "base": "correction"
+      "base": "correction",
+      "priority": 2
     },
     {
       "id": "mx39xv0v4ffi",
@@ -2874,7 +2912,8 @@
       "zh": "反彈；復甦",
       "pos": "n.",
       "reviews": [],
-      "base": "recovery"
+      "base": "recovery",
+      "priority": 3
     },
     {
       "id": "mx3bipiqnpyd",
@@ -2885,7 +2924,8 @@
       "zh": "交易時段；會期",
       "pos": "n.",
       "reviews": [],
-      "base": "session"
+      "base": "session",
+      "priority": 3
     },
     {
       "id": "mx3bo078ojlq",
@@ -2896,7 +2936,8 @@
       "zh": "調查意見；投票",
       "pos": "v.",
       "reviews": [],
-      "base": "poll"
+      "base": "poll",
+      "priority": 2
     },
     {
       "id": "mx3boi65rcdd",
@@ -2907,7 +2948,8 @@
       "zh": "穩健的；堅實的",
       "pos": "adj.",
       "reviews": [],
-      "base": "solid"
+      "base": "solid",
+      "priority": 3
     },
     {
       "id": "mx3c4fywgy4c",
@@ -2918,7 +2960,8 @@
       "zh": "遊行；排隊行進表演",
       "pos": "n.",
       "reviews": [],
-      "base": "parade"
+      "base": "parade",
+      "priority": 2
     },
     {
       "id": "mx3c4lw3bm6d",
@@ -2929,7 +2972,8 @@
       "zh": "吸引人群；引來大批觀眾",
       "pos": "phr.",
       "reviews": [],
-      "base": "draw a crowd"
+      "base": "draw a crowd",
+      "priority": 2
     },
     {
       "id": "mx3cbi0ubhvz",
@@ -2940,7 +2984,8 @@
       "zh": "環境豐富化；充實生活",
       "pos": "n.",
       "reviews": [],
-      "base": "enrichment"
+      "base": "enrichment",
+      "priority": 2
     },
     {
       "id": "mx3cbuie81x7",
@@ -2951,7 +2996,8 @@
       "zh": "足底潰瘍（禽類腳掌疾病）",
       "pos": "n.",
       "reviews": [],
-      "base": "bumblefoot"
+      "base": "bumblefoot",
+      "priority": 1
     },
     {
       "id": "mx3cc5omsdxw",
@@ -2962,7 +3008,8 @@
       "zh": "消毒；殺菌",
       "pos": "v.",
       "reviews": [],
-      "base": "disinfect"
+      "base": "disinfect",
+      "priority": 2
     },
     {
       "id": "mx3cccma4mae",
@@ -2973,7 +3020,8 @@
       "zh": "事先；預先",
       "pos": "adv.",
       "reviews": [],
-      "base": "beforehand"
+      "base": "beforehand",
+      "priority": 3
     },
     {
       "id": "mx3cfnie5u5a",
@@ -2984,7 +3032,8 @@
       "zh": "絕對多數；過半數",
       "pos": "phr.",
       "reviews": [],
-      "base": "absolute majority"
+      "base": "absolute majority",
+      "priority": 2
     },
     {
       "id": "mx3cgdsq1wna",
@@ -2995,7 +3044,8 @@
       "zh": "聯合政府；聯盟",
       "pos": "n.",
       "reviews": [],
-      "base": "coalition"
+      "base": "coalition",
+      "priority": 2
     },
     {
       "id": "mx3ch07eg1jq",
@@ -3006,7 +3056,8 @@
       "zh": "主流的；主流派的",
       "pos": "adj.",
       "reviews": [],
-      "base": "mainstream"
+      "base": "mainstream",
+      "priority": 2
     },
     {
       "id": "mx3chc3i4lz2",
@@ -3017,7 +3068,8 @@
       "zh": "保守派人士；保守的",
       "pos": "n.",
       "reviews": [],
-      "base": "conservative"
+      "base": "conservative",
+      "priority": 2
     },
     {
       "id": "mx3clva32u32",
@@ -3028,7 +3080,8 @@
       "zh": "驅逐；強制遷出",
       "pos": "v.",
       "reviews": [],
-      "base": "evict"
+      "base": "evict",
+      "priority": 2
     },
     {
       "id": "mx3cm70qztvs",
@@ -3039,7 +3092,8 @@
       "zh": "提前選舉；突擊大選",
       "pos": "phr.",
       "reviews": [],
-      "base": "snap election"
+      "base": "snap election",
+      "priority": 2
     },
     {
       "id": "mx3cmee4gx9g",
@@ -3050,7 +3104,8 @@
       "zh": "法令；政令",
       "pos": "n.",
       "reviews": [],
-      "base": "decree"
+      "base": "decree",
+      "priority": 2
     },
     {
       "id": "mx3cmj6cfj50",
@@ -3061,7 +3116,8 @@
       "zh": "承諾；保證",
       "pos": "v.",
       "reviews": [],
-      "base": "pledge"
+      "base": "pledge",
+      "priority": 3
     },
     {
       "id": "mx3cmpqqcfzb",
@@ -3072,7 +3128,8 @@
       "zh": "廢除；撤銷",
       "pos": "v.",
       "reviews": [],
-      "base": "repeal"
+      "base": "repeal",
+      "priority": 2
     },
     {
       "id": "mx3cn1eqb14z",
@@ -3083,7 +3140,8 @@
       "zh": "有補助的；補貼的",
       "pos": "adj.",
       "reviews": [],
-      "base": "subsidized"
+      "base": "subsidized",
+      "priority": 2
     },
     {
       "id": "mx3cp0vgx5eb",
@@ -3094,7 +3152,8 @@
       "zh": "衝突；對立",
       "pos": "v.",
       "reviews": [],
-      "base": "clash"
+      "base": "clash",
+      "priority": 2
     },
     {
       "id": "mx3d0jnbbpjf",
@@ -3105,7 +3164,8 @@
       "zh": "有爭議的；引起爭論的",
       "pos": "adj.",
       "reviews": [],
-      "base": "contentious"
+      "base": "contentious",
+      "priority": 2
     },
     {
       "id": "mx3d0mpz2n4r",
@@ -3116,7 +3176,8 @@
       "zh": "未來的；潛在的",
       "pos": "adj.",
       "reviews": [],
-      "base": "prospective"
+      "base": "prospective",
+      "priority": 2
     }
   ]
 }

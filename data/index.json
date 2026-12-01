@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-01",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Lifestyle",
+        "topic": "cyber-monday-adobe-record-online-sales",
+        "title": "Cyber Monday Could Set a New Online Shopping Record",
+        "title_zh": "網路星期一可能刷新網購紀錄"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "new-taipei-xinzhuang-wall-collapse",
+        "title": "Three Workers Die in Wall Collapse at New Taipei Construction Site",
+        "title_zh": "新北工地磚牆倒塌 三名工人罹難"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "china-ai-compute-reliance-foreign-chips",
+        "title": "China's AI Ambitions Still Lean on Chips and Computing Power From Abroad",
+        "title_zh": "中國AI野心仍仰賴境外晶片與運算力"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "reviews": 25,
     "articles": [

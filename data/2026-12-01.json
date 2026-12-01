@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-01",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Lifestyle",
+      "topic": "cyber-monday-adobe-record-online-sales",
+      "story_date": "2026-11-30",
+      "title": "Cyber Monday Could Set a New Online Shopping Record",
+      "title_zh": "網路星期一可能刷新網購紀錄",
+      "paragraphs": [
+        "Cyber Monday, which fell on November 30 this year, was expected to set a new record for online shopping in a single day. Adobe, a company that tracks online spending, forecast that Americans would spend between $15.2 billion and $15.7 billion on the day. That would be 7% to 10% more than last year's record of $14.25 billion.",
+        "The earlier days of the long weekend already produced formidable numbers. Adobe data showed that shoppers spent more than $7 billion online on Thanksgiving Day and $13.1 billion on Black Friday. For the five days from Thanksgiving to Cyber Monday, Adobe expected total online spending to pass $47.5 billion. Electronics were expected to account for the largest share of holiday online spending, followed by clothing, furniture, groceries and toys.",
+        "Many shoppers now split large purchases into smaller payments. Adobe expected \"buy now, pay later\" services to make up about $1.09 billion of spending on Cyber Monday. These services let customers take a product home immediately and pay for it over several weeks or months. Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe.",
+        "Final sales figures had not been released when this article was written, so the record is still a forecast. Prices remain high after a period of inflation, and many people are looking for bigger discounts. A sensible approach is to make a list before you shop and compare prices at several stores. In practice, a big discount is only a real bargain if you were already planning to buy the item."
+      ],
+      "paragraphs_zh": [
+        "今年11月30日的網路星期一（Cyber Monday）預期將創下單日網購新紀錄。追蹤網路消費的公司Adobe預測，美國人當天的消費金額將介於152億至157億美元之間，比去年創下的142.5億美元紀錄高出7%至10%。",
+        "這個長週末先前幾天的數字就已相當驚人。Adobe的數據顯示，消費者在感恩節當天網購花了超過70億美元，黑色星期五則花了131億美元。Adobe預期，從感恩節到網路星期一這五天的網購總額將超過475億美元。電子產品預期將占假期網購支出的最大宗，其次是服飾、家具、生鮮雜貨和玩具。",
+        "現在許多消費者會把大筆購物拆成較小的分期款項。Adobe預期，「先買後付」服務在網路星期一當天約占10.9億美元的消費。這類服務讓顧客可以馬上把商品帶回家，再花幾週或幾個月付款。消費者權益倡議者經常提醒，這種習慣容易讓人搞不清楚自己到底欠了多少錢。",
+        "撰寫本文時，最終銷售數字尚未公布，因此這項紀錄仍只是預測。在一段通膨時期過後，物價依然偏高，許多人都在尋找更大的折扣。明智的做法是購物前先列好清單，並比較幾家店的價格。實際上，只有在你本來就打算購買那項商品時，大幅折扣才算真正的划算。"
+      ],
+      "sources": [
+        {
+          "name": "ABC7 / Adobe forecast",
+          "url": "https://abc7news.com/story/cyber-monday-could-set-daily-online-spending-record-shoppers-try-snag-more-discounts/20102397/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "forecast",
+          "pos": "v.",
+          "zh": "預測",
+          "match": "forecast",
+          "example": "Adobe, a company that tracks online spending, forecast that Americans would spend between $15.2 billion and $15.7 billion on the day."
+        },
+        {
+          "word": "track",
+          "pos": "v.",
+          "zh": "追蹤",
+          "match": "tracks",
+          "example": "Adobe, a company that tracks online spending, forecast that Americans would spend between $15.2 billion and $15.7 billion on the day."
+        },
+        {
+          "word": "account for",
+          "pos": "phr.",
+          "zh": "占（比例）",
+          "match": "account for",
+          "example": "Electronics were expected to account for the largest share of holiday online spending, followed by clothing, furniture, groceries and toys."
+        },
+        {
+          "word": "share",
+          "pos": "n.",
+          "zh": "份額；占比",
+          "match": "share",
+          "example": "Electronics were expected to account for the largest share of holiday online spending, followed by clothing, furniture, groceries and toys."
+        },
+        {
+          "word": "split",
+          "pos": "v.",
+          "zh": "拆分",
+          "match": "split",
+          "example": "Many shoppers now split large purchases into smaller payments."
+        },
+        {
+          "word": "advocate",
+          "pos": "n.",
+          "zh": "倡議者；擁護者",
+          "match": "advocates",
+          "example": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe."
+        },
+        {
+          "word": "owe",
+          "pos": "v.",
+          "zh": "欠（債）",
+          "match": "owe",
+          "example": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe."
+        },
+        {
+          "word": "inflation",
+          "pos": "n.",
+          "zh": "通貨膨脹",
+          "match": "inflation",
+          "example": "Prices remain high after a period of inflation, and many people are looking for bigger discounts."
+        },
+        {
+          "word": "discount",
+          "pos": "n.",
+          "zh": "折扣",
+          "match": "discounts",
+          "example": "Prices remain high after a period of inflation, and many people are looking for bigger discounts."
+        },
+        {
+          "word": "approach",
+          "pos": "n.",
+          "zh": "做法；方法",
+          "match": "approach",
+          "example": "A sensible approach is to make a list before you shop and compare prices at several stores."
+        },
+        {
+          "word": "bargain",
+          "pos": "n.",
+          "zh": "划算的商品",
+          "match": "bargain",
+          "example": "In practice, a big discount is only a real bargain if you were already planning to buy the item."
+        }
+      ],
+      "review": [
+        {
+          "id": "mws1ulp5eo2v",
+          "word": "formidable",
+          "match": "formidable",
+          "zh": "驚人的",
+          "kind": "review"
+        },
+        {
+          "id": "mws24ytrpp6h",
+          "word": "caution",
+          "match": "caution",
+          "zh": "提醒；警告",
+          "kind": "review"
+        },
+        {
+          "id": "mwrysxqi8u4m",
+          "word": "sensible",
+          "match": "sensible",
+          "zh": "明智的",
+          "kind": "review"
+        },
+        {
+          "id": "mwrylvxem2u3",
+          "word": "in practice",
+          "match": "In practice",
+          "zh": "實際上",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "new-taipei-xinzhuang-wall-collapse",
+      "story_date": "2026-11-30",
+      "title": "Three Workers Die in Wall Collapse at New Taipei Construction Site",
+      "title_zh": "新北工地磚牆倒塌 三名工人罹難",
+      "paragraphs": [
+        "Three construction workers died on Monday afternoon, November 30, after a brick wall collapsed at a building site on Xinzhuang Road in New Taipei City's Xinzhuang District. The accident happened at about 3 p.m. The collapsed section, measuring about three meters by four meters, belonged to an older building next to the site.",
+        "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall. The workers were buried in different places, so rescuers had to find them one by one. A man in his 40s surnamed Lin was found around 3 p.m., a man in his 20s surnamed Chen was found around 4 p.m., and a worker surnamed Chuang was found around 6 p.m. All three were pronounced dead at hospitals. Rescuers used ground-penetrating radar and other equipment, working in 30-minute shifts.",
+        "Deputy Mayor Chu Tih-ju visited the scene and said the wall fell very quickly. The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible.",
+        "Mayor Hou Yu-ih said the site has been ordered to suspend operations, and its work is now suspended. The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act. The case will also be sent to prosecutors on suspicion of negligent homicide. Deep digging beside old buildings is common in crowded cities, where new projects often rise next to older ones, and safety experts generally say that careful monitoring is essential in such work."
+      ],
+      "paragraphs_zh": [
+        "11月30日（週一）下午，新北市新莊區新莊路一處工地發生磚牆倒塌，三名營造工人不幸身亡。事故發生在下午約3點。倒塌的牆面約三公尺乘四公尺，屬於工地旁一棟老舊建物。",
+        "據新北市政府消防局表示，為施作連續壁（一種興建於地下、用來支撐深開挖的混凝土牆）而進行的開挖，可能損壞了鄰近建物的部分磚牆。工人被埋在不同地點，救難人員必須逐一搜尋。一名姓林、40多歲的男子約在下午3點被找到，一名姓陳、20多歲的男子約在下午4點被找到，一名姓莊的工人則約在下午6點被找到。三人送醫後均被宣告死亡。救難人員使用透地雷達和其他設備，並以每30分鐘為一班輪替作業。",
+        "副市長朱惕之到場視察，表示牆面倒塌的速度非常快。市府將成立任務小組，並委請專業公會鑑定事故原因與責任歸屬。",
+        "市長侯友宜表示，該工地已被勒令停工，目前施工暫停。依《職業安全衛生法》，業者最高可能被處新台幣300萬元（約合9萬1千美元）罰鍰。本案也將以涉嫌過失致死移送檢方偵辦。在擁擠的城市裡，緊鄰老建物的深開挖相當常見，新建案經常蓋在舊建築旁邊，安全專家普遍認為，這類工程必須審慎監測。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202611300021"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "collapse",
+          "pos": "v.",
+          "zh": "倒塌",
+          "match": "collapsed",
+          "example": "Three construction workers died on Monday afternoon, November 30, after a brick wall collapsed at a building site on Xinzhuang Road in New Taipei City's Xinzhuang District."
+        },
+        {
+          "word": "site",
+          "pos": "n.",
+          "zh": "工地；現場",
+          "match": "site",
+          "example": "Three construction workers died on Monday afternoon, November 30, after a brick wall collapsed at a building site on Xinzhuang Road in New Taipei City's Xinzhuang District."
+        },
+        {
+          "word": "section",
+          "pos": "n.",
+          "zh": "部分；區段",
+          "match": "section",
+          "example": "The collapsed section, measuring about three meters by four meters, belonged to an older building next to the site."
+        },
+        {
+          "word": "excavation",
+          "pos": "n.",
+          "zh": "開挖；挖掘",
+          "match": "excavations",
+          "example": "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall."
+        },
+        {
+          "word": "neighboring",
+          "pos": "adj.",
+          "zh": "鄰近的",
+          "match": "neighboring",
+          "example": "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall."
+        },
+        {
+          "word": "bury",
+          "pos": "v.",
+          "zh": "掩埋",
+          "match": "buried",
+          "example": "The workers were buried in different places, so rescuers had to find them one by one."
+        },
+        {
+          "word": "pronounce",
+          "pos": "v.",
+          "zh": "宣告",
+          "match": "pronounced",
+          "example": "All three were pronounced dead at hospitals."
+        },
+        {
+          "word": "shift",
+          "pos": "n.",
+          "zh": "輪班",
+          "match": "shifts",
+          "example": "Rescuers used ground-penetrating radar and other equipment, working in 30-minute shifts."
+        },
+        {
+          "word": "task force",
+          "pos": "n.",
+          "zh": "任務小組",
+          "match": "task force",
+          "example": "The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible."
+        },
+        {
+          "word": "operator",
+          "pos": "n.",
+          "zh": "業者；營運者",
+          "match": "operator",
+          "example": "The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act."
+        },
+        {
+          "word": "negligent homicide",
+          "pos": "phr.",
+          "zh": "過失致死",
+          "match": "negligent homicide",
+          "example": "The case will also be sent to prosecutors on suspicion of negligent homicide."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx09gnagochl",
+          "word": "suspended",
+          "match": "suspended",
+          "zh": "暫停的",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Technology",
+      "topic": "china-ai-compute-reliance-foreign-chips",
+      "story_date": "2026-11-30",
+      "title": "China's AI Ambitions Still Lean on Chips and Computing Power From Abroad",
+      "title_zh": "中國AI野心仍仰賴境外晶片與運算力",
+      "paragraphs": [
+        "China's artificial intelligence industry remains heavily reliant on computing power from abroad. According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
+        "Those restrictions continue to evolve. Under new American rules issued on November 16, so-called neoclouds, which are specialist data-center firms that rent out computing power, may buy Nvidia chips only if they do not lease capacity to Chinese customers, according to sources cited by CNBC.",
+        "Beijing and Chinese companies are responding by prizing efficiency over sheer scale. Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack. Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips. Z.ai, a Chinese developer, has claimed that 100,000 domestic chips could handle all online requests for its GLM-5.3-Flash model.",
+        "Investors have taken notice. The CSI Semiconductor index, which tracks 40 chip stocks, soared 17.6% on Friday, its biggest one-day gain on record, after a rare readout of a government meeting signaled support for the market. Shares in the robot maker Unitree have risen by more than 30% in November. The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
+        "Trade policy may add further pressure. The U.S. Trade Representative plans to raise tariffs on a group of countries including China, starting at a proposed 20% and potentially rising to 40% if China is found not to have adequately addressed American forced-labor concerns. On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO."
+      ],
+      "paragraphs_zh": [
+        "中國的人工智慧產業仍高度依賴境外的運算能力。根據法國外貿銀行（Natixis）引用的進步研究所（Institute for Progress）數據，2026年中國逾五分之一的AI運算量來自海外；若華府沒有收緊限制，這個比例可能已接近三分之一。",
+        "這些限制仍在持續演變。根據CNBC引述的消息人士，在美國11月16日發布的新規下，所謂的「新型雲端業者」（neocloud，即出租運算能力的專業資料中心公司）只有在不把運算容量租給中國客戶的前提下，才能購買輝達（Nvidia）晶片。",
+        "北京與中國企業的因應之道，是重視效率勝過單純的規模。高盛預期，產業重心將從追求預訓練規模的極大化，轉向效率、資源共用，以及更緊密地整合國內技術堆疊。摩根士丹利預期，北京將在機器人、製造與物流領域強調「實體AI」，這些領域需要的是價格可負擔、低延遲的推論，而非最尖端的晶片。中國開發商Z.ai則宣稱，10萬顆國產晶片就能處理其GLM-5.3-Flash模型的所有線上請求。",
+        "投資人已經注意到這一點。追蹤40檔晶片股的中證半導體指數週五飆升17.6%，創下單日最大漲幅紀錄，起因是一份罕見的政府會議新聞稿透露出對市場的支持。機器人製造商宇樹科技（Unitree）11月股價已上漲逾30%。不過，這股熱情遠非普遍：Z.ai的股價自近一年前首次公開發行以來，已吐回夏季的漲幅，而Minimax則已跌破其IPO價格。",
+        "貿易政策可能帶來更多壓力。美國貿易代表署計畫對包括中國在內的一批國家提高關稅，初步提議稅率為20%，若中國被認定未妥善處理美方關切的強迫勞動問題，稅率可能升至40%。外交方面，國務院總理李強預定於12月2日在廈門與多個多邊組織的負責人舉行「1+10」對話，與會者包括世界銀行、國際貨幣基金組織與世界貿易組織。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "restriction",
+          "pos": "n.",
+          "zh": "限制",
+          "match": "restrictions",
+          "example": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions."
+        },
+        {
+          "word": "tighten",
+          "pos": "v.",
+          "zh": "收緊",
+          "match": "tightened",
+          "example": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions."
+        },
+        {
+          "word": "lease",
+          "pos": "v.",
+          "zh": "租出；出租",
+          "match": "lease",
+          "example": "Under new American rules issued on November 16, so-called neoclouds, which are specialist data-center firms that rent out computing power, may buy Nvidia chips only if they do not lease capacity to Chinese customers, according to sources cited by CNBC."
+        },
+        {
+          "word": "prize",
+          "pos": "v.",
+          "zh": "重視；珍視",
+          "match": "prizing",
+          "example": "Beijing and Chinese companies are responding by prizing efficiency over sheer scale."
+        },
+        {
+          "word": "sheer",
+          "pos": "adj.",
+          "zh": "單純的；純粹的",
+          "match": "sheer",
+          "example": "Beijing and Chinese companies are responding by prizing efficiency over sheer scale."
+        },
+        {
+          "word": "integration",
+          "pos": "n.",
+          "zh": "整合",
+          "match": "integration",
+          "example": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack."
+        },
+        {
+          "word": "cutting-edge",
+          "pos": "adj.",
+          "zh": "最尖端的",
+          "match": "cutting-edge",
+          "example": "Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips."
+        },
+        {
+          "word": "readout",
+          "pos": "n.",
+          "zh": "（會議）新聞稿；會後摘要",
+          "match": "readout",
+          "example": "The CSI Semiconductor index, which tracks 40 chip stocks, soared 17.6% on Friday, its biggest one-day gain on record, after a rare readout of a government meeting signaled support for the market."
+        },
+        {
+          "word": "surrender",
+          "pos": "v.",
+          "zh": "吐回；放棄",
+          "match": "surrendered",
+          "example": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price."
+        },
+        {
+          "word": "adequately",
+          "pos": "adv.",
+          "zh": "妥善地；充分地",
+          "match": "adequately",
+          "example": "The U.S. Trade Representative plans to raise tariffs on a group of countries including China, starting at a proposed 20% and potentially rising to 40% if China is found not to have adequately addressed American forced-labor concerns."
+        },
+        {
+          "word": "multilateral",
+          "pos": "adj.",
+          "zh": "多邊的",
+          "match": "multilateral",
+          "example": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwkqnhqz2mfa",
+          "word": "reliant",
+          "match": "reliant",
+          "zh": "依賴的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0afk91z9de",
+          "word": "capacity",
+          "match": "capacity",
+          "zh": "運算容量",
+          "kind": "review"
+        },
+        {
+          "id": "mx0aenmxeniv",
+          "word": "soar",
+          "match": "soared",
+          "zh": "飆升",
+          "kind": "review"
+        },
+        {
+          "id": "mx082la1t9qz",
+          "word": "due to",
+          "match": "due to",
+          "zh": "預定；預計",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwkr41p0mdv8",
+      "word": "precedent",
+      "pos": "n.",
+      "zh": "先例",
+      "match": "precedent",
+      "example": "The court's ruling set a precedent that other companies are likely to follow.",
+      "example_zh": "法院的裁決開創了一個先例，其他公司很可能會跟進。",
+      "context": "Outside the pandemic period, such a collapse is without precedent.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkr4oj5ovit",
+      "word": "downturn",
+      "pos": "n.",
+      "zh": "衰退；下滑",
+      "match": "downturn",
+      "example": "The retailer cut hiring after a sharp downturn in consumer spending.",
+      "example_zh": "在消費支出大幅下滑後，這家零售商縮減了招聘。",
+      "context": "Underpinning the malaise is a property downturn that has eroded household wealth for a fifth consecutive year, weighing on consumer spending.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwnr21pn23y7",
+      "word": "stall",
+      "pos": "v.",
+      "zh": "停滯；熄火",
+      "match": "stalled",
+      "example": "Trade talks stalled after the two sides failed to agree on tariffs.",
+      "example_zh": "雙方在關稅問題上無法達成共識後，貿易談判陷入停滯。",
+      "context": "Analysts said Japan was switching to more expensive American oil as shipments from the Middle East stalled during the Iran war.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnrgb53ow9g",
+      "word": "allege",
+      "pos": "v.",
+      "zh": "指控；聲稱",
+      "match": "alleges",
+      "example": "The lawsuit alleges that the company hid safety problems from regulators.",
+      "example_zh": "這起訴訟指控該公司向主管機關隱瞞安全問題。",
+      "context": "The suit alleges that the founders deliberately courted controversy, calculating that the publicity would outweigh any legal consequences and, in effect, treating a violation as a marketing expense.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mx0872ao9u88",
+      "word": "commercial",
+      "pos": "adj.",
+      "zh": "商業的；營利性的",
+      "match": "commercial",
+      "example": "The company plans to begin commercial production of the new battery next year.",
+      "example_zh": "該公司計畫明年開始新電池的商業化生產。",
+      "context": "The European Commission calls the project a strategic asset that will give the bloc independence from commercial networks such as Starlink.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx088vs3kc6o",
+      "word": "military",
+      "pos": "n.",
+      "zh": "軍隊；軍方",
+      "match": "military",
+      "example": "The country's military held large-scale exercises near its northern border.",
+      "example_zh": "該國軍隊在北部邊境附近舉行大規模演習。",
+      "context": "Ukraine's military depends heavily on Starlink, and Ukrainian officials recently reported new limits on the service over Russian-occupied territory.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mwrxytgrhgma",
+      "word": "trajectory",
+      "pos": "n.",
+      "zh": "軌跡；發展軌道",
+      "match": "trajectory",
+      "example": "Analysts say the company's growth trajectory remains strong despite the slowdown.",
+      "example_zh": "分析師表示，儘管成長放緩，該公司的成長軌跡依然強勁。",
+      "context": "Engineers subsequently checked the result using the spacecraft's carrier signal and trajectory calculations, and a signal from the probe arrived exactly 24 hours after it was sent.",
+      "source": "2026-11-22#1"
+    },
+    {
+      "id": "mws1w74hedyj",
+      "word": "themed",
+      "pos": "adj.",
+      "zh": "主題式的",
+      "match": "themed",
+      "example": "The airline introduced a themed flight for fans of the popular film.",
+      "example_zh": "這家航空公司為這部熱門電影的粉絲推出了主題航班。",
+      "context": "Rockstar Games partnered with YouTube on a 24-hour launch stream and even offered themed gifts that viewers could send during select broadcasts.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws1wiias8oi",
+      "word": "broadcast",
+      "pos": "n.",
+      "zh": "直播節目；廣播",
+      "match": "broadcasts",
+      "example": "The network's live broadcasts of the match drew millions of viewers.",
+      "example_zh": "電視網的比賽實況轉播吸引了數百萬名觀眾。",
+      "context": "Rockstar Games partnered with YouTube on a 24-hour launch stream and even offered themed gifts that viewers could send during select broadcasts.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws24ig7392s",
+      "word": "clip",
+      "pos": "n.",
+      "zh": "片段；剪輯影片",
+      "match": "clip",
+      "example": "A short clip of the CEO's speech spread quickly on social media.",
+      "example_zh": "執行長演說的一小段影片在社群媒體上迅速流傳。",
+      "context": "Clips of this kind circulate quickly across platforms, multiplying the game's exposure.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws27x6aej5t",
+      "word": "nomination",
+      "pos": "n.",
+      "zh": "提名",
+      "match": "nomination",
+      "example": "The film earned a nomination for best picture at the awards.",
+      "example_zh": "這部電影獲得了該獎項最佳影片的提名。",
+      "context": "Whether that long-term revenue will outweigh the pressure of a thirteen-year build-up of expectation is an open question, but the game already has eight Game Awards nominations, including Game of the Year.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mwxpq3hu3tu4",
+      "word": "rally",
+      "pos": "n.",
+      "zh": "集會；造勢活動",
+      "match": "rally",
+      "example": "Thousands of supporters gathered at a rally in the city center.",
+      "example_zh": "數千名支持者聚集在市中心的造勢活動。",
+      "context": "Vice President Hsiao Bi-khim and former President Tsai Ing-wen held a rally in Miaoli County for the party's candidate, Chen Pin-an.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxprsn0rjkt",
+      "word": "incumbent",
+      "pos": "adj.",
+      "zh": "現任的",
+      "match": "incumbent",
+      "example": "The incumbent governor won a second term by a narrow margin.",
+      "example_zh": "現任州長以些微差距贏得連任。",
+      "context": "In Taipei, the incumbent mayor, Chiang Wan-an of the Kuomintang, faces a challenger from the Democratic Progressive Party, Puma Shen, and both held motorcades across the city.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxq7s91jwr8",
+      "word": "streak",
+      "pos": "n.",
+      "zh": "連續紀錄；連勝",
+      "match": "streak",
+      "example": "The team's winning streak ended after a surprise loss on Sunday.",
+      "example_zh": "該隊的連勝紀錄在週日意外落敗後中斷。",
+      "context": "That number is a little below last year's, so it ends a three-year streak of record Thanksgiving travel that began in 2023.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mwxqa5xw4ga3",
+      "word": "trade group",
+      "pos": "phr.",
+      "zh": "同業公會；行業協會",
+      "match": "trade group",
+      "example": "A trade group for retailers expects holiday sales to rise by four percent.",
+      "example_zh": "一個零售業同業公會預期假期銷售額將成長百分之四。",
+      "context": "Airlines for America, a trade group for major North American airlines, expects nearly 29 million people to travel over the holiday period.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mwxqdmq09wf6",
+      "word": "overarching",
+      "pos": "adj.",
+      "zh": "總括的；涵蓋一切的",
+      "match": "overarching",
+      "example": "The ministers agreed on an overarching goal of cutting emissions by 2035.",
+      "example_zh": "部長們就在2035年前減少排放這項總體目標達成共識。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    }
+  ]
+}
