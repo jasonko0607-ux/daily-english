@@ -2489,7 +2489,15 @@
       "pos": "v.",
       "reviews": [],
       "base": "cite",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-01",
+          "context": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
+          "article": "2026-12-01#3"
+        }
+      ],
+      "cycle_start": "2026-12-01"
     },
     {
       "id": "mx0acntb1bto",
@@ -3328,19 +3336,10 @@
       "context": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
-    },
-    {
-      "id": "mx4nedadicqm",
-      "word": "cited",
-      "context": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
-      "article": "2026-12-01#3",
-      "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "研究機構；學會",
+      "pos": "n.",
+      "reviews": [],
+      "base": "institute"
     }
   ]
 }
