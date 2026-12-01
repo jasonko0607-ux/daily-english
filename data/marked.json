@@ -3446,9 +3446,10 @@
       "context": "The CSI Semiconductor index, which tracks 40 chip stocks, soared 17.6% on Friday, its biggest one-day gain on record, after a rare readout of a government meeting signaled support for the market.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "（會議內容的）公開摘要；消息披露",
+      "pos": "n.",
+      "reviews": [],
+      "base": "readout"
     }
   ]
 }
