@@ -3251,9 +3251,10 @@
       "context": "Rescuers used ground-penetrating radar and other equipment, working in 30-minute shifts.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "穿透的；透徹的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "penetrating"
     },
     {
       "id": "mx45i968z4m1",
@@ -3261,9 +3262,10 @@
       "context": "The workers were buried in different places, so rescuers had to find them one by one.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "救援人員；救難人員",
+      "pos": "n.",
+      "reviews": [],
+      "base": "rescuer"
     }
   ]
 }
