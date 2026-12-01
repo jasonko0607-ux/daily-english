@@ -3185,9 +3185,10 @@
       "context": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe.",
       "article": "2026-12-01#1",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "倡導者；擁護者",
+      "pos": "n.",
+      "reviews": [],
+      "base": "advocate"
     },
     {
       "id": "mx44dyb9hr15",
@@ -3195,9 +3196,10 @@
       "context": "Electronics were expected to account for the largest share of holiday online spending, followed by clothing, furniture, groceries and toys.",
       "article": "2026-12-01#1",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "佔（比例）；說明（原因）",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "account for"
     }
   ]
 }
