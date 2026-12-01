@@ -3284,9 +3284,10 @@
       "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "過失致死",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "negligent homicide"
     },
     {
       "id": "mx45mnm8txr4",
@@ -3294,9 +3295,10 @@
       "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "檢察官",
+      "pos": "n.",
+      "reviews": [],
+      "base": "prosecutor"
     },
     {
       "id": "mx45mpj4lumi",
@@ -3304,9 +3306,10 @@
       "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "嫌疑；懷疑",
+      "pos": "n.",
+      "reviews": [],
+      "base": "suspicion"
     },
     {
       "id": "mx45n0kexn5e",
@@ -3314,9 +3317,10 @@
       "context": "The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "職業的；職業上的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "occupational"
     }
   ]
 }
