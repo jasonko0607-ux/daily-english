@@ -3273,9 +3273,10 @@
       "context": "The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "專案小組；特遣部隊",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "task force"
     }
   ]
 }
