@@ -3207,9 +3207,10 @@
       "context": "A sensible approach is to make a list before you shop and compare prices at several stores.",
       "article": "2026-12-01#1",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "方法；途徑；做法",
+      "pos": "n.",
+      "reviews": [],
+      "base": "approach"
     }
   ]
 }
