@@ -3347,9 +3347,10 @@
       "context": "Under new American rules issued on November 16, so-called neoclouds, which are specialist data-center firms that rent out computing power, may buy Nvidia chips only if they do not lease capacity to Chinese customers, according to sources cited by CNBC.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "發布；頒布",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "issue"
     }
   ]
 }
