@@ -3435,9 +3435,10 @@
       "context": "Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "低延遲的；延遲低的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "low-latency"
     }
   ]
 }
