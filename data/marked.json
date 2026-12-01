@@ -3457,9 +3457,10 @@
       "context": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "普遍的；通用的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "universal"
     },
     {
       "id": "mx4tkmzh9z4x",
@@ -3467,9 +3468,10 @@
       "context": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "回吐；投降",
+      "pos": "v.",
+      "reviews": [],
+      "base": "surrender"
     }
   ]
 }
