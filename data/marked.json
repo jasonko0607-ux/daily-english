@@ -3380,9 +3380,10 @@
       "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "使最大化；盡量擴大",
+      "pos": "v.",
+      "reviews": [],
+      "base": "maximize"
     },
     {
       "id": "mx4ta709a1qz",
@@ -3390,9 +3391,10 @@
       "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "匯集；集中共用",
+      "pos": "n.",
+      "reviews": [],
+      "base": "pooling"
     },
     {
       "id": "mx4tabgl7l56",
@@ -3400,9 +3402,10 @@
       "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "整合；融合",
+      "pos": "n.",
+      "reviews": [],
+      "base": "integration"
     },
     {
       "id": "mx4taqdhvhsj",
