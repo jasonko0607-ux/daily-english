@@ -3218,9 +3218,10 @@
       "context": "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "地下連續壁；橫膈膜",
+      "pos": "n.",
+      "reviews": [],
+      "base": "diaphragm"
     },
     {
       "id": "mx45g2rfnsfx",
@@ -3228,9 +3229,10 @@
       "context": "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "開挖工程；挖掘",
+      "pos": "n.",
+      "reviews": [],
+      "base": "excavation"
     },
     {
       "id": "mx45gg3vrt3d",
@@ -3238,9 +3240,10 @@
       "context": "The workers were buried in different places, so rescuers had to find them one by one.",
       "article": "2026-12-01#2",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "掩埋；埋葬",
+      "pos": "v.",
+      "reviews": [],
+      "base": "bury"
     }
   ]
 }
