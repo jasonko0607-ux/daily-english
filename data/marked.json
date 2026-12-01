@@ -3487,9 +3487,10 @@
       "context": "The U.S. Trade Representative plans to raise tariffs on a group of countries including China, starting at a proposed 20% and potentially rising to 40% if China is found not to have adequately addressed American forced-labor concerns.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "充分地；適當地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "adequately"
     },
     {
       "id": "mx4tr2gqhamk",
@@ -3497,9 +3498,10 @@
       "context": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO.",
       "article": "2026-12-01#3",
       "marked_at": "2026-12-01",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "多邊的；多國的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "multilateral"
     }
   ]
 }
