@@ -2460,7 +2460,15 @@
         "2026-12-01"
       ],
       "base": "military",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-02",
+          "context": "Saudi Arabia's air defenses stopped an attack on its capital on Tuesday, according to the Saudi-led military coalition fighting in Yemen.",
+          "article": "2026-12-02#1"
+        }
+      ],
+      "cycle_start": "2026-12-02"
     },
     {
       "id": "mx08ao7o33mh",
