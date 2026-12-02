@@ -3720,9 +3720,10 @@
       "context": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "回升；挽回（損失）",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "claw back"
     },
     {
       "id": "mx5klv7n6yjr",
@@ -3730,9 +3731,10 @@
       "context": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "驅散；消除",
+      "pos": "v.",
+      "reviews": [],
+      "base": "dispel"
     },
     {
       "id": "mx5km5y8jav1",
@@ -3740,9 +3742,10 @@
       "context": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "不安；憂慮",
+      "pos": "n.",
+      "reviews": [],
+      "base": "unease"
     }
   ]
 }
