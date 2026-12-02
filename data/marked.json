@@ -3786,9 +3786,10 @@
       "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "美國公債；財政部",
+      "pos": "n.",
+      "reviews": [],
+      "base": "Treasury"
     },
     {
       "id": "mx5krhw3gogh",
@@ -3796,9 +3797,10 @@
       "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "基準的；指標性的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "benchmark"
     }
   ]
 }
