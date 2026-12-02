@@ -184,7 +184,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "emission",
       "priority": 3
@@ -268,7 +269,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "phase out",
       "priority": 3
@@ -340,7 +342,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "volatility",
       "priority": 3
@@ -370,7 +373,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "hike",
       "priority": 3
@@ -430,7 +434,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "pending",
       "priority": 3
@@ -445,7 +450,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "legislation",
       "priority": 3
@@ -517,7 +523,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "seek",
       "priority": 3
@@ -532,7 +539,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "accuse",
       "priority": 3
@@ -619,7 +627,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "underscore",
       "priority": 3
@@ -649,7 +658,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-02"
       ],
       "base": "enforce",
       "priority": 3
@@ -1580,7 +1590,8 @@
       "zh": "新人；菜鳥",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-02"
       ],
       "base": "rookie",
       "priority": 2
@@ -1594,7 +1605,8 @@
       "zh": "屬地；地區",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-02"
       ],
       "base": "territory",
       "priority": 2
@@ -1608,7 +1620,8 @@
       "zh": "陣容；先發名單",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-02"
       ],
       "base": "lineup",
       "priority": 2
@@ -1622,7 +1635,8 @@
       "zh": "大聯盟；聯盟",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-02"
       ],
       "base": "league",
       "priority": 2
@@ -1648,7 +1662,8 @@
       "zh": "永續性；可持續性",
       "pos": "n.",
       "reviews": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-02"
       ],
       "base": "sustainability",
       "priority": 2
@@ -1662,7 +1677,8 @@
       "zh": "場址；據點",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-02"
       ],
       "base": "site",
       "priority": 2
@@ -1676,7 +1692,8 @@
       "zh": "電網；供電系統",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-02"
       ],
       "base": "grid",
       "priority": 2
@@ -2231,7 +2248,9 @@
       "marked_at": "2026-11-26",
       "zh": "旗艦的；最具代表性的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "flagship",
       "priority": 2
     },
@@ -2243,7 +2262,9 @@
       "marked_at": "2026-11-26",
       "zh": "加時；延長的時間",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "overtime",
       "priority": 2
     },
@@ -2255,7 +2276,9 @@
       "marked_at": "2026-11-26",
       "zh": "絆腳石；障礙",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "stumbling block",
       "priority": 2
     },
@@ -2305,7 +2328,9 @@
       "marked_at": "2026-11-26",
       "zh": "瓦解；解開",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "unravel",
       "priority": 2
     },
@@ -2687,7 +2712,9 @@
       "marked_at": "2026-11-29",
       "zh": "取得資格；晉級",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "qualify",
       "priority": 3
     },
@@ -2699,7 +2726,9 @@
       "marked_at": "2026-11-29",
       "zh": "獲得；宣稱",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "claim",
       "priority": 3
     },
@@ -2747,7 +2776,9 @@
       "marked_at": "2026-11-29",
       "zh": "罹患；發展",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "develop",
       "priority": 3
     },
@@ -2867,7 +2898,9 @@
       "marked_at": "2026-11-29",
       "zh": "得出結論；斷定",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-02"
+      ],
       "base": "conclude",
       "priority": 3
     },
@@ -3204,7 +3237,8 @@
       "zh": "倡導者；擁護者",
       "pos": "n.",
       "reviews": [],
-      "base": "advocate"
+      "base": "advocate",
+      "priority": 2
     },
     {
       "id": "mx44dyb9hr15",
@@ -3215,7 +3249,8 @@
       "zh": "佔（比例）；說明（原因）",
       "pos": "phr.",
       "reviews": [],
-      "base": "account for"
+      "base": "account for",
+      "priority": 3
     },
     {
       "id": "mx44f7h0ty97",
@@ -3226,7 +3261,8 @@
       "zh": "方法；途徑；做法",
       "pos": "n.",
       "reviews": [],
-      "base": "approach"
+      "base": "approach",
+      "priority": 3
     },
     {
       "id": "mx45fuhgipvt",
@@ -3237,7 +3273,8 @@
       "zh": "地下連續壁；橫膈膜",
       "pos": "n.",
       "reviews": [],
-      "base": "diaphragm"
+      "base": "diaphragm",
+      "priority": 1
     },
     {
       "id": "mx45g2rfnsfx",
@@ -3248,7 +3285,8 @@
       "zh": "開挖工程；挖掘",
       "pos": "n.",
       "reviews": [],
-      "base": "excavation"
+      "base": "excavation",
+      "priority": 2
     },
     {
       "id": "mx45gg3vrt3d",
@@ -3259,7 +3297,8 @@
       "zh": "掩埋；埋葬",
       "pos": "v.",
       "reviews": [],
-      "base": "bury"
+      "base": "bury",
+      "priority": 2
     },
     {
       "id": "mx45i4gozi4v",
@@ -3270,7 +3309,8 @@
       "zh": "穿透的；透徹的",
       "pos": "adj.",
       "reviews": [],
-      "base": "penetrating"
+      "base": "penetrating",
+      "priority": 1
     },
     {
       "id": "mx45i968z4m1",
@@ -3281,7 +3321,8 @@
       "zh": "救援人員；救難人員",
       "pos": "n.",
       "reviews": [],
-      "base": "rescuer"
+      "base": "rescuer",
+      "priority": 2
     },
     {
       "id": "mx45j4b23i5y",
@@ -3292,7 +3333,8 @@
       "zh": "專案小組；特遣部隊",
       "pos": "phr.",
       "reviews": [],
-      "base": "task force"
+      "base": "task force",
+      "priority": 2
     },
     {
       "id": "mx45mhun8479",
@@ -3303,7 +3345,8 @@
       "zh": "過失致死",
       "pos": "phr.",
       "reviews": [],
-      "base": "negligent homicide"
+      "base": "negligent homicide",
+      "priority": 1
     },
     {
       "id": "mx45mnm8txr4",
@@ -3314,7 +3357,8 @@
       "zh": "檢察官",
       "pos": "n.",
       "reviews": [],
-      "base": "prosecutor"
+      "base": "prosecutor",
+      "priority": 2
     },
     {
       "id": "mx45mpj4lumi",
@@ -3325,7 +3369,8 @@
       "zh": "嫌疑；懷疑",
       "pos": "n.",
       "reviews": [],
-      "base": "suspicion"
+      "base": "suspicion",
+      "priority": 2
     },
     {
       "id": "mx45n0kexn5e",
@@ -3336,7 +3381,8 @@
       "zh": "職業的；職業上的",
       "pos": "adj.",
       "reviews": [],
-      "base": "occupational"
+      "base": "occupational",
+      "priority": 2
     },
     {
       "id": "mx4ndyx4iea7",
@@ -3347,7 +3393,8 @@
       "zh": "研究機構；學會",
       "pos": "n.",
       "reviews": [],
-      "base": "institute"
+      "base": "institute",
+      "priority": 2
     },
     {
       "id": "mx4szzrzi7kq",
@@ -3358,7 +3405,8 @@
       "zh": "發布；頒布",
       "pos": "adj.",
       "reviews": [],
-      "base": "issue"
+      "base": "issue",
+      "priority": 3
     },
     {
       "id": "mx4t2zkecrge",
@@ -3369,7 +3417,8 @@
       "zh": "重視；珍視",
       "pos": "v.",
       "reviews": [],
-      "base": "prize"
+      "base": "prize",
+      "priority": 2
     },
     {
       "id": "mx4t34sr20dc",
@@ -3380,7 +3429,8 @@
       "zh": "純粹的；絕對的",
       "pos": "adj.",
       "reviews": [],
-      "base": "sheer"
+      "base": "sheer",
+      "priority": 2
     },
     {
       "id": "mx4t956cu7mm",
@@ -3391,7 +3441,8 @@
       "zh": "使最大化；盡量擴大",
       "pos": "v.",
       "reviews": [],
-      "base": "maximize"
+      "base": "maximize",
+      "priority": 2
     },
     {
       "id": "mx4ta709a1qz",
@@ -3402,7 +3453,8 @@
       "zh": "匯集；集中共用",
       "pos": "n.",
       "reviews": [],
-      "base": "pooling"
+      "base": "pooling",
+      "priority": 1
     },
     {
       "id": "mx4tabgl7l56",
@@ -3413,7 +3465,8 @@
       "zh": "整合；融合",
       "pos": "n.",
       "reviews": [],
-      "base": "integration"
+      "base": "integration",
+      "priority": 2
     },
     {
       "id": "mx4taqdhvhsj",
@@ -3424,7 +3477,8 @@
       "zh": "轉變；換班",
       "pos": "n.",
       "reviews": [],
-      "base": "shift"
+      "base": "shift",
+      "priority": 3
     },
     {
       "id": "mx4tbw5g2420",
@@ -3435,7 +3489,8 @@
       "zh": "物流；後勤",
       "pos": "n.",
       "reviews": [],
-      "base": "logistics"
+      "base": "logistics",
+      "priority": 3
     },
     {
       "id": "mx4tc7y6b38e",
@@ -3446,7 +3501,8 @@
       "zh": "低延遲的；延遲低的",
       "pos": "adj.",
       "reviews": [],
-      "base": "low-latency"
+      "base": "low-latency",
+      "priority": 1
     },
     {
       "id": "mx4ti89bki8f",
@@ -3457,7 +3513,8 @@
       "zh": "（會議內容的）公開摘要；消息披露",
       "pos": "n.",
       "reviews": [],
-      "base": "readout"
+      "base": "readout",
+      "priority": 1
     },
     {
       "id": "mx4tkkeuurmw",
@@ -3468,7 +3525,8 @@
       "zh": "普遍的；通用的",
       "pos": "adj.",
       "reviews": [],
-      "base": "universal"
+      "base": "universal",
+      "priority": 2
     },
     {
       "id": "mx4tkmzh9z4x",
@@ -3479,7 +3537,8 @@
       "zh": "回吐；投降",
       "pos": "v.",
       "reviews": [],
-      "base": "surrender"
+      "base": "surrender",
+      "priority": 2
     },
     {
       "id": "mx4tq04phdel",
@@ -3490,7 +3549,8 @@
       "zh": "充分地；適當地",
       "pos": "adv.",
       "reviews": [],
-      "base": "adequately"
+      "base": "adequately",
+      "priority": 2
     },
     {
       "id": "mx4tr2gqhamk",
@@ -3501,7 +3561,8 @@
       "zh": "多邊的；多國的",
       "pos": "adj.",
       "reviews": [],
-      "base": "multilateral"
+      "base": "multilateral",
+      "priority": 2
     }
   ]
 }

@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "houthi-missiles-riyadh-saudi-coalition-intercept",
+      "story_date": "2026-12-01",
+      "title": "Saudi Arabia Says It Stopped Houthi Missiles Aimed at Riyadh",
+      "title_zh": "沙國稱攔截胡塞武裝射向利雅德的飛彈",
+      "paragraphs": [
+        "Saudi Arabia's air defenses stopped an attack on its capital on Tuesday, according to the Saudi-led military coalition fighting in Yemen. The coalition said the Iran-backed Houthi group fired two cruise missiles and several drones toward Riyadh. All of them were intercepted and destroyed. Spokesperson Turki al-Maliki said on social media that any attempt to target civilians would meet a \"firm response.\"",
+        "The attack came after a busy few days. On Monday, the Houthis launched a drone at a civilian gas facility in southwestern Saudi Arabia, causing a small fire at the site. A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen. A day earlier, Saudi-led forces said they had hit several targets at the port of Ras Isa, an important center for fuel imports and oil storage in Houthi-controlled territory. The two sides have been exchanging stronger attacks in recent weeks.",
+        "The fighting is part of a wider regional war. It began in late February, when the United States and Israel attacked Iran, and Gulf countries have been pulled in since then. Iran and its allies have targeted places that host American forces or hold energy equipment. Over the weekend, maritime agencies said at least three ships were attacked in the Strait of Hormuz, a narrow waterway that carries much of the world's oil. The UK Maritime Trade Operations center issued three warnings on Monday about attacks off the coasts of Oman and the United Arab Emirates.",
+        "Diplomacy is also under pressure. Israeli Prime Minister Benjamin Netanyahu reportedly sought President Donald Trump's support for new strikes on Iran, but the Associated Press reported that he paused such a plan this week after American urging. Oil traders are watching closely. Gregory Brew of the Eurasia Group said the continued attacks will keep Brent crude near the upper end of its range of $80 to $100 a barrel. On Tuesday, Brent rose about 1% to $91.30 a barrel."
+      ],
+      "paragraphs_zh": [
+        "沙烏地阿拉伯的防空系統週二攔下了一場針對其首都的攻擊，這是由沙烏地領軍、在葉門作戰的軍事聯盟所說的。聯盟表示，受伊朗支持的胡塞武裝朝利雅德發射了兩枚巡弋飛彈和數架無人機，全數都被攔截並擊毀。發言人圖爾基．馬利基（Turki al-Maliki）在社群媒體上表示，任何針對平民的企圖都將遭到「堅決回應」。",
+        "這次攻擊發生在幾天頻繁交火之後。週一，胡塞武裝朝沙國西南部一處民用天然氣設施發射無人機，在現場引發小型火災。胡塞軍方發言人亞希亞．薩里（Yahya Saree）表示，這是對沙國「殘暴侵略」的報復，指沙方攻擊葉門的加油站與民用建築。前一天，沙國領軍的部隊表示已擊中拉斯伊薩（Ras Isa）港的多個目標，該港是胡塞控制區內重要的燃料進口與石油儲存中心。雙方近幾週的攻擊愈演愈烈。",
+        "這場戰事屬於更廣泛的區域戰爭的一部分。戰爭始於二月底，當時美國與以色列攻擊伊朗，此後波斯灣國家也被捲入。伊朗及其盟友攻擊了駐有美軍或設有能源設施的地點。上週末，海事機構表示至少有三艘船隻在荷莫茲海峽遭到攻擊，這條狹窄的水道承載了全球大量的石油運輸。英國海事貿易行動中心週一針對週五與週六在阿曼與阿拉伯聯合大公國外海發生的攻擊發布了三項警告。",
+        "外交局勢同樣承受壓力。據報導，以色列總理班傑明．納坦雅胡曾向美國總統川普尋求支持，以便對伊朗發動新一輪攻擊，但美聯社報導，在美方敦促下，他本週暫緩了這項計畫。石油交易商密切關注情勢。歐亞集團的格雷戈里．布魯（Gregory Brew）表示，持續的攻擊將使布蘭特原油維持在每桶80至100美元區間的高檔。週二，布蘭特原油上漲約1%，來到每桶91.30美元。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intercept",
+          "pos": "v.",
+          "zh": "攔截",
+          "match": "intercepted",
+          "example": "All of them were intercepted and destroyed."
+        },
+        {
+          "word": "firm",
+          "pos": "adj.",
+          "zh": "堅決的；強硬的",
+          "match": "firm",
+          "example": "Spokesperson Turki al-Maliki said on social media that any attempt to target civilians would meet a \"firm response.\""
+        },
+        {
+          "word": "facility",
+          "pos": "n.",
+          "zh": "設施",
+          "match": "facility",
+          "example": "On Monday, the Houthis launched a drone at a civilian gas facility in southwestern Saudi Arabia, causing a small fire at the site."
+        },
+        {
+          "word": "revenge",
+          "pos": "n.",
+          "zh": "報復",
+          "match": "revenge",
+          "example": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen."
+        },
+        {
+          "word": "aggression",
+          "pos": "n.",
+          "zh": "侵略；攻擊行為",
+          "match": "aggression",
+          "example": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen."
+        },
+        {
+          "word": "exchange",
+          "pos": "v.",
+          "zh": "互相交換（攻擊）",
+          "match": "exchanging",
+          "example": "The two sides have been exchanging stronger attacks in recent weeks."
+        },
+        {
+          "word": "ally",
+          "pos": "n.",
+          "zh": "盟友",
+          "match": "allies",
+          "example": "Iran and its allies have targeted places that host American forces or hold energy equipment."
+        },
+        {
+          "word": "maritime",
+          "pos": "adj.",
+          "zh": "海事的；海上的",
+          "match": "maritime",
+          "example": "Over the weekend, maritime agencies said at least three ships were attacked in the Strait of Hormuz, a narrow waterway that carries much of the world's oil."
+        },
+        {
+          "word": "urging",
+          "pos": "n.",
+          "zh": "敦促；催促",
+          "match": "urging",
+          "example": "Israeli Prime Minister Benjamin Netanyahu reportedly sought President Donald Trump's support for new strikes on Iran, but the Associated Press reported that he paused such a plan this week after American urging."
+        },
+        {
+          "word": "range",
+          "pos": "n.",
+          "zh": "區間；範圍",
+          "match": "range",
+          "example": "Gregory Brew of the Eurasia Group said the continued attacks will keep Brent crude near the upper end of its range of $80 to $100 a barrel."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwmbq4te7hlb",
+          "word": "seek",
+          "match": "sought",
+          "zh": "尋求",
+          "kind": "review"
+        },
+        {
+          "id": "mwtfcs5rsa4v",
+          "word": "territory",
+          "match": "territory",
+          "zh": "控制區；地區",
+          "kind": "review"
+        },
+        {
+          "id": "mwtfp4nhe1aa",
+          "word": "site",
+          "match": "site",
+          "zh": "現場；地點",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "tian-shiau-wen-para-table-tennis-doping-medals",
+      "story_date": "2026-12-01",
+      "title": "Taiwan Para Table Tennis Player Loses Two Medals Over Banned Stimulant in Supplement",
+      "title_zh": "台灣帕拉桌球選手因補充品含禁用興奮劑遭取消兩面獎牌",
+      "paragraphs": [
+        "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case. The Asian Paralympic Committee announced on November 27 that it had removed her gold medal in the doubles event and her silver medal in the singles event from the Games in Aichi-Nagoya, Japan. The decision means that the medals she claimed in Japan no longer count.",
+        "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant. The substance was not written on the product label. Tian says she read the label before she took the supplement and did not knowingly use any prohibited ingredient.",
+        "After the committee contacted her, Tian sent two supplements to the School of Pharmacy at Kaohsiung Medical University for testing. On November 18, she gave the committee her lab report, the ingredient label and proof of purchase. She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period.",
+        "The case is not completely finished. The International Table Tennis Federation will decide whether she faces a period of ineligibility and whether a lighter punishment applies. The final outcome is still pending. The Chinese Taipei Paralympic Committee said that it and Tian are thinking about legal action over the ingredient that was not listed on the label. On Tuesday, Taiwan's Ministry of Sports said it respects the committee's decision.",
+        "The story is a reminder of how strictly anti-doping rules are enforced. In most sports, athletes are responsible for everything that enters their bodies, even when a product is bought legally. For that reason, anti-doping bodies often advise athletes to choose supplements that have been tested by independent laboratories."
+      ],
+      "paragraphs_zh": [
+        "台灣帕拉桌球選手田曉雯因一起禁藥案件，失去了今年亞洲帕拉運動會的兩面獎牌。亞洲帕拉林匹克委員會於11月27日宣布，已取消她在日本愛知名古屋運動會中的雙打金牌與單打銀牌。這項決定意味著她在日本奪得的獎牌不再算數。",
+        "根據委員會的裁定，田曉雯所服用的一款營養補充品中，有一顆藥錠含有DMBA這種禁用興奮劑，而產品標籤上並未標示此成分。田曉雯表示，她在服用前看過標籤，並未在知情的情況下使用任何禁用成分。",
+        "委員會與她聯繫後，田曉雯將兩款補充品送交高雄醫學大學藥學院檢驗。11月18日，她向委員會提交了檢驗報告、成分標示與購買證明。她也同意從11月20日起暫時停賽，委員會的決定承認了這段期間。",
+        "此案尚未完全落幕。國際桌球總會將決定她是否面臨禁賽期，以及是否適用較輕的處分。最終結果仍待決定。中華台北帕拉林匹克委員會表示，該會與田曉雯正考慮就標籤上未列出的成分採取法律行動。週二，運動部表示尊重委員會的決定。",
+        "這起事件提醒人們，反禁藥規則的執行有多嚴格。在大多數運動中，運動員要為進入自己身體的一切負責，即使產品是合法購買的。因此，反禁藥機構經常建議運動員選擇經獨立實驗室檢驗的補充品。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sports/202612010027"
+        },
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sports/202612010017"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "doping",
+          "pos": "n.",
+          "zh": "使用禁藥",
+          "match": "doping",
+          "example": "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case."
+        },
+        {
+          "word": "stimulant",
+          "pos": "n.",
+          "zh": "興奮劑",
+          "match": "stimulant",
+          "example": "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant."
+        },
+        {
+          "word": "label",
+          "pos": "n.",
+          "zh": "標籤",
+          "match": "label",
+          "example": "The substance was not written on the product label."
+        },
+        {
+          "word": "prohibited",
+          "pos": "adj.",
+          "zh": "被禁止的",
+          "match": "prohibited",
+          "example": "Tian says she read the label before she took the supplement and did not knowingly use any prohibited ingredient."
+        },
+        {
+          "word": "ingredient",
+          "pos": "n.",
+          "zh": "成分",
+          "match": "ingredient",
+          "example": "Tian says she read the label before she took the supplement and did not knowingly use any prohibited ingredient."
+        },
+        {
+          "word": "provisional",
+          "pos": "adj.",
+          "zh": "暫時的",
+          "match": "provisional",
+          "example": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period."
+        },
+        {
+          "word": "suspension",
+          "pos": "n.",
+          "zh": "停賽；停權",
+          "match": "suspension",
+          "example": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period."
+        },
+        {
+          "word": "ineligibility",
+          "pos": "n.",
+          "zh": "喪失資格；禁賽",
+          "match": "ineligibility",
+          "example": "The International Table Tennis Federation will decide whether she faces a period of ineligibility and whether a lighter punishment applies."
+        },
+        {
+          "word": "legal action",
+          "pos": "phr.",
+          "zh": "法律行動",
+          "match": "legal action",
+          "example": "The Chinese Taipei Paralympic Committee said that it and Tian are thinking about legal action over the ingredient that was not listed on the label."
+        },
+        {
+          "word": "strictly",
+          "pos": "adv.",
+          "zh": "嚴格地",
+          "match": "strictly",
+          "example": "The story is a reminder of how strictly anti-doping rules are enforced."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx20iiuewadg",
+          "word": "claim",
+          "match": "claimed",
+          "zh": "贏得；獲得",
+          "kind": "review"
+        },
+        {
+          "id": "mwmb4lqj2eaa",
+          "word": "pending",
+          "match": "pending",
+          "zh": "待決的；未定的",
+          "kind": "review"
+        },
+        {
+          "id": "mwmbzds6yogr",
+          "word": "enforce",
+          "match": "enforced",
+          "zh": "執行；實施",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "us-stocks-ai-rebound-yield-5-percent-worst-november",
+      "story_date": "2026-12-01",
+      "title": "Wall Street Rebounds, but Bond Yields and Rate Fears Keep Investors on Edge",
+      "title_zh": "華爾街反彈，但債市殖利率與升息疑慮令投資人緊張",
+      "paragraphs": [
+        "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease. The S&P 500 gained 0.81% to 7,404.20, while the Nasdaq Composite climbed 1.31% and the Dow Jones Industrial Average edged up 0.22%. Shares tied to artificial intelligence led the advance, with chipmakers, memory-chip suppliers and specialist data-center firms all moving higher.",
+        "The relief came against an unflattering backdrop. The S&P 500 fell 3.1% in November, its worst showing for the month since 2008, and it remains as much as 12% below its October peak. Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%. Higher yields make government debt more attractive relative to equities, particularly stocks priced on the promise of future earnings.",
+        "Investors are also bracing for a policy move. Markets widely expect the Federal Reserve to deliver a 25-basis-point rate hike next week, and the dollar index is hovering near its highest level since March 2025. Across the Atlantic, euro zone inflation eased to 3.7% in November, yet an increase in rates by the European Central Bank is still anticipated. Oil prices also jumped on attacks on shipping in the Middle East, a reminder that energy costs remain a wild card.",
+        "Strategists were divided over how much comfort to take. Craig Johnson, chief market technician at Piper Sandler, said the 10-year yield could reach 6.25% to 6.5% over the next two years, a level at which bonds would compete directly with equities. He warned that if the AI trade slows, \"multiples are going to compress,\" and argued that semiconductor stocks have already entered a bear market. Ross Mayfield of Baird said volatility \"is probably likely to remain.\"",
+        "The episode underscores how dependent the market's recovery has become on a single theme. Should bond yields keep rising or enthusiasm for AI fade, the modest gains of one session could prove fragile."
+      ],
+      "paragraphs_zh": [
+        "華爾街週二收復了部分失土，但這波反彈並未真正驅散不安的氣氛。標普500指數上漲0.81%，來到7,404.20點；那斯達克綜合指數攀升1.31%，道瓊工業指數小幅上揚0.22%。與人工智慧相關的股票領漲，晶片製造商、記憶體晶片供應商與專業資料中心業者全數走高。",
+        "這波喘息出現在並不討喜的背景之下。標普500指數11月下跌3.1%，是2008年以來表現最差的11月，且目前較10月高點的跌幅最多達12%。與此同時，基準的10年期美國公債殖利率回升至5%以上，最新成交在約5.06%。殖利率走高，會使政府公債相對於股票更具吸引力，對那些仰賴未來獲利預期來定價的股票尤其如此。",
+        "投資人也正為一項政策動作做準備。市場普遍預期聯準會下週將升息25個基點，美元指數則徘徊在2025年3月以來的最高水準附近。在大西洋彼岸，歐元區11月通膨降溫至3.7%，但市場仍預期歐洲央行會升息。油價也因中東航運遭受攻擊而大幅上漲，提醒人們能源成本仍是變數。",
+        "策略分析師對於該有多少安心感看法分歧。派珀桑德勒（Piper Sandler）首席市場技術分析師克雷格．強森（Craig Johnson）表示，10年期殖利率在未來兩年可能升至6.25%至6.5%，在這個水準上，債券將與股票直接競爭。他警告，若AI交易降溫，「本益比倍數將會壓縮」，並認為半導體股已經進入熊市。貝爾德（Baird）的羅斯．梅菲爾德（Ross Mayfield）表示，波動「很可能會持續下去」。",
+        "這起事件凸顯出，市場的復甦已變得多麼依賴單一題材。倘若債券殖利率持續上升，或對AI的熱情消退，單一交易日的小幅漲幅可能顯得不堪一擊。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "claw back",
+          "pos": "phr.",
+          "zh": "奪回；收復",
+          "match": "clawed back",
+          "example": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease."
+        },
+        {
+          "word": "dispel",
+          "pos": "v.",
+          "zh": "驅散；消除",
+          "match": "dispel",
+          "example": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease."
+        },
+        {
+          "word": "backdrop",
+          "pos": "n.",
+          "zh": "背景",
+          "match": "backdrop",
+          "example": "The relief came against an unflattering backdrop."
+        },
+        {
+          "word": "benchmark",
+          "pos": "adj.",
+          "zh": "基準的",
+          "match": "benchmark",
+          "example": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%."
+        },
+        {
+          "word": "brace for",
+          "pos": "phr.",
+          "zh": "做好準備迎接",
+          "match": "bracing for",
+          "example": "Investors are also bracing for a policy move."
+        },
+        {
+          "word": "hover",
+          "pos": "v.",
+          "zh": "徘徊；盤旋",
+          "match": "hovering",
+          "example": "Markets widely expect the Federal Reserve to deliver a 25-basis-point rate hike next week, and the dollar index is hovering near its highest level since March 2025."
+        },
+        {
+          "word": "wild card",
+          "pos": "phr.",
+          "zh": "不確定因素；變數",
+          "match": "wild card",
+          "example": "Oil prices also jumped on attacks on shipping in the Middle East, a reminder that energy costs remain a wild card."
+        },
+        {
+          "word": "compress",
+          "pos": "v.",
+          "zh": "壓縮",
+          "match": "compress",
+          "example": "He warned that if the AI trade slows, \"multiples are going to compress,\" and argued that semiconductor stocks have already entered a bear market."
+        },
+        {
+          "word": "edge up",
+          "pos": "phr.",
+          "zh": "小幅上升",
+          "match": "edged up",
+          "example": "The S&P 500 gained 0.81% to 7,404.20, while the Nasdaq Composite climbed 1.31% and the Dow Jones Industrial Average edged up 0.22%."
+        },
+        {
+          "word": "fragile",
+          "pos": "adj.",
+          "zh": "脆弱的",
+          "match": "fragile",
+          "example": "Should bond yields keep rising or enthusiasm for AI fade, the modest gains of one session could prove fragile."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwm0xq2vp12o",
+          "word": "volatility",
+          "match": "volatility",
+          "zh": "波動性",
+          "kind": "review"
+        },
+        {
+          "id": "mwm64aj16lhq",
+          "word": "hike",
+          "match": "hike",
+          "zh": "升息",
+          "kind": "review"
+        },
+        {
+          "id": "mwmbxrhghvfm",
+          "word": "underscore",
+          "match": "underscores",
+          "zh": "凸顯；強調",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwxqeauer5fd",
+      "word": "flagship",
+      "pos": "adj.",
+      "zh": "旗艦的；最具代表性的",
+      "match": "flagship",
+      "example": "The airline unveiled its flagship aircraft at the trade show.",
+      "example_zh": "這家航空公司在商展上發表了旗艦機型。",
+      "context": "The meeting, which had been scheduled to end on November 20, became the longest-running UN climate summit on record, yet it produced no flagship text.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqfjll7o64",
+      "word": "overtime",
+      "pos": "n.",
+      "zh": "加時；延長的時間",
+      "match": "overtime",
+      "example": "The talks went into overtime before the two sides finally signed the agreement.",
+      "example_zh": "談判進入延長時間後，雙方才終於簽署協議。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqht23l4xt",
+      "word": "stumbling block",
+      "pos": "phr.",
+      "zh": "絆腳石；障礙",
+      "match": "stumbling block",
+      "example": "Pricing remained the main stumbling block in the merger talks.",
+      "example_zh": "定價仍是併購談判中的主要障礙。",
+      "context": "The stumbling block was fossil fuels.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqmhq7ejgh",
+      "word": "unravel",
+      "pos": "v.",
+      "zh": "瓦解；解開",
+      "match": "unravel",
+      "example": "The deal began to unravel when the key investor pulled out.",
+      "example_zh": "主要投資人退出後，這項交易開始瓦解。",
+      "context": "Not everything unravelled.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwlxm5b84b4o",
+      "word": "emission",
+      "pos": "n.",
+      "zh": "排放量；排放物",
+      "match": "emissions",
+      "example": "The company promised to cut its carbon emissions by half before 2035.",
+      "example_zh": "該公司承諾在2035年前將碳排放量減半。",
+      "context": "He called for deep cuts in greenhouse gas emissions and asked governments to place windfall taxes on oil and gas companies, so that the extra profits could help pay for climate action.",
+      "source": "2026-11-18#1"
+    },
+    {
+      "id": "mwlxpy4iak9u",
+      "word": "phase out",
+      "pos": "phr.",
+      "zh": "逐步淘汰；分階段廢除",
+      "match": "phase out",
+      "example": "The government plans to phase out coal-fired power plants over the next decade.",
+      "example_zh": "政府計畫在未來十年內逐步淘汰燃煤電廠。",
+      "context": "Last year's conference, COP30, ended without a plan to phase out fossil fuels, because more than 100 countries blocked such language.",
+      "source": "2026-11-18#1"
+    },
+    {
+      "id": "mwmb4pyxokvw",
+      "word": "legislation",
+      "pos": "n.",
+      "zh": "法案；立法",
+      "match": "legislation",
+      "example": "New legislation will require companies to report their data breaches within 72 hours.",
+      "example_zh": "新法案將要求企業在72小時內通報資料外洩。",
+      "context": "Pending legislation would go further.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mwmbqy4fpr9f",
+      "word": "accuse",
+      "pos": "v.",
+      "zh": "指控；控告",
+      "match": "accused",
+      "example": "Regulators accused the firm of misleading customers about its fees.",
+      "example_zh": "監管機關指控這家公司在手續費上誤導客戶。",
+      "context": "CNBC reported on November 5 that Moonshot AI had sought chip access through European data centers, and in July the administration accused the same company of reaching chips through facilities in East Asia.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mx20gkbmis0d",
+      "word": "qualify",
+      "pos": "v.",
+      "zh": "取得資格；晉級",
+      "match": "qualify",
+      "example": "Only the top eight teams will qualify for the final tournament.",
+      "example_zh": "只有前八名球隊能取得決賽賽事的資格。",
+      "context": "As the defending champion, he has already qualified for next year's final.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20svhjls8c",
+      "word": "develop",
+      "pos": "v.",
+      "zh": "罹患；發展",
+      "match": "develop",
+      "example": "Patients who smoke are more likely to develop heart disease.",
+      "example_zh": "吸菸的病人更有可能罹患心臟病。",
+      "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx21l3mqcpsr",
+      "word": "conclude",
+      "pos": "v.",
+      "zh": "得出結論；斷定",
+      "match": "concluded",
+      "example": "The report concluded that the project had been poorly managed.",
+      "example_zh": "報告斷定該專案管理不善。",
+      "context": "The authors conclude that the ice cap began to expand at least a thousand years ago, and possibly around two thousand years ago.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mwtfbnov5ate",
+      "word": "rookie",
+      "pos": "n.",
+      "zh": "新人；菜鳥",
+      "match": "rookie",
+      "example": "The rookie quickly became the team's most reliable player.",
+      "example_zh": "這位新人很快就成為球隊最可靠的球員。",
+      "context": "Clair released it on Saturday, American time, and put Lee at third base after his rookie season.",
+      "source": "2026-11-23#1"
+    },
+    {
+      "id": "mwtfecz06d71",
+      "word": "lineup",
+      "pos": "n.",
+      "zh": "陣容；先發名單",
+      "match": "lineup",
+      "example": "The coach changed the lineup before the second half.",
+      "example_zh": "教練在下半場前更動了先發陣容。",
+      "context": "His major league debut came in April, and he soon became a regular in Detroit's lineup.",
+      "source": "2026-11-23#1"
+    },
+    {
+      "id": "mwtffxk92s2y",
+      "word": "league",
+      "pos": "n.",
+      "zh": "大聯盟；聯盟",
+      "match": "league",
+      "example": "The league announced a new television deal worth billions of dollars.",
+      "example_zh": "聯盟宣布了一份價值數十億美元的新電視轉播合約。",
+      "context": "A month later, however, he was in the major leagues.",
+      "source": "2026-11-23#1"
+    },
+    {
+      "id": "mwtfow3v4fyr",
+      "word": "sustainability",
+      "pos": "n.",
+      "zh": "永續性；可持續性",
+      "match": "sustainability",
+      "example": "The firm publishes an annual report on its sustainability goals.",
+      "example_zh": "這家公司每年發布一份有關其永續目標的報告。",
+      "context": "The paper, published in the journal Nature Sustainability on November 16, looked at 403 so-called hyperscale data centers, the huge facilities run by large cloud and artificial intelligence companies.",
+      "source": "2026-11-23#2"
+    },
+    {
+      "id": "mwtfrolg7xqz",
+      "word": "grid",
+      "pos": "n.",
+      "zh": "電網；供電系統",
+      "match": "grid",
+      "example": "A heat wave pushed demand on the power grid to a record high.",
+      "example_zh": "熱浪使電網的需求量衝上歷史新高。",
+      "context": "Roughly a quarter of the electricity was drawn from grid regions that are dirtier than average.",
+      "source": "2026-11-23#2"
+    }
+  ]
+}

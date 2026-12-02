@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-02",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "International",
+        "topic": "houthi-missiles-riyadh-saudi-coalition-intercept",
+        "title": "Saudi Arabia Says It Stopped Houthi Missiles Aimed at Riyadh",
+        "title_zh": "沙國稱攔截胡塞武裝射向利雅德的飛彈"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "tian-shiau-wen-para-table-tennis-doping-medals",
+        "title": "Taiwan Para Table Tennis Player Loses Two Medals Over Banned Stimulant in Supplement",
+        "title_zh": "台灣帕拉桌球選手因補充品含禁用興奮劑遭取消兩面獎牌"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "us-stocks-ai-rebound-yield-5-percent-worst-november",
+        "title": "Wall Street Rebounds, but Bond Yields and Rate Fears Keep Investors on Edge",
+        "title_zh": "華爾街反彈，但債市殖利率與升息疑慮令投資人緊張"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "reviews": 25,
     "articles": [
