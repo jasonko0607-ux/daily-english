@@ -3896,9 +3896,10 @@
       "context": "Netflix's new drama The Altruists, released on November 19, has set off an argument that has little to do with its plot.",
       "article": "2026-11-25#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "情節；劇情",
+      "pos": "n.",
+      "reviews": [],
+      "base": "plot"
     },
     {
       "id": "mx5tkp6f2k9x",
@@ -3906,9 +3907,10 @@
       "context": "The eight-episode series retells the collapse of the crypto exchange FTX, and several well-known figures in the crypto world are unhappy with the way it portrays them.",
       "article": "2026-11-25#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "描繪；刻畫",
+      "pos": "v.",
+      "reviews": [],
+      "base": "portray"
     },
     {
       "id": "mx5tl3oernnu",
@@ -3916,9 +3918,10 @@
       "context": "The eight-episode series retells the collapse of the crypto exchange FTX, and several well-known figures in the crypto world are unhappy with the way it portrays them.",
       "article": "2026-11-25#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "重述；重新講述",
+      "pos": "v.",
+      "reviews": [],
+      "base": "retell"
     }
   ]
 }
