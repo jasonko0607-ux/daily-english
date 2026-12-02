@@ -3687,9 +3687,10 @@
       "context": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period.",
       "article": "2026-12-02#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "暫時的；臨時的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "provisional"
     },
     {
       "id": "mx5k14mlmr60",
@@ -3697,9 +3698,10 @@
       "context": "The International Table Tennis Federation will decide whether she faces a period of ineligibility and whether a lighter punishment applies.",
       "article": "2026-12-02#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "聯合會；聯盟",
+      "pos": "n.",
+      "reviews": [],
+      "base": "Federation"
     },
     {
       "id": "mx5k1fqc6zz8",
@@ -3707,9 +3709,10 @@
       "context": "The International Table Tennis Federation will decide whether she faces a period of ineligibility and whether a lighter punishment applies.",
       "article": "2026-12-02#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "資格喪失；不具資格",
+      "pos": "n.",
+      "reviews": [],
+      "base": "ineligibility"
     }
   ]
 }
