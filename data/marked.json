@@ -3602,9 +3602,10 @@
       "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
       "article": "2026-12-02#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "殘暴的；殘酷的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "brutal"
     },
     {
       "id": "mx5jn49oirmo",
@@ -3612,9 +3613,10 @@
       "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
       "article": "2026-12-02#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "侵略；攻擊性",
+      "pos": "n.",
+      "reviews": [],
+      "base": "aggression"
     }
   ]
 }
