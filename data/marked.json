@@ -3885,9 +3885,10 @@
       "context": "Clinical trials are underway, but the results are pending and are not expected until early next year.",
       "article": "2026-11-25#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "臨床試驗",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "clinical trial"
     }
   ]
 }
