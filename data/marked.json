@@ -3801,6 +3801,16 @@
       "pos": "adj.",
       "reviews": [],
       "base": "benchmark"
+    },
+    {
+      "id": "mx5kxx9bc2a8",
+      "word": "brace for",
+      "context": "Investors are also bracing for a policy move.",
+      "article": "2026-12-02#3",
+      "marked_at": "2026-12-02",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
