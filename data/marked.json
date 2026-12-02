@@ -3753,9 +3753,10 @@
       "context": "The relief came against an unflattering backdrop.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "鬆了一口氣；寬慰",
+      "pos": "n.",
+      "reviews": [],
+      "base": "relief"
     },
     {
       "id": "mx5kppk3fc76",
@@ -3763,9 +3764,10 @@
       "context": "The relief came against an unflattering backdrop.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "不討喜的；使人難看的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "unflattering"
     },
     {
       "id": "mx5kpr7pwcgv",
@@ -3773,9 +3775,10 @@
       "context": "The relief came against an unflattering backdrop.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "背景；背景環境",
+      "pos": "n.",
+      "reviews": [],
+      "base": "backdrop"
     }
   ]
 }
