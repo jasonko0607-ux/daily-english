@@ -1948,7 +1948,15 @@
         "2026-11-30"
       ],
       "base": "drone",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-02",
+          "context": "On Monday, the Houthis launched a drone at a civilian gas facility in southwestern Saudi Arabia, causing a small fire at the site.",
+          "article": "2026-12-02#1"
+        }
+      ],
+      "cycle_start": "2026-12-02"
     },
     {
       "id": "mwu9v1ne9ynv",
