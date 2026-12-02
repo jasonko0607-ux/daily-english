@@ -3643,9 +3643,10 @@
       "context": "It began in late February, when the United States and Israel attacked Iran, and Gulf countries have been pulled in since then.",
       "article": "2026-12-02#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "被捲入；遭牽連",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "pull in"
     }
   ]
 }
