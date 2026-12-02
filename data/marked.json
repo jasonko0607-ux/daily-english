@@ -3665,9 +3665,10 @@
       "context": "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case.",
       "article": "2026-12-02#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "禁藥使用；興奮劑",
+      "pos": "n.",
+      "reviews": [],
+      "base": "doping"
     }
   ]
 }
