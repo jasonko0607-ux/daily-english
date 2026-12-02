@@ -3102,7 +3102,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "coalition",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-02",
+          "context": "Saudi Arabia's air defenses stopped an attack on its capital on Tuesday, according to the Saudi-led military coalition fighting in Yemen.",
+          "article": "2026-12-02#1"
+        }
+      ],
+      "cycle_start": "2026-12-02"
     },
     {
       "id": "mx3ch07eg1jq",
