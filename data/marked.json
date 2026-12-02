@@ -3830,9 +3830,10 @@
       "context": "Oil prices also jumped on attacks on shipping in the Middle East, a reminder that energy costs remain a wild card.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "不確定因素；變數",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "wild card"
     }
   ]
 }
