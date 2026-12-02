@@ -1926,7 +1926,15 @@
         "2026-11-30"
       ],
       "base": "intercept",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-02",
+          "context": "All of them were intercepted and destroyed.",
+          "article": "2026-12-02#1"
+        }
+      ],
+      "cycle_start": "2026-12-02"
     },
     {
       "id": "mwu9tz13ecmz",
