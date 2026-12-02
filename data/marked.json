@@ -1984,7 +1984,15 @@
         "2026-11-30"
       ],
       "base": "maritime",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-02",
+          "context": "Over the weekend, maritime agencies said at least three ships were attacked in the Strait of Hormuz, a narrow waterway that carries much of the world's oil.",
+          "article": "2026-12-02#1"
+        }
+      ],
+      "cycle_start": "2026-12-02"
     },
     {
       "id": "mwu9vnug8jtn",
