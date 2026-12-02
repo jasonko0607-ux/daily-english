@@ -3841,9 +3841,10 @@
       "context": "He warned that if the AI trade slows, \"multiples are going to compress,\" and argued that semiconductor stocks have already entered a bear market.",
       "article": "2026-12-02#3",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "縮減；壓縮",
+      "pos": "v.",
+      "reviews": [],
+      "base": "compress"
     }
   ]
 }
