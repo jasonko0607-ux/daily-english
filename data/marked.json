@@ -3676,9 +3676,10 @@
       "context": "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant.",
       "article": "2026-12-02#2",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "興奮劑；刺激物",
+      "pos": "n.",
+      "reviews": [],
+      "base": "stimulant"
     }
   ]
 }
