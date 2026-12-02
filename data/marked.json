@@ -3852,9 +3852,10 @@
       "context": "Taiwan's Centers for Disease Control said on Tuesday that it will extend temporary border controls on the Democratic Republic of the Congo for another 90 days, until February 26, 2027.",
       "article": "2026-11-25#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "共和國；共和政體",
+      "pos": "n.",
+      "reviews": [],
+      "base": "republic"
     },
     {
       "id": "mx5pifvmvko1",
@@ -3862,9 +3863,10 @@
       "context": "The decision shows how seriously officials still take an Ebola outbreak that has not slowed down.",
       "article": "2026-11-25#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "疫情爆發；（衝突等）爆發",
+      "pos": "n.",
+      "reviews": [],
+      "base": "outbreak"
     },
     {
       "id": "mx5pj81w636k",
@@ -3872,9 +3874,10 @@
       "context": "More than 11,000 cases have been reported, and more than 5,000 people have died, so the fatality rate is close to 50 percent.",
       "article": "2026-11-25#1",
       "marked_at": "2026-12-02",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "致死率；死亡率",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "fatality rate"
     }
   ]
 }
