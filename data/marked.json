@@ -2226,7 +2226,15 @@
         "2026-12-01"
       ],
       "base": "streak",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-03",
+          "context": "Forecasters say this is unusual for the month, because the last such streak in Taipei came in 2018.",
+          "article": "2026-12-03#1"
+        }
+      ],
+      "cycle_start": "2026-12-03"
     },
     {
       "id": "mwxq9cgovqyt",
