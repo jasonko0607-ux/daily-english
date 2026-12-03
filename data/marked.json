@@ -4084,6 +4084,16 @@
       "pos": "v.",
       "reviews": [],
       "base": "unveil"
+    },
+    {
+      "id": "mx6yf0t98ycy",
+      "word": "vice",
+      "context": "Kari Briski, a vice president for generative AI software, told reporters that open models are \"a long-term commitment for Nvidia\".",
+      "article": "2026-12-03#3",
+      "marked_at": "2026-12-03",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
