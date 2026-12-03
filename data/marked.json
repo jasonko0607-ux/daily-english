@@ -4014,9 +4014,10 @@
       "context": "Early December normally marks the start of Taiwan's cooler season, so a warm spell like this feels out of place.",
       "article": "2026-12-03#1",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "一段時期（天氣）；咒語",
+      "pos": "n.",
+      "reviews": [],
+      "base": "spell"
     },
     {
       "id": "mx6xe53n04nk",
@@ -4024,9 +4025,10 @@
       "context": "A weather front is expected to approach on Tuesday and Wednesday, and temperatures should slip afterward.",
       "article": "2026-12-03#1",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "鋒面；前面",
+      "pos": "n.",
+      "reviews": [],
+      "base": "front"
     }
   ]
 }
