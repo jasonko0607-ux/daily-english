@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-03",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "cwa-warm-spell-three-days-above-30c-2018-streak",
+        "title": "Taipei Braces for a Rare December Heat Spell",
+        "title_zh": "台北迎罕見十二月暖期　連三天恐破30度"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "personalized-mrna-melanoma-vaccine-moderna-merck",
+        "title": "Personalized Cancer Vaccines Inch Closer to Reality",
+        "title_zh": "個人化癌症疫苗離現實更近一步"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "nvidia-nemotron-4-open-weight-models",
+        "title": "Nvidia Doubles Down on Open AI Models With Nemotron 4",
+        "title_zh": "輝達押注開放AI模型　推出Nemotron 4"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "reviews": 25,
     "articles": [

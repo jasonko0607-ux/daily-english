@@ -704,7 +704,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "tension",
       "priority": 3
@@ -719,7 +720,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "slightly",
       "priority": 3
@@ -749,7 +751,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "volume",
       "priority": 3
@@ -764,7 +767,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "slip",
       "priority": 3
@@ -803,7 +807,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "shrink",
       "priority": 3
@@ -902,7 +907,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "deliberately",
       "priority": 3
@@ -1037,7 +1043,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "nature",
       "priority": 3
@@ -1067,7 +1074,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ],
       "base": "subsequently",
       "priority": 3
@@ -1707,7 +1715,8 @@
       "zh": "造成（打擊、傷害）；施加（懲罰）",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "inflict",
       "priority": 2
@@ -1745,7 +1754,8 @@
       "zh": "累積的；累計的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "cumulative",
       "priority": 2
@@ -1759,7 +1769,8 @@
       "zh": "誇大；誇張",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "overstate",
       "priority": 2
@@ -1773,7 +1784,8 @@
       "zh": "海峽；困境",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "strait",
       "priority": 2
@@ -1799,7 +1811,8 @@
       "zh": "波及；回響",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "reverberate",
       "priority": 2
@@ -1813,7 +1826,8 @@
       "zh": "減輕衝擊；緩和打擊",
       "pos": "phr.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "cushion the blow",
       "priority": 2
@@ -1827,7 +1841,8 @@
       "zh": "忍受；經歷",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "endure",
       "priority": 2
@@ -1841,7 +1856,8 @@
       "zh": "加速；促成",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "hasten",
       "priority": 2
@@ -1855,7 +1871,8 @@
       "zh": "震撼；使不安",
       "pos": "v.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "rattle",
       "priority": 2
@@ -1869,7 +1886,8 @@
       "zh": "不穩定的；懸而未決的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "unsettled",
       "priority": 2
@@ -2123,7 +2141,8 @@
       "zh": "選舉；當選",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "election",
       "priority": 3
@@ -2137,7 +2156,8 @@
       "zh": "全國性的；全國各地的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "nationwide",
       "priority": 3
@@ -2217,7 +2237,8 @@
       "zh": "計畫；專案；工程",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "project",
       "priority": 3
@@ -2245,7 +2266,8 @@
       "zh": "最高層級會議；高峰",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "summit",
       "priority": 3
@@ -2315,7 +2337,8 @@
       "zh": "部長；牧師",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "minister",
       "priority": 3
@@ -2367,7 +2390,8 @@
       "zh": "計畫；方案",
       "pos": "n.",
       "reviews": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "base": "programme",
       "priority": 3
@@ -2992,7 +3016,9 @@
       "marked_at": "2026-11-30",
       "zh": "反彈；復甦",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-03"
+      ],
       "base": "recovery",
       "priority": 3
     },
@@ -3613,7 +3639,8 @@
       "zh": "殘暴的；殘酷的",
       "pos": "adj.",
       "reviews": [],
-      "base": "brutal"
+      "base": "brutal",
+      "priority": 2
     },
     {
       "id": "mx5jn49oirmo",
@@ -3624,7 +3651,8 @@
       "zh": "侵略；攻擊性",
       "pos": "n.",
       "reviews": [],
-      "base": "aggression"
+      "base": "aggression",
+      "priority": 2
     },
     {
       "id": "mx5joudr0e1n",
@@ -3635,7 +3663,8 @@
       "zh": "盟友；同盟者",
       "pos": "n.",
       "reviews": [],
-      "base": "ally"
+      "base": "ally",
+      "priority": 3
     },
     {
       "id": "mx5jrtiim8vm",
@@ -3646,7 +3675,8 @@
       "zh": "被捲入；遭牽連",
       "pos": "phr.",
       "reviews": [],
-      "base": "pull in"
+      "base": "pull in",
+      "priority": 2
     },
     {
       "id": "mx5jvb6icq71",
@@ -3657,7 +3687,8 @@
       "zh": "力勸；催促",
       "pos": "n.",
       "reviews": [],
-      "base": "urge"
+      "base": "urge",
+      "priority": 2
     },
     {
       "id": "mx5jxq4tynx1",
@@ -3668,7 +3699,8 @@
       "zh": "禁藥使用；興奮劑",
       "pos": "n.",
       "reviews": [],
-      "base": "doping"
+      "base": "doping",
+      "priority": 2
     },
     {
       "id": "mx5jz7m0y5iq",
@@ -3679,7 +3711,8 @@
       "zh": "興奮劑；刺激物",
       "pos": "n.",
       "reviews": [],
-      "base": "stimulant"
+      "base": "stimulant",
+      "priority": 2
     },
     {
       "id": "mx5k0sdravz1",
@@ -3690,7 +3723,8 @@
       "zh": "暫時的；臨時的",
       "pos": "adj.",
       "reviews": [],
-      "base": "provisional"
+      "base": "provisional",
+      "priority": 2
     },
     {
       "id": "mx5k14mlmr60",
@@ -3701,7 +3735,8 @@
       "zh": "聯合會；聯盟",
       "pos": "n.",
       "reviews": [],
-      "base": "Federation"
+      "base": "Federation",
+      "priority": 1
     },
     {
       "id": "mx5k1fqc6zz8",
@@ -3712,7 +3747,8 @@
       "zh": "資格喪失；不具資格",
       "pos": "n.",
       "reviews": [],
-      "base": "ineligibility"
+      "base": "ineligibility",
+      "priority": 1
     },
     {
       "id": "mx5klm44b5ls",
@@ -3723,7 +3759,8 @@
       "zh": "回升；挽回（損失）",
       "pos": "phr.",
       "reviews": [],
-      "base": "claw back"
+      "base": "claw back",
+      "priority": 2
     },
     {
       "id": "mx5klv7n6yjr",
@@ -3734,7 +3771,8 @@
       "zh": "驅散；消除",
       "pos": "v.",
       "reviews": [],
-      "base": "dispel"
+      "base": "dispel",
+      "priority": 2
     },
     {
       "id": "mx5km5y8jav1",
@@ -3745,7 +3783,8 @@
       "zh": "不安；憂慮",
       "pos": "n.",
       "reviews": [],
-      "base": "unease"
+      "base": "unease",
+      "priority": 2
     },
     {
       "id": "mx5kpniqg5y4",
@@ -3756,7 +3795,8 @@
       "zh": "鬆了一口氣；寬慰",
       "pos": "n.",
       "reviews": [],
-      "base": "relief"
+      "base": "relief",
+      "priority": 3
     },
     {
       "id": "mx5kppk3fc76",
@@ -3767,7 +3807,8 @@
       "zh": "不討喜的；使人難看的",
       "pos": "adj.",
       "reviews": [],
-      "base": "unflattering"
+      "base": "unflattering",
+      "priority": 1
     },
     {
       "id": "mx5kpr7pwcgv",
@@ -3778,7 +3819,8 @@
       "zh": "背景；背景環境",
       "pos": "n.",
       "reviews": [],
-      "base": "backdrop"
+      "base": "backdrop",
+      "priority": 2
     },
     {
       "id": "mx5krebuecey",
@@ -3789,7 +3831,8 @@
       "zh": "美國公債；財政部",
       "pos": "n.",
       "reviews": [],
-      "base": "Treasury"
+      "base": "Treasury",
+      "priority": 2
     },
     {
       "id": "mx5krhw3gogh",
@@ -3800,7 +3843,8 @@
       "zh": "基準的；指標性的",
       "pos": "adj.",
       "reviews": [],
-      "base": "benchmark"
+      "base": "benchmark",
+      "priority": 3
     },
     {
       "id": "mx5kxx9bc2a8",
@@ -3811,7 +3855,8 @@
       "zh": "為…做準備；bracing 指準備承受壓力或衝擊",
       "pos": "phr.",
       "reviews": [],
-      "base": "brace for"
+      "base": "brace for",
+      "priority": 2
     },
     {
       "id": "mx5kz1z1hjbj",
@@ -3822,7 +3867,8 @@
       "zh": "徘徊；維持在附近",
       "pos": "v.",
       "reviews": [],
-      "base": "hover"
+      "base": "hover",
+      "priority": 2
     },
     {
       "id": "mx5l1a5185oq",
@@ -3833,7 +3879,8 @@
       "zh": "不確定因素；變數",
       "pos": "phr.",
       "reviews": [],
-      "base": "wild card"
+      "base": "wild card",
+      "priority": 2
     },
     {
       "id": "mx5l33udt1aq",
@@ -3844,7 +3891,8 @@
       "zh": "縮減；壓縮",
       "pos": "v.",
       "reviews": [],
-      "base": "compress"
+      "base": "compress",
+      "priority": 1
     },
     {
       "id": "mx5pi54yyfj4",
@@ -3855,7 +3903,8 @@
       "zh": "共和國；共和政體",
       "pos": "n.",
       "reviews": [],
-      "base": "republic"
+      "base": "republic",
+      "priority": 2
     },
     {
       "id": "mx5pifvmvko1",
@@ -3866,7 +3915,8 @@
       "zh": "疫情爆發；（衝突等）爆發",
       "pos": "n.",
       "reviews": [],
-      "base": "outbreak"
+      "base": "outbreak",
+      "priority": 3
     },
     {
       "id": "mx5pj81w636k",
@@ -3877,7 +3927,8 @@
       "zh": "致死率；死亡率",
       "pos": "phr.",
       "reviews": [],
-      "base": "fatality rate"
+      "base": "fatality rate",
+      "priority": 2
     },
     {
       "id": "mx5pmi585ef6",
@@ -3888,7 +3939,8 @@
       "zh": "臨床試驗",
       "pos": "phr.",
       "reviews": [],
-      "base": "clinical trial"
+      "base": "clinical trial",
+      "priority": 3
     },
     {
       "id": "mx5tk2q6kjai",
@@ -3899,7 +3951,8 @@
       "zh": "情節；劇情",
       "pos": "n.",
       "reviews": [],
-      "base": "plot"
+      "base": "plot",
+      "priority": 2
     },
     {
       "id": "mx5tkp6f2k9x",
@@ -3910,7 +3963,8 @@
       "zh": "描繪；刻畫",
       "pos": "v.",
       "reviews": [],
-      "base": "portray"
+      "base": "portray",
+      "priority": 2
     },
     {
       "id": "mx5tl3oernnu",
@@ -3921,7 +3975,8 @@
       "zh": "重述；重新講述",
       "pos": "v.",
       "reviews": [],
-      "base": "retell"
+      "base": "retell",
+      "priority": 1
     }
   ]
 }

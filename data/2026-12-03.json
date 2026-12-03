@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "cwa-warm-spell-three-days-above-30c-2018-streak",
+      "story_date": "2026-12-02",
+      "title": "Taipei Braces for a Rare December Heat Spell",
+      "title_zh": "台北迎罕見十二月暖期　連三天恐破30度",
+      "paragraphs": [
+        "Taipei is heading for an unusually warm start to December. The Central Weather Administration said on Wednesday that the capital could see three straight days above 30°C, from Saturday to Monday. Forecasters say this is unusual for the month, because the last such streak in Taipei came in 2018.",
+        "The agency explained the cause. Moisture in the air is declining, and warmer winds from the southeast and south are moving in. Forecaster Cheng Chieh-jen said daytime highs nationwide will range from 27 to 33°C over the three days, making the weekend the warmest part of the coming week. Forecasters project that Taipei will stay above 30°C for the whole period.",
+        "History offers some context. In December 2018, Taipei reached 30.5°C on December 2, 30.4°C on December 3 and 30.3°C on December 4. The most recent December day above 30°C was on December 11, 2023, when the temperature hit 30.2°C. The city's highest December record is 31.5°C, set on December 22, 1934. Early December normally marks the start of Taiwan's cooler season, so a warm spell like this feels out of place.",
+        "Relief is on the way. A weather front is expected to approach on Tuesday and Wednesday, and temperatures should slip afterward. Highs are forecast at 25 to 28°C in northern and eastern Taiwan. In central and southern areas, readings will be only slightly cooler, with highs of 28 to 30°C still expected. Until then, residents may want to keep light clothes close at hand and drink plenty of water."
+      ],
+      "paragraphs_zh": [
+        "台北即將迎來異常溫暖的十二月開端。中央氣象署週三表示，這座首都可能從週六到週一連續三天氣溫高於攝氏30度。預報人員指出，這在十二月相當罕見，因為台北上一次出現這樣的連續高溫是在2018年。",
+        "氣象署說明了原因：空氣中的水氣正在減少，來自東南方與南方的較暖氣流正在移入。預報員鄭傑仁表示，這三天全台白天高溫約落在27至33度之間，使週末成為未來一週最溫暖的時段。預報人員預估，台北整段期間都會維持在30度以上。",
+        "歷史紀錄可提供一些背景。2018年12月，台北在12月2日達到30.5度，12月3日為30.4度，12月4日為30.3度。最近一次十二月氣溫超過30度是在2023年12月11日，當天達到30.2度。台北十二月的最高紀錄是31.5度，於1934年12月22日創下。十二月初通常是台灣較涼季節的開端，因此這樣的暖期讓人覺得格格不入。",
+        "緩解即將到來。一道鋒面預計在週二與週三接近，之後氣溫應會下滑。北部與東部高溫預報為25至28度；中南部地區的氣溫只會稍微轉涼，預期高溫仍有28至30度。在那之前，民眾或許要把輕薄衣物放在手邊，並多喝水。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/society/202612020023"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unusual",
+          "pos": "adj.",
+          "zh": "不尋常的；罕見的",
+          "match": "unusually",
+          "example": "Taipei is heading for an unusually warm start to December."
+        },
+        {
+          "word": "streak",
+          "pos": "n.",
+          "zh": "連續（紀錄）",
+          "match": "streak",
+          "example": "Forecasters say this is unusual for the month, because the last such streak in Taipei came in 2018."
+        },
+        {
+          "word": "moisture",
+          "pos": "n.",
+          "zh": "水氣；濕氣",
+          "match": "Moisture",
+          "example": "Moisture in the air is declining, and warmer winds from the southeast and south are moving in."
+        },
+        {
+          "word": "decline",
+          "pos": "v.",
+          "zh": "減少；下降",
+          "match": "declining",
+          "example": "Moisture in the air is declining, and warmer winds from the southeast and south are moving in."
+        },
+        {
+          "word": "range",
+          "pos": "v.",
+          "zh": "（範圍）介於",
+          "match": "range",
+          "example": "Forecaster Cheng Chieh-jen said daytime highs nationwide will range from 27 to 33°C over the three days, making the weekend the warmest part of the coming week."
+        },
+        {
+          "word": "context",
+          "pos": "n.",
+          "zh": "背景；脈絡",
+          "match": "context",
+          "example": "History offers some context."
+        },
+        {
+          "word": "record",
+          "pos": "n.",
+          "zh": "紀錄",
+          "match": "record",
+          "example": "The city's highest December record is 31.5°C, set on December 22, 1934."
+        },
+        {
+          "word": "spell",
+          "pos": "n.",
+          "zh": "（天氣的）一段時間",
+          "match": "spell",
+          "example": "Early December normally marks the start of Taiwan's cooler season, so a warm spell like this feels out of place."
+        },
+        {
+          "word": "front",
+          "pos": "n.",
+          "zh": "鋒面",
+          "match": "front",
+          "example": "A weather front is expected to approach on Tuesday and Wednesday, and temperatures should slip afterward."
+        },
+        {
+          "word": "forecast",
+          "pos": "v.",
+          "zh": "預報",
+          "match": "forecast",
+          "example": "Highs are forecast at 25 to 28°C in northern and eastern Taiwan."
+        },
+        {
+          "word": "relief",
+          "pos": "n.",
+          "zh": "緩解；寬慰",
+          "match": "Relief",
+          "example": "Relief is on the way."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwxpns950lgc",
+          "word": "nationwide",
+          "match": "nationwide",
+          "zh": "全國性的；全國各地的",
+          "kind": "review"
+        },
+        {
+          "id": "mwxq9cgovqyt",
+          "word": "project",
+          "match": "project",
+          "zh": "預估；預計",
+          "kind": "review"
+        },
+        {
+          "id": "mwnqxsapdrh3",
+          "word": "slightly",
+          "match": "slightly",
+          "zh": "稍微；略微",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "personalized-mrna-melanoma-vaccine-moderna-merck",
+      "story_date": "2026-12-02",
+      "title": "Personalized Cancer Vaccines Inch Closer to Reality",
+      "title_zh": "個人化癌症疫苗離現實更近一步",
+      "paragraphs": [
+        "A new kind of cancer treatment is moving closer to patients. Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday. The report described new breakthroughs in mRNA technology, several experimental trials and growing investor backing, all of which suggest that medicine may be about to change.",
+        "The idea is simple to describe, even if the science is not. Doctors study a patient's tumor and identify the genetic changes that make it different from healthy tissue. A vaccine is then built to match those changes. Its purpose is to train the immune system to find and attack any cancer cells that remain after surgery. This tailor-made approach is what sets the new vaccines apart from the standard ones given to millions of people.",
+        "The strongest evidence so far comes from melanoma, a dangerous form of skin cancer. In a late-stage trial, patients who received a personalized mRNA vaccine together with the drug Keytruda were compared with patients who received Keytruda alone. According to reports on the results, the combination cut the risk of the cancer returning by 42 percent. The vaccine was developed by Moderna and Merck, which plan to seek approval in the United States. One report suggests it could reach patients as early as 2027.",
+        "Researchers are cautious, however. Cancer is a complex disease by nature, and a result in melanoma does not guarantee success against other tumors. Trials are already under way in lung, bladder and kidney cancer. Patients who have endured surgery and months of treatment will be watching closely. If the results hold up, subsequent studies could show whether this approach works for many kinds of cancer."
+      ],
+      "paragraphs_zh": [
+        "一種新型癌症治療正逐步走向病患。個人化癌症疫苗是針對單一病患量身打造的，也是NPR週三一篇報導的主題。報導描述了mRNA技術的新突破、數項實驗性試驗，以及日益增加的投資人支持，這一切都顯示醫學可能即將迎來改變。",
+        "這個概念不難描述，即使背後的科學並不簡單。醫師會研究病患的腫瘤，找出使其不同於健康組織的基因變化，然後製造出與這些變化相符的疫苗。其目的是訓練免疫系統，找出並攻擊手術後殘留的任何癌細胞。這種量身訂做的方式，正是新型疫苗有別於一般施打給數百萬人的標準疫苗之處。",
+        "目前最強的證據來自黑色素瘤，一種危險的皮膚癌。在一項後期試驗中，接受個人化mRNA疫苗併用藥物Keytruda的病患，與僅接受Keytruda的病患進行比較。根據對結果的報導，這種組合使癌症復發的風險降低了42%。這款疫苗由Moderna與默克（Merck）開發，兩家公司計畫向美國申請核准。有一則報導指出，最快可能在2027年送到病患手中。",
+        "不過，研究人員態度審慎。癌症本質上是一種複雜的疾病，黑色素瘤的成果並不保證能對其他腫瘤也成功。針對肺癌、膀胱癌與腎癌的試驗已經展開。歷經手術與數月治療的病患將密切關注。如果結果站得住腳，後續的研究就能顯示這種方法是否適用於多種癌症。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine"
+        },
+        {
+          "name": "CNN (via ABC17 News)",
+          "url": "https://abc17news.com/cnn-health/2026/10/22/experimental-mrna-vaccine-cuts-risk-melanoma-returns-by-42/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "personalized",
+          "pos": "adj.",
+          "zh": "個人化的；量身訂做的",
+          "match": "Personalized",
+          "example": "Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday."
+        },
+        {
+          "word": "breakthrough",
+          "pos": "n.",
+          "zh": "突破",
+          "match": "breakthroughs",
+          "example": "The report described new breakthroughs in mRNA technology, several experimental trials and growing investor backing, all of which suggest that medicine may be about to change."
+        },
+        {
+          "word": "investor",
+          "pos": "n.",
+          "zh": "投資人",
+          "match": "investor",
+          "example": "The report described new breakthroughs in mRNA technology, several experimental trials and growing investor backing, all of which suggest that medicine may be about to change."
+        },
+        {
+          "word": "tumor",
+          "pos": "n.",
+          "zh": "腫瘤",
+          "match": "tumor",
+          "example": "Doctors study a patient's tumor and identify the genetic changes that make it different from healthy tissue."
+        },
+        {
+          "word": "tissue",
+          "pos": "n.",
+          "zh": "組織",
+          "match": "tissue",
+          "example": "Doctors study a patient's tumor and identify the genetic changes that make it different from healthy tissue."
+        },
+        {
+          "word": "immune system",
+          "pos": "n.",
+          "zh": "免疫系統",
+          "match": "immune system",
+          "example": "Its purpose is to train the immune system to find and attack any cancer cells that remain after surgery."
+        },
+        {
+          "word": "melanoma",
+          "pos": "n.",
+          "zh": "黑色素瘤",
+          "match": "melanoma",
+          "example": "The strongest evidence so far comes from melanoma, a dangerous form of skin cancer."
+        },
+        {
+          "word": "late-stage",
+          "pos": "adj.",
+          "zh": "後期的",
+          "match": "late-stage",
+          "example": "In a late-stage trial, patients who received a personalized mRNA vaccine together with the drug Keytruda were compared with patients who received Keytruda alone."
+        },
+        {
+          "word": "approval",
+          "pos": "n.",
+          "zh": "核准；批准",
+          "match": "approval",
+          "example": "The vaccine was developed by Moderna and Merck, which plan to seek approval in the United States."
+        },
+        {
+          "word": "cautious",
+          "pos": "adj.",
+          "zh": "審慎的；謹慎的",
+          "match": "cautious",
+          "example": "Researchers are cautious, however."
+        },
+        {
+          "word": "guarantee",
+          "pos": "v.",
+          "zh": "保證",
+          "match": "guarantee",
+          "example": "Cancer is a complex disease by nature, and a result in melanoma does not guarantee success against other tumors."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwnrklm9qn9j",
+          "word": "nature",
+          "match": "nature",
+          "zh": "性質；本質",
+          "kind": "review"
+        },
+        {
+          "id": "mwnrlscuwjuq",
+          "word": "subsequently",
+          "match": "subsequent",
+          "zh": "隨後的；後續的",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgq6fhkv4s",
+          "word": "endure",
+          "match": "endured",
+          "zh": "忍受；經歷",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Technology",
+      "topic": "nvidia-nemotron-4-open-weight-models",
+      "story_date": "2026-12-01",
+      "title": "Nvidia Doubles Down on Open AI Models With Nemotron 4",
+      "title_zh": "輝達押注開放AI模型　推出Nemotron 4",
+      "paragraphs": [
+        "Nvidia has unveiled a fresh batch of open-weight artificial intelligence models, led by Nemotron 4, which the company describes as its latest frontier model for coding and agents. The Tuesday announcement also covered models for biotechnology, autonomous vehicles, robotics and the analysis of structured data. Kari Briski, a vice president for generative AI software, told reporters that open models are \"a long-term commitment for Nvidia\".",
+        "The Nemotron 4 family comes in several tiers. Ultra is the largest and costliest to run, and it excels at advanced planning. Super is designed for agents and will be the first to launch, in early 2027. Lightning is the cheapest and suits high-volume, routine work. A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it.",
+        "The strategy matters because open-weight models differ sharply from the metered services sold by OpenAI and Anthropic. They are generally cheaper and free to download and customize, whereas closed models do not let users inspect their weights. Nvidia is already the largest contributor of AI data and models to Hugging Face, which it announced plans in September to buy for nearly $13 billion. On its earnings call last month, it said it held more than $100 billion in commitments for its own data-center and cloud capacity over the next five years, increasingly to train open models. That cumulative outlay is difficult to overstate.",
+        "Politics hangs over the launch. Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities. Chief executive Jensen Huang, who returned to his post last week after 11 days away, has urged Congress and President Donald Trump to back American open-weight efforts, and he faced questions on Capitol Hill this week. A friendlier policy climate could hasten adoption of open models at home, whereas tighter rules would be likely to slow it."
+      ],
+      "paragraphs_zh": [
+        "輝達（Nvidia）推出了一批新的開放權重人工智慧模型，以Nemotron 4為首，公司形容它是其最新的編碼與代理（agent）前沿模型。這項於週二發表的消息，同時涵蓋生物科技、自駕車、機器人與結構化資料分析的模型。生成式AI軟體副總裁卡莉．布里斯基（Kari Briski）告訴記者，開放模型是「輝達的長期承諾」。",
+        "Nemotron 4系列分為數個層級。Ultra最大、執行成本最高，擅長進階規劃。Super專為代理設計，將率先於2027年初推出。Lightning最便宜，適合大量的例行性工作。另一項產品Nemotron Decision是公司的第一個「決策模型」：它把每項任務導向最合適的模型，藉此加快前沿系統的速度，或者如布里斯基所說，就是告訴它們別想太多。",
+        "這項策略之所以重要，是因為開放權重模型與OpenAI和Anthropic販售的計量收費服務截然不同。開放模型通常較便宜，可免費下載並客製化，而封閉模型不允許使用者檢視其權重。輝達已是Hugging Face最大的AI資料與模型貢獻者，並在9月宣布計畫以近130億美元收購該公司。在上個月的財報電話會議上，輝達表示，公司未來五年對自家資料中心與雲端運算容量的承諾金額超過1,000億美元，且越來越多用於訓練開放模型。這筆累計支出之龐大，怎麼說都不為過。",
+        "政治陰影籠罩著這次發表。立法者與監管機構一直在審視開放模型，部分原因是其中一些最強的模型（如Kimi與DeepSeek）來自中國企業，而資安專業人士擔心它們可能被用於駭客攻擊或製造安全漏洞。執行長黃仁勳在休息11天後於上週回任，他曾敦促國會與川普總統支持美國的開放權重發展，本週也在國會山莊接受質詢。較友善的政策環境可能加速開放模型在美國國內的採用，而較嚴格的規定則可能使其放緩。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unveil",
+          "pos": "v.",
+          "zh": "發表；揭曉",
+          "match": "unveiled",
+          "example": "Nvidia has unveiled a fresh batch of open-weight artificial intelligence models, led by Nemotron 4, which the company describes as its latest frontier model for coding and agents."
+        },
+        {
+          "word": "frontier",
+          "pos": "adj.",
+          "zh": "前沿的；最先進的",
+          "match": "frontier",
+          "example": "Nvidia has unveiled a fresh batch of open-weight artificial intelligence models, led by Nemotron 4, which the company describes as its latest frontier model for coding and agents."
+        },
+        {
+          "word": "tier",
+          "pos": "n.",
+          "zh": "層級；等級",
+          "match": "tiers",
+          "example": "The Nemotron 4 family comes in several tiers."
+        },
+        {
+          "word": "excel",
+          "pos": "v.",
+          "zh": "擅長；表現優異",
+          "match": "excels",
+          "example": "Ultra is the largest and costliest to run, and it excels at advanced planning."
+        },
+        {
+          "word": "route",
+          "pos": "v.",
+          "zh": "導向；轉送",
+          "match": "routing",
+          "example": "A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it."
+        },
+        {
+          "word": "metered",
+          "pos": "adj.",
+          "zh": "計量收費的",
+          "match": "metered",
+          "example": "The strategy matters because open-weight models differ sharply from the metered services sold by OpenAI and Anthropic."
+        },
+        {
+          "word": "customize",
+          "pos": "v.",
+          "zh": "客製化",
+          "match": "customize",
+          "example": "They are generally cheaper and free to download and customize, whereas closed models do not let users inspect their weights."
+        },
+        {
+          "word": "outlay",
+          "pos": "n.",
+          "zh": "支出；開銷",
+          "match": "outlay",
+          "example": "That cumulative outlay is difficult to overstate."
+        },
+        {
+          "word": "scrutinize",
+          "pos": "v.",
+          "zh": "仔細審視",
+          "match": "scrutinized",
+          "example": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities."
+        },
+        {
+          "word": "exploit",
+          "pos": "v.",
+          "zh": "利用；濫用",
+          "match": "exploited",
+          "example": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities."
+        },
+        {
+          "word": "vulnerability",
+          "pos": "n.",
+          "zh": "漏洞；弱點",
+          "match": "vulnerabilities",
+          "example": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwtgqcbcea6u",
+          "word": "hasten",
+          "match": "hasten",
+          "zh": "加速；促成",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgmx8x1lwt",
+          "word": "cumulative",
+          "match": "cumulative",
+          "zh": "累積的；累計的",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgn0zitsxx",
+          "word": "overstate",
+          "match": "overstate",
+          "zh": "誇大；誇張",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwtghh125di3",
+      "word": "inflict",
+      "pos": "v.",
+      "zh": "造成（打擊、傷害）",
+      "match": "inflicted",
+      "example": "The storm inflicted heavy losses on local farmers.",
+      "example_zh": "這場風暴對當地農民造成了重大損失。",
+      "context": "The war involving Iran has inflicted the most severe shock on global oil and gas markets on record, according to the International Energy Agency, which published its latest World Energy Outlook on November 19.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgn6fc3xo6",
+      "word": "strait",
+      "pos": "n.",
+      "zh": "海峽",
+      "match": "strait",
+      "example": "Hundreds of tankers pass through the strait every week.",
+      "example_zh": "每週有數百艘油輪通過這個海峽。",
+      "context": "The strait normally carries around a fifth of the world's oil and liquefied natural gas, so the sharp fall in traffic has reverberated through every region that depends on imported fuel.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgnonw6pdq",
+      "word": "reverberate",
+      "pos": "v.",
+      "zh": "波及；回響",
+      "match": "reverberated",
+      "example": "The bank's collapse reverberated through global markets.",
+      "example_zh": "這家銀行的倒閉波及了全球市場。",
+      "context": "The strait normally carries around a fifth of the world's oil and liquefied natural gas, so the sharp fall in traffic has reverberated through every region that depends on imported fuel.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgofnjmzyh",
+      "word": "cushion the blow",
+      "pos": "phr.",
+      "zh": "減輕衝擊",
+      "match": "cushion the blow",
+      "example": "The government offered subsidies to cushion the blow of higher fuel prices.",
+      "example_zh": "政府提供補貼，以減輕燃料價格上漲的衝擊。",
+      "context": "Earlier this year, the agency coordinated a record release of 400 million barrels from emergency stocks to cushion the blow.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgqwf7p60w",
+      "word": "rattle",
+      "pos": "v.",
+      "zh": "震撼；使不安",
+      "match": "rattled",
+      "example": "The unexpected resignation rattled investors.",
+      "example_zh": "這項出乎意料的辭職震撼了投資人。",
+      "context": "In other words, the very shock that has rattled oil markets could also bring forward the day when demand begins to slide.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgrmcx4ezc",
+      "word": "unsettled",
+      "pos": "adj.",
+      "zh": "不穩定的；懸而未決的",
+      "match": "unsettled",
+      "example": "The outlook for the housing market remains unsettled.",
+      "example_zh": "房市的前景依然不穩定。",
+      "context": "Such exercises are a reminder of how unsettled the situation remains.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwnqpa1vkr6j",
+      "word": "tension",
+      "pos": "n.",
+      "zh": "緊張關係",
+      "match": "tensions",
+      "example": "Trade tensions between the two countries have eased.",
+      "example_zh": "兩國之間的貿易緊張關係已經緩和。",
+      "context": "Tensions between China and Japan have also grown, and Japanese Prime Minister Sanae Takaichi is expected to attend, on her first visit to China as prime minister.",
+      "source": "2026-11-19#1"
+    },
+    {
+      "id": "mwnr1itpg1b4",
+      "word": "volume",
+      "pos": "n.",
+      "zh": "數量；交易量",
+      "match": "volume",
+      "example": "Trading volume doubled after the earnings report.",
+      "example_zh": "財報公布後，交易量增加了一倍。",
+      "context": "Petroleum imports were worth 60.5% more than a year earlier, even though the volume slipped slightly.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnr1s2w0jkd",
+      "word": "slip",
+      "pos": "v.",
+      "zh": "小幅下滑",
+      "match": "slipped",
+      "example": "Sales slipped slightly in the final quarter.",
+      "example_zh": "最後一季的銷售額小幅下滑。",
+      "context": "Petroleum imports were worth 60.5% more than a year earlier, even though the volume slipped slightly.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnr45ah2b4d",
+      "word": "shrink",
+      "pos": "v.",
+      "zh": "萎縮；縮減",
+      "match": "shrank",
+      "example": "The company's profit shrank for the second year in a row.",
+      "example_zh": "這家公司的獲利連續第二年萎縮。",
+      "context": "Japan's economy unexpectedly shrank at an annualized rate of 0.1% in the third quarter, and the higher energy bill has partly offset the boost from exports.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnrg7fx4y67",
+      "word": "deliberately",
+      "pos": "adv.",
+      "zh": "故意地；蓄意地",
+      "match": "deliberately",
+      "example": "The company deliberately kept its prices low to attract new customers.",
+      "example_zh": "這家公司刻意壓低價格以吸引新客戶。",
+      "context": "The suit alleges that the founders deliberately courted controversy, calculating that the publicity would outweigh any legal consequences and, in effect, treating a violation as a marketing expense.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwxpnopbjlac",
+      "word": "election",
+      "pos": "n.",
+      "zh": "選舉",
+      "match": "election",
+      "example": "Voters will head to the polls in the national election next month.",
+      "example_zh": "選民將在下個月的全國選舉中前往投票。",
+      "context": "Taiwan will hold nationwide local elections on Saturday, and party leaders spent Wednesday traveling around the island to win last-minute support.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxqdcc7c3na",
+      "word": "summit",
+      "pos": "n.",
+      "zh": "高峰會議",
+      "match": "summit",
+      "example": "Leaders will meet at a summit in Geneva next week.",
+      "example_zh": "各國領袖下週將在日內瓦的高峰會上會面。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqimlgkoj1",
+      "word": "minister",
+      "pos": "n.",
+      "zh": "部長",
+      "match": "minister",
+      "example": "The finance minister announced a new tax plan on Monday.",
+      "example_zh": "財政部長週一宣布了一項新的稅制方案。",
+      "context": "Australia's minister, Chris Bowen, blamed what he called \"unbridgeable red lines\" separating seemingly irreconcilable camps.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqn9qdte9f",
+      "word": "programme",
+      "pos": "n.",
+      "zh": "計畫；方案",
+      "match": "programme",
+      "example": "The company launched a training programme for new employees.",
+      "example_zh": "公司為新進員工推出了一項訓練計畫。",
+      "context": "Delegates did approve decisions on a just transition and on adaptation, and they agreed to continue the climate finance work programme in 2027 and 2028.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mx39xv0v4ffi",
+      "word": "recovery",
+      "pos": "n.",
+      "zh": "反彈；復甦",
+      "match": "recovery",
+      "example": "Stocks staged a sharp recovery after Monday's selloff.",
+      "example_zh": "週一的賣壓過後，股市出現強勁反彈。",
+      "context": "Technology shares led the recovery.",
+      "source": "2026-11-30#1"
+    }
+  ]
+}
