@@ -4003,9 +4003,10 @@
       "context": "History offers some context.",
       "article": "2026-12-03#1",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "背景資訊；前後脈絡",
+      "pos": "n.",
+      "reviews": [],
+      "base": "context"
     },
     {
       "id": "mx6xde5rzmin",
