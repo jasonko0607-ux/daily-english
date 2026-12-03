@@ -4172,6 +4172,16 @@
       "pos": "n.",
       "reviews": [],
       "base": "vulnerability"
+    },
+    {
+      "id": "mx6ymv912ch9",
+      "word": "friendlier",
+      "context": "A friendlier policy climate could hasten adoption of open models at home, whereas tighter rules would be likely to slow it.",
+      "article": "2026-12-03#3",
+      "marked_at": "2026-12-03",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
