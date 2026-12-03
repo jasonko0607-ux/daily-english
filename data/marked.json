@@ -4135,9 +4135,10 @@
       "context": "That cumulative outlay is difficult to overstate.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "支出；投入的成本",
+      "pos": "n.",
+      "reviews": [],
+      "base": "outlay"
     },
     {
       "id": "mx6ylnl8ri0s",
@@ -4145,9 +4146,10 @@
       "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "仔細審查；嚴密檢視",
+      "pos": "v.",
+      "reviews": [],
+      "base": "scrutinize"
     },
     {
       "id": "mx6ym644lg1u",
@@ -4155,9 +4157,10 @@
       "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "利用；濫用",
+      "pos": "v.",
+      "reviews": [],
+      "base": "exploit"
     },
     {
       "id": "mx6ym9gjgfmu",
@@ -4165,9 +4168,10 @@
       "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "漏洞；弱點",
+      "pos": "n.",
+      "reviews": [],
+      "base": "vulnerability"
     }
   ]
 }
