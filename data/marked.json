@@ -3992,9 +3992,10 @@
       "context": "The Central Weather Administration said on Wednesday that the capital could see three straight days above 30°C, from Saturday to Monday.",
       "article": "2026-12-03#1",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "管理局；行政機關",
+      "pos": "n.",
+      "reviews": [],
+      "base": "administration"
     }
   ]
 }
