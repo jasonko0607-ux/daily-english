@@ -4179,9 +4179,10 @@
       "context": "A friendlier policy climate could hasten adoption of open models at home, whereas tighter rules would be likely to slow it.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "較友善的；較寬鬆的；較有利的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "friendly"
     },
     {
       "id": "mx6ynjsvlwvy",
@@ -4189,9 +4190,10 @@
       "context": "Politics hangs over the launch.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "籠罩；懸而未決地影響；壓在…上方",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "hang over"
     }
   ]
 }
