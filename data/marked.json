@@ -4201,9 +4201,10 @@
       "context": "Chief executive Jensen Huang, who returned to his post last week after 11 days away, has urged Congress and President Donald Trump to back American open-weight efforts, and he faced questions on Capitol Hill this week.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "國會",
+      "pos": "n.",
+      "reviews": [],
+      "base": "congress"
     },
     {
       "id": "mx6ypuusdd8r",
@@ -4211,9 +4212,10 @@
       "context": "A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it.",
       "article": "2026-12-03#3",
       "marked_at": "2026-12-03",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "分派；導向",
+      "pos": "v.",
+      "reviews": [],
+      "base": "route"
     }
   ]
 }
