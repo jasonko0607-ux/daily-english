@@ -4158,6 +4158,16 @@
       "zh": "",
       "pos": "",
       "reviews": []
+    },
+    {
+      "id": "mx6ym9gjgfmu",
+      "word": "vulnerability",
+      "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
+      "article": "2026-12-03#3",
+      "marked_at": "2026-12-03",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
