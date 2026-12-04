@@ -4451,9 +4451,10 @@
       "context": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "表面上；看似",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "deceptively"
     },
     {
       "id": "mx97ev34vyb6",
@@ -4461,9 +4462,10 @@
       "context": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "信條；行事準則",
+      "pos": "n.",
+      "reviews": [],
+      "base": "creed"
     }
   ]
 }
