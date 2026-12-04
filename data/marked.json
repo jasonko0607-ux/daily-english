@@ -4473,9 +4473,10 @@
       "context": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "企業集團；綜合性大企業",
+      "pos": "n.",
+      "reviews": [],
+      "base": "conglomerate"
     },
     {
       "id": "mx97gs3mwo0g",
@@ -4483,9 +4484,10 @@
       "context": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "重新配置資金；調動（資金）投入新用途",
+      "pos": "v.",
+      "reviews": [],
+      "base": "redeploy"
     },
     {
       "id": "mx97hbx4ixtg",
