@@ -4271,6 +4271,16 @@
       "reviews": [],
       "base": "route",
       "priority": 3
+    },
+    {
+      "id": "mx8kic2t3bvv",
+      "word": "tides",
+      "context": "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way.",
+      "article": "2026-12-04#1",
+      "marked_at": "2026-12-04",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
