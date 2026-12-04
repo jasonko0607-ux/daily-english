@@ -4432,9 +4432,10 @@
       "context": "Warren Buffett, the soft-spoken investor who turned a struggling textile maker into one of the most valuable companies on earth, died on Tuesday at the age of 96.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "紡織的；紡織品",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "textile"
     }
   ]
 }
