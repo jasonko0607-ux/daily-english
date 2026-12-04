@@ -4333,9 +4333,10 @@
       "context": "The United States and Iran are still locked in a conflict with no clear way out, and this week the dispute reached the U.S. Senate.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "參議院；（美國）國會上議院",
+      "pos": "n.",
+      "reviews": [],
+      "base": "Senate"
     },
     {
       "id": "mx8mu5ymfy6j",
@@ -4343,9 +4344,10 @@
       "context": "On Wednesday, December 2, three senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, drafted an amendment that would cut off Pentagon money for any use of force against Iran unless Congress approves it.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "起草；草擬",
+      "pos": "v.",
+      "reviews": [],
+      "base": "draft"
     }
   ]
 }
