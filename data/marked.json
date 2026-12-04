@@ -4300,9 +4300,10 @@
       "context": "On Thanksgiving, water covered walking paths and beaches and forced partial closures on parts of Pacific Coast Highway.",
       "article": "2026-12-04#1",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "封閉；關閉（路段）",
+      "pos": "n.",
+      "reviews": [],
+      "base": "closure"
     },
     {
       "id": "mx8km7vq8plw",
@@ -4310,9 +4311,10 @@
       "context": "One restaurant owner in Newport Beach and her crew came in on Thanksgiving to pump floodwater out of the building.",
       "article": "2026-12-04#1",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "抽水；抽出",
+      "pos": "v.",
+      "reviews": [],
+      "base": "pump"
     }
   ]
 }
