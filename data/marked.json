@@ -4410,9 +4410,10 @@
       "context": "Qatar, which acts as a mediator between Washington and Tehran, says it is still working to revive dialogue.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "使恢復；重新啟動",
+      "pos": "v.",
+      "reviews": [],
+      "base": "revive"
     },
     {
       "id": "mx8n0suibzi6",
@@ -4420,9 +4421,10 @@
       "context": "On Tuesday, Saudi Arabia and Qatar signed a defense cooperation agreement, and Iran-backed Houthi forces have recently stepped up attacks on Saudi energy facilities.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "加強；加劇",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "step up"
     }
   ]
 }
