@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-04",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Environment",
+        "topic": "california-king-tides-thanksgiving-records",
+        "title": "Record King Tides Flood Parts of Southern California",
+        "title_zh": "創紀錄大潮淹及南加州部分地區"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "International",
+        "topic": "us-senate-iran-blockade-war-powers-amendment",
+        "title": "US Senators Move to Limit Funding for Force Against Iran",
+        "title_zh": "美國參議員提案限制對伊朗動武的經費"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "warren-buffett-dies-at-96",
+        "title": "Warren Buffett, the Oracle Who Made Patience Pay, Dies at 96",
+        "title_zh": "以耐心致富的「奧瑪哈先知」巴菲特享壽96歲"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "reviews": 25,
     "articles": [

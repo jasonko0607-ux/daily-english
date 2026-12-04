@@ -10,7 +10,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "concession",
       "priority": 2
@@ -25,7 +26,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "malaise",
       "priority": 2
@@ -56,7 +58,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "sputter",
       "priority": 2
@@ -139,7 +142,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "double-edged sword",
       "priority": 2
@@ -154,7 +158,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "upbeat",
       "priority": 2
@@ -169,7 +174,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-20",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-04"
       ],
       "base": "capita",
       "priority": 2
@@ -1270,7 +1276,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-24",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-04"
       ],
       "base": "dialogue",
       "priority": 3,
@@ -1913,7 +1920,8 @@
       "zh": "敵對行動；衝突",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "hostilities",
       "priority": 2
@@ -1927,7 +1935,8 @@
       "zh": "煉油廠；精煉廠",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "refinery",
       "priority": 2
@@ -1985,7 +1994,8 @@
       "zh": "平民的；民用的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "civilian",
       "priority": 2
@@ -2033,7 +2043,8 @@
       "zh": "警覺的；警戒的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "vigilant",
       "priority": 2
@@ -2047,7 +2058,8 @@
       "zh": "調解人；居中斡旋者",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "mediator",
       "priority": 2
@@ -2061,7 +2073,8 @@
       "zh": "有意的；傾向的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "inclined",
       "priority": 2
@@ -2087,7 +2100,8 @@
       "zh": "運輸箱；板條箱",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "crate",
       "priority": 2
@@ -2101,7 +2115,8 @@
       "zh": "加固；增援",
       "pos": "v.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "reinforce",
       "priority": 2
@@ -2127,7 +2142,8 @@
       "zh": "對應者；職位相當的人",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "base": "counterpart",
       "priority": 2
@@ -2412,7 +2428,9 @@
       "marked_at": "2026-11-28",
       "zh": "宮殿；王宮",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "palace",
       "priority": 2
     },
@@ -2450,7 +2468,9 @@
       "marked_at": "2026-11-28",
       "zh": "骨幹；主幹",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "backbone",
       "priority": 2
     },
@@ -2462,7 +2482,9 @@
       "marked_at": "2026-11-28",
       "zh": "集團；政治經濟聯盟",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "bloc",
       "priority": 2
     },
@@ -2488,7 +2510,9 @@
       "marked_at": "2026-11-28",
       "zh": "軍艦；戰艦",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "warship",
       "priority": 2
     },
@@ -2534,7 +2558,9 @@
       "marked_at": "2026-11-28",
       "zh": "軌道；繞行",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "orbit",
       "priority": 2
     },
@@ -3038,7 +3064,9 @@
       "marked_at": "2026-11-30",
       "zh": "交易時段；會期",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "session",
       "priority": 3
     },
@@ -3062,7 +3090,9 @@
       "marked_at": "2026-11-30",
       "zh": "穩健的；堅實的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "solid",
       "priority": 3
     },
@@ -3134,7 +3164,9 @@
       "marked_at": "2026-11-30",
       "zh": "事先；預先",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "beforehand",
       "priority": 3
     },
@@ -3238,7 +3270,9 @@
       "marked_at": "2026-11-30",
       "zh": "承諾；保證",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-04"
+      ],
       "base": "pledge",
       "priority": 3
     },
@@ -3995,7 +4029,8 @@
       "zh": "管理局；行政機關",
       "pos": "n.",
       "reviews": [],
-      "base": "administration"
+      "base": "administration",
+      "priority": 2
     },
     {
       "id": "mx6xc80hcads",
@@ -4006,7 +4041,8 @@
       "zh": "背景資訊；前後脈絡",
       "pos": "n.",
       "reviews": [],
-      "base": "context"
+      "base": "context",
+      "priority": 3
     },
     {
       "id": "mx6xde5rzmin",
@@ -4017,7 +4053,8 @@
       "zh": "一段時期（天氣）；咒語",
       "pos": "n.",
       "reviews": [],
-      "base": "spell"
+      "base": "spell",
+      "priority": 2
     },
     {
       "id": "mx6xe53n04nk",
@@ -4028,7 +4065,8 @@
       "zh": "鋒面；前面",
       "pos": "n.",
       "reviews": [],
-      "base": "front"
+      "base": "front",
+      "priority": 2
     },
     {
       "id": "mx6xlbvig8mw",
@@ -4039,7 +4077,8 @@
       "zh": "個人化的；客製化的",
       "pos": "adj.",
       "reviews": [],
-      "base": "personalized"
+      "base": "personalized",
+      "priority": 2
     },
     {
       "id": "mx6xldnkd5s6",
@@ -4050,7 +4089,8 @@
       "zh": "主題；題材",
       "pos": "n.",
       "reviews": [],
-      "base": "subject"
+      "base": "subject",
+      "priority": 3
     },
     {
       "id": "mx6xlkrps0sk",
@@ -4061,7 +4101,8 @@
       "zh": "試驗；嘗試",
       "pos": "n.",
       "reviews": [],
-      "base": "trial"
+      "base": "trial",
+      "priority": 2
     },
     {
       "id": "mx6ydfprbxhw",
@@ -4072,7 +4113,8 @@
       "zh": "前沿的；尖端的",
       "pos": "adj.",
       "reviews": [],
-      "base": "frontier"
+      "base": "frontier",
+      "priority": 2
     },
     {
       "id": "mx6ydj8dkwz4",
@@ -4083,7 +4125,8 @@
       "zh": "公開發表；推出",
       "pos": "v.",
       "reviews": [],
-      "base": "unveil"
+      "base": "unveil",
+      "priority": 2
     },
     {
       "id": "mx6yf0t98ycy",
@@ -4094,7 +4137,8 @@
       "zh": "副的；惡習",
       "pos": "adj.",
       "reviews": [],
-      "base": "vice"
+      "base": "vice",
+      "priority": 2
     },
     {
       "id": "mx6yft1qjadd",
@@ -4105,7 +4149,8 @@
       "zh": "層級；等級",
       "pos": "n.",
       "reviews": [],
-      "base": "tier"
+      "base": "tier",
+      "priority": 2
     },
     {
       "id": "mx6yfupod05u",
@@ -4116,7 +4161,8 @@
       "zh": "擅長；勝過",
       "pos": "v.",
       "reviews": [],
-      "base": "excel"
+      "base": "excel",
+      "priority": 2
     },
     {
       "id": "mx6yikhqa3xx",
@@ -4127,7 +4173,8 @@
       "zh": "按量計費的；計量的",
       "pos": "adj.",
       "reviews": [],
-      "base": "metered"
+      "base": "metered",
+      "priority": 1
     },
     {
       "id": "mx6yla9a2pko",
@@ -4138,7 +4185,8 @@
       "zh": "支出；投入的成本",
       "pos": "n.",
       "reviews": [],
-      "base": "outlay"
+      "base": "outlay",
+      "priority": 2
     },
     {
       "id": "mx6ylnl8ri0s",
@@ -4149,7 +4197,8 @@
       "zh": "仔細審查；嚴密檢視",
       "pos": "v.",
       "reviews": [],
-      "base": "scrutinize"
+      "base": "scrutinize",
+      "priority": 2
     },
     {
       "id": "mx6ym644lg1u",
@@ -4160,7 +4209,8 @@
       "zh": "利用；濫用",
       "pos": "v.",
       "reviews": [],
-      "base": "exploit"
+      "base": "exploit",
+      "priority": 2
     },
     {
       "id": "mx6ym9gjgfmu",
@@ -4171,7 +4221,8 @@
       "zh": "漏洞；弱點",
       "pos": "n.",
       "reviews": [],
-      "base": "vulnerability"
+      "base": "vulnerability",
+      "priority": 3
     },
     {
       "id": "mx6ymv912ch9",
@@ -4182,7 +4233,8 @@
       "zh": "較友善的；較寬鬆的；較有利的",
       "pos": "adj.",
       "reviews": [],
-      "base": "friendly"
+      "base": "friendly",
+      "priority": 1
     },
     {
       "id": "mx6ynjsvlwvy",
@@ -4193,7 +4245,8 @@
       "zh": "籠罩；懸而未決地影響；壓在…上方",
       "pos": "phr.",
       "reviews": [],
-      "base": "hang over"
+      "base": "hang over",
+      "priority": 2
     },
     {
       "id": "mx6yp5a7e3td",
@@ -4204,7 +4257,8 @@
       "zh": "國會",
       "pos": "n.",
       "reviews": [],
-      "base": "congress"
+      "base": "congress",
+      "priority": 2
     },
     {
       "id": "mx6ypuusdd8r",
@@ -4215,7 +4269,8 @@
       "zh": "分派；導向",
       "pos": "v.",
       "reviews": [],
-      "base": "route"
+      "base": "route",
+      "priority": 3
     }
   ]
 }

@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Environment",
+      "topic": "california-king-tides-thanksgiving-records",
+      "story_date": "2026-11-27",
+      "title": "Record King Tides Flood Parts of Southern California",
+      "title_zh": "創紀錄大潮淹及南加州部分地區",
+      "paragraphs": [
+        "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way. The tides, known as king tides, reached nearly eight feet in some places, and Newport Beach was among the communities that felt them most.",
+        "King tides happen when the sun, moon and Earth line up in a way that pulls the ocean higher than usual. In the days before Thanksgiving, San Francisco recorded a high tide of 8.23 feet, while Santa Barbara set an all-time record of 8.21 feet, beating the mark it had reached in October. In Los Angeles, the tide peaked at 8.19 feet, which tied the record from October.",
+        "On Thanksgiving, water covered walking paths and beaches and forced partial closures on parts of Pacific Coast Highway. Officials said they had seen no major flooding so far, but the holiday was still hard work for some people. One restaurant owner in Newport Beach and her crew came in on Thanksgiving to pump floodwater out of the building.",
+        "Many people had been warned beforehand. In October, Newport Beach declared a local emergency before an earlier round of king tides, when the water ran 15 to 22 inches above the predicted level and reached homes and businesses. One report linked that event to an ocean wave connected to El Niño, which can push sea levels higher along the coast.",
+        "The next king tides are expected on December 23 to 25 and again on January 21 and 22, and they could rival the recent records. California's Ocean Protection Council says king tides are not caused by climate change. However, it warns that even moderate sea-level rise will make high-tide flooding more frequent and more serious along the state's coast. For coastal towns, these events offer a preview of the future."
+      ],
+      "paragraphs_zh": [
+        "感恩節連假期間，加州沿岸出現創紀錄的高潮位，為南加州帶來輕微淹水，官員表示後續還會有更多大潮。這種稱為「大潮」（king tides）的潮汐，在部分地區高達近八英尺，紐波特海灘是受影響最大的社區之一。",
+        "大潮發生在太陽、月球與地球排成一線、使海水被拉得比平常更高的時候。感恩節前幾天，舊金山記錄到8.23英尺的高潮位，聖塔芭芭拉則創下8.21英尺的歷史新高，超越十月時的紀錄。洛杉磯的潮位最高達8.19英尺，與十月的紀錄持平。",
+        "感恩節當天，海水淹過步道與海灘，迫使太平洋沿岸公路部分路段封閉。官員表示目前尚未出現嚴重淹水，但這個假日對一些人來說仍相當辛苦。紐波特海灘一位餐廳老闆與員工在感恩節當天到店，把店裡的積水抽出去。",
+        "許多人事先就已收到警告。十月時，紐波特海灘在另一波大潮來臨前宣布進入地方緊急狀態，當時海水比預測水位高出15到22英寸，淹進了住家與商店。有報導指出，那次事件與一道和聖嬰現象有關的海洋波動有關，這種波動可能使沿岸海平面升得更高。",
+        "下一波大潮預計出現在12月23日至25日，以及1月21日至22日，可能與近期的紀錄不相上下。加州海洋保護委員會表示，大潮並非氣候變遷所造成，但也警告，即使海平面只是適度上升，也會讓該州沿岸的高潮淹水更頻繁、更嚴重。對沿海城鎮來說，這些事件預告了未來的樣貌。"
+      ],
+      "sources": [
+        {
+          "name": "NBC Palm Springs",
+          "url": "https://www.nbcpalmsprings.com/ca-us-and-world/2026/11/27/record-king-tides-bring-coastal-flooding-to-newport-beach"
+        },
+        {
+          "name": "CBS News Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/newport-beach-balboa-peninsula-flooding-king-tides-local-emergency-declared/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/king-tides-pummel-california-coast-leaders-fear/story?id=138466654"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "king tides",
+          "pos": "phr.",
+          "zh": "大潮（朔望大潮）",
+          "match": "king tides",
+          "example": "The tides, known as king tides, reached nearly eight feet in some places, and Newport Beach was among the communities that felt them most."
+        },
+        {
+          "word": "line up",
+          "pos": "phr.",
+          "zh": "排成一直線；對齊",
+          "match": "line up",
+          "example": "King tides happen when the sun, moon and Earth line up in a way that pulls the ocean higher than usual."
+        },
+        {
+          "word": "all-time",
+          "pos": "adj.",
+          "zh": "史上的；空前的",
+          "match": "all-time",
+          "example": "In the days before Thanksgiving, San Francisco recorded a high tide of 8.23 feet, while Santa Barbara set an all-time record of 8.21 feet, beating the mark it had reached in October."
+        },
+        {
+          "word": "tie",
+          "pos": "v.",
+          "zh": "與…持平",
+          "match": "tied",
+          "example": "In Los Angeles, the tide peaked at 8.19 feet, which tied the record from October."
+        },
+        {
+          "word": "pump",
+          "pos": "v.",
+          "zh": "用泵抽（水）",
+          "match": "pump",
+          "example": "One restaurant owner in Newport Beach and her crew came in on Thanksgiving to pump floodwater out of the building."
+        },
+        {
+          "word": "declare",
+          "pos": "v.",
+          "zh": "宣布；宣告",
+          "match": "declared",
+          "example": "In October, Newport Beach declared a local emergency before an earlier round of king tides, when the water ran 15 to 22 inches above the predicted level and reached homes and businesses."
+        },
+        {
+          "word": "rival",
+          "pos": "v.",
+          "zh": "與…匹敵",
+          "match": "rival",
+          "example": "The next king tides are expected on December 23 to 25 and again on January 21 and 22, and they could rival the recent records."
+        },
+        {
+          "word": "frequent",
+          "pos": "adj.",
+          "zh": "頻繁的",
+          "match": "frequent",
+          "example": "However, it warns that even moderate sea-level rise will make high-tide flooding more frequent and more serious along the state's coast."
+        },
+        {
+          "word": "preview",
+          "pos": "n.",
+          "zh": "預告；預覽",
+          "match": "preview",
+          "example": "For coastal towns, these events offer a preview of the future."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3cccma4mae",
+          "word": "beforehand",
+          "match": "beforehand",
+          "zh": "事先；預先",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "us-senate-iran-blockade-war-powers-amendment",
+      "story_date": "2026-12-02",
+      "title": "US Senators Move to Limit Funding for Force Against Iran",
+      "title_zh": "美國參議員提案限制對伊朗動武的經費",
+      "paragraphs": [
+        "The United States and Iran are still locked in a conflict with no clear way out, and this week the dispute reached the U.S. Senate. On Wednesday, December 2, three senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, drafted an amendment that would cut off Pentagon money for any use of force against Iran unless Congress approves it.",
+        "The amendment would treat the enforcement of the American naval blockade of Iranian ports as a use of force. The blockade began in April. It was lifted in June after a preliminary understanding with Iran, but it was put back in place a few weeks later when that agreement collapsed. At sea, such a blockade is enforced by warships. Defensive action after an attack on U.S. personnel or facilities abroad would still be allowed, as long as committees in Congress are told within three days. The senators want to attach the measure to a stopgap spending bill, which must pass by December 11 to avoid a government shutdown.",
+        "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions. The blockade also appears to leak. The Wall Street Journal reported on December 2, citing the shipping data firm Kpler, that more than 180 Iranian export cargoes, worth an estimated $1 billion, have slipped through. They include gas, refined fuel and petrochemicals.",
+        "Diplomacy looks stuck. On Tuesday, President Donald Trump said the United States no longer thought it needed an agreement and was not seeking one. He said that replacing Iran's government was not an American objective, although it would be \"fine\" if it happened. Qatar, which acts as a mediator between Washington and Tehran, says it is still working to revive dialogue.",
+        "The wider region remains tense. On Tuesday, Saudi Arabia and Qatar signed a defense cooperation agreement, and Iran-backed Houthi forces have recently stepped up attacks on Saudi energy facilities. As hostilities continue, lawmakers in Washington are asking who has the power to decide whether the country goes further into war."
+      ],
+      "paragraphs_zh": [
+        "美國與伊朗仍陷在看不到出路的衝突中，本週爭議延燒到了美國參議院。12月2日週三，三位參議員杜克沃斯（Tammy Duckworth）、凱恩（Tim Kaine）和默克利（Jeff Merkley）起草了一項修正案，除非國會批准，否則將切斷五角大廈對伊朗動武所需的經費。",
+        "這項修正案會把執行美國對伊朗港口的海上封鎖視為動武。封鎖從四月開始，六月在與伊朗達成初步諒解後解除，但幾週後因協議破局又重新實施。在海上，這類封鎖是由軍艦來執行的。若美國海外人員或設施遭到攻擊，仍可採取防衛行動，但必須在三天內通知國會委員會。參議員們希望把這項措施附在一項臨時撥款法案上，該法案必須在12月11日前通過，才能避免政府關門。",
+        "路透社引述五角大廈的資料報導，截至十月底花費已超過470億美元，另外預計還需要290億美元以上來補充彈藥。封鎖似乎也漏洞百出。《華爾街日報》12月2日引述航運數據公司Kpler的資料報導，已有逾180批伊朗出口貨物、估計價值約10億美元突破封鎖，其中包括瓦斯、成品油和石化產品。",
+        "外交似乎陷入僵局。週二，美國總統川普表示，美國不再認為需要達成協議，也不打算尋求協議。他說，更換伊朗政府並非美方的目標，但如果發生也「無妨」。扮演華府與德黑蘭之間調解人的卡達則表示，仍在努力重啟對話。",
+        "整個區域依然緊繃。週二，沙烏地阿拉伯與卡達簽署了防務合作協議，而受伊朗支持的胡塞武裝近來也加強攻擊沙烏地的能源設施。在敵對行動持續之際，華府的議員們正在追問：究竟誰有權決定國家是否要更深地捲入戰爭。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "amendment",
+          "pos": "n.",
+          "zh": "修正案",
+          "match": "amendment",
+          "example": "On Wednesday, December 2, three senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, drafted an amendment that would cut off Pentagon money for any use of force against Iran unless Congress approves it."
+        },
+        {
+          "word": "blockade",
+          "pos": "n.",
+          "zh": "封鎖",
+          "match": "blockade",
+          "example": "The amendment would treat the enforcement of the American naval blockade of Iranian ports as a use of force."
+        },
+        {
+          "word": "preliminary",
+          "pos": "adj.",
+          "zh": "初步的",
+          "match": "preliminary",
+          "example": "It was lifted in June after a preliminary understanding with Iran, but it was put back in place a few weeks later when that agreement collapsed."
+        },
+        {
+          "word": "collapse",
+          "pos": "v.",
+          "zh": "破局；崩潰",
+          "match": "collapsed",
+          "example": "It was lifted in June after a preliminary understanding with Iran, but it was put back in place a few weeks later when that agreement collapsed."
+        },
+        {
+          "word": "stopgap",
+          "pos": "adj.",
+          "zh": "臨時的；權宜的",
+          "match": "stopgap",
+          "example": "The senators want to attach the measure to a stopgap spending bill, which must pass by December 11 to avoid a government shutdown."
+        },
+        {
+          "word": "replenish",
+          "pos": "v.",
+          "zh": "補充",
+          "match": "replenish",
+          "example": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions."
+        },
+        {
+          "word": "cargo",
+          "pos": "n.",
+          "zh": "（船運）貨物",
+          "match": "cargoes",
+          "example": "The Wall Street Journal reported on December 2, citing the shipping data firm Kpler, that more than 180 Iranian export cargoes, worth an estimated $1 billion, have slipped through."
+        },
+        {
+          "word": "objective",
+          "pos": "n.",
+          "zh": "目標",
+          "match": "objective",
+          "example": "He said that replacing Iran's government was not an American objective, although it would be \"fine\" if it happened."
+        },
+        {
+          "word": "revive",
+          "pos": "v.",
+          "zh": "重振；使恢復",
+          "match": "revive",
+          "example": "Qatar, which acts as a mediator between Washington and Tehran, says it is still working to revive dialogue."
+        },
+        {
+          "word": "step up",
+          "pos": "phr.",
+          "zh": "加強；加大",
+          "match": "stepped up",
+          "example": "On Tuesday, Saudi Arabia and Qatar signed a defense cooperation agreement, and Iran-backed Houthi forces have recently stepped up attacks on Saudi energy facilities."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwqlv1ybfa66",
+          "word": "dialogue",
+          "match": "dialogue",
+          "zh": "對話；談判",
+          "kind": "review"
+        },
+        {
+          "id": "mwu9x5mkqv8x",
+          "word": "mediator",
+          "match": "mediator",
+          "zh": "調解人",
+          "kind": "review"
+        },
+        {
+          "id": "mwu9soj0kft9",
+          "word": "hostilities",
+          "match": "hostilities",
+          "zh": "敵對行動",
+          "kind": "review"
+        },
+        {
+          "id": "mx088jfg95ma",
+          "word": "warship",
+          "match": "warships",
+          "zh": "軍艦",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "warren-buffett-dies-at-96",
+      "story_date": "2026-12-01",
+      "title": "Warren Buffett, the Oracle Who Made Patience Pay, Dies at 96",
+      "title_zh": "以耐心致富的「奧瑪哈先知」巴菲特享壽96歲",
+      "paragraphs": [
+        "Warren Buffett, the soft-spoken investor who turned a struggling textile maker into one of the most valuable companies on earth, died on Tuesday at the age of 96. Berkshire Hathaway announced that he had passed away peacefully on December 1; no cause of death was given.",
+        "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on. Berkshire's returns compounded at nearly 20% a year over six decades, almost double the pace of the S&P 500, and the group eventually crossed the $1 trillion mark. Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
+        "Buffett was inclined to ignore fashion. He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008. Apple, which he began buying in 2016, grew into Berkshire's largest holding. The company's annual meeting in Omaha, nicknamed \"Woodstock for Capitalists,\" became a pilgrimage for shareholders.",
+        "Greg Abel, the energy executive who succeeded him as chief executive, released a tribute letter on Tuesday. Estimates of the fortune Buffett leaves behind range from more than $150 billion to nearly $170 billion, though he had already given away at least $66 billion in stock, and his three children are due to distribute his remaining Berkshire shares to charity. Together with Bill Gates, he launched the Giving Pledge in 2010, and he pledged to give away the bulk of his wealth, urging the ultra-wealthy to follow his example.",
+        "Tributes poured in from finance and politics. Jamie Dimon of JPMorgan called him an institution, and Brian Moynihan of Bank of America said, \"We lost a legend.\" Gates described him as a \"cherished friend, mentor and father figure.\" On Wednesday, the New York Stock Exchange displayed a tribute on its trading floor, a fitting farewell for a man who spent his life arguing that, in markets as elsewhere, patience is the most underrated virtue."
+      ],
+      "paragraphs_zh": [
+        "說話輕聲細語的投資人華倫·巴菲特週二辭世，享壽96歲。他把一家苦苦掙扎的紡織廠打造成全球最具價值的企業之一。波克夏海瑟威宣布，他於12月1日安詳離世，並未公布死因。",
+        "巴菲特1930年出生於內布拉斯加州奧瑪哈，他的聲譽建立在一個看似簡單、實則深具內涵的信條上：找出價格低於價值的穩健企業，買進，然後長期持有。波克夏的報酬率六十年來以近20%的年複合成長，幾乎是標普500指數的兩倍，集團最終市值突破1兆美元。旗下的保險業務長期是這個企業集團的骨幹，產生的現金讓巴菲特能夠隨時重新投入他看到價值的地方。",
+        "巴菲特向來不追逐潮流。他錯過了網路泡沫，因此遭到批評者嘲笑，但危機來臨時他又果斷出手，包括2008年9月對高盛投資50億美元。他從2016年開始買進的蘋果，成長為波克夏最大的持股。這家公司在奧瑪哈舉行的年度股東會被戲稱為「資本家的胡士托音樂節」，成為股東朝聖的盛會。",
+        "接任執行長的能源業主管葛瑞格·阿貝爾週二發表了一封悼念信。外界對巴菲特留下財富的估計，從1,500億美元以上到將近1,700億美元不等，不過他生前已捐出至少660億美元的股票，他的三名子女也將把他剩餘的波克夏股票分配給慈善機構。2010年他與比爾·蓋茨共同發起「捐贈誓言」，並承諾把大部分財富捐出，同時呼籲超級富豪效法。",
+        "金融界與政界的悼念紛紛湧入。摩根大通的戴蒙稱他是一所「機構」，美國銀行的莫尼漢說：「我們失去了一位傳奇。」蓋茲則形容他是「備受珍愛的朋友、導師與父親般的人物」。週三，紐約證券交易所在交易大廳顯示悼念內容，為這位一生都在主張「在市場上，耐心是最被低估的美德」的人送行，再合適不過。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary"
+        },
+        {
+          "name": "Cleveland19 (AP)",
+          "url": "https://www.cleveland19.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "soft-spoken",
+          "pos": "adj.",
+          "zh": "說話輕聲細語的",
+          "match": "soft-spoken",
+          "example": "Warren Buffett, the soft-spoken investor who turned a struggling textile maker into one of the most valuable companies on earth, died on Tuesday at the age of 96."
+        },
+        {
+          "word": "deceptively",
+          "pos": "adv.",
+          "zh": "看似…實則（表面上騙人地）",
+          "match": "deceptively",
+          "example": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on."
+        },
+        {
+          "word": "creed",
+          "pos": "n.",
+          "zh": "信條；信念",
+          "match": "creed",
+          "example": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on."
+        },
+        {
+          "word": "compound",
+          "pos": "v.",
+          "zh": "複利成長",
+          "match": "compounded",
+          "example": "Berkshire's returns compounded at nearly 20% a year over six decades, almost double the pace of the S&P 500, and the group eventually crossed the $1 trillion mark."
+        },
+        {
+          "word": "redeploy",
+          "pos": "v.",
+          "zh": "重新配置（資金）",
+          "match": "redeploy",
+          "example": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value."
+        },
+        {
+          "word": "derision",
+          "pos": "n.",
+          "zh": "嘲笑；嘲弄",
+          "match": "derision",
+          "example": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008."
+        },
+        {
+          "word": "pilgrimage",
+          "pos": "n.",
+          "zh": "朝聖；朝聖之旅",
+          "match": "pilgrimage",
+          "example": "The company's annual meeting in Omaha, nicknamed \"Woodstock for Capitalists,\" became a pilgrimage for shareholders."
+        },
+        {
+          "word": "ultra-wealthy",
+          "pos": "adj.",
+          "zh": "超級富有的",
+          "match": "ultra-wealthy",
+          "example": "Together with Bill Gates, he launched the Giving Pledge in 2010, and he pledged to give away the bulk of his wealth, urging the ultra-wealthy to follow his example."
+        },
+        {
+          "word": "pour in",
+          "pos": "phr.",
+          "zh": "大量湧入",
+          "match": "poured in",
+          "example": "Tributes poured in from finance and politics."
+        },
+        {
+          "word": "cherished",
+          "pos": "adj.",
+          "zh": "備受珍愛的",
+          "match": "cherished",
+          "example": "Gates described him as a \"cherished friend, mentor and father figure.\""
+        },
+        {
+          "word": "underrated",
+          "pos": "adj.",
+          "zh": "被低估的",
+          "match": "underrated",
+          "example": "On Wednesday, the New York Stock Exchange displayed a tribute on its trading floor, a fitting farewell for a man who spent his life arguing that, in markets as elsewhere, patience is the most underrated virtue."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3boi65rcdd",
+          "word": "solid",
+          "match": "solid",
+          "zh": "穩健的；堅實的",
+          "kind": "review"
+        },
+        {
+          "id": "mx084ri29bqi",
+          "word": "backbone",
+          "match": "backbone",
+          "zh": "骨幹；主幹",
+          "kind": "review"
+        },
+        {
+          "id": "mwu9xlosvfs1",
+          "word": "inclined",
+          "match": "inclined",
+          "zh": "傾向的；有意的",
+          "kind": "review"
+        },
+        {
+          "id": "mx3cmj6cfj50",
+          "word": "pledge",
+          "match": "pledged",
+          "zh": "承諾；保證",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx3bipiqnpyd",
+      "word": "session",
+      "pos": "n.",
+      "zh": "交易時段",
+      "match": "session",
+      "example": "Stocks rose in the afternoon session after the central bank signaled it would hold rates.",
+      "example_zh": "央行暗示將維持利率不變後，股市在午後交易時段上揚。",
+      "context": "During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mwkmdgyfwq1c",
+      "word": "concession",
+      "pos": "n.",
+      "zh": "讓步",
+      "match": "concessions",
+      "example": "The union won several concessions after weeks of talks.",
+      "example_zh": "經過數週談判，工會爭取到幾項讓步。",
+      "context": "Citi Research expects export headwinds to intensify in 2027, with possible new European Union trade measures against China a key risk, and it believes Beijing is likely to offer \"reasonable, practical concessions\" in negotiations.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkmqo7f8wcs",
+      "word": "malaise",
+      "pos": "n.",
+      "zh": "低迷；萎靡不振",
+      "match": "malaise",
+      "example": "A long malaise in the housing market has left many builders with unsold homes.",
+      "example_zh": "房市長期低迷，讓許多建商手上有賣不出去的房子。",
+      "context": "Underpinning the malaise is a property downturn that has eroded household wealth for a fifth consecutive year, weighing on consumer spending.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkqpcnikaeg",
+      "word": "sputter",
+      "pos": "v.",
+      "zh": "（經濟）疲弱不振",
+      "match": "sputter",
+      "example": "Economists fear the recovery will sputter if consumers keep cutting back.",
+      "example_zh": "經濟學家擔心，如果消費者持續縮減開支，復甦動能將會疲弱不振。",
+      "context": "China's latest economic data painted a picture of an economy increasingly reliant on foreign buyers while domestic demand sputters.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkrih5du7wp",
+      "word": "double-edged sword",
+      "pos": "phr.",
+      "zh": "雙面刃",
+      "match": "double-edged sword",
+      "example": "Low interest rates can be a double-edged sword for savers and borrowers alike.",
+      "example_zh": "低利率對儲蓄者和借款人來說可能都是一把雙面刃。",
+      "context": "Yet this dependence on overseas demand is a double-edged sword.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkrjz69yau3",
+      "word": "upbeat",
+      "pos": "adj.",
+      "zh": "樂觀的",
+      "match": "upbeat",
+      "example": "The company gave an upbeat forecast for next year's sales.",
+      "example_zh": "該公司對明年的銷售做出樂觀的預測。",
+      "context": "Forecasters remain cautiously upbeat about the headline numbers.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwkryu9gxrit",
+      "word": "capita",
+      "pos": "adj.",
+      "zh": "人均的",
+      "match": "capita",
+      "example": "Per capita income in the region has doubled over the past decade.",
+      "example_zh": "該地區的人均所得在過去十年間成長了一倍。",
+      "context": "Third-quarter growth reached 4.5%, a rebound from three-year lows, and Goldman Sachs projects that expansion will ease to 4.6% this year from 5% in 2025, and to 4.5% in 2027, which would still keep China on track to double its 2020 per capita income by 2035.",
+      "source": "2026-11-17#3"
+    },
+    {
+      "id": "mwu9svug80rm",
+      "word": "refinery",
+      "pos": "n.",
+      "zh": "煉油廠",
+      "match": "refinery",
+      "example": "A fire at the refinery forced the company to cut its fuel output.",
+      "example_zh": "煉油廠發生火災，迫使該公司減少燃料產量。",
+      "context": "Yemen's Houthi movement, which is aligned with Iran, said on Sunday that it had attacked an oil refinery in Saudi Arabia, adding to a weekend of rising hostilities in the Gulf region.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9v1ne9ynv",
+      "word": "civilian",
+      "pos": "adj.",
+      "zh": "平民的；民用的",
+      "match": "civilian",
+      "example": "The government promised to protect civilian ships passing through the area.",
+      "example_zh": "政府承諾保護行經該海域的民用船隻。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vupv7c1w",
+      "word": "vigilant",
+      "pos": "adj.",
+      "zh": "警覺的",
+      "match": "vigilant",
+      "example": "Officials urged travelers to stay vigilant against online ticket scams.",
+      "example_zh": "官員呼籲旅客對網路購票詐騙保持警覺。",
+      "context": "They urged ships to stay vigilant.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwuabt9ls2qa",
+      "word": "crate",
+      "pos": "n.",
+      "zh": "運輸箱；板條箱",
+      "match": "crate",
+      "example": "Each crate was checked by customs officers before leaving the port.",
+      "example_zh": "每個運輸箱在離港前都由海關人員檢查。",
+      "context": "Because he is a strong adult male, his transport crate was reinforced, and he trained to get used to it.",
+      "source": "2026-11-24#2"
+    },
+    {
+      "id": "mwuabvcqmx0h",
+      "word": "reinforce",
+      "pos": "v.",
+      "zh": "加固；強化",
+      "match": "reinforce",
+      "example": "The city plans to reinforce the sea wall before the storm season.",
+      "example_zh": "市府計畫在風暴季前加固海堤。",
+      "context": "Because he is a strong adult male, his transport crate was reinforced, and he trained to get used to it.",
+      "source": "2026-11-24#2"
+    },
+    {
+      "id": "mwubi0oxrvfp",
+      "word": "counterpart",
+      "pos": "n.",
+      "zh": "對應者；職位相當的人",
+      "match": "counterpart",
+      "example": "The minister will meet her Japanese counterpart to discuss trade.",
+      "example_zh": "部長將與日本的對等官員會面，討論貿易事宜。",
+      "context": "Oregon Attorney General Dan Rayfield filed a complaint in Multnomah County on Sunday evening, and his Virginia counterpart, Jay Jones, followed in Richmond on Monday morning.",
+      "source": "2026-11-24#3"
+    },
+    {
+      "id": "mx08235mv31v",
+      "word": "palace",
+      "pos": "n.",
+      "zh": "宮殿；王宮",
+      "match": "palace",
+      "example": "The royal palace announced that the king would visit the factory next week.",
+      "example_zh": "王宮宣布國王下週將參訪這座工廠。",
+      "context": "According to the Belgian royal palace, that would make it the third-largest satellite production site in the world.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx0867tmvu8i",
+      "word": "bloc",
+      "pos": "n.",
+      "zh": "集團；聯盟",
+      "match": "bloc",
+      "example": "The trading bloc agreed to lower tariffs on farm goods.",
+      "example_zh": "該貿易集團同意降低農產品關稅。",
+      "context": "The European Commission calls the project a strategic asset that will give the bloc independence from commercial networks such as Starlink.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx08ao7o33mh",
+      "word": "orbit",
+      "pos": "n.",
+      "zh": "軌道",
+      "match": "orbit",
+      "example": "The new satellite will enter orbit early next year.",
+      "example_zh": "這顆新衛星將在明年初進入軌道。",
+      "context": "SpaceX operates more than 11,000 satellites in low Earth orbit and plans to launch up to 100,000.",
+      "source": "2026-11-27#1"
+    }
+  ]
+}
