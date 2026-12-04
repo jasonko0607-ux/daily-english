@@ -4355,9 +4355,10 @@
       "context": "The amendment would treat the enforcement of the American naval blockade of Iranian ports as a use of force.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "封鎖；封鎖線",
+      "pos": "n.",
+      "reviews": [],
+      "base": "blockade"
     },
     {
       "id": "mx8mvqk1s2vt",
@@ -4365,9 +4366,10 @@
       "context": "The amendment would treat the enforcement of the American naval blockade of Iranian ports as a use of force.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "海軍的；海上的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "naval"
     }
   ]
 }
