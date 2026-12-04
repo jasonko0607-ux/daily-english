@@ -4495,9 +4495,10 @@
       "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "嘲笑；嗤之以鼻",
+      "pos": "n.",
+      "reviews": [],
+      "base": "derision"
     },
     {
       "id": "mx97hp482jfv",
@@ -4505,9 +4506,10 @@
       "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "危機；困境",
+      "pos": "n.",
+      "reviews": [],
+      "base": "crisis"
     },
     {
       "id": "mx97ht5npghb",
@@ -4515,9 +4517,10 @@
       "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "來襲；爆發；打擊",
+      "pos": "v.",
+      "reviews": [],
+      "base": "strike"
     },
     {
       "id": "mx97hyjvjis7",
@@ -4525,9 +4528,10 @@
       "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "大膽地；果斷地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "boldly"
     },
     {
       "id": "mx97ithfxyrn",
