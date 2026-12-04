@@ -4539,9 +4539,10 @@
       "context": "The company's annual meeting in Omaha, nicknamed \"Woodstock for Capitalists,\" became a pilgrimage for shareholders.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "朝聖之旅；朝聖地",
+      "pos": "n.",
+      "reviews": [],
+      "base": "pilgrimage"
     },
     {
       "id": "mx97jfiv3p3r",
@@ -4549,9 +4550,10 @@
       "context": "Greg Abel, the energy executive who succeeded him as chief executive, released a tribute letter on Tuesday.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "致敬；致敬文；讚辭",
+      "pos": "n.",
+      "reviews": [],
+      "base": "tribute"
     }
   ]
 }
