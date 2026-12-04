@@ -321,7 +321,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "compound",
-      "priority": 1
+      "priority": 1,
+      "marks": [
+        {
+          "marked_at": "2026-12-04",
+          "context": "Berkshire's returns compounded at nearly 20% a year over six decades, almost double the pace of the S&P 500, and the group eventually crossed the $1 trillion mark.",
+          "article": "2026-12-04#3"
+        }
+      ],
+      "cycle_start": "2026-12-04"
     },
     {
       "id": "mwm0xep90urx",
