@@ -4322,9 +4322,10 @@
       "context": "The next king tides are expected on December 23 to 25 and again on January 21 and 22, and they could rival the recent records.",
       "article": "2026-12-04#1",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "匹敵；比得上",
+      "pos": "v.",
+      "reviews": [],
+      "base": "rival"
     }
   ]
 }
