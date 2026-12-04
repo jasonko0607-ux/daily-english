@@ -4377,9 +4377,10 @@
       "context": "The senators want to attach the measure to a stopgap spending bill, which must pass by December 11 to avoid a government shutdown.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "臨時性的；權宜之計",
+      "pos": "n.",
+      "reviews": [],
+      "base": "stopgap"
     },
     {
       "id": "mx8my8h7lbck",
@@ -4387,9 +4388,10 @@
       "context": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "補充；補給",
+      "pos": "v.",
+      "reviews": [],
+      "base": "replenish"
     },
     {
       "id": "mx8mydaf2f2c",
@@ -4397,9 +4399,10 @@
       "context": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions.",
       "article": "2026-12-04#2",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "彈藥；軍需物資",
+      "pos": "n.",
+      "reviews": [],
+      "base": "munitions"
     }
   ]
 }
