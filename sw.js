@@ -1,13 +1,19 @@
 // Service worker for the home-screen app.
 //
-// Network first: with a connection every page and data file is fetched fresh
-// (so new articles and code changes show up at once) and a copy is kept; with
-// no connection the last stored copy is shown. Requests to other sites (the
-// GitHub API, fonts, sources) are left alone.
+// Switching tabs should feel instant, so most files are served straight from
+// the stored copy and refreshed in the background ("stale while revalidate"):
+// pages, scripts, styles, icons and each day's issue (data/DATE.json). A new
+// version of the app therefore shows up the next time a page is opened.
 //
+// The two lists that change during the day, data/index.json (new issue at
+// 08:00) and data/marked.json (marked words), are fetched fresh when the
+// network answers quickly, and fall back to the stored copy when it is slow
+// or offline.
+//
+// Requests to other sites (the GitHub API, fonts, sources) are left alone.
 // Bump VERSION when the list of app files changes.
 
-const VERSION = "v2";
+const VERSION = "v4";
 const CACHE = "daily-english-" + VERSION;
 const SHELL = [
   "./",
@@ -25,7 +31,9 @@ const SHELL = [
   "icons/apple-touch-icon.png",
   "data/index.json",
 ];
-const TIMEOUT_MS = 6000; // a weak signal counts as offline after this long
+const FRESH = /\/data\/(index|marked)\.json$/;
+const FRESH_TIMEOUT_MS = 1500; // after this long the stored list is shown
+const TIMEOUT_MS = 6000; // with nothing stored, a weak signal counts as offline after this long
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -63,18 +71,23 @@ self.addEventListener("fetch", (event) => {
 
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    const network = fetch(request);
+    const cached = await cache.match(key);
+    // Always ask the network too, and store what it returns for next time.
+    // (cache: "no-cache" makes the browser check with the server rather than
+    // reuse its own HTTP cache.)
+    const network = fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
+      .then(async (res) => {
+        if (res.ok) await cache.put(key, res.clone());
+        return res;
+      });
+    event.waitUntil(network.catch(() => {}));
+
+    if (cached && !FRESH.test(new URL(request.url).pathname)) return cached;
+
     try {
-      const res = await withTimeout(network, TIMEOUT_MS);
-      if (res.ok) await cache.put(key, res.clone());
-      return res;
+      return await withTimeout(network, cached ? FRESH_TIMEOUT_MS : TIMEOUT_MS);
     } catch (e) {
-      const cached = await cache.match(key);
-      if (cached) {
-        // Keep storing the fresh copy if the slow request finishes later.
-        event.waitUntil(network.then((res) => res.ok && cache.put(key, res.clone())).catch(() => {}));
-        return cached;
-      }
+      if (cached) return cached;
       if (request.mode === "navigate") {
         const home = await cache.match(new URL("./", self.location).href);
         if (home) return home;

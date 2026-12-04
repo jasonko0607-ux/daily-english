@@ -423,3 +423,14 @@ a.card.review-card { margin-top: 28px; }
 .vocab .e.again { font-size: 14px; }
 .vocab .e.again .again-date { font-style: normal; font-weight: 600; }
 .vocab .e.again a { font-style: normal; font-weight: 600; text-decoration: none; }
+
+/* Page switches: a short fade between pages instead of a white flash
+   (browsers without view transitions simply switch), and "Loading…" only
+   appears when a page really takes a while. */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.12s; }
+.tabbar { view-transition-name: tabbar; }
+::view-transition-group(tabbar) { animation-duration: 0s; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+.empty.loading { animation: de-appear 0.2s ease-out 0.4s both; }
+@keyframes de-appear { from { opacity: 0; } to { opacity: 1; } }

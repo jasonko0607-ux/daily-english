@@ -49,6 +49,26 @@ async function loadJson(path) {
   return res.json();
 }
 
+// Like loadJson, but answers at once with the copy the service worker stored
+// last time, and calls onChange(fresh) later if the network copy differs.
+// Used for the lists that change during the day (the issue list, the words).
+async function loadJsonQuick(path, onChange) {
+  let stored = null;
+  try {
+    const hit = "caches" in window && (await caches.match(new URL(path, location.href).href));
+    if (hit) stored = await hit.text();
+  } catch (e) {}
+  const fresh = fetch(path, { cache: "no-cache" }).then((res) => {
+    if (!res.ok) throw new Error(path + " " + res.status);
+    return res.text();
+  });
+  if (stored == null) return JSON.parse(await fresh);
+  fresh.then((text) => {
+    if (text !== stored && onChange) onChange(JSON.parse(text));
+  }).catch(() => {});
+  return JSON.parse(stored);
+}
+
 function showError(main, message) {
   main.replaceChildren(el("p", "empty", message));
 }
@@ -123,6 +143,7 @@ class AuthError extends Error {}
 // published copy, which can lag a minute behind.
 // With `allowCached`, a network failure (offline) falls back to the published
 // copy, which the service worker may have stored; saving never does this.
+// Every successful read is also kept on the device (see cachedMarked).
 async function readMarked(allowCached = false) {
   if (getToken()) {
     let res;
@@ -136,13 +157,36 @@ async function readMarked(allowCached = false) {
     if (res.status === 401 || res.status === 403) throw new AuthError();
     if (!res.ok) throw new Error("GitHub " + res.status);
     const file = await res.json();
-    return { data: JSON.parse(b64ToText(file.content)), sha: file.sha };
+    const data = JSON.parse(b64ToText(file.content));
+    storeMarked(data);
+    return { data, sha: file.sha };
   }
   try {
-    return { data: await loadJson(MARKED_PATH), sha: null };
+    const data = await loadJson(MARKED_PATH);
+    storeMarked(data);
+    return { data, sha: null };
   } catch (e) {
     return { data: { words: [] }, sha: null };
   }
+}
+
+// The last word list read or saved, kept on this device so the word list and
+// the home page can show it at once while a fresh copy is fetched.
+const MARKED_CACHE_KEY = "de_marked_cache";
+
+function cachedMarked() {
+  try {
+    const data = JSON.parse(localStorage.getItem(MARKED_CACHE_KEY) || "null");
+    return data && Array.isArray(data.words) ? data : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function storeMarked(data) {
+  try {
+    localStorage.setItem(MARKED_CACHE_KEY, JSON.stringify(data));
+  } catch (e) {}
 }
 
 // Applies change(data) to the latest word list and saves it. If the file
@@ -155,7 +199,10 @@ async function updateMarked(change, message) {
     const body = { message, branch: "main", content: textToB64(JSON.stringify(data, null, 2) + "\n") };
     if (sha) body.sha = sha;
     const res = await gh("/contents/" + MARKED_PATH, { method: "PUT", body: JSON.stringify(body) });
-    if (res.ok) return true;
+    if (res.ok) {
+      storeMarked(data);
+      return true;
+    }
     if (res.status === 401 || res.status === 403) throw new AuthError();
     if (res.status !== 409 && res.status !== 422) throw new Error("GitHub " + res.status);
   }
@@ -288,7 +335,7 @@ const TABS = [
   { key: "words", icon: "📒", label: "單字庫", href: "words.html" },
   { key: "settings", icon: "⚙️", label: "設定", href: "settings.html" },
 ];
-const APP_VERSION = "1.2 · 2026-12-01";
+const APP_VERSION = "1.3 · 2026-12-05";
 
 // ---------- Navigation memory ----------
 //
@@ -518,7 +565,7 @@ async function renderHome() {
   const main = document.getElementById("main");
   let days;
   try {
-    days = await loadJson("data/index.json");
+    days = await loadJsonQuick("data/index.json", () => renderHome());
   } catch (e) {
     return showError(main, "無法載入文章列表。");
   }
@@ -530,10 +577,11 @@ async function renderHome() {
   // review cards are stored for reading offline even before they are opened.
   loadJson("data/" + day.date + ".json").catch(() => {});
 
-  let words = [];
-  try {
-    words = (await readMarked(true)).data.words || [];
-  } catch (e) {}
+  // Counts come from the copy kept on the device when there is one; reading
+  // the fresh list (which refreshes that copy) does not hold up the page.
+  const fresh = readMarked(true).then((r) => r.data.words || []).catch(() => []);
+  const kept = cachedMarked();
+  const words = kept ? kept.words : await fresh;
   const learning = words.filter((w) => !isKept(w) && cycleReviews(w) < SCHEDULE.length).length;
 
   const parts = [];
@@ -564,7 +612,7 @@ async function renderArchive() {
   const main = document.getElementById("main");
   let days;
   try {
-    days = await loadJson("data/index.json");
+    days = await loadJsonQuick("data/index.json", () => renderArchive());
   } catch (e) {
     return showError(main, "無法載入文章列表。");
   }
@@ -574,7 +622,7 @@ async function renderArchive() {
   // list simply shows no word links.
   const marked = new Map();
   try {
-    for (const w of (await loadJson(MARKED_PATH)).words || []) {
+    for (const w of (cachedMarked() || (await loadJson(MARKED_PATH))).words || []) {
       for (const d of markDates(w)) marked.set(d, (marked.get(d) || 0) + 1);
     }
   } catch (e) {}
@@ -1470,7 +1518,7 @@ async function renderReview() {
   // Opened from the tab bar: show the newest issue's review.
   if (!date) {
     try {
-      date = ((await loadJson("data/index.json"))[0] || {}).date || "";
+      date = ((await loadJsonQuick("data/index.json"))[0] || {}).date || "";
     } catch (e) {}
     // Put the day in the address, so remembered open cards belong to it.
     if (/^[\w-]+$/.test(date)) history.replaceState(null, "", "review.html?d=" + encodeURIComponent(date));
@@ -1855,8 +1903,13 @@ async function renderWords() {
     }
   }
 
+  // Shows the copy kept on the device at once, then reads the fresh list and
+  // redraws (keeping the scroll position) only if it changed.
   async function load() {
     renderTokenBox();
+    const kept = cachedMarked();
+    const shown = kept ? JSON.stringify(kept) : null;
+    if (kept) show(kept);
     let data;
     try {
       ({ data } = await readMarked(true));
@@ -1864,10 +1917,22 @@ async function renderWords() {
       if (e instanceof AuthError) {
         setToken("");
         renderTokenBox();
-        return showError(main, "金鑰已失效，請重新設定。");
+        if (!shown) showError(main, "金鑰已失效，請重新設定。");
+        else toast("金鑰已失效，請到設定重新設定");
+        return;
       }
-      return showError(main, "無法載入單字本。");
+      if (!shown) showError(main, "無法載入單字本。");
+      return;
     }
+    if (JSON.stringify(data) !== shown) {
+      const y = window.scrollY;
+      show(data);
+      if (shown) window.scrollTo(0, y);
+    }
+    schedulePoll();
+  }
+
+  function show(data) {
     setWords(data);
     if (!words.length) {
       tools.hidden = true;
@@ -1877,7 +1942,6 @@ async function renderWords() {
     fillDates();
     draw();
     if (!scrollReady) restoreScroll();
-    schedulePoll();
   }
 
   function setWords(data) {
