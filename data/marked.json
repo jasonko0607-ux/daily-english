@@ -4561,9 +4561,10 @@
       "context": "Together with Bill Gates, he launched the Giving Pledge in 2010, and he pledged to give away the bulk of his wealth, urging the ultra-wealthy to follow his example.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "超富有的；超級富豪",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "ultra-wealthy"
     },
     {
       "id": "mx97kq4iswj3",
@@ -4571,9 +4572,10 @@
       "context": "Tributes poured in from finance and politics.",
       "article": "2026-12-04#3",
       "marked_at": "2026-12-04",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "紛紛湧來；大量湧入",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "pour in"
     }
   ]
 }
