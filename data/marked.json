@@ -4708,9 +4708,10 @@
       "context": "The studio was a Memphis photography business that captured the beauty of Black life in the South, and its archive was once hidden away.",
       "article": "2026-12-05#1",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "檔案；典藏文件；保存",
+      "pos": "n.",
+      "reviews": [],
+      "base": "archive"
     },
     {
       "id": "mxajziyobmz2",
@@ -4718,9 +4719,10 @@
       "context": "Now the pictures will have a prominent home in a public museum.",
       "article": "2026-12-05#1",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "顯著的；突出的；著名的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "prominent"
     }
   ]
 }
