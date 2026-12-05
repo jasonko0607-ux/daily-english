@@ -4829,9 +4829,10 @@
       "context": "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "像；類似於",
+      "pos": "v.",
+      "reviews": [],
+      "base": "resemble"
     },
     {
       "id": "mxao6e9ea53l",
@@ -4839,9 +4840,10 @@
       "context": "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "極大地；大幅地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "vastly"
     },
     {
       "id": "mxao6hi80qet",
@@ -4849,9 +4851,10 @@
       "context": "Crucially, the loop carried a strong magnetic field, which the authors argue also helps shape the star's wind.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "關鍵的是；至關重要地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "crucially"
     },
     {
       "id": "mxao6sb106b0",
@@ -4859,9 +4862,10 @@
       "context": "That suggests that magnetism, rather than starlight alone, is powering the outflow.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "流出；外流物",
+      "pos": "n.",
+      "reviews": [],
+      "base": "outflow"
     },
     {
       "id": "mxao7e4oaa81",
@@ -4869,9 +4873,10 @@
       "context": "Red giants of this kind seed the galaxy with carbon, oxygen and nitrogen, elements essential for planets and life, and their winds are the delivery mechanism.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "途徑；手段；機制",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mechanism"
     }
   ]
 }
