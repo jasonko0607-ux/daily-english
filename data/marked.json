@@ -4807,9 +4807,10 @@
       "context": "From 2023 onward, the flare produced an expanding loop of gas that eventually stretched across roughly ten astronomical units, about the distance from the Sun to Saturn.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "環狀物；迴圈",
+      "pos": "n.",
+      "reviews": [],
+      "base": "loop"
     },
     {
       "id": "mxao5btjcn1l",
@@ -4817,9 +4818,10 @@
       "context": "From 2023 onward, the flare produced an expanding loop of gas that eventually stretched across roughly ten astronomical units, about the distance from the Sun to Saturn.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "天文的；極大的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "astronomical"
     },
     {
       "id": "mxao67dhklqg",
