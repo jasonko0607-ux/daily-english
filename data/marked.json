@@ -4668,6 +4668,16 @@
       "reviews": [],
       "base": "virtue",
       "priority": 2
+    },
+    {
+      "id": "mxajtzcoqrer",
+      "word": "riverfront",
+      "context": "Its new building stands on the Mississippi riverfront, and it covers about 123,500 square feet.",
+      "article": "2026-12-05#1",
+      "marked_at": "2026-12-05",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
