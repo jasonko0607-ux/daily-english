@@ -4741,9 +4741,10 @@
       "context": "A September report in Fortune, citing research from Owl Labs, suggests that the four-day week may be giving way to a new pattern in which employees stretch their hours across a sixth day.",
       "article": "2026-12-05#2",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "延展；拉長",
+      "pos": "v.",
+      "reviews": [],
+      "base": "stretch"
     },
     {
       "id": "mxao13ceqswx",
@@ -4751,9 +4752,10 @@
       "context": "Another trend, called microshifting, splits work into many short sprints during the day instead of one eight-hour block.",
       "article": "2026-12-05#2",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "短暫衝刺；短跑",
+      "pos": "n.",
+      "reviews": [],
+      "base": "sprint"
     }
   ]
 }
