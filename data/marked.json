@@ -4785,9 +4785,10 @@
       "context": "The star, Mira A, is a red giant in the late stage of its life, and the eruption, first detected in 2023, appears to have been brighter than any flare yet observed from a comparable star.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "爆發；噴發",
+      "pos": "n.",
+      "reviews": [],
+      "base": "eruption"
     },
     {
       "id": "mxao47p0g2pz",
@@ -4795,9 +4796,10 @@
       "context": "The star, Mira A, is a red giant in the late stage of its life, and the eruption, first detected in 2023, appears to have been brighter than any flare yet observed from a comparable star.",
       "article": "2026-12-05#3",
       "marked_at": "2026-12-05",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "同類的；可相比的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "comparable"
     }
   ]
 }
