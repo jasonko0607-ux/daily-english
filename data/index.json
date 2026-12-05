@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-05",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Culture",
+        "topic": "memphis-art-museum-opens-free-admission",
+        "title": "Memphis Opens a New Art Museum With Free Entry for Locals",
+        "title_zh": "孟菲斯新藝術博物館開幕，當地居民免費入場"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Lifestyle",
+        "topic": "remote-work-four-day-week-surveys",
+        "title": "Workers Still Love Remote Jobs, and a Four-Day Week Could Tempt Some Back",
+        "title_zh": "員工仍偏愛遠距工作，週休三日或能吸引部分人回辦公室"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Science",
+        "topic": "mira-a-record-magnetic-eruption",
+        "title": "Dying Giant Star Unleashes a Record-Breaking Magnetic Eruption",
+        "title_zh": "垂死巨星爆發破紀錄的磁場噴發"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "reviews": 25,
     "articles": [

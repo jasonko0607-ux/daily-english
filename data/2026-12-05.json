@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "memphis-art-museum-opens-free-admission",
+      "story_date": "2026-12-05",
+      "title": "Memphis Opens a New Art Museum With Free Entry for Locals",
+      "title_zh": "孟菲斯新藝術博物館開幕，當地居民免費入場",
+      "paragraphs": [
+        "On Sunday, December 6, the Memphis Art Museum will open the doors of its new home in downtown Memphis, Tennessee. The museum, which was known until now as the Memphis Brooks Museum of Art, has been working toward this day for years. Its new building stands on the Mississippi riverfront, and it covers about 123,500 square feet.",
+        "The design comes from Herzog & de Meuron, the Swiss firm famous for large cultural buildings, while the Memphis firm archimania served as the architect of record. The project cost about $180 million. The new campus gives the museum 50 percent more gallery space than it had before, and it adds far more free public space where visitors can walk, sit and look at art. That free space is about 600 percent larger than before.",
+        "The most important part of the plan may be the ticket policy. Thanks to an anonymous gift, officials said, admission will always be free for residents of Shelby County, which is home to more than 900,000 people. The policy shows a museum committed to being open to everyone in its home county. This approach removes the price barrier for local families, who can now visit as often as they like.",
+        "The opening exhibition is a survey of the Hooks Brothers Studio, with more than 150 photographs. The studio was a Memphis photography business that captured the beauty of Black life in the South, and its archive was once hidden away. Now the pictures will have a prominent home in a public museum. For many local visitors, the first look at the new building will also be a first look at their own city's history."
+      ],
+      "paragraphs_zh": [
+        "12月6日週日，孟菲斯藝術博物館將在田納西州孟菲斯市中心開放新館。這間博物館過去稱為孟菲斯布魯克斯藝術博物館，多年來一直朝這一天努力。新館坐落在密西西比河畔，面積約12萬3,500平方英尺。",
+        "設計出自以大型文化建築聞名的瑞士事務所赫佐格與德穆隆，孟菲斯當地的archimania事務所則擔任執行建築師。整個計畫耗資約1億8,000萬美元。新園區讓博物館的展廳空間比以前多了50%，也增加了更多免費的公共空間，讓訪客可以走動、坐下來欣賞藝術。這些免費空間比過去大了約600%。",
+        "這項計畫最重要的部分，或許是票務政策。官員表示，由於一筆匿名捐款，謝爾比郡居民將永遠可以免費入館，該郡人口超過90萬。這項政策顯示出一間致力於向家鄉所有人敞開大門的博物館。這種做法消除了價格門檻，當地家庭可以想來多少次就來多少次。",
+        "開幕展是霍克斯兄弟攝影工作室的回顧展，展出150多張照片。這間工作室是孟菲斯的一家攝影業者，拍下了美國南方黑人生活的美好，其底片檔案曾經被塵封起來。如今這些照片將在公共博物館中占有顯著的位置。對許多當地訪客來說，第一次看到這棟新建築，也是第一次看見自己城市的歷史。"
+      ],
+      "sources": [
+        {
+          "name": "Memphis Flyer",
+          "url": "https://www.memphisflyer.com/brooks-sets-dec-6-opening-of-memphis-art-museum/"
+        },
+        {
+          "name": "Brooks Museum press release",
+          "url": "https://www.brooksmuseum.org/press-archive/memphis-art-museum-to-open-december-6-2026-with-free-admission-for-all-shelby-county-residents-in-perpetuity"
+        },
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/this-photography-studio-hooks-brothers-captured-the-beauty-of-black-life-in-the-south-soon-its-archive-once-hidden-away-will-have-a-new-museum-home-180988982/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "riverfront",
+          "pos": "n.",
+          "zh": "河岸；濱河地帶",
+          "match": "riverfront",
+          "example": "Its new building stands on the Mississippi riverfront, and it covers about 123,500 square feet."
+        },
+        {
+          "word": "architect of record",
+          "pos": "phr.",
+          "zh": "執行建築師（負責簽署施工圖者）",
+          "match": "architect of record",
+          "example": "The design comes from Herzog & de Meuron, the Swiss firm famous for large cultural buildings, while the Memphis firm archimania served as the architect of record."
+        },
+        {
+          "word": "admission",
+          "pos": "n.",
+          "zh": "入場；入場費",
+          "match": "admission",
+          "example": "Thanks to an anonymous gift, officials said, admission will always be free for residents of Shelby County, which is home to more than 900,000 people."
+        },
+        {
+          "word": "anonymous",
+          "pos": "adj.",
+          "zh": "匿名的",
+          "match": "anonymous",
+          "example": "Thanks to an anonymous gift, officials said, admission will always be free for residents of Shelby County, which is home to more than 900,000 people."
+        },
+        {
+          "word": "barrier",
+          "pos": "n.",
+          "zh": "障礙；門檻",
+          "match": "barrier",
+          "example": "This approach removes the price barrier for local families, who can now visit as often as they like."
+        },
+        {
+          "word": "survey",
+          "pos": "n.",
+          "zh": "概覽；回顧展",
+          "match": "survey",
+          "example": "The opening exhibition is a survey of the Hooks Brothers Studio, with more than 150 photographs."
+        },
+        {
+          "word": "archive",
+          "pos": "n.",
+          "zh": "檔案；典藏",
+          "match": "archive",
+          "example": "The studio was a Memphis photography business that captured the beauty of Black life in the South, and its archive was once hidden away."
+        },
+        {
+          "word": "prominent",
+          "pos": "adj.",
+          "zh": "顯著的；突出的",
+          "match": "prominent",
+          "example": "Now the pictures will have a prominent home in a public museum."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwp6ck35see5",
+          "word": "committed",
+          "match": "committed",
+          "zh": "致力於…的",
+          "kind": "review"
+        },
+        {
+          "id": "mx44f7h0ty97",
+          "word": "approach",
+          "match": "approach",
+          "zh": "做法；方法",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Lifestyle",
+      "topic": "remote-work-four-day-week-surveys",
+      "story_date": "2026-09-22",
+      "title": "Workers Still Love Remote Jobs, and a Four-Day Week Could Tempt Some Back",
+      "title_zh": "員工仍偏愛遠距工作，週休三日或能吸引部分人回辦公室",
+      "paragraphs": [
+        "Where people want to work, and how many days they want to work, remains one of the biggest questions in office life. Several recent surveys suggest that many employees have not changed their minds since the pandemic, even as some managers push for a return to the office.",
+        "A survey of more than 4,000 American workers by FlexJobs, carried out in February 2026, found that 58 percent describe a fully remote job as their ideal. Only 5 percent want to be in the office full time. In other words, people who prefer the office full time account for a very small part of the respondents, who are not the whole workforce but still a large group.",
+        "A shorter week might change some minds. In the same survey, 30 percent said a four-day workweek would convince them to return to the office full time, while another 30 percent said nothing would. Employers may be listening: a study by Tech.co reported that 38 percent of senior leaders are open to a four-day week at their company, up from 23 percent a year earlier.",
+        "Not every manager is ready to make the shift, though. Some managers still resist the idea, and the picture keeps changing. A September report in Fortune, citing research from Owl Labs, suggests that the four-day week may be giving way to a new pattern in which employees stretch their hours across a sixth day. Another trend, called microshifting, splits work into many short sprints during the day instead of one eight-hour block."
+      ],
+      "paragraphs_zh": [
+        "人們想在哪裡工作、一週想工作幾天，仍是辦公室生活中最大的問題之一。多項近期調查顯示，許多員工自疫情以來並未改變想法，即使有些主管正推動員工回到辦公室。",
+        "FlexJobs在2026年2月對4,000多名美國勞工進行調查，發現58%的人認為完全遠距的工作是理想型態。只有5%的人想要全職進辦公室。換句話說，偏好全職進辦公室的人只占受訪者的一小部分，受訪者雖然不代表整個勞動力，但仍是相當大的族群。",
+        "縮短工作週數也許能改變一些人的想法。在同一項調查中，30%的人表示，一週工作四天會讓他們願意全職回到辦公室，另有30%的人則說什麼都不能讓他們回去。雇主可能正在傾聽：Tech.co的一項研究指出，38%的高階主管對公司實施週休三日持開放態度，高於一年前的23%。",
+        "不過，並非每位主管都準備好做出這種轉變。有些主管仍然抗拒這個想法，而局面也不斷在變。《財星》雜誌9月的一篇報導引用Owl Labs的研究指出，四天工作週可能正被一種新模式取代：員工把工時延伸到第六天。另一種趨勢叫做「微輪班」，把工作拆成一天中許多短時間的衝刺，而不是一整段八小時。"
+      ],
+      "sources": [
+        {
+          "name": "FlexJobs",
+          "url": "https://www.flexjobs.com/blog/post/remote-work-statistics/"
+        },
+        {
+          "name": "Tech.co",
+          "url": "https://tech.co/news/four-day-workweek-momentum-rises-yoy"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/09/22/4-day-workweek-remote-coffee-badging/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pandemic",
+          "pos": "n.",
+          "zh": "（全球）大流行；疫情",
+          "match": "pandemic",
+          "example": "Several recent surveys suggest that many employees have not changed their minds since the pandemic, even as some managers push for a return to the office."
+        },
+        {
+          "word": "respondent",
+          "pos": "n.",
+          "zh": "受訪者",
+          "match": "respondents",
+          "example": "In other words, people who prefer the office full time account for a very small part of the respondents, who are not the whole workforce but still a large group."
+        },
+        {
+          "word": "workforce",
+          "pos": "n.",
+          "zh": "勞動力；全體員工",
+          "match": "workforce",
+          "example": "In other words, people who prefer the office full time account for a very small part of the respondents, who are not the whole workforce but still a large group."
+        },
+        {
+          "word": "convince",
+          "pos": "v.",
+          "zh": "說服",
+          "match": "convince",
+          "example": "In the same survey, 30 percent said a four-day workweek would convince them to return to the office full time, while another 30 percent said nothing would."
+        },
+        {
+          "word": "open to",
+          "pos": "phr.",
+          "zh": "對…持開放態度",
+          "match": "open to",
+          "example": "Employers may be listening: a study by Tech.co reported that 38 percent of senior leaders are open to a four-day week at their company, up from 23 percent a year earlier."
+        },
+        {
+          "word": "give way to",
+          "pos": "phr.",
+          "zh": "被…取代；讓位給",
+          "match": "giving way to",
+          "example": "A September report in Fortune, citing research from Owl Labs, suggests that the four-day week may be giving way to a new pattern in which employees stretch their hours across a sixth day."
+        },
+        {
+          "word": "stretch",
+          "pos": "v.",
+          "zh": "延伸；拉長",
+          "match": "stretch",
+          "example": "A September report in Fortune, citing research from Owl Labs, suggests that the four-day week may be giving way to a new pattern in which employees stretch their hours across a sixth day."
+        },
+        {
+          "word": "sprint",
+          "pos": "n.",
+          "zh": "（短時間的）衝刺",
+          "match": "sprints",
+          "example": "Another trend, called microshifting, splits work into many short sprints during the day instead of one eight-hour block."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx44dyb9hr15",
+          "word": "account for",
+          "match": "account for",
+          "zh": "佔（比例）",
+          "kind": "review"
+        },
+        {
+          "id": "mx4taqdhvhsj",
+          "word": "shift",
+          "match": "shift",
+          "zh": "轉變",
+          "kind": "review"
+        },
+        {
+          "id": "mwlxoq1qdae2",
+          "word": "resist",
+          "match": "resist",
+          "zh": "抗拒",
+          "kind": "review"
+        },
+        {
+          "id": "mx0ac1wdmzee",
+          "word": "cite",
+          "match": "citing",
+          "zh": "引述",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Science",
+      "topic": "mira-a-record-magnetic-eruption",
+      "story_date": "2026-11-23",
+      "title": "Dying Giant Star Unleashes a Record-Breaking Magnetic Eruption",
+      "title_zh": "垂死巨星爆發破紀錄的磁場噴發",
+      "paragraphs": [
+        "Astronomers have recorded a record-breaking magnetic outburst on a star other than the Sun, and it came from an aging giant about 330 light-years from Earth. The star, Mira A, is a red giant in the late stage of its life, and the eruption, first detected in 2023, appears to have been brighter than any flare yet observed from a comparable star.",
+        "Using the ALMA telescope array in Chile, a team led by researchers at Chalmers University of Technology in Sweden followed the event closely. From 2023 onward, the flare produced an expanding loop of gas that eventually stretched across roughly ten astronomical units, about the distance from the Sun to Saturn. The prolonged campaign, which tracked the loop over two years, allowed the team to watch the structure grow in a way that a single snapshot never could.",
+        "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale. Crucially, the loop carried a strong magnetic field, which the authors argue also helps shape the star's wind. That suggests that magnetism, rather than starlight alone, is powering the outflow.",
+        "The finding matters beyond a single star. Red giants of this kind seed the galaxy with carbon, oxygen and nitrogen, elements essential for planets and life, and their winds are the delivery mechanism. Understanding what sets those winds in motion therefore helps explain how the raw materials of future worlds are scattered through space. Many questions remain, however. The origin of the star's magnetic fields is still not fully understood, and researchers will need to establish whether such eruptions stem from a process shared by other stars of this type."
+      ],
+      "paragraphs_zh": [
+        "天文學家記錄到太陽以外一顆恆星上破紀錄的磁場爆發，發生在距離地球約330光年的一顆老化巨星上。這顆名為「Mira A」（蒭藁增二A）的恆星是處於生命晚期的紅巨星，這次爆發於2023年首度被偵測到，亮度似乎超過迄今在任何同類恆星上觀測到的閃焰。",
+        "由瑞典查爾姆斯理工大學研究人員領軍的團隊，利用位於智利的ALMA望遠鏡陣列密切追蹤這起事件。從2023年起，這次閃焰產生了一個不斷擴大的氣體環，最終延伸約10個天文單位，大約相當於太陽到土星的距離。這次長期的觀測行動追蹤了該氣體環兩年，讓團隊得以看見結構逐漸成長，這是單一快照永遠做不到的。",
+        "這起事件可能類似於太陽上噴發的日冕物質拋射，只是規模大得多。關鍵在於，這個氣體環帶有強大的磁場，作者主張這也有助於塑造這顆恆星的恆星風。這顯示驅動這股外流的是磁力，而不單單是星光。",
+        "這項發現的意義不僅限於單一恆星。這類紅巨星為銀河系播撒了碳、氧和氮等對行星與生命至關重要的元素，而它們的恆星風正是輸送機制。了解是什麼推動這些恆星風，有助於解釋未來世界的原料如何散布到太空中。不過仍有許多疑問。這顆恆星磁場的來源尚未完全弄清楚，研究人員還需要確認這類爆發是否源自其他同類恆星也共有的過程。"
+      ],
+      "sources": [
+        {
+          "name": "Chalmers University of Technology",
+          "url": "https://www.chalmers.se/en/current/news/fa-star-s-record-eruption-shows-how-key-elements-can-spread-through-space/"
+        },
+        {
+          "name": "EurekAlert",
+          "url": "https://www.eurekalert.org/news-releases/1152972"
+        },
+        {
+          "name": "Universe Today",
+          "url": "https://universetoday.com/articles/a-gigantic-stellar-eruption-spreads-planetary-material-into-space"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outburst",
+          "pos": "n.",
+          "zh": "（突然的）爆發",
+          "match": "outburst",
+          "example": "Astronomers have recorded a record-breaking magnetic outburst on a star other than the Sun, and it came from an aging giant about 330 light-years from Earth."
+        },
+        {
+          "word": "comparable",
+          "pos": "adj.",
+          "zh": "可比較的；同類的",
+          "match": "comparable",
+          "example": "The star, Mira A, is a red giant in the late stage of its life, and the eruption, first detected in 2023, appears to have been brighter than any flare yet observed from a comparable star."
+        },
+        {
+          "word": "campaign",
+          "pos": "n.",
+          "zh": "（有計畫的）行動；觀測計畫",
+          "match": "campaign",
+          "example": "The prolonged campaign, which tracked the loop over two years, allowed the team to watch the structure grow in a way that a single snapshot never could."
+        },
+        {
+          "word": "snapshot",
+          "pos": "n.",
+          "zh": "快照；一瞬間的情況",
+          "match": "snapshot",
+          "example": "The prolonged campaign, which tracked the loop over two years, allowed the team to watch the structure grow in a way that a single snapshot never could."
+        },
+        {
+          "word": "resemble",
+          "pos": "v.",
+          "zh": "類似；像",
+          "match": "resemble",
+          "example": "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale."
+        },
+        {
+          "word": "vastly",
+          "pos": "adv.",
+          "zh": "極大地；遠遠地",
+          "match": "vastly",
+          "example": "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale."
+        },
+        {
+          "word": "crucially",
+          "pos": "adv.",
+          "zh": "關鍵地；至關重要的是",
+          "match": "Crucially",
+          "example": "Crucially, the loop carried a strong magnetic field, which the authors argue also helps shape the star's wind."
+        },
+        {
+          "word": "seed",
+          "pos": "v.",
+          "zh": "播下；散播（種子）",
+          "match": "seed",
+          "example": "Red giants of this kind seed the galaxy with carbon, oxygen and nitrogen, elements essential for planets and life, and their winds are the delivery mechanism."
+        },
+        {
+          "word": "mechanism",
+          "pos": "n.",
+          "zh": "機制；機轉",
+          "match": "mechanism",
+          "example": "Red giants of this kind seed the galaxy with carbon, oxygen and nitrogen, elements essential for planets and life, and their winds are the delivery mechanism."
+        },
+        {
+          "word": "scatter",
+          "pos": "v.",
+          "zh": "散布；撒",
+          "match": "scattered",
+          "example": "Understanding what sets those winds in motion therefore helps explain how the raw materials of future worlds are scattered through space."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx0afh6glbme",
+          "word": "prolonged",
+          "match": "prolonged",
+          "zh": "長期的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0abi074ali",
+          "word": "onward",
+          "match": "onward",
+          "zh": "自…起往後",
+          "kind": "review"
+        },
+        {
+          "id": "mx0ggob7qfwd",
+          "word": "stem from",
+          "match": "stem from",
+          "zh": "源於",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx088vs3kc6o",
+      "word": "military",
+      "pos": "n.",
+      "zh": "軍隊；軍方",
+      "match": "military",
+      "example": "The military said it would send more troops to the border region.",
+      "example_zh": "軍方表示將增派部隊前往邊境地區。",
+      "context": "Ukraine's military depends heavily on Starlink, and Ukrainian officials recently reported new limits on the service over Russian-occupied territory.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx09hk9d05se",
+      "word": "takeover",
+      "pos": "n.",
+      "zh": "收購；接管",
+      "match": "takeover",
+      "example": "Shares jumped after the company confirmed a takeover offer from a larger rival.",
+      "example_zh": "該公司證實收到一家較大對手的收購提議後，股價大漲。",
+      "context": "The board said it is looking for short-term financing and is also talking to selected parties about a possible takeover.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0acntb1bto",
+      "word": "suspension",
+      "pos": "n.",
+      "zh": "停飛；暫停營運",
+      "match": "suspension",
+      "example": "The airline apologized for the sudden suspension of its night flights.",
+      "example_zh": "航空公司為突然停飛夜間航班道歉。",
+      "context": "Pakistan International Airlines cancelled two flights that Norse was supposed to operate for it, citing an unexpected operational suspension.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0ai75plcjg",
+      "word": "overly",
+      "pos": "adv.",
+      "zh": "過度地",
+      "match": "overly",
+      "example": "Analysts said investors should not be overly optimistic about next year's profits.",
+      "example_zh": "分析師表示，投資人不應對明年的獲利過度樂觀。",
+      "context": "In May, chief executive Eivind Roald, who replaced founder Bjorn Tore Larsen in November 2025, told CNBC he was not overly concerned about fuel access.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0e5n5j29fj",
+      "word": "float",
+      "pos": "v.",
+      "zh": "試探性提出",
+      "match": "floated",
+      "example": "The finance minister floated a plan to raise taxes on luxury goods.",
+      "example_zh": "財政部長試探性地提出對奢侈品加稅的計畫。",
+      "context": "The Trump administration has floated fresh tariffs on more than a dozen trading partners, casting them as a remedy for excess industrial capacity.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mx0e5w17ljcy",
+      "word": "remedy",
+      "pos": "n.",
+      "zh": "補救方法",
+      "match": "remedy",
+      "example": "Lower prices alone are not a remedy for weak consumer demand.",
+      "example_zh": "光是降價並不能解決消費需求疲弱的問題。",
+      "context": "The Trump administration has floated fresh tariffs on more than a dozen trading partners, casting them as a remedy for excess industrial capacity.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mx0e615ns5wp",
+      "word": "excess",
+      "pos": "adj.",
+      "zh": "過剩的",
+      "match": "excess",
+      "example": "Factories are struggling to sell their excess stock after the holiday season.",
+      "example_zh": "工廠在假期過後正努力賣出過剩的庫存。",
+      "context": "The Trump administration has floated fresh tariffs on more than a dozen trading partners, casting them as a remedy for excess industrial capacity.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mx0g57rbthqe",
+      "word": "steep",
+      "pos": "adj.",
+      "zh": "高昂的；陡峭的",
+      "match": "steep",
+      "example": "Customers were shocked by the steep rise in electricity bills this winter.",
+      "example_zh": "顧客對今年冬天電費的大幅上漲感到震驚。",
+      "context": "China, Vietnam and India face some of the steepest proposed rates.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mwp6j6bi3mq0",
+      "word": "undermine",
+      "pos": "v.",
+      "zh": "破壞；暗中削弱",
+      "match": "undermine",
+      "example": "Constant rumors can undermine public trust in a bank.",
+      "example_zh": "不斷流傳的謠言可能削弱大眾對一家銀行的信任。",
+      "context": "Some experts also warn that a weak code could be a double-edged sword, because Beijing might use it to undermine the UN Convention on the Law of the Sea.",
+      "source": "2026-11-20#1"
+    },
+    {
+      "id": "mwp6m8nv18hn",
+      "word": "code",
+      "pos": "n.",
+      "zh": "行為準則",
+      "match": "code",
+      "example": "The company introduced a new code of conduct for all its employees.",
+      "example_zh": "該公司為所有員工訂定了新的行為準則。",
+      "context": "Southeast Asian leaders and China failed to finish a long-awaited code of conduct for the South China Sea this week.",
+      "source": "2026-11-20#1"
+    },
+    {
+      "id": "mwp7ovr1li2c",
+      "word": "excitement",
+      "pos": "n.",
+      "zh": "熱潮；興奮",
+      "match": "excitement",
+      "example": "The excitement around the new phone faded within a few weeks.",
+      "example_zh": "大家對這款新手機的熱潮在幾週內就消退了。",
+      "context": "But the early excitement did not last.",
+      "source": "2026-11-20#2"
+    },
+    {
+      "id": "mx4szzrzi7kq",
+      "word": "issue",
+      "pos": "v.",
+      "zh": "發布；頒布",
+      "match": "issued",
+      "example": "The agency issued a warning about fake online shops.",
+      "example_zh": "該機構發布了關於假網路商店的警告。",
+      "context": "Under new American rules issued on November 16, so-called neoclouds, which are specialist data-center firms that rent out computing power, may buy Nvidia chips only if they do not lease capacity to Chinese customers, according to sources cited by CNBC.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tbw5g2420",
+      "word": "logistics",
+      "pos": "n.",
+      "zh": "物流；後勤",
+      "match": "logistics",
+      "example": "Rising fuel costs have hurt the logistics industry this year.",
+      "example_zh": "燃料成本上漲今年重創了物流業。",
+      "context": "Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mwlxnsm31tbn",
+      "word": "windfall tax",
+      "pos": "phr.",
+      "zh": "暴利稅",
+      "match": "windfall tax",
+      "example": "Lawmakers debated a windfall tax on energy companies that earned record profits.",
+      "example_zh": "立法者辯論是否對賺進創紀錄利潤的能源公司課徵暴利稅。",
+      "context": "He called for deep cuts in greenhouse gas emissions and asked governments to place windfall taxes on oil and gas companies, so that the extra profits could help pay for climate action.",
+      "source": "2026-11-18#1"
+    },
+    {
+      "id": "mwlxouc4cqoe",
+      "word": "presidency",
+      "pos": "n.",
+      "zh": "主席職位；總統職位",
+      "match": "presidency",
+      "example": "Brazil holds the presidency of the summit this year.",
+      "example_zh": "巴西今年擔任這場高峰會的主席國。",
+      "context": "The conference presidency says it will build on the COP28 agreement to transition away from fossil fuels in energy systems, but its main focus is electrification.",
+      "source": "2026-11-18#1"
+    },
+    {
+      "id": "mwlxsffqhd1t",
+      "word": "bridge",
+      "pos": "v.",
+      "zh": "彌合；化解",
+      "match": "bridge",
+      "example": "Negotiators are trying to bridge the gap between workers and management.",
+      "example_zh": "談判代表正努力彌合勞資雙方的差距。",
+      "context": "Whether the delegates can bridge their differences remains unclear.",
+      "source": "2026-11-18#1"
+    }
+  ]
+}

@@ -206,7 +206,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-05"
       ],
       "base": "windfall tax",
       "priority": 2
@@ -221,7 +222,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-05"
       ],
       "base": "resist",
       "priority": 2
@@ -236,7 +238,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-05"
       ],
       "base": "presidency",
       "priority": 2
@@ -291,7 +294,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-05"
       ],
       "base": "bridge",
       "priority": 2
@@ -1119,7 +1123,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-05"
       ],
       "base": "committed",
       "priority": 3
@@ -1149,7 +1154,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-05"
       ],
       "base": "undermine",
       "priority": 3
@@ -1164,7 +1170,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-05"
       ],
       "base": "code",
       "priority": 3
@@ -1209,7 +1216,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-05"
       ],
       "base": "excitement",
       "priority": 3
@@ -2545,7 +2553,8 @@
       "zh": "軍隊；軍方的",
       "pos": "n.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-05"
       ],
       "base": "military",
       "priority": 3,
@@ -2594,7 +2603,9 @@
       "marked_at": "2026-11-28",
       "zh": "收購；接管",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "takeover",
       "priority": 2
     },
@@ -2606,7 +2617,9 @@
       "marked_at": "2026-11-28",
       "zh": "自…起往後；往後",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "onward",
       "priority": 2
     },
@@ -2618,7 +2631,9 @@
       "marked_at": "2026-11-28",
       "zh": "援引為理由；引述",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "cite",
       "priority": 2,
       "marks": [
@@ -2638,7 +2653,9 @@
       "marked_at": "2026-11-28",
       "zh": "停飛；暫停營運",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "suspension",
       "priority": 2
     },
@@ -2664,7 +2681,9 @@
       "marked_at": "2026-11-28",
       "zh": "長期的；拖延的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "prolonged",
       "priority": 2
     },
@@ -2690,7 +2709,9 @@
       "marked_at": "2026-11-28",
       "zh": "過度地；過分",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "overly",
       "priority": 2
     },
@@ -2702,7 +2723,9 @@
       "marked_at": "2026-11-28",
       "zh": "試探性提出；漂浮",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "float",
       "priority": 2
     },
@@ -2714,7 +2737,9 @@
       "marked_at": "2026-11-28",
       "zh": "補救方法；治療（藥物）",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "remedy",
       "priority": 2
     },
@@ -2726,7 +2751,9 @@
       "marked_at": "2026-11-28",
       "zh": "過剩的；過量的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "excess",
       "priority": 2
     },
@@ -2738,7 +2765,9 @@
       "marked_at": "2026-11-28",
       "zh": "陡峭的；高昂的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "steep",
       "priority": 2
     },
@@ -2750,7 +2779,9 @@
       "marked_at": "2026-11-28",
       "zh": "源於；起因於",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "stem from",
       "priority": 2
     },
@@ -3364,7 +3395,9 @@
       "marked_at": "2026-12-01",
       "zh": "佔（比例）；說明（原因）",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "account for",
       "priority": 3
     },
@@ -3376,7 +3409,9 @@
       "marked_at": "2026-12-01",
       "zh": "方法；途徑；做法",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "approach",
       "priority": 3
     },
@@ -3520,7 +3555,9 @@
       "marked_at": "2026-12-01",
       "zh": "發布；頒布",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "issue",
       "priority": 3
     },
@@ -3592,7 +3629,9 @@
       "marked_at": "2026-12-01",
       "zh": "轉變；換班",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "shift",
       "priority": 3
     },
@@ -3604,7 +3643,9 @@
       "marked_at": "2026-12-01",
       "zh": "物流；後勤",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-05"
+      ],
       "base": "logistics",
       "priority": 3
     },
@@ -4289,7 +4330,8 @@
       "zh": "潮汐；漲潮",
       "pos": "n.",
       "reviews": [],
-      "base": "tide"
+      "base": "tide",
+      "priority": 2
     },
     {
       "id": "mx8kjtat22hj",
@@ -4300,7 +4342,8 @@
       "zh": "即將到來；在路上",
       "pos": "phr.",
       "reviews": [],
-      "base": "on the way"
+      "base": "on the way",
+      "priority": 2
     },
     {
       "id": "mx8klka4nh1u",
@@ -4311,7 +4354,8 @@
       "zh": "封閉；關閉（路段）",
       "pos": "n.",
       "reviews": [],
-      "base": "closure"
+      "base": "closure",
+      "priority": 2
     },
     {
       "id": "mx8km7vq8plw",
@@ -4322,7 +4366,8 @@
       "zh": "抽水；抽出",
       "pos": "v.",
       "reviews": [],
-      "base": "pump"
+      "base": "pump",
+      "priority": 2
     },
     {
       "id": "mx8ko2zsux68",
@@ -4333,7 +4378,8 @@
       "zh": "匹敵；比得上",
       "pos": "v.",
       "reviews": [],
-      "base": "rival"
+      "base": "rival",
+      "priority": 2
     },
     {
       "id": "mx8mtgali1zp",
@@ -4344,7 +4390,8 @@
       "zh": "參議院；（美國）國會上議院",
       "pos": "n.",
       "reviews": [],
-      "base": "Senate"
+      "base": "Senate",
+      "priority": 2
     },
     {
       "id": "mx8mu5ymfy6j",
@@ -4355,7 +4402,8 @@
       "zh": "起草；草擬",
       "pos": "v.",
       "reviews": [],
-      "base": "draft"
+      "base": "draft",
+      "priority": 2
     },
     {
       "id": "mx8mvargr9h5",
@@ -4366,7 +4414,8 @@
       "zh": "封鎖；封鎖線",
       "pos": "n.",
       "reviews": [],
-      "base": "blockade"
+      "base": "blockade",
+      "priority": 2
     },
     {
       "id": "mx8mvqk1s2vt",
@@ -4377,7 +4426,8 @@
       "zh": "海軍的；海上的",
       "pos": "adj.",
       "reviews": [],
-      "base": "naval"
+      "base": "naval",
+      "priority": 1
     },
     {
       "id": "mx8mxi0qzjw7",
@@ -4388,7 +4438,8 @@
       "zh": "臨時性的；權宜之計",
       "pos": "n.",
       "reviews": [],
-      "base": "stopgap"
+      "base": "stopgap",
+      "priority": 2
     },
     {
       "id": "mx8my8h7lbck",
@@ -4399,7 +4450,8 @@
       "zh": "補充；補給",
       "pos": "v.",
       "reviews": [],
-      "base": "replenish"
+      "base": "replenish",
+      "priority": 2
     },
     {
       "id": "mx8mydaf2f2c",
@@ -4410,7 +4462,8 @@
       "zh": "彈藥；軍需物資",
       "pos": "n.",
       "reviews": [],
-      "base": "munitions"
+      "base": "munitions",
+      "priority": 1
     },
     {
       "id": "mx8n0az7p2sk",
@@ -4421,7 +4474,8 @@
       "zh": "使恢復；重新啟動",
       "pos": "v.",
       "reviews": [],
-      "base": "revive"
+      "base": "revive",
+      "priority": 2
     },
     {
       "id": "mx8n0suibzi6",
@@ -4432,7 +4486,8 @@
       "zh": "加強；加劇",
       "pos": "phr.",
       "reviews": [],
-      "base": "step up"
+      "base": "step up",
+      "priority": 3
     },
     {
       "id": "mx97b7ipo34x",
@@ -4443,7 +4498,8 @@
       "zh": "紡織的；紡織品",
       "pos": "adj.",
       "reviews": [],
-      "base": "textile"
+      "base": "textile",
+      "priority": 2
     },
     {
       "id": "mx97eru7hj3c",
@@ -4454,7 +4510,8 @@
       "zh": "表面上；看似",
       "pos": "adv.",
       "reviews": [],
-      "base": "deceptively"
+      "base": "deceptively",
+      "priority": 2
     },
     {
       "id": "mx97ev34vyb6",
@@ -4465,7 +4522,8 @@
       "zh": "信條；行事準則",
       "pos": "n.",
       "reviews": [],
-      "base": "creed"
+      "base": "creed",
+      "priority": 1
     },
     {
       "id": "mx97gocuv2nz",
@@ -4476,7 +4534,8 @@
       "zh": "企業集團；綜合性大企業",
       "pos": "n.",
       "reviews": [],
-      "base": "conglomerate"
+      "base": "conglomerate",
+      "priority": 2
     },
     {
       "id": "mx97gs3mwo0g",
@@ -4487,7 +4546,8 @@
       "zh": "重新配置資金；調動（資金）投入新用途",
       "pos": "v.",
       "reviews": [],
-      "base": "redeploy"
+      "base": "redeploy",
+      "priority": 2
     },
     {
       "id": "mx97hbx4ixtg",
@@ -4498,7 +4558,8 @@
       "zh": "嘲笑；嗤之以鼻",
       "pos": "n.",
       "reviews": [],
-      "base": "derision"
+      "base": "derision",
+      "priority": 1
     },
     {
       "id": "mx97hp482jfv",
@@ -4509,7 +4570,8 @@
       "zh": "危機；困境",
       "pos": "n.",
       "reviews": [],
-      "base": "crisis"
+      "base": "crisis",
+      "priority": 3
     },
     {
       "id": "mx97ht5npghb",
@@ -4520,7 +4582,8 @@
       "zh": "來襲；爆發；打擊",
       "pos": "v.",
       "reviews": [],
-      "base": "strike"
+      "base": "strike",
+      "priority": 2
     },
     {
       "id": "mx97hyjvjis7",
@@ -4531,7 +4594,8 @@
       "zh": "大膽地；果斷地",
       "pos": "adv.",
       "reviews": [],
-      "base": "boldly"
+      "base": "boldly",
+      "priority": 2
     },
     {
       "id": "mx97ithfxyrn",
@@ -4542,7 +4606,8 @@
       "zh": "朝聖之旅；朝聖地",
       "pos": "n.",
       "reviews": [],
-      "base": "pilgrimage"
+      "base": "pilgrimage",
+      "priority": 1
     },
     {
       "id": "mx97jfiv3p3r",
@@ -4553,7 +4618,8 @@
       "zh": "致敬；致敬文；讚辭",
       "pos": "n.",
       "reviews": [],
-      "base": "tribute"
+      "base": "tribute",
+      "priority": 2
     },
     {
       "id": "mx97kjyzgjv3",
@@ -4564,7 +4630,8 @@
       "zh": "超富有的；超級富豪",
       "pos": "adj.",
       "reviews": [],
-      "base": "ultra-wealthy"
+      "base": "ultra-wealthy",
+      "priority": 1
     },
     {
       "id": "mx97kq4iswj3",
@@ -4575,7 +4642,8 @@
       "zh": "紛紛湧來；大量湧入",
       "pos": "phr.",
       "reviews": [],
-      "base": "pour in"
+      "base": "pour in",
+      "priority": 2
     },
     {
       "id": "mx97mme3gcuu",
@@ -4586,7 +4654,8 @@
       "zh": "被低估的；未受重視的",
       "pos": "adj.",
       "reviews": [],
-      "base": "underrated"
+      "base": "underrated",
+      "priority": 2
     },
     {
       "id": "mx97mrr83j1c",
@@ -4597,7 +4666,8 @@
       "zh": "美德；優點；德行",
       "pos": "n.",
       "reviews": [],
-      "base": "virtue"
+      "base": "virtue",
+      "priority": 2
     }
   ]
 }
