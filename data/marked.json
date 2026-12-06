@@ -4994,9 +4994,10 @@
       "context": "Wildlife experts say such bridges work best when they are covered with native plants and shielded from noise and light.",
       "article": "2026-12-06#1",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "隔離的；受保護的；遮蔽的",
+      "pos": "v.",
+      "reviews": [],
+      "base": "shield"
     }
   ]
 }
