@@ -4427,7 +4427,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "Senate",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-06",
+          "context": "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024.",
+          "article": "2026-12-06#3"
+        }
+      ],
+      "cycle_start": "2026-12-06"
     },
     {
       "id": "mx8mu5ymfy6j",
