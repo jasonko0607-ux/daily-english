@@ -4972,9 +4972,10 @@
       "context": "In November, it captured a lone coyote that is believed to be the first mammal to cross the bridge.",
       "article": "2026-12-06#1",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "郊狼；野狗",
+      "pos": "n.",
+      "reviews": [],
+      "base": "coyote"
     },
     {
       "id": "mxbczjtfo4y9",
@@ -4982,9 +4983,10 @@
       "context": "In November, it captured a lone coyote that is believed to be the first mammal to cross the bridge.",
       "article": "2026-12-06#1",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "哺乳動物；哺乳類",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mammal"
     }
   ]
 }
