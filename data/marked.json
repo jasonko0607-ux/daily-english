@@ -5189,9 +5189,10 @@
       "context": "Al Jazeera reported that political insiders credited, in part, a recent visit by Pope Leo XIV with galvanizing the stalled legislation.",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "激勵；刺激…採取行動",
+      "pos": "v.",
+      "reviews": [],
+      "base": "galvanize"
     },
     {
       "id": "mxbds67t5w52",
@@ -5199,9 +5200,10 @@
       "context": "Whatever the catalyst, a unanimous vote suggests that few lawmakers wished to be seen defending the industry.",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "促成因素；催化劑",
+      "pos": "n.",
+      "reviews": [],
+      "base": "catalyst"
     },
     {
       "id": "mxbdsxnvucs0",
