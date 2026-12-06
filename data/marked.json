@@ -5145,9 +5145,10 @@
       "context": "It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos.",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "影響深遠的；廣泛的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "far-reaching"
     },
     {
       "id": "mxbdpzdgvuc9",
@@ -5155,9 +5156,10 @@
       "context": "It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos.",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "球衣；裝備",
+      "pos": "n.",
+      "reviews": [],
+      "base": "kit"
     },
     {
       "id": "mxbdr13juhkz",
@@ -5165,9 +5167,10 @@
       "context": "The penalties are punitive.",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "懲罰性的；嚴厲的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "punitive"
     },
     {
       "id": "mxbdr7tuyhqi",
@@ -5175,9 +5178,10 @@
       "context": "Why did a measure that had lain dormant for so long suddenly pass?",
       "article": "2026-12-06#3",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "沉寂的；休眠的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "dormant"
     }
   ]
 }
