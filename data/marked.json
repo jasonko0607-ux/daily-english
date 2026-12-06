@@ -4950,9 +4950,10 @@
       "context": "Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way.",
       "article": "2026-12-06#1",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "配偶；伴侶",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mate"
     },
     {
       "id": "mxbcxux6yk44",
@@ -4960,9 +4961,10 @@
       "context": "Conservationists have long warned that when animals are trapped in small areas, their populations can become weaker and less healthy over time.",
       "article": "2026-12-06#1",
       "marked_at": "2026-12-06",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "使陷入困境；困住；捕獲",
+      "pos": "v.",
+      "reviews": [],
+      "base": "trap"
     }
   ]
 }
