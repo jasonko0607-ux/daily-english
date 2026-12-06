@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-06",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Environment",
+        "topic": "wallis-annenberg-wildlife-crossing-opens",
+        "title": "World's Largest Wildlife Bridge Opens Over a Busy Los Angeles Freeway",
+        "title_zh": "全球最大野生動物橋在洛杉磯繁忙高速公路上啟用"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Business",
+        "topic": "foxconn-monthly-revenue-cloud-networking-surge",
+        "title": "Hon Hai Reports Record November Sales as AI Demand Stays Strong",
+        "title_zh": "鴻海11月營收創同期新高，AI需求持續強勁"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "argentina-senate-online-gambling-ban",
+        "title": "Argentina Moves to Rein In Online Betting With a Sweeping Ban",
+        "title_zh": "阿根廷以全面禁令箝制線上博弈"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "reviews": 25,
     "articles": [

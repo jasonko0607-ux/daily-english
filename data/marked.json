@@ -310,7 +310,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "degradation",
       "priority": 2
@@ -345,7 +346,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "bizarre",
       "priority": 2
@@ -376,7 +378,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "beat",
       "priority": 2
@@ -407,7 +410,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "barrel",
       "priority": 2
@@ -422,7 +426,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "interim",
       "priority": 2
@@ -437,7 +442,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "circumvent",
       "priority": 2
@@ -484,7 +490,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-21",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-06"
       ],
       "base": "verbally",
       "priority": 2
@@ -511,7 +518,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-21",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "congressional",
       "priority": 2
@@ -526,7 +534,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "scrutiny",
       "priority": 2
@@ -573,7 +582,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-21",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "shakeup",
       "priority": 2
@@ -588,7 +598,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "seemingly",
       "priority": 2
@@ -615,7 +626,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "bolster",
       "priority": 2
@@ -630,7 +642,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "testify",
       "priority": 2
@@ -661,7 +674,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-06"
       ],
       "base": "dilemma",
       "priority": 2
@@ -2793,7 +2807,9 @@
       "marked_at": "2026-11-29",
       "zh": "首次的；首屆的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "inaugural",
       "priority": 2
     },
@@ -2817,7 +2833,9 @@
       "marked_at": "2026-11-29",
       "zh": "冠軍頭銜；稱號",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "title",
       "priority": 2
     },
@@ -2829,7 +2847,9 @@
       "marked_at": "2026-11-29",
       "zh": "屆；版本",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "edition",
       "priority": 2
     },
@@ -2869,7 +2889,9 @@
       "marked_at": "2026-11-29",
       "zh": "落後；尾隨",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "trail",
       "priority": 2
     },
@@ -2881,7 +2903,9 @@
       "marked_at": "2026-11-29",
       "zh": "失智症；癡呆",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "dementia",
       "priority": 2
     },
@@ -2893,7 +2917,9 @@
       "marked_at": "2026-11-29",
       "zh": "長期的；慢性的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "chronic",
       "priority": 2
     },
@@ -2955,7 +2981,9 @@
       "marked_at": "2026-11-29",
       "zh": "停止；中止",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "halt",
       "priority": 2
     },
@@ -2967,7 +2995,9 @@
       "marked_at": "2026-11-29",
       "zh": "進行中；正在進行",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "under way",
       "priority": 2
     },
@@ -2991,7 +3021,9 @@
       "marked_at": "2026-11-29",
       "zh": "退縮；後退",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "retreat",
       "priority": 2
     },
@@ -3003,7 +3035,9 @@
       "marked_at": "2026-11-29",
       "zh": "在…之下；底下",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "beneath",
       "priority": 2
     },
@@ -3041,7 +3075,9 @@
       "marked_at": "2026-11-29",
       "zh": "歸因於；歸咎於",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-06"
+      ],
       "base": "attribute to",
       "priority": 2
     },
@@ -4678,7 +4714,8 @@
       "zh": "河濱地區；河岸",
       "pos": "n.",
       "reviews": [],
-      "base": "riverfront"
+      "base": "riverfront",
+      "priority": 1
     },
     {
       "id": "mxajx6db3fad",
@@ -4689,7 +4726,8 @@
       "zh": "匿名的；無名的",
       "pos": "adj.",
       "reviews": [],
-      "base": "anonymous"
+      "base": "anonymous",
+      "priority": 2
     },
     {
       "id": "mxajxgumsfrw",
@@ -4700,7 +4738,8 @@
       "zh": "入場；入場費",
       "pos": "n.",
       "reviews": [],
-      "base": "admission"
+      "base": "admission",
+      "priority": 2
     },
     {
       "id": "mxajzakh47n9",
@@ -4711,7 +4750,8 @@
       "zh": "檔案；典藏文件；保存",
       "pos": "n.",
       "reviews": [],
-      "base": "archive"
+      "base": "archive",
+      "priority": 2
     },
     {
       "id": "mxajziyobmz2",
@@ -4722,7 +4762,8 @@
       "zh": "顯著的；突出的；著名的",
       "pos": "adj.",
       "reviews": [],
-      "base": "prominent"
+      "base": "prominent",
+      "priority": 2
     },
     {
       "id": "mxanz7fmrsv4",
@@ -4733,7 +4774,8 @@
       "zh": "員工總數；勞動力",
       "pos": "n.",
       "reviews": [],
-      "base": "workforce"
+      "base": "workforce",
+      "priority": 3
     },
     {
       "id": "mxao0w2tm6tw",
@@ -4744,7 +4786,8 @@
       "zh": "延展；拉長",
       "pos": "v.",
       "reviews": [],
-      "base": "stretch"
+      "base": "stretch",
+      "priority": 2
     },
     {
       "id": "mxao13ceqswx",
@@ -4755,7 +4798,8 @@
       "zh": "短暫衝刺；短跑",
       "pos": "n.",
       "reviews": [],
-      "base": "sprint"
+      "base": "sprint",
+      "priority": 2
     },
     {
       "id": "mxao2y7fyuoq",
@@ -4766,7 +4810,8 @@
       "zh": "天文學家",
       "pos": "n.",
       "reviews": [],
-      "base": "astronomer"
+      "base": "astronomer",
+      "priority": 2
     },
     {
       "id": "mxao340dnuvy",
@@ -4777,7 +4822,8 @@
       "zh": "爆發；爆發現象",
       "pos": "n.",
       "reviews": [],
-      "base": "outburst"
+      "base": "outburst",
+      "priority": 1
     },
     {
       "id": "mxao3oxwsfig",
@@ -4788,7 +4834,8 @@
       "zh": "爆發；噴發",
       "pos": "n.",
       "reviews": [],
-      "base": "eruption"
+      "base": "eruption",
+      "priority": 2
     },
     {
       "id": "mxao47p0g2pz",
@@ -4799,7 +4846,8 @@
       "zh": "同類的；可相比的",
       "pos": "adj.",
       "reviews": [],
-      "base": "comparable"
+      "base": "comparable",
+      "priority": 3
     },
     {
       "id": "mxao51je3268",
@@ -4810,7 +4858,8 @@
       "zh": "環狀物；迴圈",
       "pos": "n.",
       "reviews": [],
-      "base": "loop"
+      "base": "loop",
+      "priority": 2
     },
     {
       "id": "mxao5btjcn1l",
@@ -4821,7 +4870,8 @@
       "zh": "天文的；極大的",
       "pos": "adj.",
       "reviews": [],
-      "base": "astronomical"
+      "base": "astronomical",
+      "priority": 1
     },
     {
       "id": "mxao67dhklqg",
@@ -4832,7 +4882,8 @@
       "zh": "像；類似於",
       "pos": "v.",
       "reviews": [],
-      "base": "resemble"
+      "base": "resemble",
+      "priority": 2
     },
     {
       "id": "mxao6e9ea53l",
@@ -4843,7 +4894,8 @@
       "zh": "極大地；大幅地",
       "pos": "adv.",
       "reviews": [],
-      "base": "vastly"
+      "base": "vastly",
+      "priority": 2
     },
     {
       "id": "mxao6hi80qet",
@@ -4854,7 +4906,8 @@
       "zh": "關鍵的是；至關重要地",
       "pos": "adv.",
       "reviews": [],
-      "base": "crucially"
+      "base": "crucially",
+      "priority": 2
     },
     {
       "id": "mxao6sb106b0",
@@ -4865,7 +4918,8 @@
       "zh": "流出；外流物",
       "pos": "n.",
       "reviews": [],
-      "base": "outflow"
+      "base": "outflow",
+      "priority": 1
     },
     {
       "id": "mxao7e4oaa81",
@@ -4876,7 +4930,8 @@
       "zh": "途徑；手段；機制",
       "pos": "n.",
       "reviews": [],
-      "base": "mechanism"
+      "base": "mechanism",
+      "priority": 3
     }
   ]
 }

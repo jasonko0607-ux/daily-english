@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Environment",
+      "topic": "wallis-annenberg-wildlife-crossing-opens",
+      "story_date": "2026-12-02",
+      "title": "World's Largest Wildlife Bridge Opens Over a Busy Los Angeles Freeway",
+      "title_zh": "全球最大野生動物橋在洛杉磯繁忙高速公路上啟用",
+      "paragraphs": [
+        "A giant bridge for animals has opened over one of the busiest highways in Southern California. The Wallis Annenberg Wildlife Crossing was officially opened on December 2, and its backers describe it as the largest structure of its kind in the world. It stretches across the 101 Freeway in Agoura Hills, northwest of Los Angeles, where drivers pass beneath it every day.",
+        "The crossing is meant to solve a deadly dilemma. Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way. Conservationists have long warned that when animals are trapped in small areas, their populations can become weaker and less healthy over time.",
+        "The project was not cheap. The total budget was about $114 million, and the foundation of Wallis Annenberg donated $25 million of it. Work got under way on Earth Day, April 22, 2022, and construction took about four years to finish.",
+        "A motion-activated camera has already recorded the first visitor. In November, it captured a lone coyote that is believed to be the first mammal to cross the bridge. Organizers hope that mountain lions, deer and many smaller animals will follow soon, although it may take time for wildlife to trust a new route. Supporters say the crossing shows how large cities can make room for nature, and that it could become a model for other busy regions.",
+        "Wildlife experts say such bridges work best when they are covered with native plants and shielded from noise and light. Similar crossings already exist in Canada and Europe, and studies there suggest that they can reduce collisions between cars and animals."
+      ],
+      "paragraphs_zh": [
+        "一座供動物使用的巨型橋梁，在南加州最繁忙的公路之一上方正式啟用。華里斯·安納伯格野生動物通道於12月2日正式開放，支持者稱它是全球同類型結構中規模最大的一座。它橫跨洛杉磯西北方阿古拉山（Agoura Hills）的101號高速公路，駕駛人每天都從它的下方經過。",
+        "這條通道是為了解決一個攸關生死的兩難問題。聖塔莫尼卡山脈中的美洲獅和其他動物需要往北移動，尋找食物、配偶和新的領地，但十線道的車流看似擋住了去路。保育人士長期警告，當動物被困在狹小區域時，族群會隨著時間變得更虛弱、更不健康。",
+        "這項工程並不便宜。總預算約為1.14億美元，其中2,500萬美元由華里斯·安納伯格基金會捐贈。工程於2022年4月22日地球日動工，施工約花了四年才完成。",
+        "一台動作感應相機已經拍到了第一位訪客。11月時，它拍下了一隻落單的郊狼，據信是第一隻通過這座橋的哺乳動物。主辦單位希望美洲獅、鹿和許多較小的動物很快跟進，不過野生動物可能需要一些時間才會信任新路線。支持者表示，這座通道顯示大城市也能為自然騰出空間，並可能成為其他繁忙地區的典範。",
+        "野生動物專家指出，這類橋梁若覆蓋原生植物，並能阻隔噪音與光線，效果最好。加拿大和歐洲已有類似的通道，當地研究顯示，它們可以減少車輛與動物相撞的事故。"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+        },
+        {
+          "name": "FOX 11 Los Angeles",
+          "url": "https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "backer",
+          "pos": "n.",
+          "zh": "支持者；資助者",
+          "match": "backers",
+          "example": "The Wallis Annenberg Wildlife Crossing was officially opened on December 2, and its backers describe it as the largest structure of its kind in the world."
+        },
+        {
+          "word": "structure",
+          "pos": "n.",
+          "zh": "結構；建築物",
+          "match": "structure",
+          "example": "The Wallis Annenberg Wildlife Crossing was officially opened on December 2, and its backers describe it as the largest structure of its kind in the world."
+        },
+        {
+          "word": "mate",
+          "pos": "n.",
+          "zh": "配偶；交配對象",
+          "match": "mates",
+          "example": "Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way."
+        },
+        {
+          "word": "territory",
+          "pos": "n.",
+          "zh": "領地；地盤",
+          "match": "territory",
+          "example": "Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way."
+        },
+        {
+          "word": "trap",
+          "pos": "v.",
+          "zh": "困住；使受困",
+          "match": "trapped",
+          "example": "Conservationists have long warned that when animals are trapped in small areas, their populations can become weaker and less healthy over time."
+        },
+        {
+          "word": "donate",
+          "pos": "v.",
+          "zh": "捐贈",
+          "match": "donated",
+          "example": "The total budget was about $114 million, and the foundation of Wallis Annenberg donated $25 million of it."
+        },
+        {
+          "word": "motion-activated",
+          "pos": "adj.",
+          "zh": "動作感應的",
+          "match": "motion-activated",
+          "example": "A motion-activated camera has already recorded the first visitor."
+        },
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "捕捉；拍到",
+          "match": "captured",
+          "example": "In November, it captured a lone coyote that is believed to be the first mammal to cross the bridge."
+        },
+        {
+          "word": "model",
+          "pos": "n.",
+          "zh": "典範；模範",
+          "match": "model",
+          "example": "Supporters say the crossing shows how large cities can make room for nature, and that it could become a model for other busy regions."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx21elvnrcdj",
+          "word": "under way",
+          "match": "under way",
+          "zh": "進行中",
+          "kind": "review"
+        },
+        {
+          "id": "mx21hd0d040z",
+          "word": "beneath",
+          "match": "beneath",
+          "zh": "在…之下",
+          "kind": "review"
+        },
+        {
+          "id": "mwmbv4t6wwcq",
+          "word": "seemingly",
+          "match": "seemingly",
+          "zh": "表面上；看似",
+          "kind": "review"
+        },
+        {
+          "id": "mwmbxtx0g0t6",
+          "word": "dilemma",
+          "match": "dilemma",
+          "zh": "兩難困境",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Business",
+      "topic": "foxconn-monthly-revenue-cloud-networking-surge",
+      "story_date": "2026-12-05",
+      "title": "Hon Hai Reports Record November Sales as AI Demand Stays Strong",
+      "title_zh": "鴻海11月營收創同期新高，AI需求持續強勁",
+      "paragraphs": [
+        "Hon Hai Precision Industry, the Taiwanese company better known as Foxconn, said on Saturday that its sales in November were the highest ever recorded for that month. Consolidated revenue reached NT$1.26 trillion, or about US$38.1 billion, which was 49.33 percent higher than a year earlier.",
+        "Hon Hai is one of the world's largest electronics manufacturers, assembling iPhones and building servers for the AI boom. Investors watch its monthly sales closely because they offer an early signal of how strong demand is before quarterly earnings are released.",
+        "Compared with October, however, sales slipped 3.40 percent. The monthly dip was small, and the company said its business remained healthy across the board.",
+        "All four of Hon Hai's main business groups grew from a year earlier. Strong demand for artificial intelligence bolstered its cloud and networking products, which rose sharply from October. Higher prices and stronger shipments also lifted its smart consumer electronics group, even though that group dipped slightly from the previous month.",
+        "For the first eleven months of the year, sales rose 41.44 percent to NT$10.24 trillion. Looking ahead, Hon Hai expects fourth-quarter sales to grow significantly from both the previous quarter and the same period last year. It pointed to continued AI demand and the year-end peak season for the technology industry.",
+        "Not every Taiwanese supplier enjoyed the same momentum. Largan Precision, which makes camera lenses, reported November sales of NT$4.979 billion, down 6 percent from a year earlier. Its sales for the first eleven months were only 0.32 percent above last year's level, so its growth trailed Hon Hai's by a wide margin. Largan also said it expects shipments to weaken in December."
+      ],
+      "paragraphs_zh": [
+        "以Foxconn（富士康）之名更廣為人知的台灣企業鴻海精密工業週六表示，11月營收創下歷年同月新高。合併營收達1.26兆元新台幣（約381億美元），較去年同期成長49.33%。",
+        "鴻海是全球最大的電子製造商之一，負責組裝iPhone，也為AI熱潮打造伺服器。投資人密切關注其每月營收，因為這能在季度財報公布前，提早反映需求有多強勁。",
+        "不過，與10月相比，營收下滑了3.40%。單月的跌幅不大，公司表示整體業務依然穩健。",
+        "鴻海四大主要事業群營收都較去年同期成長。對人工智慧的強勁需求提振了雲端與網路產品，其營收較10月大幅成長。價格上揚與出貨增強也帶動了智慧消費性電子事業群，儘管該事業群較上個月略為下滑。",
+        "今年前11個月，營收成長41.44%，達到10.24兆元新台幣。展望未來，鴻海預期第四季營收將較上一季和去年同期都顯著成長，並指出AI需求持續，加上科技業的年終旺季。",
+        "並非每家台灣供應商都享有同樣的動能。生產相機鏡頭的大立光公布11月營收為49.79億元新台幣，較去年同期下滑6%。其前11個月營收僅比去年同期增加0.32%，成長幅度遠遠落後鴻海。大立光還表示，預期12月出貨量將減弱。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612050011"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "consolidated",
+          "pos": "adj.",
+          "zh": "合併的",
+          "match": "Consolidated",
+          "example": "Consolidated revenue reached NT$1.26 trillion, or about US$38.1 billion, which was 49.33 percent higher than a year earlier."
+        },
+        {
+          "word": "revenue",
+          "pos": "n.",
+          "zh": "營收",
+          "match": "revenue",
+          "example": "Consolidated revenue reached NT$1.26 trillion, or about US$38.1 billion, which was 49.33 percent higher than a year earlier."
+        },
+        {
+          "word": "slip",
+          "pos": "v.",
+          "zh": "下滑",
+          "match": "slipped",
+          "example": "Compared with October, however, sales slipped 3.40 percent."
+        },
+        {
+          "word": "across the board",
+          "pos": "phr.",
+          "zh": "全面地；各方面",
+          "match": "across the board",
+          "example": "The monthly dip was small, and the company said its business remained healthy across the board."
+        },
+        {
+          "word": "shipment",
+          "pos": "n.",
+          "zh": "出貨；貨運",
+          "match": "shipments",
+          "example": "Higher prices and stronger shipments also lifted its smart consumer electronics group, even though that group dipped slightly from the previous month."
+        },
+        {
+          "word": "significantly",
+          "pos": "adv.",
+          "zh": "顯著地",
+          "match": "significantly",
+          "example": "Looking ahead, Hon Hai expects fourth-quarter sales to grow significantly from both the previous quarter and the same period last year."
+        },
+        {
+          "word": "peak season",
+          "pos": "phr.",
+          "zh": "旺季",
+          "match": "peak season",
+          "example": "It pointed to continued AI demand and the year-end peak season for the technology industry."
+        },
+        {
+          "word": "supplier",
+          "pos": "n.",
+          "zh": "供應商",
+          "match": "supplier",
+          "example": "Not every Taiwanese supplier enjoyed the same momentum."
+        },
+        {
+          "word": "momentum",
+          "pos": "n.",
+          "zh": "動能；氣勢",
+          "match": "momentum",
+          "example": "Not every Taiwanese supplier enjoyed the same momentum."
+        },
+        {
+          "word": "weaken",
+          "pos": "v.",
+          "zh": "減弱；轉弱",
+          "match": "weaken",
+          "example": "Largan also said it expects shipments to weaken in December."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwmbv8x4olw3",
+          "word": "bolster",
+          "match": "bolstered",
+          "zh": "提振；增強",
+          "kind": "review"
+        },
+        {
+          "id": "mx20ip4qz45f",
+          "word": "trail",
+          "match": "trailed",
+          "zh": "落後",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "argentina-senate-online-gambling-ban",
+      "story_date": "2026-11-26",
+      "title": "Argentina Moves to Rein In Online Betting With a Sweeping Ban",
+      "title_zh": "阿根廷以全面禁令箝制線上博弈",
+      "paragraphs": [
+        "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024. The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber.",
+        "Health experts around the world have warned that smartphone betting apps make gambling easier to start and harder to stop, and that teenagers are particularly vulnerable to addiction. Supporters of the new law argued that young people needed protection from exactly that danger.",
+        "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity. It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos.",
+        "The penalties are punitive. Fines are raised by half when minors are involved, and running an unlicensed gambling operation can now carry a prison term of three to eight years. The government has 120 days to draft the regulations that will give the law its teeth.",
+        "Why did a measure that had lain dormant for so long suddenly pass? Al Jazeera reported that political insiders credited, in part, a recent visit by Pope Leo XIV with galvanizing the stalled legislation. Whatever the catalyst, a unanimous vote suggests that few lawmakers wished to be seen defending the industry.",
+        "Enforcement will be the real test. Despite the unanimous congressional backing, online platforms are notoriously hard to police, and regulators will face intense scrutiny over whether they can stop operators and teenagers from circumventing the new rules."
+      ],
+      "paragraphs_zh": [
+        "阿根廷參議院一致投票通過，對線上賭博施加全面性的限制，結束了自2024年起拖延至今的立法長跑。這項於11月下旬舉行的72比0表決，讓一項在當年通過眾議院、卻在參議院停滯不前的法案起死回生。",
+        "全球的健康專家都曾警告，手機賭博應用程式讓賭博更容易開始、更難戒除，而青少年特別容易成癮。新法的支持者主張，年輕人需要受到保護，免於這種危險。",
+        "該法律禁止未滿18歲者使用博弈平台，並要求業者採用生物辨識檢查來驗證用戶的年齡與身分。它也禁止在網路、社群媒體、電視、廣播、平面媒體和戶外看板上為線上賭博做廣告、宣傳與贊助，這項措施對運動球隊影響深遠，因為他們的球衣長期印有博弈標誌。",
+        "處罰相當嚴厲。涉及未成年人時罰款加重一半，經營未經許可的賭博業務現在可處三至八年徒刑。政府有120天的時間草擬施行細則，讓這部法律真正具有約束力。",
+        "為什麼一項長期擱置的措施會突然過關？半島電視台報導，政界人士部分歸功於教宗良十四世（Leo XIV）近期的訪問，認為這推動了停滯的立法。無論催化劑是什麼，一致通過的結果顯示，很少有議員願意被視為在替這個產業辯護。",
+        "執行才是真正的考驗。儘管獲得國會一致支持，線上平台向來難以管理，監管機關將面臨嚴格審視，看它們能否阻止業者和青少年規避新規定。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay"
+        },
+        {
+          "name": "Buenos Aires Times",
+          "url": "https://batimes.com.ar/news/argentina/argentina-bans-online-betting-by-minors-gambling-sponsorship-on-sports-kits.phtml"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "saga",
+          "pos": "n.",
+          "zh": "（冗長的）事件；長期紛爭",
+          "match": "saga",
+          "example": "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024."
+        },
+        {
+          "word": "languish",
+          "pos": "v.",
+          "zh": "停滯；被擱置",
+          "match": "languish",
+          "example": "The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber."
+        },
+        {
+          "word": "oblige",
+          "pos": "v.",
+          "zh": "要求；迫使",
+          "match": "obliges",
+          "example": "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity."
+        },
+        {
+          "word": "deploy",
+          "pos": "v.",
+          "zh": "採用；部署",
+          "match": "deploy",
+          "example": "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity."
+        },
+        {
+          "word": "biometric",
+          "pos": "adj.",
+          "zh": "生物辨識的",
+          "match": "biometric",
+          "example": "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity."
+        },
+        {
+          "word": "far-reaching",
+          "pos": "adj.",
+          "zh": "影響深遠的",
+          "match": "far-reaching",
+          "example": "It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos."
+        },
+        {
+          "word": "punitive",
+          "pos": "adj.",
+          "zh": "懲罰性的；嚴厲的",
+          "match": "punitive",
+          "example": "The penalties are punitive."
+        },
+        {
+          "word": "dormant",
+          "pos": "adj.",
+          "zh": "休眠的；擱置的",
+          "match": "dormant",
+          "example": "Why did a measure that had lain dormant for so long suddenly pass?"
+        },
+        {
+          "word": "galvanize",
+          "pos": "v.",
+          "zh": "激勵；推動",
+          "match": "galvanizing",
+          "example": "Al Jazeera reported that political insiders credited, in part, a recent visit by Pope Leo XIV with galvanizing the stalled legislation."
+        },
+        {
+          "word": "catalyst",
+          "pos": "n.",
+          "zh": "催化劑；導火線",
+          "match": "catalyst",
+          "example": "Whatever the catalyst, a unanimous vote suggests that few lawmakers wished to be seen defending the industry."
+        },
+        {
+          "word": "notoriously",
+          "pos": "adv.",
+          "zh": "惡名昭彰地；眾所周知地",
+          "match": "notoriously",
+          "example": "Despite the unanimous congressional backing, online platforms are notoriously hard to police, and regulators will face intense scrutiny over whether they can stop operators and teenagers from circumventing the new rules."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwmbfx8ij5gb",
+          "word": "congressional",
+          "match": "congressional",
+          "zh": "國會的",
+          "kind": "review"
+        },
+        {
+          "id": "mwmbfzf5zekf",
+          "word": "scrutiny",
+          "match": "scrutiny",
+          "zh": "嚴格審查",
+          "kind": "review"
+        },
+        {
+          "id": "mwmb3q6jeb1b",
+          "word": "circumvent",
+          "match": "circumventing",
+          "zh": "規避",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwm0vtq3prhw",
+      "word": "degradation",
+      "pos": "n.",
+      "zh": "劣化；性能下降",
+      "match": "degradation",
+      "example": "Users reported a temporary degradation in service during the software update.",
+      "example_zh": "用戶回報在軟體更新期間，服務出現暫時性的效能下降。",
+      "context": "The agency said it had experienced temporary degradation during scheduled routine maintenance, and CNN's sources said there was no evidence of a cyberattack.",
+      "source": "2026-11-18#2"
+    },
+    {
+      "id": "mwm0xep90urx",
+      "word": "bizarre",
+      "pos": "adj.",
+      "zh": "怪異的；離奇的",
+      "match": "bizarre",
+      "example": "Investors were puzzled by the bizarre decision to cancel the merger at the last minute.",
+      "example_zh": "投資人對最後一刻取消合併的離奇決定感到困惑。",
+      "context": "One analyst described the mix as a compounding of bizarre stories.",
+      "source": "2026-11-18#2"
+    },
+    {
+      "id": "mwm11vqpfgqm",
+      "word": "beat",
+      "pos": "v.",
+      "zh": "優於（預期）；擊敗",
+      "match": "beat",
+      "example": "The retailer beat analysts' expectations for quarterly profit.",
+      "example_zh": "這家零售商的季度獲利優於分析師預期。",
+      "context": "Home Depot dropped nearly 3% even though it beat expectations for earnings and revenue, because its cautious full-year outlook disappointed some investors.",
+      "source": "2026-11-18#2"
+    },
+    {
+      "id": "mwm6herukmt2",
+      "word": "barrel",
+      "pos": "n.",
+      "zh": "桶（石油計量單位）",
+      "match": "barrel",
+      "example": "Crude oil rose to $85 a barrel after the supply report.",
+      "example_zh": "在供應報告公布後，原油價格升至每桶85美元。",
+      "context": "Oil prices edged lower, with Brent crude down 0.71% to $92.44 a barrel.",
+      "source": "2026-11-18#2"
+    },
+    {
+      "id": "mwm8aj8oq4l4",
+      "word": "interim",
+      "pos": "adj.",
+      "zh": "暫時的；過渡性的",
+      "match": "interim",
+      "example": "The board named an interim chief executive while it searched for a permanent leader.",
+      "example_zh": "董事會在尋找正式領導人期間，任命了一位代理執行長。",
+      "context": "On Monday, the Commerce Department's Bureau of Industry and Security announced an interim final rule meant to stop Chinese companies from remotely accessing advanced AI chips.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mwmb7im6qwnt",
+      "word": "verbally",
+      "pos": "adv.",
+      "zh": "口頭上地",
+      "match": "verbally",
+      "example": "The manager verbally agreed to the schedule, but nothing was put in writing.",
+      "example_zh": "經理口頭同意了這個時程，但沒有任何書面紀錄。",
+      "context": "It has also said it will not sell chips to customers who rent out more than half of their processors to Chinese firms, and the Financial Times reported that it verbally told data-center clients to direct at least 51% of their services to non-Chinese customers under future contracts.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mwmbusdv7gxj",
+      "word": "shakeup",
+      "pos": "n.",
+      "zh": "大改組；人事大調整",
+      "match": "shakeup",
+      "example": "The shakeup at the bank included the departure of three senior executives.",
+      "example_zh": "這家銀行的大改組包括三位高階主管離職。",
+      "context": "On Sunday, Treasury Secretary Scott Bessent called for a dramatic shakeup at the company following the departure of Jensen Huang as chief executive, and questioned whether it had pushed seemingly illicit sales to bolster revenue.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mwmbxbjivpft",
+      "word": "testify",
+      "pos": "v.",
+      "zh": "作證",
+      "match": "testify",
+      "example": "The former employee will testify before the committee next week.",
+      "example_zh": "這位前員工下週將在委員會面前作證。",
+      "context": "Huang has been asked to testify before the Senate Banking Committee on December 3.",
+      "source": "2026-11-18#3"
+    },
+    {
+      "id": "mx20brcaozqq",
+      "word": "inaugural",
+      "pos": "adj.",
+      "zh": "首次的；首屆的",
+      "match": "inaugural",
+      "example": "The company held its inaugural conference for investors in Singapore.",
+      "example_zh": "該公司在新加坡舉辦了首屆投資人大會。",
+      "context": "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20f3nsmyzf",
+      "word": "title",
+      "pos": "n.",
+      "zh": "冠軍頭銜；稱號",
+      "match": "title",
+      "example": "The young player won her first national title on Sunday.",
+      "example_zh": "這位年輕選手週日贏得了她的第一個全國冠軍頭銜。",
+      "context": "It was Hsu's third title of 2026, after the Taiwan Tengen and the Taiwan Meijin.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20gec34f4q",
+      "word": "edition",
+      "pos": "n.",
+      "zh": "屆；版本",
+      "match": "edition",
+      "example": "This year's edition of the trade fair attracted record crowds.",
+      "example_zh": "今年這一屆的貿易展吸引了創紀錄的人潮。",
+      "context": "Hsu won the last eight editions of that event.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20m08rf0u7",
+      "word": "dementia",
+      "pos": "n.",
+      "zh": "失智症",
+      "match": "dementia",
+      "example": "Doctors are studying how exercise might lower the risk of dementia.",
+      "example_zh": "醫師正在研究運動如何可能降低罹患失智症的風險。",
+      "context": "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx20nzyajyy8",
+      "word": "chronic",
+      "pos": "adj.",
+      "zh": "長期的；慢性的",
+      "match": "Chronic",
+      "example": "Chronic shortages of workers have slowed production at the factory.",
+      "example_zh": "長期的人力短缺拖慢了工廠的生產。",
+      "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx21ejk7s856",
+      "word": "halt",
+      "pos": "n.",
+      "zh": "停止；中止",
+      "match": "halt",
+      "example": "Heavy snow brought flights to a halt across the region.",
+      "example_zh": "大雪讓整個地區的班機全面停飛。",
+      "context": "The precise timing of the next glaciation has long been an unsettled question, but a new study in the journal Science suggests that, in one corner of the Arctic, the early stages of such a shift may already have been under way before human activity brought them to a halt.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx21gyr6m8mg",
+      "word": "retreat",
+      "pos": "v.",
+      "zh": "退縮；後退",
+      "match": "retreated",
+      "example": "Share prices retreated after a strong week of gains.",
+      "example_zh": "在連漲一週後，股價回檔。",
+      "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx21m08nnsvx",
+      "word": "attribute to",
+      "pos": "phr.",
+      "zh": "歸因於",
+      "match": "attributes",
+      "example": "The report attributes the rise in prices to higher shipping costs.",
+      "example_zh": "報告將價格上漲歸因於運費上升。",
+      "context": "The study attributes that reversal to warming caused by humans.",
+      "source": "2026-11-29#3"
+    }
+  ]
+}
