@@ -31,11 +31,17 @@ const CJK_RE = /[㐀-鿿]/;
 // ---------- Gemini ----------
 
 class GeminiError extends Error {
-  constructor(message, kind) {
+  constructor(message, kind, detail) {
     super(message);
-    this.kind = kind; // "key" | "quota" | "model" | "busy" | "network" | "answer"
+    this.kind = kind; // "key" | "denied" | "quota" | "model" | "bad" | "busy" | "network" | "answer"
+    this.detail = detail || ""; // Google's own status and message, shown in small print
   }
 }
+
+const GEMINI_MODELS_KEY = "de_gemini_models"; // the key's usable models, best first
+// Errors after which the same request is tried on the next model.
+const GEMINI_FALLBACK = ["busy", "quota", "model", "bad"];
+const GEMINI_MAX_MODELS = 4;
 
 function getGeminiKey() {
   try {
@@ -45,13 +51,16 @@ function getGeminiKey() {
   }
 }
 
-function setGeminiKey(key, model) {
+// Saves the key with its ranked model list (the first is used); no key clears all three.
+function setGeminiKey(key, models) {
   try {
     if (key) {
       localStorage.setItem(GEMINI_KEY, key);
-      localStorage.setItem(GEMINI_MODEL_KEY, model || "");
+      localStorage.setItem(GEMINI_MODELS_KEY, JSON.stringify(models || []));
+      localStorage.setItem(GEMINI_MODEL_KEY, (models || [])[0] || "");
     } else {
       localStorage.removeItem(GEMINI_KEY);
+      localStorage.removeItem(GEMINI_MODELS_KEY);
       localStorage.removeItem(GEMINI_MODEL_KEY);
     }
     return true;
@@ -68,6 +77,21 @@ function getGeminiModel() {
   }
 }
 
+function setGeminiModel(model) {
+  try {
+    localStorage.setItem(GEMINI_MODEL_KEY, model);
+  } catch (e) {}
+}
+
+function getGeminiModels() {
+  try {
+    const list = JSON.parse(localStorage.getItem(GEMINI_MODELS_KEY) || "[]");
+    return Array.isArray(list) ? list : [];
+  } catch (e) {
+    return [];
+  }
+}
+
 async function geminiFetch(path, key, body) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), GEMINI_TIMEOUT_MS);
@@ -80,22 +104,26 @@ async function geminiFetch(path, key, body) {
       signal: ctrl.signal,
     });
   } catch (e) {
+    if (e.name === "AbortError") throw new GeminiError("Gemini 太久沒有回應", "busy", "timeout");
     throw new GeminiError(navigator.onLine ? "連不上 Gemini，請稍後再試" : "離線中，連上網路後再試", "network");
   } finally {
     clearTimeout(timer);
   }
   if (res.ok) return res.json();
-  let detail = "";
+  let info = {};
   try {
-    detail = JSON.stringify(await res.json());
+    info = (await res.json()).error || {};
   } catch (e) {}
-  if (res.status === 429) throw new GeminiError("Gemini 免費額度暫時用完了，過一會兒（或明天）再試", "quota");
-  if (res.status === 404) throw new GeminiError("這個 Gemini 模型已停用", "model");
-  if (res.status === 401 || res.status === 403 || /API_KEY_INVALID|API key/i.test(detail)) {
-    throw new GeminiError("Gemini 金鑰無效，請到設定重新貼上", "key");
+  const detail = (res.status + " " + (info.status || "") + (info.message ? "：" + info.message : "")).trim().slice(0, 220);
+  const all = JSON.stringify(info);
+  if (res.status === 401 || /API_KEY_INVALID|API key not valid|API key expired/i.test(all)) {
+    throw new GeminiError("Gemini 金鑰無效，請到設定重新貼上", "key", detail);
   }
-  if (res.status >= 500) throw new GeminiError("Gemini 忙碌中，請稍後再試", "busy");
-  throw new GeminiError("Gemini 回覆錯誤（" + res.status + "）", "answer");
+  if (res.status === 403) throw new GeminiError("Gemini 拒絕了這個請求", "denied", detail);
+  if (res.status === 429) throw new GeminiError("Gemini 免費額度暫時用完了，過一會兒（或明天）再試", "quota", detail);
+  if (res.status === 404) throw new GeminiError("這個 Gemini 模型無法使用", "model", detail);
+  if (res.status >= 500) throw new GeminiError("Gemini 忙碌中，請稍後再試", "busy", detail);
+  throw new GeminiError("Gemini 不接受這個請求", "bad", detail);
 }
 
 // The text models this key may call, without the "models/" prefix.
@@ -110,56 +138,87 @@ function versionOf(name) {
   return (name.match(/\d+(\.\d+)?/) || ["0"])[0].split(".").map(Number);
 }
 
-function pickGeminiModel(names) {
-  for (const p of GEMINI_PREFER) if (names.includes(p)) return p;
-  const flash = names.filter((n) => /^gemini-\d+(\.\d+)?-flash(-lite)?$/.test(n)).sort((a, b) => {
+// Usable text models, best first: the preferred list, then other stable
+// Flash models, newest first (plain Flash before Lite).
+function rankGeminiModels(names) {
+  const usable = names.filter((n) => /^gemini-/.test(n) && !/image|tts|live|audio|embed|native|computer|robotics/.test(n));
+  const preferred = GEMINI_PREFER.filter((p) => usable.includes(p));
+  const flash = usable.filter((n) => !preferred.includes(n) && /flash/.test(n) && !/preview|exp/.test(n)).sort((a, b) => {
     const [a1, a2 = 0] = versionOf(a);
     const [b1, b2 = 0] = versionOf(b);
-    return b1 - a1 || b2 - a2 || a.length - b.length; // newest; plain flash before lite
+    return b1 - a1 || b2 - a2 || a.length - b.length;
   });
-  return flash[0] || names.find((n) => /flash/.test(n) && !/image|tts|live|audio|embed|preview/.test(n)) || "";
+  return [...preferred, ...flash];
 }
 
-async function chooseGeminiModel(key) {
-  const model = pickGeminiModel(await geminiModels(key));
-  if (!model) throw new GeminiError("這組金鑰找不到可用的 Gemini 文字模型", "model");
-  return model;
+async function chooseGeminiModels(key) {
+  const models = rankGeminiModels(await geminiModels(key));
+  if (!models.length) throw new GeminiError("這組金鑰找不到可用的 Gemini 文字模型", "model");
+  return models;
 }
+
+function readGemini(data, json) {
+  const parts = data.candidates?.[0]?.content?.parts || [];
+  const text = parts.filter((p) => typeof p.text === "string" && !p.thought).map((p) => p.text).join("").trim();
+  if (!text) {
+    const why = data.candidates?.[0]?.finishReason || data.promptFeedback?.blockReason || "";
+    throw new GeminiError("Gemini 沒有回答，請再試一次", "answer", why);
+  }
+  if (!json) return text;
+  try {
+    return JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ""));
+  } catch (e) {
+    throw new GeminiError("Gemini 的回答格式不對，請再試一次", "answer", text.slice(0, 120));
+  }
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // One request: a system prompt and one user message. With json, the reply is
-// parsed as JSON. A retired model is replaced once and the call retried.
-async function gemini(system, user, json, retried) {
+// parsed as JSON. The current model is tried first (a busy one twice); when
+// it is busy, out of quota, retired or refuses the request, the next model
+// in the key's list is tried, and the one that answers becomes the current
+// model. The error thrown at the end names every model tried.
+async function gemini(system, user, json) {
   const key = getGeminiKey();
   if (!key) throw new GeminiError("還沒設定 Gemini 金鑰", "key");
-  let model = getGeminiModel();
-  if (!model) {
-    model = await chooseGeminiModel(key);
-    setGeminiKey(key, model);
+  let models = getGeminiModels();
+  if (!models.length) {
+    models = await chooseGeminiModels(key);
+    setGeminiKey(key, models);
   }
+  const current = getGeminiModel();
+  const order = [current, ...models.filter((m) => m !== current)].filter(Boolean).slice(0, GEMINI_MAX_MODELS);
   const body = {
     systemInstruction: { parts: [{ text: system }] },
     contents: [{ role: "user", parts: [{ text: user }] }],
     generationConfig: json ? { responseMimeType: "application/json" } : {},
   };
-  let data;
-  try {
-    data = await geminiFetch("models/" + encodeURIComponent(model) + ":generateContent", key, body);
-  } catch (e) {
-    if (e.kind === "model" && !retried) {
-      setGeminiKey(key, "");
-      return gemini(system, user, json, true);
+  const tried = [];
+  let last;
+  for (const model of order) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const data = await geminiFetch("models/" + encodeURIComponent(model) + ":generateContent", key, body);
+        const result = readGemini(data, json);
+        if (model !== current) setGeminiModel(model);
+        return result;
+      } catch (e) {
+        last = e;
+        if (e.kind === "busy" && attempt === 0) {
+          await sleep(1500);
+          continue;
+        }
+        break;
+      }
     }
-    throw e;
+    tried.push(model + "：" + (last.detail || last.kind));
+    if (!GEMINI_FALLBACK.includes(last.kind)) break;
   }
-  const parts = data.candidates?.[0]?.content?.parts || [];
-  const text = parts.filter((p) => typeof p.text === "string" && !p.thought).map((p) => p.text).join("").trim();
-  if (!text) throw new GeminiError("Gemini 沒有回答，請再試一次", "answer");
-  if (!json) return text;
-  try {
-    return JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ""));
-  } catch (e) {
-    throw new GeminiError("Gemini 的回答格式不對，請再試一次", "answer");
-  }
+  if (last.kind === "model") setGeminiKey(key, []); // the list is stale: fetch it again next time
+  if (tried.length > 1) last.message = last.message.replace(/，請稍後再試$/, "") + "（試了 " + tried.length + " 個模型）";
+  last.detail = tried.join("\n");
+  throw last;
 }
 
 // Asks for the Gemini key in a dialog. Resolves true once a working key is saved.
@@ -180,14 +239,14 @@ function askGeminiKey() {
       const key = input.value.trim();
       if (!key) return;
       status.textContent = "確認中…";
-      let model;
+      let models;
       try {
-        model = await chooseGeminiModel(key);
+        models = await chooseGeminiModels(key);
       } catch (e) {
         status.textContent = e.kind === "key" ? "這組金鑰無法使用，請確認是否複製完整。" : e.message;
         return;
       }
-      if (!setGeminiKey(key, model)) {
+      if (!setGeminiKey(key, models)) {
         status.textContent = "這個瀏覽器無法儲存金鑰（可能是無痕模式）。";
         return;
       }
@@ -545,7 +604,7 @@ function practiceSection(date, dayData) {
           try {
             await fn();
           } catch (e) {
-            errors[key] = e.message || "發生錯誤，請再試一次";
+            errors[key] = (e.message || "發生錯誤，請再試一次") + (e.detail ? "\n" + e.detail : "");
             if (onFail) onFail();
             if (e.kind === "key") setGeminiKey("");
           }
@@ -565,10 +624,29 @@ function practiceSection(date, dayData) {
 // ---------- Settings ----------
 
 function practiceSettingsGroup() {
-  const group = settingGroup("💬 對話練習（Gemini）", settingRow("Gemini 金鑰", null, null));
+  const test = button("btn", "測試連線", async () => {
+    test.disabled = true;
+    testNote.textContent = "測試中…（可能要試幾個模型，最多約 1 分鐘）";
+    testNote.classList.remove("err");
+    try {
+      await gemini("You are a connection test. Reply with exactly: OK", "Test", false);
+      testNote.textContent = "✅ 連線正常，使用模型：" + getGeminiModel();
+    } catch (e) {
+      testNote.textContent = "❌ " + e.message + (e.detail ? "\n" + e.detail : "");
+      testNote.classList.add("err");
+      if (e.kind === "key") setGeminiKey("");
+    }
+    test.disabled = false;
+    drawRow();
+  });
+  const testNote = el("span", "set-note set-test", "送出一個很短的請求，確認 Gemini 能正常回答");
+  const testRow = settingRow("連線測試", null, test);
+  testRow.querySelector(".set-text").append(testNote);
+  const group = settingGroup("💬 對話練習（Gemini）", settingRow("Gemini 金鑰", null, null), testRow);
   const row = group.querySelector(".set-row");
   function drawRow() {
     const has = !!getGeminiKey();
+    testRow.hidden = !has;
     row.querySelector(".set-note")?.remove();
     row.querySelector(".btn")?.remove();
     const model = getGeminiModel();

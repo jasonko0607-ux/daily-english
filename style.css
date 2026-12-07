@@ -499,3 +499,7 @@ a.card.review-card { margin-top: 28px; }
 .pr-status:empty { min-height: 0; }
 .pr-status.err { color: var(--danger); }
 .modal-steps { margin: 0 0 12px; padding-left: 1.3em; font-size: 15px; }
+.pr-status, .set-test { white-space: pre-line; overflow-wrap: anywhere; }
+.pr-status.err { text-align: left; }
+.set-test.err { color: var(--danger); }
+.set-row[hidden] { display: none; }
