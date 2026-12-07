@@ -540,5 +540,44 @@
       "context": "The suit alleges that the founders deliberately courted controversy, calculating that the publicity would outweigh any legal consequences and, in effect, treating a violation as a marketing expense.",
       "source": "2026-11-19#3"
     }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在一家常去的咖啡店排隊，輪到你點餐了。店員很友善，想知道你今天要喝什麼。",
+      "role": "Barista",
+      "opener": "Hi there! What can I get started for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I get it ...?",
+        "Do you have anything ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "週末計畫",
+      "scenario_zh": "星期五下班前，同事在茶水間問你這個週末有什麼打算。",
+      "role": "Coworker",
+      "opener": "Any big plans for the weekend?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你喜歡看哪種運動比賽？",
+      "scenario_zh": "朋友剛看到林郁婷奪得世界拳擊盃金牌的新聞，問你平常會不會看運動比賽、喜歡哪位運動員。",
+      "role": "Friend",
+      "opener": "Did you hear Lin Yu-ting won gold at the World Boxing Cup? Do you usually watch sports?",
+      "hints": [
+        "I usually watch ...",
+        "I'm a big fan of ... because ...",
+        "Not really, but ..."
+      ]
+    }
   ]
 }
