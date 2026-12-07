@@ -5396,9 +5396,10 @@
       "context": "The figures underline how stubbornly the epidemic has resisted containment.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "頑固地；執拗地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "stubbornly"
     },
     {
       "id": "mxdj2oc1ljtf",
@@ -5406,9 +5407,10 @@
       "context": "The figures underline how stubbornly the epidemic has resisted containment.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "遏制；圍堵",
+      "pos": "n.",
+      "reviews": [],
+      "base": "containment"
     },
     {
       "id": "mxdj32ygnfkf",
@@ -5416,9 +5418,10 @@
       "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "毀滅性的；極具破壞力的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "devastating"
     },
     {
       "id": "mxdj36pwgc7c",
@@ -5426,9 +5429,10 @@
       "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "疫情；流行病",
+      "pos": "n.",
+      "reviews": [],
+      "base": "epidemic"
     },
     {
       "id": "mxdj3e93fes8",
@@ -5436,9 +5440,10 @@
       "context": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "構成；被認定為",
+      "pos": "v.",
+      "reviews": [],
+      "base": "constitute"
     },
     {
       "id": "mxdj3l747lyr",
@@ -5446,9 +5451,10 @@
       "context": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "重申；再次確認",
+      "pos": "v.",
+      "reviews": [],
+      "base": "reaffirm"
     }
   ]
 }
