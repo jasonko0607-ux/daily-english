@@ -5278,9 +5278,10 @@
       "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
       "article": "2026-12-07#1",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "主動權；主動性",
+      "pos": "n.",
+      "reviews": [],
+      "base": "initiative"
     },
     {
       "id": "mxdegikp9533",
@@ -5288,9 +5289,10 @@
       "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
       "article": "2026-12-07#1",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "反擊；反攻",
+      "pos": "n.",
+      "reviews": [],
+      "base": "counterattack"
     }
   ]
 }
