@@ -3838,7 +3838,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "urge",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-07",
+          "context": "Tseng said the team had originally planned to skip the Finals, but he urged Lin to make one last push to end the season.",
+          "article": "2026-12-07#1"
+        }
+      ],
+      "cycle_start": "2026-12-07"
     },
     {
       "id": "mx5jxq4tynx1",
