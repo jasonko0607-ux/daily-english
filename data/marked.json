@@ -5319,9 +5319,10 @@
       "context": "He could not say how many graphics chips Megaspeed and its affiliates had bought, or who Nvidia's largest commercial customer in Southeast Asia was.",
       "article": "2026-12-07#2",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "關係企業；附屬公司",
+      "pos": "n.",
+      "reviews": [],
+      "base": "affiliate"
     },
     {
       "id": "mxdibyksv8fg",
@@ -5329,9 +5330,10 @@
       "context": "He also could not confirm when Nvidia stopped selling to the company, saying only that it was eventually placed on a \"no-sell\" list.",
       "article": "2026-12-07#2",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "最終；終於",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "eventually"
     }
   ]
 }
