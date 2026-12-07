@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "lin-yu-ting-world-boxing-cup-finals-gold",
+      "story_date": "2026-12-04",
+      "title": "Lin Yu-ting Wins Her First World Boxing Cup Finals Gold",
+      "title_zh": "林郁婷首奪世界拳擊盃總決賽金牌",
+      "paragraphs": [
+        "Taiwanese boxer Lin Yu-ting won the women's 60 kg title at the World Boxing Cup Finals in Tashkent, Uzbekistan, on Thursday. It was her first gold medal at the season-ending event. She defeated Sitora Turdibekova, a local favorite, by a unanimous 5-0 decision, with all five judges giving all three rounds to Lin.",
+        "Lin had a comfortable lead after two rounds, but her coach, Tseng Tzu-chiang, encouraged her to keep pushing. She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks. Tseng introduced this change in style after the Asian Games, where Lin had also beaten Turdibekova in the semifinals.",
+        "The victory adds to the gold Lin won at the Asian Games in Aichi-Nagoya, Japan, in early October. It also means Taiwan has won a gold medal at the Finals for the third year in a row, after Huang Hsiao-wen in 2024 and Chen Nien-chin in 2025. Lin won the women's 57 kg gold at the 2024 Paris Olympics, but she then could not compete internationally for 19 months. She was cleared to return in March 2026 after a gender eligibility test.",
+        "Tseng said the team had originally planned to skip the Finals, but he urged Lin to make one last push to end the season. He believes she still needs to improve her tactics and physical conditioning, because her height gives her a higher center of gravity, which reduces her punching power. After a rest in December, Lin will start winter training in January. She is due to compete at the World Championships in Kazakhstan in April, and reaching the semifinals there would secure her a place at the 2028 Los Angeles Olympics."
+      ],
+      "paragraphs_zh": [
+        "台灣拳擊選手林郁婷週四在烏茲別克塔什干舉行的世界拳擊盃總決賽中，奪得女子60公斤級冠軍。這是她首次在這項季末賽事中摘金。她以5比0的一致判定擊敗當地人氣選手西托拉．圖爾迪別科娃，五位裁判全數將三個回合都判給林郁婷。",
+        "林郁婷在兩回合後取得輕鬆領先，但她的教練曾自強仍鼓勵她持續進攻。她的打法比平常更具侵略性，主動掌握節奏，而不是主要靠單拳和反擊。曾自強是在亞運之後引進這項風格改變的；林郁婷在亞運準決賽中也曾擊敗圖爾迪別科娃。",
+        "這場勝利為林郁婷十月初在日本愛知名古屋亞運奪下的金牌再添佳績。這也意味著台灣連續第三年在總決賽拿下金牌，前兩年分別是2024年的黃筱雯和2025年的陳念琴。林郁婷在2024年巴黎奧運拿下女子57公斤級金牌，但此後有19個月無法參加國際賽事。她在2026年3月通過性別資格檢測後獲准復出。",
+        "曾自強表示，團隊原本打算放棄總決賽，但他力勸林郁婷為這個賽季做最後一次衝刺。他認為她在戰術和體能方面仍需加強，因為她身高較高、重心也較高，會削弱出拳力道。十二月休息之後，林郁婷將於一月展開冬訓。她預定四月在哈薩克出戰世界錦標賽，若能打進四強，就能確保取得2028年洛杉磯奧運的參賽資格。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/sports/202612040004"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unanimous",
+          "pos": "adj.",
+          "zh": "一致的；全體同意的",
+          "match": "unanimous",
+          "example": "She defeated Sitora Turdibekova, a local favorite, by a unanimous 5-0 decision, with all five judges giving all three rounds to Lin."
+        },
+        {
+          "word": "comfortable",
+          "pos": "adj.",
+          "zh": "輕鬆的；穩當的",
+          "match": "comfortable",
+          "example": "Lin had a comfortable lead after two rounds, but her coach, Tseng Tzu-chiang, encouraged her to keep pushing."
+        },
+        {
+          "word": "initiative",
+          "pos": "n.",
+          "zh": "主動權；主動",
+          "match": "initiative",
+          "example": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks."
+        },
+        {
+          "word": "counterattack",
+          "pos": "n.",
+          "zh": "反擊",
+          "match": "counterattacks",
+          "example": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks."
+        },
+        {
+          "word": "eligibility",
+          "pos": "n.",
+          "zh": "資格",
+          "match": "eligibility",
+          "example": "She was cleared to return in March 2026 after a gender eligibility test."
+        },
+        {
+          "word": "urge",
+          "pos": "v.",
+          "zh": "力勸；敦促",
+          "match": "urged",
+          "example": "Tseng said the team had originally planned to skip the Finals, but he urged Lin to make one last push to end the season."
+        },
+        {
+          "word": "tactics",
+          "pos": "n.",
+          "zh": "戰術；策略",
+          "match": "tactics",
+          "example": "He believes she still needs to improve her tactics and physical conditioning, because her height gives her a higher center of gravity, which reduces her punching power."
+        },
+        {
+          "word": "conditioning",
+          "pos": "n.",
+          "zh": "體能訓練；體能狀態",
+          "match": "conditioning",
+          "example": "He believes she still needs to improve her tactics and physical conditioning, because her height gives her a higher center of gravity, which reduces her punching power."
+        },
+        {
+          "word": "secure",
+          "pos": "v.",
+          "zh": "確保；取得",
+          "match": "secure",
+          "example": "She is due to compete at the World Championships in Kazakhstan in April, and reaching the semifinals there would secure her a place at the 2028 Los Angeles Olympics."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx082la1t9qz",
+          "word": "due to",
+          "match": "due to",
+          "zh": "預定；預計",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "nvidia-huang-megaspeed-testimony-transcript",
+      "story_date": "2026-12-05",
+      "title": "Nvidia's Huang Tells Lawmakers \"I Do Not Recall\" on a Key Chip Customer",
+      "title_zh": "黃仁勳向議員表示對關鍵晶片客戶「不記得」",
+      "paragraphs": [
+        "Nvidia chief executive Jensen Huang told U.S. lawmakers that he could not remember key details about Megaspeed, a Singapore-based customer of the company. A 253-page transcript of his closed-door testimony was released on Friday. Huang spoke to the leaders of two House committees on Tuesday, December 1, and he also appeared in public before the Senate Banking Committee two days later.",
+        "According to the transcript, Huang said \"I do not recall\" nearly 140 times and \"I don't know\" more than 120 times. He could not say how many graphics chips Megaspeed and its affiliates had bought, or who Nvidia's largest commercial customer in Southeast Asia was. He also could not confirm when Nvidia stopped selling to the company, saying only that it was eventually placed on a \"no-sell\" list. By then, he said, Megaspeed was \"quite a small customer of ours.\"",
+        "The questions matter because the United States limits the sale of advanced AI chips to China. Lawmakers raised concerns in October 2025 that Megaspeed might be skirting those rules. Huang said Nvidia's compliance team had investigated and found no evidence that the company sent chips to China. However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026.",
+        "The hearings show how closely Washington is watching the AI chip business. Demand for Nvidia's processors has soared as technology companies race to build more computing capacity, which makes every sale a possible political issue. Huang was also asked about reports that Nvidia chips were used in China to train facial recognition software, and he answered that he did not know. He maintained that Nvidia follows the export controls, but the long list of unanswered questions is likely to keep the company in the spotlight."
+      ],
+      "paragraphs_zh": [
+        "輝達執行長黃仁勳對美國國會議員表示，他想不起有關Megaspeed的關鍵細節；Megaspeed是一家位於新加坡的輝達客戶。他閉門作證的253頁逐字稿已於週五公布。黃仁勳在12月1日週二向眾議院兩個委員會的主席與資深成員作證，兩天後也在參議院銀行委員會公開出席聽證。",
+        "根據逐字稿，黃仁勳說了近140次「我不記得」，以及逾120次「我不知道」。他說不出Megaspeed及其關係企業買了多少顆繪圖晶片，也說不出輝達在東南亞最大的商業客戶是誰。他也無法確認輝達何時停止對該公司銷售，只說該公司最終被列入「禁售」名單。他表示，到那時Megaspeed已是「我們相當小的客戶」。",
+        "這些提問之所以重要，是因為美國限制先進AI晶片銷售到中國。議員在2025年10月就曾擔心Megaspeed可能規避這些規定。黃仁勳說，輝達的法遵團隊已進行調查，沒有發現該公司把晶片送往中國的證據。然而他承認，「晶片轉運與走私」流入中國的情況確實存在，並說他在2026年初得知相關證據。",
+        "這些聽證會顯示華府正密切關注AI晶片產業。隨著科技公司競相擴充運算能力，對輝達處理器的需求暴增，使每一筆銷售都可能成為政治議題。黃仁勳也被問到有關輝達晶片在中國被用來訓練臉部辨識軟體的報導，他回答說不知道。他堅稱輝達遵守出口管制，但一長串未獲解答的問題，可能讓該公司持續受到關注。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "transcript",
+          "pos": "n.",
+          "zh": "逐字稿；謄本",
+          "match": "transcript",
+          "example": "A 253-page transcript of his closed-door testimony was released on Friday."
+        },
+        {
+          "word": "closed-door",
+          "pos": "adj.",
+          "zh": "閉門的；不公開的",
+          "match": "closed-door",
+          "example": "A 253-page transcript of his closed-door testimony was released on Friday."
+        },
+        {
+          "word": "affiliate",
+          "pos": "n.",
+          "zh": "關係企業；附屬機構",
+          "match": "affiliates",
+          "example": "He could not say how many graphics chips Megaspeed and its affiliates had bought, or who Nvidia's largest commercial customer in Southeast Asia was."
+        },
+        {
+          "word": "eventually",
+          "pos": "adv.",
+          "zh": "最終；終究",
+          "match": "eventually",
+          "example": "He also could not confirm when Nvidia stopped selling to the company, saying only that it was eventually placed on a \"no-sell\" list."
+        },
+        {
+          "word": "compliance",
+          "pos": "n.",
+          "zh": "法規遵循；合規",
+          "match": "compliance",
+          "example": "Huang said Nvidia's compliance team had investigated and found no evidence that the company sent chips to China."
+        },
+        {
+          "word": "diversion",
+          "pos": "n.",
+          "zh": "轉移；轉運",
+          "match": "diversion",
+          "example": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026."
+        },
+        {
+          "word": "smuggling",
+          "pos": "n.",
+          "zh": "走私",
+          "match": "smuggling",
+          "example": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026."
+        },
+        {
+          "word": "maintain",
+          "pos": "v.",
+          "zh": "堅稱；主張",
+          "match": "maintained",
+          "example": "He maintained that Nvidia follows the export controls, but the long list of unanswered questions is likely to keep the company in the spotlight."
+        },
+        {
+          "word": "spotlight",
+          "pos": "n.",
+          "zh": "聚光燈；眾所矚目",
+          "match": "spotlight",
+          "example": "He maintained that Nvidia follows the export controls, but the long list of unanswered questions is likely to keep the company in the spotlight."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx0872ao9u88",
+          "word": "commercial",
+          "match": "commercial",
+          "zh": "商業的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0afk91z9de",
+          "word": "capacity",
+          "match": "capacity",
+          "zh": "運算能力；容量",
+          "kind": "review"
+        },
+        {
+          "id": "mx0aenmxeniv",
+          "word": "soar",
+          "match": "soared",
+          "zh": "暴增；飆升",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Health",
+      "topic": "ebola-drc-bundibugyo-cases-double-who",
+      "story_date": "2026-12-01",
+      "title": "Congo's Ebola Outbreak Has More Than Doubled in Three Months",
+      "title_zh": "剛果伊波拉疫情三個月內成長逾一倍",
+      "paragraphs": [
+        "The Ebola outbreak in the Democratic Republic of the Congo has more than doubled in size over the past three months, the head of the World Health Organization said on December 1. The toll has now surpassed 11,000 reported cases and roughly 5,400 deaths, spread across 67 health zones in eight provinces. The figures underline how stubbornly the epidemic has resisted containment.",
+        "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016. The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
+        "Geographically, the picture is mixed. Ituri province, in the northeast, remains the epicenter, with more than 8,000 cases reported as of late November. Uganda, which was also affected earlier this year, has declared its outbreak over. A single case reported in Nigeria in October prompted officials to monitor 62 contacts, all of whom completed a 21-day quarantine by mid-November, a relief to health authorities.",
+        "Even so, figures differ between agencies because they count confirmed and total cases differently, and data from the Congo are still being reconciled. Containing an outbreak of this scale across a vast territory is a formidable challenge for health workers, who must trace contacts, isolate patients and win the trust of local communities. For now, the numbers confirm that Ebola remains a serious threat that no country can afford to ignore."
+      ],
+      "paragraphs_zh": [
+        "世界衛生組織（WHO）負責人在12月1日表示，剛果民主共和國的伊波拉疫情規模在過去三個月內成長超過一倍。累計通報病例現已超過1萬1000例、死亡約5400人，分布在八個省的67個衛生區。這些數字凸顯疫情頑強地抗拒著控制。",
+        "引發疫情的是邦迪布焦病毒（Bundibugyo virus），它是薩伊型病毒的較罕見近親；薩伊型病毒曾造成2014至2016年毀滅性的西非疫情。WHO在5月認定這波疫情構成「國際關注公共衛生緊急事件」，也就是其最高警戒等級，且緊急委員會在8月再度確認這項狀態。",
+        "從地理分布來看，情況好壞參半。東北部的伊圖里省仍是疫情中心，截至11月下旬通報病例超過8000例。今年稍早同樣受到波及的烏干達已宣布疫情結束。10月奈及利亞通報一例病例，官方因此監測了62名接觸者，他們全都在11月中旬前完成為期21天的隔離，讓衛生當局鬆了一口氣。",
+        "儘管如此，各機構的數字仍有出入，因為它們對確診病例與總病例的計算方式不同，剛果的資料也仍在核對中。對衛生工作者而言，要在廣大的地區控制這種規模的疫情是一項艱鉅的挑戰，他們必須追蹤接觸者、隔離病患，並贏得當地社區的信任。目前這些數字證實，伊波拉仍是沒有任何國家能忽視的嚴重威脅。"
+      ],
+      "sources": [
+        {
+          "name": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+        },
+        {
+          "name": "RTTNews",
+          "url": "https://www.rttnews.com/3715911/ebola-cases-more-than-double-in-3-months-in-dr-congo.aspx"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stubbornly",
+          "pos": "adv.",
+          "zh": "頑強地；固執地",
+          "match": "stubbornly",
+          "example": "The figures underline how stubbornly the epidemic has resisted containment."
+        },
+        {
+          "word": "containment",
+          "pos": "n.",
+          "zh": "遏制；控制",
+          "match": "containment",
+          "example": "The figures underline how stubbornly the epidemic has resisted containment."
+        },
+        {
+          "word": "strain",
+          "pos": "n.",
+          "zh": "病毒株；品系",
+          "match": "strain",
+          "example": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016."
+        },
+        {
+          "word": "devastating",
+          "pos": "adj.",
+          "zh": "毀滅性的",
+          "match": "devastating",
+          "example": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016."
+        },
+        {
+          "word": "reaffirm",
+          "pos": "v.",
+          "zh": "再度確認；重申",
+          "match": "reaffirmed",
+          "example": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August."
+        },
+        {
+          "word": "epicenter",
+          "pos": "n.",
+          "zh": "震央；中心",
+          "match": "epicenter",
+          "example": "Ituri province, in the northeast, remains the epicenter, with more than 8,000 cases reported as of late November."
+        },
+        {
+          "word": "quarantine",
+          "pos": "n.",
+          "zh": "隔離；檢疫",
+          "match": "quarantine",
+          "example": "A single case reported in Nigeria in October prompted officials to monitor 62 contacts, all of whom completed a 21-day quarantine by mid-November, a relief to health authorities."
+        },
+        {
+          "word": "reconcile",
+          "pos": "v.",
+          "zh": "核對；調和",
+          "match": "reconciled",
+          "example": "Even so, figures differ between agencies because they count confirmed and total cases differently, and data from the Congo are still being reconciled."
+        },
+        {
+          "word": "formidable",
+          "pos": "adj.",
+          "zh": "艱鉅的；令人生畏的",
+          "match": "formidable",
+          "example": "Containing an outbreak of this scale across a vast territory is a formidable challenge for health workers, who must trace contacts, isolate patients and win the trust of local communities."
+        },
+        {
+          "word": "trace",
+          "pos": "v.",
+          "zh": "追蹤；追溯",
+          "match": "trace",
+          "example": "Containing an outbreak of this scale across a vast territory is a formidable challenge for health workers, who must trace contacts, isolate patients and win the trust of local communities."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5pifvmvko1",
+          "word": "outbreak",
+          "match": "outbreak",
+          "zh": "疫情爆發",
+          "kind": "review"
+        },
+        {
+          "id": "mwkri3l4xj7e",
+          "word": "surpass",
+          "match": "surpassed",
+          "zh": "超過",
+          "kind": "review"
+        },
+        {
+          "id": "mx5kpniqg5y4",
+          "word": "relief",
+          "match": "relief",
+          "zh": "寬慰；鬆了一口氣",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwqlvvhm1o42",
+      "word": "abuse",
+      "pos": "v.",
+      "zh": "濫用；虐待",
+      "match": "abuse",
+      "example": "Critics say some governments abuse emergency powers to silence their opponents.",
+      "example_zh": "批評者指稱，部分政府濫用緊急權力來壓制反對者。",
+      "context": "In addition, it said the International Criminal Court and similar bodies must not abuse their jurisdiction.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlw86dxyi4",
+      "word": "sanction",
+      "pos": "n.",
+      "zh": "制裁",
+      "match": "sanctions",
+      "example": "The European Union imposed new sanctions on the company over its role in the scheme.",
+      "example_zh": "歐盟因該公司在這項計畫中的角色，對其實施新的制裁。",
+      "context": "The Trump administration has strongly criticized the court and announced new sanctions against it last month.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwu9tsxw78rj",
+      "word": "intercept",
+      "pos": "v.",
+      "zh": "攔截；截獲",
+      "match": "intercepted",
+      "example": "Air defenses intercepted three missiles before they reached the capital.",
+      "example_zh": "防空系統在三枚飛彈抵達首都前將其攔截。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9tz13ecmz",
+      "word": "drone",
+      "pos": "n.",
+      "zh": "無人機",
+      "match": "drones",
+      "example": "The retailer plans to use drones to deliver small packages in rural areas.",
+      "example_zh": "這家零售商計畫在鄉村地區使用無人機配送小型包裹。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vdz98rv2",
+      "word": "maritime",
+      "pos": "adj.",
+      "zh": "海事的；海上的",
+      "match": "maritime",
+      "example": "Insurers have raised premiums for maritime cargo passing through the region.",
+      "example_zh": "保險公司已調高途經該地區的海上貨運保費。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mx09gnagochl",
+      "word": "suspended",
+      "pos": "adj.",
+      "zh": "暫停的；停飛的",
+      "match": "suspended",
+      "example": "Flights remained suspended for a second day because of the storm.",
+      "example_zh": "由於暴風雨，航班連續第二天持續停飛。",
+      "context": "Norse Atlantic Airways, a Norwegian airline that flies across the Atlantic, has suspended all of its flights.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx3cgdsq1wna",
+      "word": "coalition",
+      "pos": "n.",
+      "zh": "聯合政府；聯盟",
+      "match": "coalition",
+      "example": "The coalition government collapsed after the two parties failed to agree on the budget.",
+      "example_zh": "兩黨未能就預算達成共識後，聯合政府垮台。",
+      "context": "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx5joudr0e1n",
+      "word": "ally",
+      "pos": "n.",
+      "zh": "盟友",
+      "match": "allies",
+      "example": "The president thanked his allies for their support during the negotiations.",
+      "example_zh": "總統感謝盟友在談判期間給予的支持。",
+      "context": "Iran and its allies have targeted places that host American forces or hold energy equipment.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5krhw3gogh",
+      "word": "benchmark",
+      "pos": "adj.",
+      "zh": "基準的；指標性的",
+      "match": "benchmark",
+      "example": "The benchmark interest rate was left unchanged at the central bank's latest meeting.",
+      "example_zh": "央行在最新一次會議上維持基準利率不變。",
+      "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5pmi585ef6",
+      "word": "clinical trial",
+      "pos": "phr.",
+      "zh": "臨床試驗",
+      "match": "clinical trial",
+      "example": "The drugmaker will begin a large clinical trial of the new treatment next spring.",
+      "example_zh": "這家藥廠將於明年春天展開這項新療法的大型臨床試驗。",
+      "context": "Clinical trials are underway, but the results are pending and are not expected until early next year.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mwnqm7q6aerq",
+      "word": "truce",
+      "pos": "n.",
+      "zh": "停戰協議；休戰",
+      "match": "truce",
+      "example": "The two countries agreed to a truce while negotiators worked on a longer-term deal.",
+      "example_zh": "在談判代表研擬長期協議期間，兩國同意休戰。",
+      "context": "Last year in South Korea, they agreed on a one-year trade truce that lowered some tariffs and allowed rare earth materials to keep flowing.",
+      "source": "2026-11-19#1"
+    },
+    {
+      "id": "mwnqo9ysleet",
+      "word": "loophole",
+      "pos": "n.",
+      "zh": "法律漏洞",
+      "match": "loopholes",
+      "example": "Lawmakers want to close tax loopholes that let large firms avoid paying their share.",
+      "example_zh": "議員希望填補讓大企業逃避應繳稅款的租稅漏洞。",
+      "context": "Washington is moving to close loopholes that let Chinese companies reach American AI technology, and China has threatened to respond.",
+      "source": "2026-11-19#1"
+    },
+    {
+      "id": "mwnr0nd4cxhu",
+      "word": "prop up",
+      "pos": "phr.",
+      "zh": "支撐；撐住",
+      "match": "prop up",
+      "example": "The government spent billions to prop up the struggling bank.",
+      "example_zh": "政府花了數十億元來支撐陷入困境的銀行。",
+      "context": "Exports have been the main engine of Japan's growth, and sales of chip-making equipment have been especially important in propping them up.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnr4g8bouzg",
+      "word": "offset",
+      "pos": "v.",
+      "zh": "抵銷；抵消",
+      "match": "offset",
+      "example": "Higher sales in Asia helped offset weak demand in Europe.",
+      "example_zh": "亞洲銷售成長有助抵銷歐洲需求疲軟的影響。",
+      "context": "Japan's economy unexpectedly shrank at an annualized rate of 0.1% in the third quarter, and the higher energy bill has partly offset the boost from exports.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mwnrdy2jxray",
+      "word": "simulated",
+      "pos": "adj.",
+      "zh": "模擬的",
+      "match": "simulated",
+      "example": "Pilots practice emergency landings in a simulated cockpit before flying real planes.",
+      "example_zh": "飛行員在駕駛真實飛機前，會先在模擬駕駛艙中練習緊急降落。",
+      "context": "According to the complaint, the advertisement, released earlier this month, featured an AI-generated figure in a basketball locker room, wearing a jersey bearing the nickname \"Bron\" and the number 23, complete with James's tattoos and a simulated version of his voice.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnreevcpwkx",
+      "word": "scroll",
+      "pos": "v.",
+      "zh": "滾動瀏覽；捲動",
+      "match": "scroll",
+      "example": "Customers can scroll through the full product list on the company's new app.",
+      "example_zh": "顧客可以在該公司的新應用程式上滾動瀏覽完整的產品清單。",
+      "context": "The figure scrolls through betting options on the app.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnrfg2o379u",
+      "word": "circulate",
+      "pos": "v.",
+      "zh": "流傳；傳播",
+      "match": "circulating",
+      "example": "A rumor about the merger has been circulating among employees all week.",
+      "example_zh": "一則有關合併的傳言整週都在員工之間流傳。",
+      "context": "The company subsequently removed the advertisement from its X and Instagram accounts and said it was working to change the app's name, yet by the time of the filing the clip was still circulating through third-party reposts and the name was unchanged.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnrgijz4sok",
+      "word": "outweigh",
+      "pos": "v.",
+      "zh": "勝過；超過",
+      "match": "outweigh",
+      "example": "For most buyers, the long-term savings outweigh the higher upfront cost.",
+      "example_zh": "對大多數買家而言，長期節省的金額超過較高的前期成本。",
+      "context": "The suit alleges that the founders deliberately courted controversy, calculating that the publicity would outweigh any legal consequences and, in effect, treating a violation as a marketing expense.",
+      "source": "2026-11-19#3"
+    }
+  ]
+}

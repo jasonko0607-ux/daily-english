@@ -119,7 +119,8 @@
       "reviews": [
         "2026-11-20",
         "2026-11-26",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "base": "surpass",
       "priority": 3,
@@ -706,7 +707,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "truce",
       "priority": 2
@@ -721,7 +723,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "loophole",
       "priority": 2
@@ -768,7 +771,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "prop up",
       "priority": 2
@@ -855,7 +859,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "offset",
       "priority": 2
@@ -894,7 +899,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "simulated",
       "priority": 2
@@ -909,7 +915,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "scroll",
       "priority": 2
@@ -924,7 +931,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "circulate",
       "priority": 2
@@ -979,7 +987,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-22",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-07"
       ],
       "base": "outweigh",
       "priority": 2
@@ -1345,7 +1354,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-24",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-07"
       ],
       "base": "abuse",
       "priority": 3
@@ -1360,7 +1370,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-24",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-07"
       ],
       "base": "sanction",
       "priority": 3
@@ -1980,7 +1991,8 @@
       "zh": "攔截；截獲",
       "pos": "v.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "base": "intercept",
       "priority": 2,
@@ -2002,7 +2014,8 @@
       "zh": "無人機；無人飛行器",
       "pos": "n.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "base": "drone",
       "priority": 2,
@@ -2039,7 +2052,8 @@
       "zh": "海事的；海上的",
       "pos": "adj.",
       "reviews": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "base": "maritime",
       "priority": 2,
@@ -2473,7 +2487,8 @@
       "zh": "由於；預計",
       "pos": "phr.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
       "base": "due to",
       "priority": 3
@@ -2527,7 +2542,8 @@
       "zh": "商業的；商務的；營利性的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
       "base": "commercial",
       "priority": 3
@@ -2604,7 +2620,8 @@
       "zh": "暫停；停飛",
       "pos": "adj.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
       "base": "suspended",
       "priority": 3
@@ -2682,7 +2699,8 @@
       "zh": "飆升；猛漲",
       "pos": "v.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
       "base": "soar",
       "priority": 3
@@ -2710,7 +2728,8 @@
       "zh": "運能；運量；容量",
       "pos": "n.",
       "reviews": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
       "base": "capacity",
       "priority": 3
@@ -3265,7 +3284,9 @@
       "marked_at": "2026-11-30",
       "zh": "聯合政府；聯盟",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "coalition",
       "priority": 2,
       "marks": [
@@ -3789,7 +3810,9 @@
       "marked_at": "2026-12-02",
       "zh": "盟友；同盟者",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "ally",
       "priority": 3
     },
@@ -3921,7 +3944,9 @@
       "marked_at": "2026-12-02",
       "zh": "鬆了一口氣；寬慰",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "relief",
       "priority": 3
     },
@@ -3969,7 +3994,9 @@
       "marked_at": "2026-12-02",
       "zh": "基準的；指標性的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "benchmark",
       "priority": 3
     },
@@ -4041,7 +4068,9 @@
       "marked_at": "2026-12-02",
       "zh": "疫情爆發；（衝突等）爆發",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "outbreak",
       "priority": 3
     },
@@ -4065,7 +4094,9 @@
       "marked_at": "2026-12-02",
       "zh": "臨床試驗",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-07"
+      ],
       "base": "clinical trial",
       "priority": 3
     },
@@ -4950,7 +4981,8 @@
       "zh": "出資人；支持者",
       "pos": "n.",
       "reviews": [],
-      "base": "backer"
+      "base": "backer",
+      "priority": 2
     },
     {
       "id": "mxbcxaopylxx",
@@ -4961,7 +4993,8 @@
       "zh": "配偶；伴侶",
       "pos": "n.",
       "reviews": [],
-      "base": "mate"
+      "base": "mate",
+      "priority": 2
     },
     {
       "id": "mxbcxux6yk44",
@@ -4972,7 +5005,8 @@
       "zh": "使陷入困境；困住；捕獲",
       "pos": "v.",
       "reviews": [],
-      "base": "trap"
+      "base": "trap",
+      "priority": 2
     },
     {
       "id": "mxbczce5edm3",
@@ -4983,7 +5017,8 @@
       "zh": "郊狼；野狗",
       "pos": "n.",
       "reviews": [],
-      "base": "coyote"
+      "base": "coyote",
+      "priority": 1
     },
     {
       "id": "mxbczjtfo4y9",
@@ -4994,7 +5029,8 @@
       "zh": "哺乳動物；哺乳類",
       "pos": "n.",
       "reviews": [],
-      "base": "mammal"
+      "base": "mammal",
+      "priority": 2
     },
     {
       "id": "mxbd0shtno5q",
@@ -5005,7 +5041,8 @@
       "zh": "隔離的；受保護的；遮蔽的",
       "pos": "v.",
       "reviews": [],
-      "base": "shield"
+      "base": "shield",
+      "priority": 2
     },
     {
       "id": "mxbd8pxmfkc0",
@@ -5016,7 +5053,8 @@
       "zh": "合併的；綜合的",
       "pos": "adj.",
       "reviews": [],
-      "base": "consolidated"
+      "base": "consolidated",
+      "priority": 2
     },
     {
       "id": "mxbdcccoep3e",
@@ -5027,7 +5065,8 @@
       "zh": "勢頭；氣勢",
       "pos": "n.",
       "reviews": [],
-      "base": "momentum"
+      "base": "momentum",
+      "priority": 3
     },
     {
       "id": "mxbdm04gkfoh",
@@ -5038,7 +5077,8 @@
       "zh": "廣泛的；全面的",
       "pos": "adj.",
       "reviews": [],
-      "base": "sweeping"
+      "base": "sweeping",
+      "priority": 2
     },
     {
       "id": "mxbdm8dd8www",
@@ -5049,7 +5089,8 @@
       "zh": "冗長的事件；長期紛爭",
       "pos": "n.",
       "reviews": [],
-      "base": "saga"
+      "base": "saga",
+      "priority": 1
     },
     {
       "id": "mxbdmah6uv54",
@@ -5060,7 +5101,8 @@
       "zh": "立法的；立法機關的",
       "pos": "adj.",
       "reviews": [],
-      "base": "legislative"
+      "base": "legislative",
+      "priority": 2
     },
     {
       "id": "mxbdmwcn5oob",
@@ -5071,7 +5113,8 @@
       "zh": "挽救；搶救",
       "pos": "v.",
       "reviews": [],
-      "base": "rescue"
+      "base": "rescue",
+      "priority": 2
     },
     {
       "id": "mxbdnahaa57s",
@@ -5082,7 +5125,8 @@
       "zh": "停滯；被擱置",
       "pos": "v.",
       "reviews": [],
-      "base": "languish"
+      "base": "languish",
+      "priority": 1
     },
     {
       "id": "mxbdngsz06a6",
@@ -5093,7 +5137,8 @@
       "zh": "議院；房間",
       "pos": "n.",
       "reviews": [],
-      "base": "chamber"
+      "base": "chamber",
+      "priority": 2
     },
     {
       "id": "mxbdogv0baga",
@@ -5104,7 +5149,8 @@
       "zh": "易受傷害的；脆弱的；容易受影響的",
       "pos": "adj.",
       "reviews": [],
-      "base": "vulnerable"
+      "base": "vulnerable",
+      "priority": 3
     },
     {
       "id": "mxbdosnpq2zs",
@@ -5115,7 +5161,8 @@
       "zh": "迫使；責成；使有義務",
       "pos": "v.",
       "reviews": [],
-      "base": "oblige"
+      "base": "oblige",
+      "priority": 2
     },
     {
       "id": "mxbdp147mgq3",
@@ -5126,7 +5173,8 @@
       "zh": "部署；配置；展開運用",
       "pos": "v.",
       "reviews": [],
-      "base": "deploy"
+      "base": "deploy",
+      "priority": 2
     },
     {
       "id": "mxbdp3b45lc0",
@@ -5137,7 +5185,8 @@
       "zh": "生物辨識的；生物特徵的",
       "pos": "adj.",
       "reviews": [],
-      "base": "biometric"
+      "base": "biometric",
+      "priority": 1
     },
     {
       "id": "mxbdpxbbj66t",
@@ -5148,7 +5197,8 @@
       "zh": "影響深遠的；廣泛的",
       "pos": "adj.",
       "reviews": [],
-      "base": "far-reaching"
+      "base": "far-reaching",
+      "priority": 2
     },
     {
       "id": "mxbdpzdgvuc9",
@@ -5159,7 +5209,8 @@
       "zh": "球衣；裝備",
       "pos": "n.",
       "reviews": [],
-      "base": "kit"
+      "base": "kit",
+      "priority": 1
     },
     {
       "id": "mxbdr13juhkz",
@@ -5170,7 +5221,8 @@
       "zh": "懲罰性的；嚴厲的",
       "pos": "adj.",
       "reviews": [],
-      "base": "punitive"
+      "base": "punitive",
+      "priority": 1
     },
     {
       "id": "mxbdr7tuyhqi",
@@ -5181,7 +5233,8 @@
       "zh": "沉寂的；休眠的",
       "pos": "adj.",
       "reviews": [],
-      "base": "dormant"
+      "base": "dormant",
+      "priority": 1
     },
     {
       "id": "mxbdrv9iambr",
@@ -5192,7 +5245,8 @@
       "zh": "激勵；刺激…採取行動",
       "pos": "v.",
       "reviews": [],
-      "base": "galvanize"
+      "base": "galvanize",
+      "priority": 1
     },
     {
       "id": "mxbds67t5w52",
@@ -5203,7 +5257,8 @@
       "zh": "促成因素；催化劑",
       "pos": "n.",
       "reviews": [],
-      "base": "catalyst"
+      "base": "catalyst",
+      "priority": 2
     },
     {
       "id": "mxbdsxnvucs0",
@@ -5214,7 +5269,8 @@
       "zh": "眾所周知地；惡名昭彰地",
       "pos": "adv.",
       "reviews": [],
-      "base": "notoriously"
+      "base": "notoriously",
+      "priority": 1
     }
   ]
 }

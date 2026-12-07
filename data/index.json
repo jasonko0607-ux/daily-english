@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-07",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "lin-yu-ting-world-boxing-cup-finals-gold",
+        "title": "Lin Yu-ting Wins Her First World Boxing Cup Finals Gold",
+        "title_zh": "林郁婷首奪世界拳擊盃總決賽金牌"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "nvidia-huang-megaspeed-testimony-transcript",
+        "title": "Nvidia's Huang Tells Lawmakers \"I Do Not Recall\" on a Key Chip Customer",
+        "title_zh": "黃仁勳向議員表示對關鍵晶片客戶「不記得」"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Health",
+        "topic": "ebola-drc-bundibugyo-cases-double-who",
+        "title": "Congo's Ebola Outbreak Has More Than Doubled in Three Months",
+        "title_zh": "剛果伊波拉疫情三個月內成長逾一倍"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "reviews": 25,
     "articles": [
