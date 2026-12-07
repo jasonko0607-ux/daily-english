@@ -1503,7 +1503,15 @@
         "2026-12-01"
       ],
       "base": "formidable",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-07",
+          "context": "Containing an outbreak of this scale across a vast territory is a formidable challenge for health workers, who must trace contacts, isolate patients and win the trust of local communities.",
+          "article": "2026-12-07#3"
+        }
+      ],
+      "cycle_start": "2026-12-07"
     },
     {
       "id": "mws1utlhik4i",
