@@ -82,6 +82,39 @@ def check_topics(day):
                      " angle on a broad issue (not a follow-up of the same event), say how in 'new_angle'")
 
 
+def check_practice(day):
+    """Optional conversation-practice prompts for the home page (practice.js):
+    exactly 3, two everyday situations and one linked to an article."""
+    practice = day.get("practice")
+    if practice is None:
+        return
+    if not isinstance(practice, list) or len(practice) != 3:
+        fail("practice must be a list of exactly 3 prompts")
+    kinds = [p.get("kind") for p in practice]
+    if sorted(kinds) != ["article", "daily", "daily"]:
+        fail("practice needs two prompts of kind 'daily' and one of kind 'article'")
+    for i, p in enumerate(practice, 1):
+        where = f"practice {i}: "
+        for key in ("title_zh", "scenario_zh"):
+            if not CJK.search(str(p.get(key, ""))):
+                fail(where + key + " must be Traditional Chinese")
+        for key in ("role", "opener"):
+            v = p.get(key)
+            if not isinstance(v, str) or not v.strip() or CJK.search(v):
+                fail(where + key + " must be English text")
+        if not re.search(r"\?[\"”’)]?$", p["opener"].strip()):
+            fail(where + "opener must end with a question for the learner to answer")
+        hints = p.get("hints", [])
+        if not isinstance(hints, list) or len(hints) > 4 or any(
+                not isinstance(h, str) or not h.strip() or CJK.search(h) for h in hints):
+            fail(where + "hints must be a list of at most 4 English sentence starters")
+        if p["kind"] == "article":
+            if p.get("article") not in (1, 2, 3):
+                fail(where + "an 'article' prompt needs article: 1, 2 or 3")
+        elif "article" in p:
+            fail(where + "only the 'article' prompt may name an article")
+
+
 def check(day, marked):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(day.get("date", ""))):
         fail("date must be YYYY-MM-DD")
@@ -92,6 +125,7 @@ def check(day, marked):
         fail("exactly one article must have level '800+'")
 
     check_topics(day)
+    check_practice(day)
 
     ids = {w["id"] for w in marked["words"]}
     today = plan(Date.fromisoformat(day["date"]), marked["words"])

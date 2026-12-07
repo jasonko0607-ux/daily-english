@@ -13,7 +13,7 @@
 // Requests to other sites (the GitHub API, fonts, sources) are left alone.
 // Bump VERSION when the list of app files changes.
 
-const VERSION = "v4";
+const VERSION = "v5";
 const CACHE = "daily-english-" + VERSION;
 const SHELL = [
   "./",
@@ -25,6 +25,7 @@ const SHELL = [
   "settings.html",
   "prefs.js",
   "app.js",
+  "practice.js",
   "style.css",
   "manifest.webmanifest",
   "icons/icon.svg",

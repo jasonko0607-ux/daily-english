@@ -573,9 +573,10 @@ async function renderHome() {
   const day = days[0];
   const isToday = day.date === studyDay();
 
-  // Fetch the newest issue in the background, so its three articles and the
-  // review cards are stored for reading offline even before they are opened.
-  loadJson("data/" + day.date + ".json").catch(() => {});
+  // Fetch the newest issue right away: it holds the conversation practice
+  // prompts, and its articles and review cards are then stored for reading
+  // offline even before they are opened.
+  const issue = loadJson("data/" + day.date + ".json").catch(() => null);
 
   // Counts come from the copy kept on the device when there is one; reading
   // the fresh list (which refreshes that copy) does not hold up the page.
@@ -590,6 +591,8 @@ async function renderHome() {
 
   parts.push(el("h2", "home-h", (isToday ? "📰 今日文章" : "📰 最新文章") + " · " + day.date));
   for (const a of day.articles) parts.push(articleCard(day.date, a));
+
+  if (typeof practiceSection === "function") parts.push(practiceSection(day.date, await issue));
 
   const tiles = el("div", "tiles");
   tiles.append(
@@ -912,7 +915,8 @@ async function renderSettings() {
     settingRow("重設所有設定", null, reset)
   );
 
-  main.replaceChildren(look, reading, ...(speech ? [speech] : []), notify, account, offline, about);
+  const practice = typeof practiceSettingsGroup === "function" ? [practiceSettingsGroup()] : [];
+  main.replaceChildren(look, reading, ...(speech ? [speech] : []), notify, account, ...practice, offline, about);
   restoreScroll();
 }
 
