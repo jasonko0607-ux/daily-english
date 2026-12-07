@@ -24,7 +24,7 @@ const GEMINI_PREFER = [
   "gemini-2.5-flash-lite",
 ];
 const GEMINI_TIMEOUT_MS = 60000;
-const PRACTICE_FOLLOWUPS = 3; // questions the AI asks after "繼續聊下去"
+const PRACTICE_FOLLOWUPS = 3; // questions the AI asks after "繼續聊下去" (each answer is graded)
 const PRACTICE_STATE = "de_practice";
 const CJK_RE = /[㐀-鿿]/;
 
@@ -305,24 +305,50 @@ function askReply(p, msgs) {
   return gemini(system, transcript(p, msgs), false);
 }
 
-function askGrade(p, msgs) {
-  const system = "You are a supportive but honest English speaking coach. " + LEARNER +
-    " Grade only the learner's turns in the role-play below (not the help they asked for, which is fine to use)." +
-    " Score each from 1 to 5:\n" +
-    "- relevance: does each turn respond to what was just asked and fit the situation? 1 = off topic, 5 = fully on point.\n" +
+// What to grade and the JSON shape of a grade. `scope` is "last" (only the
+// learner's latest answer; earlier turns are context) or "all" (the whole
+// conversation, as a closing summary).
+function gradeRules(scope) {
+  const last = scope === "last";
+  return "You are a supportive but honest English speaking coach. " + LEARNER +
+    (last
+      ? " Grade ONLY the learner's last turn (the final \"Learner:\" line); earlier turns are context and were graded already."
+      : " Grade all of the learner's turns together, as a closing summary of the whole conversation.") +
+    " Help the learner asked for is fine to use and does not lower the score. Score each from 1 to 5:\n" +
+    "- relevance: does it respond to what was just asked and fit the situation? 1 = off topic, 5 = fully on point.\n" +
     "- completeness: does it really answer, with enough detail? A one- or two-word reply is at most 2; a full" +
     " answer with a reason or a detail is 4-5.\n" +
     "- grammar: 5 = no errors, 3 = errors that do not block meaning, 1 = hard to understand.\n" +
     "- naturalness: would a fluent speaker say it this way in this situation?\n" +
-    "Write every explanation in Traditional Chinese (Taiwan); write English sentences in English." +
-    ' Reply as JSON: {"scores":{"relevance":n,"completeness":n,"grammar":n,"naturalness":n},' +
-    '"summary_zh":"2-3 sentences: what was good, and the single most important thing to improve",' +
+    "Write every explanation in Traditional Chinese (Taiwan); write English sentences in English.\n" +
+    'A grade is a JSON object: {"scores":{"relevance":n,"completeness":n,"grammar":n,"naturalness":n},' +
+    '"summary_zh":"' + (last ? "1-2 sentences" : "2-3 sentences") + ': what was good, and the single most important thing to improve",' +
     '"fixes":[{"you":"a learner sentence with a mistake or an unnatural part, copied exactly","better":"the same' +
     ' sentence corrected with as few changes as possible","why_zh":"short reason"}],' +
-    '"native":"how a fluent speaker might answer your opening line, keeping the learner\'s own ideas, 1-3 sentences",' +
+    '"native":"' + (last
+      ? "how a fluent speaker might give this same answer, keeping the learner's own ideas, 1-2 sentences"
+      : "how a fluent speaker might answer your opening line, keeping the learner's own ideas, 1-3 sentences") + '",' +
     '"expressions":[{"en":"a useful phrase for this situation","zh":"meaning in Traditional Chinese"}]}' +
-    " List only sentences that need fixing in fixes (an empty list if none). Give 2-3 expressions.";
-  return gemini(system, transcript(p, msgs), true);
+    " List only sentences that need fixing in fixes (an empty list if none). Give " + (last ? "1-2" : "2-3") + " expressions.";
+}
+
+function askGrade(p, msgs, scope) {
+  return gemini(gradeRules(scope) + "\nReply with the grade only.", transcript(p, msgs), true);
+}
+
+// Grades the learner's latest answer and, in the same request, writes the
+// role's next line (one request per turn keeps within the free quota).
+async function askTurn(p, msgs) {
+  const system = gradeRules("last") + "\n\nYou also play " + p.role + " in this role-play. After grading, write the" +
+    " role's next turn: ONE short, natural turn (1-2 sentences, at most 35 words) that reacts to what the learner" +
+    " just said and ends with one question that keeps the conversation going. Clear, common English, no Chinese, no" +
+    " corrections, no quotes or speaker label.\n" +
+    'Reply as JSON: {"grade": <the grade object>, "reply": "the role\'s next turn"}';
+  const res = await gemini(system, transcript(p, msgs), true);
+  if (!res || typeof res.reply !== "string" || !res.reply.trim() || !res.grade) {
+    throw new GeminiError("Gemini 的回答格式不對，請再試一次", "answer");
+  }
+  return { grade: res.grade, reply: res.reply.trim() };
 }
 
 // ---------- State (sessionStorage, per issue) ----------
@@ -381,7 +407,7 @@ function gradeCard(m) {
   const card = el("div", "pr-grade");
   const scores = SCORE_LABELS.map(([k]) => clampScore(r.scores?.[k]));
   const total = scores.reduce((a, b) => a + b, 0);
-  card.append(el("div", "pr-grade-head", (m.all ? "整段對話評分" : "評分") + " · " + total + " / 20"));
+  card.append(el("div", "pr-grade-head", (m.all ? "🏁 整段對話總評" : "這句評分") + " · " + total + " / 20"));
 
   const bars = el("div", "pr-scores");
   SCORE_LABELS.forEach(([, label], i) => {
@@ -463,22 +489,58 @@ function practicePanel(p, ctx) {
       ctx.save(it);
     }
   };
-  const grade = (all, sent) => ctx.run("評分中…", async () => {
-    const result = await askGrade(p, ctx.item().msgs);
-    const it = ctx.item();
-    it.msgs.push({ t: "grade", result, all, helps: it.helps });
+  const pushGrade = (it, result, all) => {
+    // The closing summary counts every hint of the conversation, a turn's
+    // grade only those asked since the previous grade.
+    const helps = all ? it.msgs.filter((m) => m.t === "ask").length : it.helps;
+    it.msgs.push({ t: "grade", result, all, helps });
     it.helps = 0;
-    it.phase = all ? "done" : "graded";
+  };
+  // First answer: grade it, then the reader chooses to retry or go on.
+  const gradeFirst = () => ctx.run("評分中…", async () => {
+    const result = await askGrade(p, ctx.item().msgs, "last");
+    const it = ctx.item();
+    pushGrade(it, result, false);
+    it.phase = "graded";
     ctx.save(it);
-  }, sent && unsend);
-  const nextQuestion = (sent) => ctx.run("對方正在回覆…", async () => {
+  }, unsend);
+  // Later answers: grade it and get the next question in one request.
+  const answerAndContinue = () => ctx.run("評分中，對方也在想怎麼回…", async () => {
+    const { grade, reply } = await askTurn(p, ctx.item().msgs);
+    const it = ctx.item();
+    pushGrade(it, grade, false);
+    it.msgs.push({ t: "ai", text: reply });
+    it.followups++;
+    ctx.save(it);
+  }, unsend);
+  // End: grade the answer just sent (if any), then the whole conversation.
+  // If only the summary fails, phase "finish" offers to ask for it again.
+  const finish = (gradeLast) => ctx.run("評分中…", async () => {
+    if (gradeLast) {
+      const result = await askGrade(p, ctx.item().msgs, "last");
+      const it = ctx.item();
+      pushGrade(it, result, false);
+      it.phase = "finish";
+      ctx.save(it);
+    } else {
+      const it = ctx.item();
+      it.phase = "finish";
+      ctx.save(it);
+    }
+    const overall = await askGrade(p, ctx.item().msgs, "all");
+    const it = ctx.item();
+    pushGrade(it, overall, true);
+    it.phase = "done";
+    ctx.save(it);
+  }, gradeLast && unsend);
+  const nextQuestion = () => ctx.run("對方正在回覆…", async () => {
     const text = await askReply(p, ctx.item().msgs);
     const it = ctx.item();
     it.msgs.push({ t: "ai", text });
     it.followups++;
     it.phase = "chat";
     ctx.save(it);
-  }, sent && unsend);
+  });
   const withKey = async (fn) => {
     if (getGeminiKey() || (await askGeminiKey())) fn();
   };
@@ -508,9 +570,9 @@ function practicePanel(p, ctx) {
         it.msgs.push({ t: "me", text });
         it.draft = "";
         ctx.save(it);
-        if (it.phase === "answer") grade(false, true);
-        else if (it.followups >= PRACTICE_FOLLOWUPS) grade(true, true);
-        else nextQuestion(true);
+        if (it.phase === "answer") gradeFirst();
+        else if (it.followups >= PRACTICE_FOLLOWUPS) finish(true);
+        else answerAndContinue();
       });
     });
     const help = button("btn", "💡 怎麼說", () => {
@@ -530,12 +592,30 @@ function practicePanel(p, ctx) {
       }));
     });
     actions.append(help);
-    if (item.phase === "chat") actions.append(button("btn", "結束並評分", () => withKey(() => grade(true))));
+    if (item.phase === "chat") {
+      // An answer still in the box is sent and graded first, not dropped.
+      actions.append(button("btn", "結束並評分", () => {
+        const text = box.value.trim();
+        if (text && CJK_RE.test(text)) return toast("回答要全用英文喔，不會的部分可以按「💡 怎麼說」");
+        withKey(() => {
+          if (!text) return finish(false);
+          const it = ctx.item();
+          it.msgs.push({ t: "me", text });
+          it.draft = "";
+          ctx.save(it);
+          finish(true);
+        });
+      }));
+    }
     actions.append(send);
     panel.append(box, actions);
   } else if (item.phase === "graded") {
     actions.append(button("btn", "重新作答", restart),
-      button("btn primary", "繼續聊下去", () => withKey(() => nextQuestion(false))));
+      button("btn primary", "繼續聊下去", () => withKey(nextQuestion)));
+    panel.append(actions);
+  } else if (item.phase === "finish") {
+    actions.append(button("btn", "再練一次", restart),
+      button("btn primary", "看整段總評", () => withKey(() => finish(false))));
     panel.append(actions);
   } else {
     actions.append(button("btn", "再練一次", restart));
