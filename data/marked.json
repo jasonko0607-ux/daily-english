@@ -5352,9 +5352,10 @@
       "context": "Huang said Nvidia's compliance team had investigated and found no evidence that the company sent chips to China.",
       "article": "2026-12-07#2",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "合規；遵循",
+      "pos": "n.",
+      "reviews": [],
+      "base": "compliance"
     }
   ]
 }
