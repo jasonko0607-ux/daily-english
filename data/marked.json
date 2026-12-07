@@ -5308,9 +5308,10 @@
       "context": "A 253-page transcript of his closed-door testimony was released on Friday.",
       "article": "2026-12-07#2",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "文字記錄；謄本",
+      "pos": "n.",
+      "reviews": [],
+      "base": "transcript"
     }
   ]
 }
