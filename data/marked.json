@@ -5492,9 +5492,10 @@
       "context": "Even so, figures differ between agencies because they count confirmed and total cases differently, and data from the Congo are still being reconciled.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "核對；調和；使一致",
+      "pos": "v.",
+      "reviews": [],
+      "base": "reconcile"
     },
     {
       "id": "mxdj96ikv0lg",
@@ -5502,9 +5503,10 @@
       "context": "Containing an outbreak of this scale across a vast territory is a formidable challenge for health workers, who must trace contacts, isolate patients and win the trust of local communities.",
       "article": "2026-12-07#3",
       "marked_at": "2026-12-07",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "廣大的；巨大的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "vast"
     }
   ]
 }
