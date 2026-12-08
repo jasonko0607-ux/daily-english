@@ -5593,9 +5593,10 @@
       "context": "Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides.",
       "article": "2026-12-08#1",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "溢價；加價",
+      "pos": "n.",
+      "reviews": [],
+      "base": "premium"
     }
   ]
 }
