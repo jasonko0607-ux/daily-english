@@ -5571,9 +5571,10 @@
       "context": "Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy.",
       "article": "2026-12-08#1",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "獨立的；單獨的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "standalone"
     },
     {
       "id": "mxe39elzkkqq",
@@ -5581,9 +5582,10 @@
       "context": "The idea of joining Elon Musk's two best-known companies became public in October, when Musk said on a SpaceX earnings call that each firm had formed a committee to study it.",
       "article": "2026-12-08#1",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "組成；成立；形成",
+      "pos": "v.",
+      "reviews": [],
+      "base": "form"
     }
   ]
 }
