@@ -5763,9 +5763,10 @@
       "context": "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "勞務派遣；派遣",
+      "pos": "n.",
+      "reviews": [],
+      "base": "dispatch"
     },
     {
       "id": "mxex6i23s5py",
@@ -5773,9 +5774,10 @@
       "context": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "大致相符；大體一致",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "broadly consistent"
     },
     {
       "id": "mxex7ofjwgx7",
