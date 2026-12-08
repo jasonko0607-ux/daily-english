@@ -5634,9 +5634,10 @@
       "context": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere.",
       "article": "2026-12-08#2",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "凌日；通過",
+      "pos": "n.",
+      "reviews": [],
+      "base": "transit"
     }
   ]
 }
