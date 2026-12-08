@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-08",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Business",
+      "topic": "spacex-tesla-merger-talks-terminated",
+      "story_date": "2026-12-07",
+      "title": "SpaceX and Tesla End Merger Talks Over Price",
+      "title_zh": "SpaceX與特斯拉因價格談不攏終止合併談判",
+      "paragraphs": [
+        "SpaceX and Tesla have ended their talks about a possible merger. Both companies said in filings to American regulators on Monday that their special committees could not agree on the terms of a deal, mainly because they disagreed on valuation. Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy.",
+        "The idea of joining Elon Musk's two best-known companies became public in October, when Musk said on a SpaceX earnings call that each firm had formed a committee to study it. CNBC reported last week that the sides hoped to settle the terms before Christmas. Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides.",
+        "Investors reacted quickly. Tesla shares fell 10.36% in regular trading and dropped below $370, about where they were before the talks were confirmed. SpaceX shares slipped 2.89%.",
+        "Analysts agreed that price was the main stumbling block. The firm Yorkville Ives estimated that Tesla would need to be valued above $475 a share for a deal to work. Others pointed to wider concerns. William Blair analysts listed several possible factors, including SpaceX's role as a major defense contractor and Tesla's exposure to China, and said the committees may have feared that regulators would not approve the deal.",
+        "Not everyone thinks the story is over. Former Tesla executive Jon McNeill said the talks could resume in about six months, since both companies are investing heavily in artificial intelligence. For now, however, the plan has unravelled, and the overarching question of how to value two very different companies remains unanswered."
+      ],
+      "paragraphs_zh": [
+        "SpaceX與特斯拉已終止可能合併的談判。兩家公司週一向美國監管機構提交文件表示，雙方的特別委員會無法就交易條件達成共識，主要原因是對估值看法不一。特斯拉表示已終止討論，SpaceX則表示今後將專注於自身的獨立發展策略。",
+        "將馬斯克旗下兩家最知名公司合而為一的構想，在十月公開，當時馬斯克在SpaceX的財報電話會議上表示，兩家公司各自成立了委員會進行研究。CNBC上週報導，雙方原本希望在聖誕節前敲定條件。消息人士說，雙方曾討論在特斯拉股價上加計10%至30%的溢價，但沒有任何數字能讓雙方都滿意。",
+        "投資人反應迅速。特斯拉股價在正常交易時段下跌10.36%，跌破370美元，約回到談判獲證實之前的水準。SpaceX股價則小跌2.89%。",
+        "分析師一致認為，價格是最大的絆腳石。研究機構Yorkville Ives估計，特斯拉的股價必須高於每股475美元，交易才可能成局。另有人指出更廣泛的疑慮。威廉博萊爾（William Blair）的分析師列出幾項可能因素，包括SpaceX身為大型國防承包商，以及特斯拉對中國市場的曝險，並表示委員會可能擔心監管機關不會批准這筆交易。",
+        "並非所有人都認為這件事已經結束。前特斯拉主管麥克尼爾（Jon McNeill）表示，由於兩家公司都在大舉投資人工智慧，談判可能在六個月左右後重啟。不過目前這項計畫已經瓦解，而如何為兩家截然不同的公司估值這個總括性的問題，仍然沒有答案。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        }
+      ],
+      "review": [
+        {
+          "id": "mwxqht23l4xt",
+          "word": "stumbling block",
+          "match": "stumbling block",
+          "zh": "絆腳石；障礙",
+          "kind": "review"
+        },
+        {
+          "id": "mwxqmhq7ejgh",
+          "word": "unravel",
+          "match": "unravelled",
+          "zh": "瓦解",
+          "kind": "review"
+        },
+        {
+          "id": "mwxqdmq09wf6",
+          "word": "overarching",
+          "match": "overarching",
+          "zh": "總括的；涵蓋一切的",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "committee",
+          "pos": "n.",
+          "zh": "委員會",
+          "match": "committee",
+          "example": "Both companies said in filings to American regulators on Monday that their special committees could not agree on the terms of a deal, mainly because they disagreed on valuation."
+        },
+        {
+          "word": "valuation",
+          "pos": "n.",
+          "zh": "估值",
+          "match": "valuation",
+          "example": "Both companies said in filings to American regulators on Monday that their special committees could not agree on the terms of a deal, mainly because they disagreed on valuation."
+        },
+        {
+          "word": "terminate",
+          "pos": "v.",
+          "zh": "終止",
+          "match": "terminated",
+          "example": "Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy."
+        },
+        {
+          "word": "standalone",
+          "pos": "adj.",
+          "zh": "獨立的",
+          "match": "standalone",
+          "example": "Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy."
+        },
+        {
+          "word": "premium",
+          "pos": "n.",
+          "zh": "溢價",
+          "match": "premium",
+          "example": "Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides."
+        },
+        {
+          "word": "satisfy",
+          "pos": "v.",
+          "zh": "使滿意",
+          "match": "satisfied",
+          "example": "Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides."
+        },
+        {
+          "word": "contractor",
+          "pos": "n.",
+          "zh": "承包商",
+          "match": "contractor",
+          "example": "William Blair analysts listed several possible factors, including SpaceX's role as a major defense contractor and Tesla's exposure to China, and said the committees may have feared that regulators would not approve the deal."
+        },
+        {
+          "word": "exposure",
+          "pos": "n.",
+          "zh": "（風險）曝險",
+          "match": "exposure",
+          "example": "William Blair analysts listed several possible factors, including SpaceX's role as a major defense contractor and Tesla's exposure to China, and said the committees may have feared that regulators would not approve the deal."
+        },
+        {
+          "word": "approve",
+          "pos": "v.",
+          "zh": "批准",
+          "match": "approve",
+          "example": "William Blair analysts listed several possible factors, including SpaceX's role as a major defense contractor and Tesla's exposure to China, and said the committees may have feared that regulators would not approve the deal."
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "toi-1355-b-hot-jupiter-transits-end-2033",
+      "story_date": "2026-11-30",
+      "title": "A Giant Planet Is Slowly Moving Out of Sight",
+      "title_zh": "一顆巨行星正逐漸從觀測視野中消失",
+      "paragraphs": [
+        "Astronomers have found a giant planet that will soon be much harder to study. The planet, called TOI-1355 b, circles a very hot star once every 2.17 days. A team led by researchers at the University of Tokyo reported the discovery in the Publications of the Astronomical Society of Japan. They say it will stop passing in front of its star, as seen from Earth, by the middle of 2033.",
+        "The planet is a hot super-Jupiter, about 5.84 times as massive as Jupiter and 1.42 times as wide. Its star is much hotter than our Sun, with a surface temperature of roughly 8,400 degrees Celsius. The orbit is also unusual. It is stretched into an oval shape, with an eccentricity of about 0.22, while Earth's orbit is almost a perfect circle at 0.0167.",
+        "The problem is that the tilt of the planet's orbit is slowly changing. At the moment, the planet only just crosses the edge of the star's face, so a small shift is enough to move its path out of our line of sight. Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere. The planet itself will not disappear. It will simply keep orbiting while we lose our view.",
+        "That gives researchers a short window of about seven years. Astronomers believe that tides will eventually make the orbit rounder, so a planet caught halfway through this process helps them test ideas about how giant planets move close to their stars. The team plans to measure the tilt of the orbit more precisely. It is also considering using the James Webb Space Telescope, NASA's flagship observatory, to examine the planet's atmosphere before the chance is lost."
+      ],
+      "paragraphs_zh": [
+        "天文學家發現了一顆巨行星，不久之後將更難觀測。這顆名為TOI-1355 b的行星，每2.17天繞著一顆非常炙熱的恆星運行一圈。由東京大學研究人員領軍的團隊在《日本天文學會會刊》上報告了這項發現。他們指出，從地球看去，這顆行星到2033年年中就不會再從恆星前方經過。",
+        "這是一顆熱超級木星，質量約為木星的5.84倍，寬度約為1.42倍。它的恆星比太陽熱得多，表面溫度約攝氏8,400度。它的軌道也很特別，被拉長成橢圓形，離心率約為0.22，而地球的軌道幾乎是完美的圓形，離心率只有0.0167。",
+        "問題在於這顆行星軌道的傾斜角正在慢慢改變。目前這顆行星只是剛好掠過恆星表面的邊緣，因此只要稍有偏移，它的路徑就會移出我們的視線。科學家把每一次經過稱為凌日，而凌日是測量行星大小、研究其大氣的最佳工具之一。行星本身不會消失，只是它會繼續運行，而我們看不到了。",
+        "這讓研究人員只剩下約七年的時間。天文學家認為，潮汐力最終會讓軌道變得更圓，因此正好處於這個過程中途的行星，有助於他們驗證巨行星如何靠近恆星的各種想法。研究團隊計畫更精確地測量軌道的傾斜角，也正考慮使用NASA的旗艦天文台——詹姆斯韋伯太空望遠鏡，在機會消失之前檢視這顆行星的大氣。"
+      ],
+      "sources": [
+        {
+          "name": "University of Tokyo (press release)",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00473.html"
+        },
+        {
+          "name": "Universe Today",
+          "url": "https://www.universetoday.com/articles/strange-giant-planet-toi-1355-b-set-to-vanish-from-view-in-2033"
+        }
+      ],
+      "review": [
+        {
+          "id": "mwxqeauer5fd",
+          "word": "flagship",
+          "match": "flagship",
+          "zh": "旗艦的；最具代表性的",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "circle",
+          "pos": "v.",
+          "zh": "繞行",
+          "match": "circles",
+          "example": "The planet, called TOI-1355 b, circles a very hot star once every 2.17 days."
+        },
+        {
+          "word": "eccentricity",
+          "pos": "n.",
+          "zh": "離心率",
+          "match": "eccentricity",
+          "example": "It is stretched into an oval shape, with an eccentricity of about 0.22, while Earth's orbit is almost a perfect circle at 0.0167."
+        },
+        {
+          "word": "tilt",
+          "pos": "n.",
+          "zh": "傾斜",
+          "match": "tilt",
+          "example": "The problem is that the tilt of the planet's orbit is slowly changing."
+        },
+        {
+          "word": "transit",
+          "pos": "n.",
+          "zh": "凌日（行星經過恆星前方）",
+          "match": "transit",
+          "example": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere."
+        },
+        {
+          "word": "atmosphere",
+          "pos": "n.",
+          "zh": "大氣層",
+          "match": "atmosphere",
+          "example": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere."
+        },
+        {
+          "word": "window",
+          "pos": "n.",
+          "zh": "（機會的）時間窗口",
+          "match": "window",
+          "example": "That gives researchers a short window of about seven years."
+        },
+        {
+          "word": "tide",
+          "pos": "n.",
+          "zh": "潮汐",
+          "match": "tides",
+          "example": "Astronomers believe that tides will eventually make the orbit rounder, so a planet caught halfway through this process helps them test ideas about how giant planets move close to their stars."
+        },
+        {
+          "word": "precisely",
+          "pos": "adv.",
+          "zh": "精確地",
+          "match": "precisely",
+          "example": "The team plans to measure the tilt of the orbit more precisely."
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Taiwan",
+      "topic": "eva-air-foreign-pilots-service-years-dispute",
+      "story_date": "2026-12-07",
+      "title": "Pilots' Union Presses Government Over EVA Air Seniority Row",
+      "title_zh": "機師工會要求政府介入長榮航空外籍機師年資爭議",
+      "paragraphs": [
+        "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line. On Monday the Air Line Pilots Association asked the Ministry of Labor to suspend new work permits for foreign pilots at the carrier unless it fully recognises their earlier years of service. The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+        "Roughly 50 of EVA's more than 400 foreign pilots are affected. They were originally engaged through recruitment agencies, a practice the airline followed from about 2010 until 2023, while the remainder were hired directly. The union estimates that the carrier saved at least NT$150 million in labour costs. Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits.",
+        "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work. The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits. The ministry said it would urge the airline to reassess the pilots' years of service and to resume dialogue with them.",
+        "EVA, for its part, insists that its hiring complied with the rules. The nub of the disagreement is whether stints served through overseas agencies should count towards seniority. The airline says it has reached agreements with about 70% of the affected pilots, and it has offered to credit the disputed periods and to pay for previously uncredited annual leave. The union has warned that, unless its concerns are addressed by January, it may report the alleged violations to international aviation bodies."
+      ],
+      "paragraphs_zh": [
+        "長榮航空一場延燒已久的勞資爭議浮上檯面，機師工會呼籲政府採取更強硬的立場。週一，機師職業工會請勞動部暫停核發該公司外籍機師的新工作許可，除非公司全面承認他們先前的年資。工會主張，航空公司違反勞動法規，未承認部分外籍機師最初三年多的工作年資，此一疏失可能侵蝕他們的退休福利、有薪假以及晉升機會。",
+        "長榮四百多名外籍機師中，約有50人受到影響。他們最初是透過人力仲介受僱，航空公司自約2010年起至2023年都採用這種做法，其餘機師則是直接聘僱。工會估計，公司至少省下1.5億元新台幣的人力成本。外籍機師中只有約20人加入工會，一名理事、機師李信燕表示，許多人因擔心遭報復（包括不獲續發工作許可）而不敢發聲。",
+        "此案曾在桃園進行調解，據工會說法，三方調解委員一致認為，這樣的安排看來屬於直接僱用，而非派遣工作。勞動部自身的調查結果與機師的說法大致相符：該部指出，長榮已為調解案中的九名機師，自其主張的到職日起投保勞保，且他們的工作許可上雇主登記為長榮。勞動部表示，將敦促航空公司重新評估這些機師的年資，並與他們恢復對話。",
+        "長榮則堅稱，其聘僱作法符合規定。爭議的核心在於，透過海外仲介服務的期間是否應計入年資。航空公司表示，已與約70%的受影響機師達成協議，並提出將爭議期間納入年資，且支付先前未計入的特休假。工會警告，若問題在一月前未獲處理，可能會向國際航空組織舉報這些涉嫌違規的情事。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612070019"
+        }
+      ],
+      "review": [
+        {
+          "id": "mwqlv1ybfa66",
+          "word": "dialogue",
+          "match": "dialogue",
+          "zh": "對話；談判",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "simmering",
+          "pos": "adj.",
+          "zh": "醞釀已久的",
+          "match": "simmering",
+          "example": "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line."
+        },
+        {
+          "word": "breach",
+          "pos": "v.",
+          "zh": "違反",
+          "match": "breached",
+          "example": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion."
+        },
+        {
+          "word": "erode",
+          "pos": "v.",
+          "zh": "侵蝕；削弱",
+          "match": "erode",
+          "example": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion."
+        },
+        {
+          "word": "engage",
+          "pos": "v.",
+          "zh": "聘僱",
+          "match": "engaged",
+          "example": "They were originally engaged through recruitment agencies, a practice the airline followed from about 2010 until 2023, while the remainder were hired directly."
+        },
+        {
+          "word": "retaliation",
+          "pos": "n.",
+          "zh": "報復",
+          "match": "retaliation",
+          "example": "Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits."
+        },
+        {
+          "word": "mediation",
+          "pos": "n.",
+          "zh": "調解",
+          "match": "mediation",
+          "example": "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work."
+        },
+        {
+          "word": "dispatch",
+          "pos": "n.",
+          "zh": "（勞務）派遣",
+          "match": "dispatch",
+          "example": "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work."
+        },
+        {
+          "word": "broadly consistent",
+          "pos": "phr.",
+          "zh": "大致相符",
+          "match": "broadly consistent",
+          "example": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits."
+        },
+        {
+          "word": "reassess",
+          "pos": "v.",
+          "zh": "重新評估",
+          "match": "reassess",
+          "example": "The ministry said it would urge the airline to reassess the pilots' years of service and to resume dialogue with them."
+        },
+        {
+          "word": "comply with",
+          "pos": "phr.",
+          "zh": "遵守",
+          "match": "complied with",
+          "example": "EVA, for its part, insists that its hiring complied with the rules."
+        },
+        {
+          "word": "nub",
+          "pos": "n.",
+          "zh": "核心；要點",
+          "match": "nub",
+          "example": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "早上上班前，你走進一家咖啡店，店員正準備為你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Can I have it with ...?",
+        "That's all, thanks."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "週末計畫",
+      "scenario_zh": "星期五下班前，同事在茶水間問你這個週末有什麼打算。",
+      "role": "Coworker",
+      "opener": "Any big plans for the weekend?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "合併談判破局",
+      "scenario_zh": "朋友看到SpaceX與特斯拉終止合併談判的新聞，想聽聽你的看法。",
+      "role": "Friend",
+      "opener": "Did you see that SpaceX and Tesla ended their merger talks? Do you think big companies should combine?",
+      "hints": [
+        "I think ...",
+        "In my opinion ...",
+        "One advantage is ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwnrgzpeo7rv",
+      "word": "endorsement",
+      "pos": "n.",
+      "zh": "代言；背書",
+      "match": "endorsements",
+      "example": "The sportswear brand earns millions from celebrity endorsements.",
+      "example_zh": "這家運動服飾品牌靠名人代言賺進數百萬元。",
+      "context": "It describes his endorsements as \"uniquely valuable\" and says the defendants \"decided to steal it for themselves.\"",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnrhqkrfgo5",
+      "word": "replicate",
+      "pos": "v.",
+      "zh": "複製；仿製",
+      "match": "replicate",
+      "example": "Engineers struggled to replicate the results of the original experiment.",
+      "example_zh": "工程師們難以複製原始實驗的結果。",
+      "context": "The case illustrates how cheaply generative AI can now replicate a celebrity's persona, and how hard such content is to contain once it spreads.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnrjep6eezl",
+      "word": "contain",
+      "pos": "v.",
+      "zh": "遏制；控制",
+      "match": "contain",
+      "example": "Firefighters worked all night to contain the blaze.",
+      "example_zh": "消防員徹夜工作以控制火勢。",
+      "context": "The case illustrates how cheaply generative AI can now replicate a celebrity's persona, and how hard such content is to contain once it spreads.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwnrkxs0mrl5",
+      "word": "imitation",
+      "pos": "n.",
+      "zh": "模仿；仿冒",
+      "match": "imitation",
+      "example": "The company sued a rival over a cheap imitation of its product.",
+      "example_zh": "該公司控告一家對手販售其產品的廉價仿冒品。",
+      "context": "How courts treat this kind of imitation may shape the rules for AI-generated advertising.",
+      "source": "2026-11-19#3"
+    },
+    {
+      "id": "mwxpq3hu3tu4",
+      "word": "rally",
+      "pos": "n.",
+      "zh": "集會；造勢活動",
+      "match": "rally",
+      "example": "Thousands of supporters attended the rally in the city centre.",
+      "example_zh": "數千名支持者參加了市中心的集會。",
+      "context": "Vice President Hsiao Bi-khim and former President Tsai Ing-wen held a rally in Miaoli County for the party's candidate, Chen Pin-an.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxprsn0rjkt",
+      "word": "incumbent",
+      "pos": "adj.",
+      "zh": "現任的",
+      "match": "incumbent",
+      "example": "The incumbent mayor promised to improve public transport.",
+      "example_zh": "現任市長承諾改善大眾運輸。",
+      "context": "In Taipei, the incumbent mayor, Chiang Wan-an of the Kuomintang, faces a challenger from the Democratic Progressive Party, Puma Shen, and both held motorcades across the city.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxqa5xw4ga3",
+      "word": "trade group",
+      "pos": "phr.",
+      "zh": "同業公會；行業協會",
+      "match": "trade group",
+      "example": "A retail trade group expects holiday sales to rise this year.",
+      "example_zh": "一個零售業公會預期今年的假期銷售將會成長。",
+      "context": "Airlines for America, a trade group for major North American airlines, expects nearly 29 million people to travel over the holiday period.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mwxqfjll7o64",
+      "word": "overtime",
+      "pos": "n.",
+      "zh": "加時；延長的時間",
+      "match": "overtime",
+      "example": "The talks went into overtime before the two sides reached a deal.",
+      "example_zh": "談判延長了時間，雙方才達成協議。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mx39xhs4xqbd",
+      "word": "correction",
+      "pos": "n.",
+      "zh": "股市修正；回檔",
+      "match": "correction",
+      "example": "Analysts warned that a market correction could come soon.",
+      "example_zh": "分析師警告，股市可能很快出現修正。",
+      "context": "The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3bo078ojlq",
+      "word": "poll",
+      "pos": "v.",
+      "zh": "調查意見",
+      "match": "polled",
+      "example": "Researchers polled 2,000 workers about their commuting habits.",
+      "example_zh": "研究人員針對2,000名員工調查了通勤習慣。",
+      "context": "The November jobs report is due on Friday, and economists polled by FactSet expect 85,000 new jobs.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3c4fywgy4c",
+      "word": "parade",
+      "pos": "n.",
+      "zh": "遊行",
+      "match": "parade",
+      "example": "The city holds a parade every year to celebrate the new year.",
+      "example_zh": "這座城市每年都會舉辦遊行來慶祝新年。",
+      "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3c4lw3bm6d",
+      "word": "draw a crowd",
+      "pos": "phr.",
+      "zh": "吸引人群",
+      "match": "draws a crowd",
+      "example": "The night market always draws a crowd on weekends.",
+      "example_zh": "夜市在週末總是吸引大批人潮。",
+      "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cbi0ubhvz",
+      "word": "enrichment",
+      "pos": "n.",
+      "zh": "環境豐富化；充實",
+      "match": "enrichment",
+      "example": "Zoos provide toys and puzzles as enrichment for the animals.",
+      "example_zh": "動物園提供玩具與益智道具，作為動物的環境豐富化。",
+      "context": "According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cc5omsdxw",
+      "word": "disinfect",
+      "pos": "v.",
+      "zh": "消毒",
+      "match": "disinfect",
+      "example": "Cleaners disinfect the meeting rooms every evening.",
+      "example_zh": "清潔人員每天傍晚都會為會議室消毒。",
+      "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cfnie5u5a",
+      "word": "absolute majority",
+      "pos": "phr.",
+      "zh": "絕對多數；過半數",
+      "match": "absolute majority",
+      "example": "The party won an absolute majority and can govern alone.",
+      "example_zh": "該黨贏得絕對多數，可以單獨執政。",
+      "context": "The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3ch07eg1jq",
+      "word": "mainstream",
+      "pos": "adj.",
+      "zh": "主流的",
+      "match": "mainstream",
+      "example": "The idea was once rare but is now mainstream.",
+      "example_zh": "這個想法曾經罕見，如今已成為主流。",
+      "context": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3chc3i4lz2",
+      "word": "conservative",
+      "pos": "n.",
+      "zh": "保守派人士",
+      "match": "conservatives",
+      "example": "Many conservatives in the party opposed the tax plan.",
+      "example_zh": "黨內的保守派反對這項稅收計畫。",
+      "context": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3clva32u32",
+      "word": "evict",
+      "pos": "v.",
+      "zh": "驅逐；強制遷出",
+      "match": "evicted",
+      "example": "The landlord evicted the tenants for not paying rent.",
+      "example_zh": "房東因房客未付房租而將他們趕出。",
+      "context": "Public anger intensified in September, when an 87-year-old woman died two weeks after being evicted from her Madrid flat, triggering nationwide protests.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cm70qztvs",
+      "word": "snap election",
+      "pos": "phr.",
+      "zh": "提前選舉",
+      "match": "snap election",
+      "example": "The prime minister called a snap election to win a stronger mandate.",
+      "example_zh": "首相宣布提前大選，以爭取更強的民意授權。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cmee4gx9g",
+      "word": "decree",
+      "pos": "n.",
+      "zh": "法令；政令",
+      "match": "decrees",
+      "example": "The president signed two decrees to speed up construction.",
+      "example_zh": "總統簽署了兩項法令以加速工程進度。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    }
+  ]
+}

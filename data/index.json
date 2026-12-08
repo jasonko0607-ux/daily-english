@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-08",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Business",
+        "topic": "spacex-tesla-merger-talks-terminated",
+        "title": "SpaceX and Tesla End Merger Talks Over Price",
+        "title_zh": "SpaceX與特斯拉因價格談不攏終止合併談判"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "toi-1355-b-hot-jupiter-transits-end-2033",
+        "title": "A Giant Planet Is Slowly Moving Out of Sight",
+        "title_zh": "一顆巨行星正逐漸從觀測視野中消失"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Taiwan",
+        "topic": "eva-air-foreign-pilots-service-years-dispute",
+        "title": "Pilots' Union Presses Government Over EVA Air Seniority Row",
+        "title_zh": "機師工會要求政府介入長榮航空外籍機師年資爭議"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "reviews": 25,
     "articles": [
