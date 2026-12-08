@@ -5623,9 +5623,10 @@
       "context": "It is stretched into an oval shape, with an eccentricity of about 0.22, while Earth's orbit is almost a perfect circle at 0.0167.",
       "article": "2026-12-08#2",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "離心率；古怪",
+      "pos": "n.",
+      "reviews": [],
+      "base": "eccentricity"
     }
   ]
 }
