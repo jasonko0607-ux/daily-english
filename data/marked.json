@@ -4459,7 +4459,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "tide",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-08",
+          "context": "Astronomers believe that tides will eventually make the orbit rounder, so a planet caught halfway through this process helps them test ideas about how giant planets move close to their stars.",
+          "article": "2026-12-08#2"
+        }
+      ],
+      "cycle_start": "2026-12-08"
     },
     {
       "id": "mx8kjtat22hj",
