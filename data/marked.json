@@ -2630,7 +2630,15 @@
         "2026-12-04"
       ],
       "base": "orbit",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-08",
+          "context": "The orbit is also unusual.",
+          "article": "2026-12-08#2"
+        }
+      ],
+      "cycle_start": "2026-12-08"
     },
     {
       "id": "mx09gnagochl",
