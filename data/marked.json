@@ -5785,9 +5785,10 @@
       "context": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "登記加保；招收入學",
+      "pos": "v.",
+      "reviews": [],
+      "base": "enroll"
     },
     {
       "id": "mxex814va2bu",
@@ -5795,9 +5796,10 @@
       "context": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "核心；要點",
+      "pos": "n.",
+      "reviews": [],
+      "base": "nub"
     },
     {
       "id": "mxex885pe2fz",
@@ -5805,9 +5807,10 @@
       "context": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "任職期間；任期",
+      "pos": "n.",
+      "reviews": [],
+      "base": "stint"
     },
     {
       "id": "mxex8edwdw8i",
@@ -5815,9 +5818,10 @@
       "context": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "年資；資歷",
+      "pos": "n.",
+      "reviews": [],
+      "base": "seniority"
     }
   ]
 }
