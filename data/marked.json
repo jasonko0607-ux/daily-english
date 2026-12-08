@@ -5708,9 +5708,10 @@
       "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "飛行員",
+      "pos": "n.",
+      "reviews": [],
+      "base": "aviator"
     },
     {
       "id": "mxex31gp7cdk",
@@ -5718,9 +5719,10 @@
       "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "疏失；失職",
+      "pos": "n.",
+      "reviews": [],
+      "base": "lapse"
     },
     {
       "id": "mxex33h59t9r",
@@ -5728,9 +5730,10 @@
       "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "逐漸削弱；侵蝕",
+      "pos": "v.",
+      "reviews": [],
+      "base": "erode"
     }
   ]
 }
