@@ -5686,9 +5686,10 @@
       "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "違反；破壞",
+      "pos": "v.",
+      "reviews": [],
+      "base": "breach"
     },
     {
       "id": "mxex2vmelx9e",
@@ -5696,9 +5697,10 @@
       "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "外派的；僑居海外的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "expatriate"
     },
     {
       "id": "mxex2yizaork",
