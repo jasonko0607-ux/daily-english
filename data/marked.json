@@ -5664,9 +5664,10 @@
       "context": "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "長期醞釀的；悶燒的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "simmer"
     },
     {
       "id": "mxex0g6icr3b",
@@ -5674,9 +5675,10 @@
       "context": "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line.",
       "article": "2026-12-08#3",
       "marked_at": "2026-12-08",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "勞資；勞工",
+      "pos": "n.",
+      "reviews": [],
+      "base": "labour"
     }
   ]
 }
