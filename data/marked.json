@@ -5897,9 +5897,10 @@
       "context": "Lawmakers are racing to avoid a partial shutdown of federal agencies before the year-end holidays.",
       "article": "2026-12-09#1",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "聯邦的；中央政府的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "federal"
     }
   ]
 }
