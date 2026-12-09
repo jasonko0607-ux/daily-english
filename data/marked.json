@@ -5962,9 +5962,10 @@
       "context": "At a news conference with Finnish Prime Minister Petteri Orpo, he said American forces in Europe are vital to deter Russia and called for unity between Europe and the United States.",
       "article": "2026-12-09#1",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "嚇阻；阻止",
+      "pos": "v.",
+      "reviews": [],
+      "base": "deter"
     }
   ]
 }
