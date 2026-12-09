@@ -4626,7 +4626,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "stopgap",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-09",
+          "context": "Democrats won the House and Senate in the November midterms and take over in early January, so any stopgap deal would give them more influence over the next bill.",
+          "article": "2026-12-09#1"
+        }
+      ],
+      "cycle_start": "2026-12-09"
     },
     {
       "id": "mx8my8h7lbck",
