@@ -6047,9 +6047,10 @@
       "context": "For retailers and households alike, the lesson is that headline averages conceal wide variation.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "隱藏；掩蓋",
+      "pos": "v.",
+      "reviews": [],
+      "base": "conceal"
     },
     {
       "id": "mxfwwi9a0h35",
@@ -6057,9 +6058,10 @@
       "context": "A frugal season for some may therefore coexist with a lavish one for others.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "共存；並存",
+      "pos": "v.",
+      "reviews": [],
+      "base": "coexist"
     },
     {
       "id": "mxfwx3mjl1fw",
@@ -6067,9 +6069,10 @@
       "context": "For retailers and households alike, the lesson is that headline averages conceal wide variation.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "變化；差異",
+      "pos": "n.",
+      "reviews": [],
+      "base": "variation"
     },
     {
       "id": "mxfwxqsv5m5h",
