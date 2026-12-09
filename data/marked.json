@@ -6091,9 +6091,10 @@
       "context": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "經濟吃緊；手頭拮据",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "financially stretched"
     },
     {
       "id": "mxgaedvf976z",
@@ -6101,9 +6102,10 @@
       "context": "Shoppers are adapting accordingly.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "調整；適應",
+      "pos": "v.",
+      "reviews": [],
+      "base": "adapt"
     }
   ]
 }
