@@ -4666,7 +4666,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "munitions",
-      "priority": 1
+      "priority": 1,
+      "marks": [
+        {
+          "marked_at": "2026-12-09",
+          "context": "Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress.",
+          "article": "2026-12-09#1"
+        }
+      ],
+      "cycle_start": "2026-12-09"
     },
     {
       "id": "mx8n0az7p2sk",
