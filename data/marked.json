@@ -4582,7 +4582,15 @@
       "pos": "v.",
       "reviews": [],
       "base": "draft",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-09",
+          "context": "Media reports say Defense Secretary Pete Hegseth drafted it.",
+          "article": "2026-12-09#1"
+        }
+      ],
+      "cycle_start": "2026-12-09"
     },
     {
       "id": "mx8mvargr9h5",
