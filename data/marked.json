@@ -2870,7 +2870,15 @@
         "2026-12-06"
       ],
       "base": "inaugural",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-09",
+          "context": "Valerie Hillings is the museum's inaugural director.",
+          "article": "2026-12-09#2"
+        }
+      ],
+      "cycle_start": "2026-12-09"
     },
     {
       "id": "mx20ew64bues",
