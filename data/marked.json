@@ -5879,6 +5879,16 @@
       "reviews": [],
       "base": "seniority",
       "priority": 2
+    },
+    {
+      "id": "mxfioy40ftxu",
+      "word": "troops",
+      "context": "President Donald Trump has warned that he could cut military aid to Ukraine and pull American troops out of other countries if Congress fails to pass a funding bill by Friday's deadline.",
+      "article": "2026-12-09#1",
+      "marked_at": "2026-12-09",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
