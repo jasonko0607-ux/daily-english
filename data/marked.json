@@ -5984,9 +5984,10 @@
       "context": "Famous names such as Pollock, Rothko, Warhol and Basquiat will appear alongside art from the Arab world, Africa and Asia.",
       "article": "2026-12-09#2",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "與…並列；在…旁邊",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "alongside"
     },
     {
       "id": "mxfjf1yy98v4",
@@ -5994,9 +5995,10 @@
       "context": "Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling.",
       "article": "2026-12-09#2",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "按時間順序的；依年代的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "chronological"
     },
     {
       "id": "mxfjfmg55epx",
@@ -6004,9 +6006,10 @@
       "context": "Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling.",
       "article": "2026-12-09#2",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "抽象藝術；抽象化",
+      "pos": "n.",
+      "reviews": [],
+      "base": "abstraction"
     }
   ]
 }
