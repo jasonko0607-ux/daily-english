@@ -5901,6 +5901,16 @@
       "pos": "adj.",
       "reviews": [],
       "base": "federal"
+    },
+    {
+      "id": "mxfisok1mcr6",
+      "word": "unsigned",
+      "context": "An unsigned Pentagon memo, first reported by The Wall Street Journal and later by Reuters, describes a plan to stop support for Ukraine and withdraw troops from Europe if the government shuts down.",
+      "article": "2026-12-09#1",
+      "marked_at": "2026-12-09",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
