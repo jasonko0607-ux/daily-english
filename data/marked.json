@@ -6025,9 +6025,10 @@
       "context": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "研究方法；方法論",
+      "pos": "n.",
+      "reviews": [],
+      "base": "methodology"
     },
     {
       "id": "mxfkjdops293",
@@ -6035,9 +6036,10 @@
       "context": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood.",
       "article": "2026-12-09#3",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "明顯地；引人注目地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "strikingly"
     }
   ]
 }
