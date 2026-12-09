@@ -5951,9 +5951,10 @@
       "context": "Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress.",
       "article": "2026-12-09#1",
       "marked_at": "2026-12-09",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "進攻的；攻擊性的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "offensive"
     }
   ]
 }
