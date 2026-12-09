@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "trump-ukraine-aid-shutdown-pentagon-memo",
+      "story_date": "2026-12-08",
+      "title": "Trump Ties Ukraine Aid and US Troops to a Funding Fight",
+      "title_zh": "川普將烏克蘭援助與美軍部署綁上撥款之爭",
+      "paragraphs": [
+        "President Donald Trump has warned that he could cut military aid to Ukraine and pull American troops out of other countries if Congress fails to pass a funding bill by Friday's deadline. Lawmakers are racing to avoid a partial shutdown of federal agencies before the year-end holidays.",
+        "In a post on Truth Social on Monday, Trump said that if Democrats forced a shutdown, American troops would have to leave bases in Asia, Europe, Africa and other places, and that the country could not provide more foreign aid, including to Ukraine. Speaking to reporters at the Kennedy Center Honors, he said there would be no money for Ukraine \"or anybody else,\" and that Japan and South Korea would also be affected.",
+        "An unsigned Pentagon memo, first reported by The Wall Street Journal and later by Reuters, describes a plan to stop support for Ukraine and withdraw troops from Europe if the government shuts down. Media reports say Defense Secretary Pete Hegseth drafted it. The memo does not say how many troops would move, and the Pentagon, which runs the American military, had not yet answered CNBC's questions.",
+        "The political context makes a deal difficult. Republicans control both chambers of Congress but need Democratic votes to pass a funding bill. Democrats won the House and Senate in the November midterms and take over in early January, so any stopgap deal would give them more influence over the next bill. The Iran war is a particularly contentious obstacle. Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress.",
+        "A president can order troops home, but federal law bars cutting American forces in Europe below 76,000 unless specific conditions are met. On Tuesday, Ukrainian President Volodymyr Zelenskyy said this was not the first time Washington had threatened to cut aid. At a news conference with Finnish Prime Minister Petteri Orpo, he said American forces in Europe are vital to deter Russia and called for unity between Europe and the United States."
+      ],
+      "paragraphs_zh": [
+        "美國總統川普警告，如果國會無法在週五的期限前通過撥款法案，他可能削減對烏克蘭的軍事援助，並把美軍從其他國家撤回。議員們正趕在年終假期前，設法避免聯邦機構部分停擺。",
+        "川普週一在 Truth Social 上發文表示，如果民主黨迫使政府停擺，美軍就必須撤離亞洲、歐洲、非洲及其他地區的基地，而且美國將無法提供更多對外援助，包括對烏克蘭的援助。他在甘迺迪中心表彰會上對記者說，屆時將沒有錢給烏克蘭「或其他任何人」，日本和南韓也會受到影響。",
+        "一份未署名的五角大廈備忘錄先由《華爾街日報》披露，路透社隨後也報導，內容描述了一項計畫：若政府停擺，就停止對烏克蘭的支持，並從歐洲撤軍。媒體報導稱，這份文件由國防部長赫格塞斯起草。備忘錄沒有說明會調動多少部隊，而管理美國軍隊的五角大廈也尚未回應 CNBC 的提問。",
+        "政治脈絡使達成協議變得困難。共和黨掌控國會兩院，但需要民主黨的票才能通過撥款法案。民主黨在11月期中選舉中贏得眾議院和參議院，並將在1月初接手，因此任何短期過渡協議都會讓他們對下一項法案擁有更大的影響力。伊朗戰爭是一個特別具爭議的障礙。兩黨為此爭執不下：共和黨希望補充已耗盡的彈藥，民主黨則希望禁止在未經國會批准的情況下撥款進行攻勢作戰。",
+        "總統可以下令把軍隊調回國內，但聯邦法律禁止把駐歐美軍削減到7萬6000人以下，除非符合特定條件。烏克蘭總統澤倫斯基週二表示，這不是華府第一次威脅削減援助。他在與芬蘭總理奧爾波的記者會上說，駐歐美軍對嚇阻俄羅斯至關重要，並呼籲歐洲與美國團結一致。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deadline",
+          "pos": "n.",
+          "zh": "截止期限",
+          "match": "deadline",
+          "example": "President Donald Trump has warned that he could cut military aid to Ukraine and pull American troops out of other countries if Congress fails to pass a funding bill by Friday's deadline."
+        },
+        {
+          "word": "shutdown",
+          "pos": "n.",
+          "zh": "(政府)停擺",
+          "match": "shutdown",
+          "example": "Lawmakers are racing to avoid a partial shutdown of federal agencies before the year-end holidays."
+        },
+        {
+          "word": "withdraw",
+          "pos": "v.",
+          "zh": "撤出；撤回",
+          "match": "withdraw",
+          "example": "An unsigned Pentagon memo, first reported by The Wall Street Journal and later by Reuters, describes a plan to stop support for Ukraine and withdraw troops from Europe if the government shuts down."
+        },
+        {
+          "word": "memo",
+          "pos": "n.",
+          "zh": "備忘錄",
+          "match": "memo",
+          "example": "An unsigned Pentagon memo, first reported by The Wall Street Journal and later by Reuters, describes a plan to stop support for Ukraine and withdraw troops from Europe if the government shuts down."
+        },
+        {
+          "word": "draft",
+          "pos": "v.",
+          "zh": "起草",
+          "match": "drafted",
+          "example": "Media reports say Defense Secretary Pete Hegseth drafted it."
+        },
+        {
+          "word": "stopgap",
+          "pos": "adj.",
+          "zh": "權宜的；臨時的",
+          "match": "stopgap",
+          "example": "Democrats won the House and Senate in the November midterms and take over in early January, so any stopgap deal would give them more influence over the next bill."
+        },
+        {
+          "word": "influence",
+          "pos": "n.",
+          "zh": "影響力",
+          "match": "influence",
+          "example": "Democrats won the House and Senate in the November midterms and take over in early January, so any stopgap deal would give them more influence over the next bill."
+        },
+        {
+          "word": "replenish",
+          "pos": "v.",
+          "zh": "補充；補給",
+          "match": "replenish",
+          "example": "Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress."
+        },
+        {
+          "word": "munitions",
+          "pos": "n.",
+          "zh": "軍火；彈藥",
+          "match": "munitions",
+          "example": "Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress."
+        },
+        {
+          "word": "deter",
+          "pos": "v.",
+          "zh": "嚇阻",
+          "match": "deter",
+          "example": "At a news conference with Finnish Prime Minister Petteri Orpo, he said American forces in Europe are vital to deter Russia and called for unity between Europe and the United States."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx088vs3kc6o",
+          "word": "military",
+          "match": "military",
+          "zh": "軍隊",
+          "kind": "review"
+        },
+        {
+          "id": "mx3cp0vgx5eb",
+          "word": "clash",
+          "match": "clash",
+          "zh": "衝突；對立",
+          "kind": "review"
+        },
+        {
+          "id": "mx3d0jnbbpjf",
+          "word": "contentious",
+          "match": "contentious",
+          "zh": "有爭議的",
+          "kind": "review"
+        },
+        {
+          "id": "mx6xc80hcads",
+          "word": "context",
+          "match": "context",
+          "zh": "背景脈絡",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "guggenheim-abu-dhabi-opens-december-11",
+      "story_date": "2026-12-08",
+      "title": "Guggenheim Abu Dhabi Finally Opens Its Doors",
+      "title_zh": "阿布達比古根漢美術館終於開幕",
+      "paragraphs": [
+        "One of the world's most long-awaited museums is about to welcome its first visitors. The Guggenheim Abu Dhabi opens to the public on Friday, December 11, on Saadiyat Island, after years of delay. Designed by the late architect Frank Gehry, the building is a milestone for Abu Dhabi's cultural ambitions, and it marks the debut of the fourth museum in the Guggenheim family.",
+        "Reports describe it as Gehry's largest museum and the biggest of the four Guggenheim locations. Artnet puts the cost of the project at about $1 billion. Visitors will walk through around 30 galleries arranged around a central atrium, according to Gulf News, although outlets differ slightly on the exact number of galleries.",
+        "The museum's collection includes works by more than 500 artists from over 80 countries, dating from the 1960s to the present. Famous names such as Pollock, Rothko, Warhol and Basquiat will appear alongside art from the Arab world, Africa and Asia. Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling. The opening programme will also include an exhibition about Gehry's own design work.",
+        "The Guggenheim name is already familiar to art lovers. The foundation runs museums in New York, Venice and Bilbao, and the new building in Abu Dhabi gives it a fourth home. Gehry also designed the Bilbao museum, which helped make that Spanish city a popular destination for visitors.",
+        "According to ArtNews, the opening follows two decades of anticipation and controversy. Valerie Hillings is the museum's inaugural director. Tickets are reported to cost 70 dirhams, with free admission for visitors under 18, students and people over 60."
+      ],
+      "paragraphs_zh": [
+        "全球最令人期待已久的博物館之一，即將迎接首批訪客。阿布達比古根漢美術館將於12月11日週五在薩迪亞特島對外開放，距離原定時程已延遲多年。這棟建築由已故建築師法蘭克．蓋瑞設計，是阿布達比文化雄心的一座里程碑，也是古根漢家族第四座美術館的首次亮相。",
+        "報導指出，這是蓋瑞最大的博物館，也是四座古根漢館中規模最大的一座。Artnet 估計該計畫耗資約10億美元。據《灣區新聞》報導，訪客將穿梭於圍繞中央中庭排列的約30間展廳，不過各媒體對展廳確切數量的說法略有出入。",
+        "館藏包括來自80多個國家、超過500位藝術家的作品，年代涵蓋1960年代至今。波洛克、羅斯科、沃荷和巴斯奇亞等知名藝術家的作品，將與來自阿拉伯世界、非洲和亞洲的藝術並列展出。展廳並未依年代順序排列，而是依抽象、流行文化、土地、語言與說故事等主題來規劃。開幕檔期還將包括一場關於蓋瑞自身設計作品的展覽。",
+        "古根漢這個名字對藝術愛好者並不陌生。該基金會在紐約、威尼斯和畢爾包經營美術館，阿布達比的新館讓它有了第四個據點。蓋瑞也設計了畢爾包的美術館，那座美術館讓這座西班牙城市成為熱門的旅遊目的地。",
+        "據《ArtNews》報導，此次開幕是經過二十年的期待與爭議之後的成果。瓦萊麗．希林斯是該館首任館長。據報導，門票為70迪拉姆，18歲以下的訪客、學生和60歲以上的人士可免費入場。"
+      ],
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/guggenheim-abu-dhabi-to-welcome-first-visitors-on-december-11-1.500622679"
+        },
+        {
+          "name": "Artnet",
+          "url": "https://news.artnet.com/art-world/guggenheim-abu-dhabi-opening-date-2791345"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anticipation",
+          "pos": "n.",
+          "zh": "期待",
+          "match": "anticipation",
+          "example": "According to ArtNews, the opening follows two decades of anticipation and controversy."
+        },
+        {
+          "word": "controversy",
+          "pos": "n.",
+          "zh": "爭議",
+          "match": "controversy",
+          "example": "According to ArtNews, the opening follows two decades of anticipation and controversy."
+        },
+        {
+          "word": "atrium",
+          "pos": "n.",
+          "zh": "中庭",
+          "match": "atrium",
+          "example": "Visitors will walk through around 30 galleries arranged around a central atrium, according to Gulf News, although outlets differ slightly on the exact number of galleries."
+        },
+        {
+          "word": "alongside",
+          "pos": "adv.",
+          "zh": "與…並列；在…旁邊",
+          "match": "alongside",
+          "example": "Famous names such as Pollock, Rothko, Warhol and Basquiat will appear alongside art from the Arab world, Africa and Asia."
+        },
+        {
+          "word": "chronological",
+          "pos": "adj.",
+          "zh": "依時間順序的",
+          "match": "chronological",
+          "example": "Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling."
+        },
+        {
+          "word": "organise",
+          "pos": "v.",
+          "zh": "組織；規劃",
+          "match": "organised",
+          "example": "Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling."
+        },
+        {
+          "word": "inaugural",
+          "pos": "adj.",
+          "zh": "首任的；首次的",
+          "match": "inaugural",
+          "example": "Valerie Hillings is the museum's inaugural director."
+        },
+        {
+          "word": "admission",
+          "pos": "n.",
+          "zh": "入場；入場費",
+          "match": "admission",
+          "example": "Tickets are reported to cost 70 dirhams, with free admission for visitors under 18, students and people over 60."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwrxygessr7o",
+          "word": "milestone",
+          "match": "milestone",
+          "zh": "里程碑",
+          "kind": "review"
+        },
+        {
+          "id": "mwp6b3snwk53",
+          "word": "long-awaited",
+          "match": "long-awaited",
+          "zh": "期待已久的",
+          "kind": "review"
+        },
+        {
+          "id": "mwp7flmnb6ae",
+          "word": "debut",
+          "match": "debut",
+          "zh": "首次亮相",
+          "kind": "review"
+        },
+        {
+          "id": "mx6xldnkd5s6",
+          "word": "subject",
+          "match": "subjects",
+          "zh": "主題",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Lifestyle",
+      "topic": "holiday-spending-surveys-diverge-2026",
+      "story_date": "2026-11-03",
+      "title": "Holiday Shoppers Split Between Caution and Cheer",
+      "title_zh": "假期購物客在謹慎與樂觀之間分歧",
+      "paragraphs": [
+        "The holiday season has arrived, yet American households appear unable to agree on how freely they intend to spend. Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood.",
+        "Deloitte projects that the average household will spend $1,654 over the holidays, a rise of 4 percent on last year, with Gen Z and millennials accounting for roughly half of all outlays. NerdWallet, by contrast, found that gift buyers expect to spend an average of $879, a fall of 21 percent from $1,107 a year earlier. PwC sits between the two: it reports gift spending broadly flat, down about 2 percent at $754 per consumer, although planned spending has slid by around 10 percent since June.",
+        "Part of the discrepancy is definitional. Deloitte measures a household's holiday spending, whereas NerdWallet's headline figure covers gifts alone; its broader total, including travel and parties, averages $2,525. Even so, the direction of travel is telling. NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December.",
+        "Shoppers are adapting accordingly. Some 41 percent of NerdWallet's respondents will hunt for sales, and 37 percent will set a budget for at least part of their spending, while another survey found that 39 percent will buy only discounted items. Yet good intentions are easily undone: last-minute shopping, buying for more people than planned and failing to track spending are among the most common reasons people overspend. The hangover can linger, too; NerdWallet's 2025 report found that 31 percent of credit card shoppers had still not cleared their holiday debt.",
+        "For retailers and households alike, the lesson is that headline averages conceal wide variation. About 46 percent of NerdWallet's gift buyers plan to spend under $500, while 31 percent expect to spend $1,000 or more. A frugal season for some may therefore coexist with a lavish one for others."
+      ],
+      "paragraphs_zh": [
+        "假期季節已經到來，然而美國家庭似乎無法就自己打算花多少錢達成共識。今年秋天發布的各項調查呈現出截然不同的景象，這種落差不僅反映了民眾的心情，也同樣反映了調查方法的差異。",
+        "德勤預估，家庭平均假期支出為1,654美元，較去年成長4%，其中Z世代與千禧世代約占全部支出的一半。相較之下，NerdWallet 發現，購買禮物的人預計平均花費879美元，比一年前的1,107美元減少21%。PwC 的結果介於兩者之間：禮物支出大致持平，每位消費者約754美元，下降約2%，不過計畫中的支出自6月以來已下滑約10%。",
+        "部分差異來自定義不同。德勤衡量的是家庭的整體假期支出，而 NerdWallet 的主要數字僅涵蓋禮物；若把旅遊和派對也算進去，其整體平均為2,525美元。即便如此，趨勢仍說明了問題。NerdWallet 的金．帕爾默將這波縮減主要歸因於通膨和物價上漲，另一項民調也發現，有53.9%的美國成年人在進入12月時感到財務吃緊。",
+        "購物者正據此調整。約41%的 NerdWallet 受訪者會尋找特價，37%會為至少一部分開銷設定預算，另一項調查則發現有39%的人只會買打折商品。然而，好的意圖很容易落空：拖到最後一刻才買、買給比原先計畫更多的人，以及沒有記錄花費，都是人們超支最常見的原因。後遺症也可能持續很久；NerdWallet 2025年的報告發現，31%使用信用卡購物的人仍未還清假期債務。",
+        "對零售商和家庭而言，教訓是平均數字掩蓋了巨大的差異。約46%的 NerdWallet 受訪禮物購買者計畫花費不到500美元，而31%預計花1,000美元以上。因此，有些人的節儉假期，可能與另一些人的奢華假期並存。"
+      ],
+      "sources": [
+        {
+          "name": "NerdWallet",
+          "url": "https://www.nerdwallet.com/article/studies/holiday-spending-report"
+        },
+        {
+          "name": "Deloitte",
+          "url": "https://www.deloitte.com/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"
+        },
+        {
+          "name": "PwC",
+          "url": "https://www.pwc.com/us/en/industries/consumer-markets/library/holiday-spending-update.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "divergent",
+          "pos": "adj.",
+          "zh": "分歧的；不同的",
+          "match": "divergent",
+          "example": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood."
+        },
+        {
+          "word": "methodology",
+          "pos": "n.",
+          "zh": "方法論；調查方法",
+          "match": "methodology",
+          "example": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood."
+        },
+        {
+          "word": "outlay",
+          "pos": "n.",
+          "zh": "開支；支出",
+          "match": "outlays",
+          "example": "Deloitte projects that the average household will spend $1,654 over the holidays, a rise of 4 percent on last year, with Gen Z and millennials accounting for roughly half of all outlays."
+        },
+        {
+          "word": "discrepancy",
+          "pos": "n.",
+          "zh": "差異；不一致",
+          "match": "discrepancy",
+          "example": "Part of the discrepancy is definitional."
+        },
+        {
+          "word": "attribute",
+          "pos": "v.",
+          "zh": "把…歸因於",
+          "match": "attributes",
+          "example": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December."
+        },
+        {
+          "word": "pullback",
+          "pos": "n.",
+          "zh": "縮減；退縮",
+          "match": "pullback",
+          "example": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December."
+        },
+        {
+          "word": "financially stretched",
+          "pos": "phr.",
+          "zh": "財務吃緊的",
+          "match": "financially stretched",
+          "example": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December."
+        },
+        {
+          "word": "linger",
+          "pos": "v.",
+          "zh": "持續；逗留",
+          "match": "linger",
+          "example": "The hangover can linger, too; NerdWallet's 2025 report found that 31 percent of credit card shoppers had still not cleared their holiday debt."
+        },
+        {
+          "word": "conceal",
+          "pos": "v.",
+          "zh": "掩蓋；隱藏",
+          "match": "conceal",
+          "example": "For retailers and households alike, the lesson is that headline averages conceal wide variation."
+        },
+        {
+          "word": "coexist",
+          "pos": "v.",
+          "zh": "並存",
+          "match": "coexist",
+          "example": "A frugal season for some may therefore coexist with a lavish one for others."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwp7hvuasat5",
+          "word": "slide",
+          "match": "slid",
+          "zh": "下滑",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班前走進一間咖啡店，店員問你要喝什麼，你想點一杯飲料和一份早餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Is it possible to ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "聖誕節禮物預算",
+      "scenario_zh": "年底前，朋友問你今年打算怎麼準備聖誕節或新年的禮物。",
+      "role": "Friend",
+      "opener": "The holidays are almost here. Have you started shopping for gifts yet?",
+      "hints": [
+        "I'm planning to ...",
+        "I try to stick to a budget of ...",
+        "Not yet, but I might ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "參觀美術館",
+      "scenario_zh": "同事聽說阿布達比有一座新的古根漢美術館，想知道你平常喜不喜歡逛美術館。",
+      "role": "Coworker",
+      "opener": "A big new Guggenheim museum is opening in Abu Dhabi. Do you enjoy visiting museums?",
+      "hints": [
+        "I really like ...",
+        "The last museum I visited was ...",
+        "I'd love to see ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx3cmpqqcfzb",
+      "word": "repeal",
+      "pos": "v.",
+      "zh": "廢除；撤銷",
+      "match": "repeal",
+      "example": "The new government promised to repeal the unpopular tax within a year.",
+      "example_zh": "新政府承諾在一年內廢除這項不受歡迎的稅。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cn1eqb14z",
+      "word": "subsidized",
+      "pos": "adj.",
+      "zh": "有補助的；補貼的",
+      "match": "subsidized",
+      "example": "The city offers subsidized housing to low-income families.",
+      "example_zh": "該市為低收入家庭提供補貼住宅。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3d0mpz2n4r",
+      "word": "prospective",
+      "pos": "adj.",
+      "zh": "未來的；潛在的",
+      "match": "prospective",
+      "example": "The company met with prospective investors on Monday.",
+      "example_zh": "公司週一與潛在投資人會面。",
+      "context": "Immigration is likely to prove the most contentious issue between the prospective partners.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mws1utlhik4i",
+      "word": "disclose",
+      "pos": "v.",
+      "zh": "透露；揭露",
+      "match": "disclose",
+      "example": "The firm refused to disclose the price of the deal.",
+      "example_zh": "該公司拒絕透露這筆交易的價格。",
+      "context": "The franchise has now shifted more than 470 million units worldwide, although its publisher, Take-Two Interactive, has not disclosed a profit figure for the new title.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws25zkjod26",
+      "word": "recurring",
+      "pos": "adj.",
+      "zh": "經常發生的；定期的",
+      "match": "recurring",
+      "example": "Subscriptions bring the company steady recurring revenue.",
+      "example_zh": "訂閱服務為公司帶來穩定的經常性收入。",
+      "context": "Alicia Reese, an analyst at Wedbush, argues that in-game purchases could bolster Take-Two's high-margin recurring revenue for years, a prospect she believes the market has not fully priced in.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws27bxa2x0z",
+      "word": "timetable",
+      "pos": "n.",
+      "zh": "時程表",
+      "match": "timetable",
+      "example": "The minister did not give a timetable for the new rules.",
+      "example_zh": "部長沒有提出新規定的時程表。",
+      "context": "She expects a PC version and an online multiplayer mode to follow, as happened with the previous title, although Rockstar has announced only PlayStation 5 and Xbox Series X|S editions and no timetable.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mwxq7s91jwr8",
+      "word": "streak",
+      "pos": "n.",
+      "zh": "連續紀錄；連勝",
+      "match": "streak",
+      "example": "The team's winning streak ended after eight straight games.",
+      "example_zh": "球隊的連勝紀錄在連續八場後中斷。",
+      "context": "That number is a little below last year's, so it ends a three-year streak of record Thanksgiving travel that began in 2023.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mx20gkbmis0d",
+      "word": "qualify",
+      "pos": "v.",
+      "zh": "取得資格；晉級",
+      "match": "qualify",
+      "example": "Only students with high scores will qualify for the scholarship.",
+      "example_zh": "只有高分的學生才有資格獲得獎學金。",
+      "context": "As the defending champion, he has already qualified for next year's final.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20iiuewadg",
+      "word": "claim",
+      "pos": "v.",
+      "zh": "獲得；宣稱",
+      "match": "claim",
+      "example": "The local team hopes to claim the championship this weekend.",
+      "example_zh": "當地球隊希望本週末奪得冠軍。",
+      "context": "In the Go Grandmaster Tournament, he leads Lai 2-0 and needs one more win in Game 3 next Tuesday to claim a fifth straight title.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20svhjls8c",
+      "word": "develop",
+      "pos": "v.",
+      "zh": "罹患；發展",
+      "match": "develop",
+      "example": "People who sleep too little may develop heart problems.",
+      "example_zh": "睡眠太少的人可能罹患心臟疾病。",
+      "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx21l3mqcpsr",
+      "word": "conclude",
+      "pos": "v.",
+      "zh": "得出結論；斷定",
+      "match": "concluded",
+      "example": "The report concluded that the merger would hurt competition.",
+      "example_zh": "報告得出結論，認為這項合併將損害競爭。",
+      "context": "The authors conclude that the ice cap began to expand at least a thousand years ago, and possibly around two thousand years ago.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx6ym9gjgfmu",
+      "word": "vulnerability",
+      "pos": "n.",
+      "zh": "漏洞；弱點",
+      "match": "vulnerability",
+      "example": "Engineers fixed a serious vulnerability in the banking app.",
+      "example_zh": "工程師修復了這款銀行應用程式的一個嚴重漏洞。",
+      "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6ypuusdd8r",
+      "word": "route",
+      "pos": "v.",
+      "zh": "分派；導向",
+      "match": "route",
+      "example": "The system will route customer calls to the right department.",
+      "example_zh": "系統會把客戶來電轉接到正確的部門。",
+      "context": "A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mwp6i7q140av",
+      "word": "ram",
+      "pos": "v.",
+      "zh": "衝撞；猛撞",
+      "match": "rammed",
+      "example": "A truck rammed the gate and drove into the warehouse.",
+      "example_zh": "一輛卡車猛撞大門，開進了倉庫。",
+      "context": "In September, Chinese coast guard vessels were accused of ramming Filipino fishing boats near the Spratly Islands.",
+      "source": "2026-11-20#1"
+    },
+    {
+      "id": "mwp7rgfzhyla",
+      "word": "bullish",
+      "pos": "adj.",
+      "zh": "看好的；看漲的",
+      "match": "bullish",
+      "example": "Analysts are bullish on the airline's earnings this year.",
+      "example_zh": "分析師看好這家航空公司今年的獲利。",
+      "context": "Still, some remain bullish.",
+      "source": "2026-11-20#2"
+    },
+    {
+      "id": "mx44d4vte4lp",
+      "word": "advocate",
+      "pos": "n.",
+      "zh": "倡導者；擁護者",
+      "match": "advocate",
+      "example": "She is a longtime advocate for workers' rights.",
+      "example_zh": "她長期倡導勞工權益。",
+      "context": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe.",
+      "source": "2026-12-01#1"
+    }
+  ]
+}

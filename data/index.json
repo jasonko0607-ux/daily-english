@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-09",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "International",
+        "topic": "trump-ukraine-aid-shutdown-pentagon-memo",
+        "title": "Trump Ties Ukraine Aid and US Troops to a Funding Fight",
+        "title_zh": "川普將烏克蘭援助與美軍部署綁上撥款之爭"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Culture",
+        "topic": "guggenheim-abu-dhabi-opens-december-11",
+        "title": "Guggenheim Abu Dhabi Finally Opens Its Doors",
+        "title_zh": "阿布達比古根漢美術館終於開幕"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Lifestyle",
+        "topic": "holiday-spending-surveys-diverge-2026",
+        "title": "Holiday Shoppers Split Between Caution and Cheer",
+        "title_zh": "假期購物客在謹慎與樂觀之間分歧"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "reviews": 25,
     "articles": [
