@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "lilly-retatrutide-beats-zepbound-trial",
+      "story_date": "2026-12-07",
+      "title": "Lilly's New Obesity Drug Beats Zepbound in Head-to-Head Trial",
+      "title_zh": "禮來新肥胖藥在直接對比試驗中勝過 Zepbound",
+      "paragraphs": [
+        "Eli Lilly said on Monday that its experimental drug retatrutide helped patients lose more weight than Zepbound, the company's existing treatment, in a late-stage trial. The study lasted 80 weeks and included patients with obesity, with or without type 2 diabetes. Assuming patients stayed on treatment, those taking retatrutide lost an average of 25.7 percent of their body weight, or about 68 pounds. Patients on Zepbound lost 20.3 percent, or about 53 pounds.",
+        "Patients without diabetes lost 28.9 percent on retatrutide against 23.5 percent on Zepbound, while those with diabetes lost 22.8 percent against 17.3 percent. By the end of the trial, about half of the retatrutide group no longer met the threshold for obesity, a body mass index of 30 or higher, compared with 32.7 percent of the Zepbound group. For Lilly, these results provide a solid base for seeking approval from regulators.",
+        "Retatrutide targets three hormones, GLP-1, GIP and glucagon, which has earned it the nickname \"triple G\" drug. Zepbound's active ingredient, tirzepatide, targets two of them, while Wegovy from Novo Nordisk targets only GLP-1. The stronger effect came with more side effects. Nausea affected 34.2 percent of retatrutide patients and 31.8 percent of Zepbound patients, and vomiting affected 18.6 percent against 13.7 percent. Some 7.9 percent of the retatrutide group stopped treatment because of side effects, versus 3.9 percent on Zepbound, although most side effects were mild to moderate.",
+        "Lilly plans to ask the Food and Drug Administration to approve the drug for obesity in the first quarter of 2027, and full results will be presented at a medical meeting and published in a peer-reviewed journal. Kenneth Custer, who leads Lilly's cardiometabolic health business, said retatrutide \"could be another major advance in obesity care.\" Analysts expect strong sales: one estimate is about $1.4 billion by the end of 2028, and another is $15 billion by 2032. Lilly's shares are up nearly 33 percent this year, and its market value is above $1.3 trillion. With obesity a growing health crisis, the race for better drugs is far from over."
+      ],
+      "paragraphs_zh": [
+        "禮來週一表示，在一項後期試驗中，其實驗性藥物 retatrutide 讓患者的減重幅度超過公司現有的治療藥物 Zepbound。這項研究為期80週，受試者為肥胖患者，包括有或沒有第二型糖尿病者。假設患者持續接受治療，服用 retatrutide 的患者平均減輕25.7%的體重，約68磅；服用 Zepbound 的患者則減輕20.3%，約53磅。",
+        "沒有糖尿病的患者服用 retatrutide 減重28.9%，服用 Zepbound 則為23.5%；有糖尿病的患者則分別為22.8%與17.3%。到試驗結束時，約有一半的 retatrutide 組患者已不再符合肥胖的門檻，也就是身體質量指數30以上，而 Zepbound 組的這項比例為32.7%。對禮來而言，這些結果為向主管機關申請核准提供了穩健的基礎。",
+        "Retatrutide 以三種荷爾蒙為標靶，即 GLP-1、GIP 與升糖素，因此獲得「三重 G」藥物的稱號。Zepbound 的有效成分 tirzepatide 則針對其中兩種，而諾和諾德的 Wegovy 只針對 GLP-1。較強的效果也伴隨較多副作用。噁心影響了34.2%的 retatrutide 患者與31.8%的 Zepbound 患者，嘔吐則分別影響18.6%與13.7%。retatrutide 組有7.9%的患者因副作用而停止治療，Zepbound 組則為3.9%，不過大部分副作用屬輕度至中度。",
+        "禮來計畫在2027年第一季向食品藥物管理局申請核准該藥用於治療肥胖，完整結果將在醫學會議上發表，並刊登於同儕審查期刊。主導禮來心臟代謝健康業務的肯尼斯·卡斯特（Kenneth Custer）表示，retatrutide「可能成為肥胖照護上的另一大進展」。分析師預期銷售強勁：一項估計是到2028年底約14億美元，另一項則是到2032年達150億美元。禮來股價今年已上漲近33%，市值超過1.3兆美元。隨著肥胖成為日益嚴重的健康危機，更好藥物的競賽遠未結束。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "experimental",
+          "pos": "adj.",
+          "zh": "實驗性的",
+          "match": "experimental",
+          "example": "Eli Lilly said on Monday that its experimental drug retatrutide helped patients lose more weight than Zepbound, the company's existing treatment, in a late-stage trial."
+        },
+        {
+          "word": "late-stage",
+          "pos": "adj.",
+          "zh": "後期的",
+          "match": "late-stage",
+          "example": "Eli Lilly said on Monday that its experimental drug retatrutide helped patients lose more weight than Zepbound, the company's existing treatment, in a late-stage trial."
+        },
+        {
+          "word": "threshold",
+          "pos": "n.",
+          "zh": "門檻；臨界值",
+          "match": "threshold",
+          "example": "By the end of the trial, about half of the retatrutide group no longer met the threshold for obesity, a body mass index of 30 or higher, compared with 32.7 percent of the Zepbound group."
+        },
+        {
+          "word": "regulator",
+          "pos": "n.",
+          "zh": "主管機關；監管機構",
+          "match": "regulators",
+          "example": "For Lilly, these results provide a solid base for seeking approval from regulators."
+        },
+        {
+          "word": "hormone",
+          "pos": "n.",
+          "zh": "荷爾蒙；激素",
+          "match": "hormones",
+          "example": "Retatrutide targets three hormones, GLP-1, GIP and glucagon, which has earned it the nickname \"triple G\" drug."
+        },
+        {
+          "word": "active ingredient",
+          "pos": "phr.",
+          "zh": "有效成分",
+          "match": "active ingredient",
+          "example": "Zepbound's active ingredient, tirzepatide, targets two of them, while Wegovy from Novo Nordisk targets only GLP-1."
+        },
+        {
+          "word": "peer-reviewed",
+          "pos": "adj.",
+          "zh": "經同儕審查的",
+          "match": "peer-reviewed",
+          "example": "Lilly plans to ask the Food and Drug Administration to approve the drug for obesity in the first quarter of 2027, and full results will be presented at a medical meeting and published in a peer-reviewed journal."
+        },
+        {
+          "word": "analyst",
+          "pos": "n.",
+          "zh": "分析師",
+          "match": "Analysts",
+          "example": "Analysts expect strong sales: one estimate is about $1.4 billion by the end of 2028, and another is $15 billion by 2032."
+        },
+        {
+          "word": "market value",
+          "pos": "phr.",
+          "zh": "市值",
+          "match": "market value",
+          "example": "Lilly's shares are up nearly 33 percent this year, and its market value is above $1.3 trillion."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3boi65rcdd",
+          "word": "solid",
+          "match": "solid",
+          "zh": "穩健的；堅實的",
+          "kind": "review"
+        },
+        {
+          "id": "mx97hp482jfv",
+          "word": "crisis",
+          "match": "crisis",
+          "zh": "危機",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Environment",
+      "topic": "china-cleantech-exports-vs-emissions",
+      "story_date": "2026-12-05",
+      "title": "China Leads in Green Technology but Still Burns Huge Amounts of Coal",
+      "title_zh": "中國領先綠能科技，卻仍大量燒煤",
+      "paragraphs": [
+        "China is one of the biggest clean-technology success stories in the world, and also one of its biggest polluters. That contradiction sits at the center of a recent CNBC analysis. China produces about a third of the world's carbon dioxide emissions, mostly from burning fossil fuels, and by 2019 its greenhouse gas emissions were larger than those of the whole developed world combined.",
+        "At the same time, China is selling green technology to the world at a remarkable pace. In September alone, it exported more than $30 billion of solar panels, wind equipment and other green products, according to the think tank Ember. It also produced 16 million electric cars in 2025, about three-quarters of global production, says the International Energy Agency. The Centre for Research on Energy and Clean Air (CREA) estimates that these exports will cut emissions outside China by about 2 percent, roughly the yearly emissions of Brazil. The rapid electrification of transport is a key part of this story.",
+        "Yet progress inside China is slower. CREA believes the country's emissions began to plateau in March 2024, and the agency expects them to start falling by 2035. But 2026 will probably be another record year for new coal power installations, according to CREA researcher Belinda Schäpe, even though coal plants are running at less than 40 percent of their capacity. In the first half of this year, China wasted enough solar and wind energy to power the United Kingdom for more than a year.",
+        "Part of the problem is the grid. China's five-year plan, published in March, identifies the challenge of an energy system designed to prize security over flexibility, which makes the integration of wind and solar power difficult. The government's own goal is a cut of 7 to 10 percent by 2035 from an undefined peak, while CREA says emissions must fall at least 30 percent from 2025 levels to match the Paris Agreement. The analysis also draws on experts at Columbia University and the Stockholm Environment Institute. So China's green exports are helping the world, but the biggest test is still at home."
+      ],
+      "paragraphs_zh": [
+        "中國是全球最大的潔淨科技成功案例之一，同時也是最大的污染國之一。這個矛盾正是 CNBC 近期一篇分析的核心。中國排放了全球約三分之一的二氧化碳，主要來自燃燒化石燃料，而到2019年，其溫室氣體排放量已超過整個已開發世界的總和。",
+        "同時，中國正以驚人的速度向全世界銷售綠色科技。根據智庫 Ember 的資料，光是9月，中國就出口了超過300億美元的太陽能板、風力設備及其他綠色產品。國際能源署指出，中國在2025年還生產了1,600萬輛電動車，約占全球產量的四分之三。能源與潔淨空氣研究中心（CREA）估計，這些出口將使中國境外的排放量減少約2%，大約相當於巴西一年的排放量。交通運輸的快速電氣化是這個故事的重要部分。",
+        "然而，中國國內的進展較慢。CREA 認為，該國的排放量自2024年3月起開始趨於平穩，而該機構預期排放量將在2035年前開始下降。但根據 CREA 研究員貝琳達·薛佩（Belinda Schäpe）的說法，2026年很可能又是新增燃煤電廠裝置容量創紀錄的一年，儘管燃煤電廠的運轉率不到其產能的40%。今年上半年，中國浪費掉的太陽能與風能，足以供應英國超過一年的用電。",
+        "問題的一部分出在電網。中國三月公布的五年計畫指出，其能源系統的設計向來重視安全勝過彈性，這使得風能與太陽能的整合變得困難。政府自己的目標是到2035年從一個未明確界定的高峰值下降7%至10%，而 CREA 指出，排放量必須比2025年的水準至少下降30%，才符合《巴黎協定》。這項分析也參考了哥倫比亞大學與斯德哥爾摩環境研究所等機構專家的意見。因此，中國的綠色出口正在幫助全世界，但最大的考驗仍在國內。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "contradiction",
+          "pos": "n.",
+          "zh": "矛盾",
+          "match": "contradiction",
+          "example": "That contradiction sits at the center of a recent CNBC analysis."
+        },
+        {
+          "word": "greenhouse gas",
+          "pos": "phr.",
+          "zh": "溫室氣體",
+          "match": "greenhouse gas",
+          "example": "China produces about a third of the world's carbon dioxide emissions, mostly from burning fossil fuels, and by 2019 its greenhouse gas emissions were larger than those of the whole developed world combined."
+        },
+        {
+          "word": "think tank",
+          "pos": "phr.",
+          "zh": "智庫",
+          "match": "think tank",
+          "example": "In September alone, it exported more than $30 billion of solar panels, wind equipment and other green products, according to the think tank Ember."
+        },
+        {
+          "word": "plateau",
+          "pos": "v.",
+          "zh": "趨於平穩",
+          "match": "plateau",
+          "example": "CREA believes the country's emissions began to plateau in March 2024, and the agency expects them to start falling by 2035."
+        },
+        {
+          "word": "capacity",
+          "pos": "n.",
+          "zh": "產能；容量",
+          "match": "capacity",
+          "example": "But 2026 will probably be another record year for new coal power installations, according to CREA researcher Belinda Schäpe, even though coal plants are running at less than 40 percent of their capacity."
+        },
+        {
+          "word": "flexibility",
+          "pos": "n.",
+          "zh": "彈性；靈活性",
+          "match": "flexibility",
+          "example": "China's five-year plan, published in March, identifies the challenge of an energy system designed to prize security over flexibility, which makes the integration of wind and solar power difficult."
+        },
+        {
+          "word": "undefined",
+          "pos": "adj.",
+          "zh": "未明確界定的",
+          "match": "undefined",
+          "example": "The government's own goal is a cut of 7 to 10 percent by 2035 from an undefined peak, while CREA says emissions must fall at least 30 percent from 2025 levels to match the Paris Agreement."
+        },
+        {
+          "word": "peak",
+          "pos": "n.",
+          "zh": "高峰；峰值",
+          "match": "peak",
+          "example": "The government's own goal is a cut of 7 to 10 percent by 2035 from an undefined peak, while CREA says emissions must fall at least 30 percent from 2025 levels to match the Paris Agreement."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwlxpbegqwzd",
+          "word": "electrification",
+          "match": "electrification",
+          "zh": "電氣化",
+          "kind": "review"
+        },
+        {
+          "id": "mx4t2zkecrge",
+          "word": "prize",
+          "match": "prize",
+          "zh": "重視",
+          "kind": "review"
+        },
+        {
+          "id": "mx4tabgl7l56",
+          "word": "integration",
+          "match": "integration",
+          "zh": "整合",
+          "kind": "review"
+        },
+        {
+          "id": "mx4ndyx4iea7",
+          "word": "institute",
+          "match": "Institute",
+          "zh": "研究機構",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Technology",
+      "topic": "fbi-ai-machine-speed-cyberattacks",
+      "story_date": "2026-12-09",
+      "title": "FBI Warns That AI Is Compressing Cyberattacks From Weeks to Hours",
+      "title_zh": "FBI警告：AI讓網路攻擊從數週縮短為數小時",
+      "paragraphs": [
+        "The Federal Bureau of Investigation has issued a stark warning that artificial intelligence is collapsing the timeline of cyber intrusions. Speaking to CNBC on Tuesday, Jason Bilnoski, a deputy assistant director in the bureau's Cyber Division, said attacks that once unfolded over weeks or months are now reaching the stage of data exfiltration in under three hours. \"We are no longer in a place where humans can defend against machine agentic attacks,\" he said.",
+        "Part of the explanation lies in ARTEX, an open-source penetration-testing framework that uses large language models to automate routine tasks. Tools of this kind were built for legitimate security work, yet attackers are exploiting them to probe networks at a sheer speed that no human team could match. Standard Chartered's chief executive, Bill Winters, described the same phenomenon, telling CNBC that AI tools are scanning systems with \"extraordinary speed,\" \"pinging, pinging, pinging\" until they find a weakness. His bank briefly suspended services in Asia and Africa over the weekend after an attempted cyberattack.",
+        "The recent list of incidents is sobering. A State Department payment system for overseas transactions was reportedly breached about two weeks ago, and the FBI's criminal information database was reportedly hacked in November. A cyberattack forced LG Energy Solution, a battery supplier to Tesla, to halt production at plants worldwide on Sunday, while attacks on refrigeration systems at hundreds of European supermarkets spoiled food and caused losses running to tens of millions of euros.",
+        "The FBI's prescription is to automate defenses so that organizations can respond at \"machine speed,\" while remembering that \"the basics still matter.\" Bilnoski said organizations understand the threat, yet the bureau \"still had to drive home the point.\" Separately, the National Security Agency urged businesses on December 2 to upgrade their systems against AI risks to cryptography, and firms including Amazon, Google, Microsoft and OpenAI backed that message. With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings."
+      ],
+      "paragraphs_zh": [
+        "聯邦調查局發出嚴厲警告，指出人工智慧正在大幅壓縮網路入侵的時間表。調查局網路處副助理處長傑森·比爾諾斯基（Jason Bilnoski）週二向 CNBC 表示，過去需要數週或數月才能完成的攻擊，現在不到三小時就能進展到資料外洩（竊取資料）的階段。他說：「我們已經來到人類無法防禦機器代理式攻擊的階段。」",
+        "部分原因在於 ARTEX，這是一套開源的滲透測試框架，利用大型語言模型將例行工作自動化。這類工具原本是為正當的資安工作而打造，但攻擊者卻加以利用，以人類團隊無法企及的純粹速度探測網路。渣打銀行執行長溫特斯（Bill Winters）也描述了同樣的現象，他告訴 CNBC，AI 工具正以「驚人的速度」掃描系統，不斷「試探、試探、再試探」，直到找到弱點。該行在週末遭遇網路攻擊未遂後，曾短暫暫停亞洲與非洲的服務。",
+        "近期發生的事件令人警醒。據報導，美國國務院的海外付款系統大約兩週前遭到入侵，而聯邦調查局的刑事資訊資料庫則在11月遭駭。一場網路攻擊迫使特斯拉的電池供應商 LG 新能源週日全球廠區停產，而針對歐洲數百家超市冷藏系統的攻擊，則造成食物腐壞，損失高達數千萬歐元。",
+        "聯邦調查局開出的處方是讓防禦自動化，使各組織能以「機器速度」回應，同時別忘了「基本功依然重要」。比爾諾斯基表示，各組織了解這項威脅，但調查局「仍必須再三強調這一點」。另外，國家安全局於12月2日呼籲企業升級系統，以因應 AI 對密碼學構成的風險，包括亞馬遜、Google、微軟與 OpenAI 在內的企業也表態支持這項訊息。隨著攻擊者越來越頻繁地使用自動化，尚未充分更新自身工具的防禦者恐怕會被超越，而資安類股也因這些警告而上漲。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stark",
+          "pos": "adj.",
+          "zh": "嚴峻的；明顯的",
+          "match": "stark",
+          "example": "The Federal Bureau of Investigation has issued a stark warning that artificial intelligence is collapsing the timeline of cyber intrusions."
+        },
+        {
+          "word": "exfiltration",
+          "pos": "n.",
+          "zh": "（資料）外洩；竊取",
+          "match": "exfiltration",
+          "example": "Speaking to CNBC on Tuesday, Jason Bilnoski, a deputy assistant director in the bureau's Cyber Division, said attacks that once unfolded over weeks or months are now reaching the stage of data exfiltration in under three hours."
+        },
+        {
+          "word": "agentic",
+          "pos": "adj.",
+          "zh": "代理式的（可自主行動的）",
+          "match": "agentic",
+          "example": "\"We are no longer in a place where humans can defend against machine agentic attacks,\" he said."
+        },
+        {
+          "word": "penetration-testing",
+          "pos": "adj.",
+          "zh": "滲透測試的",
+          "match": "penetration-testing",
+          "example": "Part of the explanation lies in ARTEX, an open-source penetration-testing framework that uses large language models to automate routine tasks."
+        },
+        {
+          "word": "probe",
+          "pos": "v.",
+          "zh": "探測；試探",
+          "match": "probe",
+          "example": "Tools of this kind were built for legitimate security work, yet attackers are exploiting them to probe networks at a sheer speed that no human team could match."
+        },
+        {
+          "word": "sobering",
+          "pos": "adj.",
+          "zh": "令人清醒的；發人深省的",
+          "match": "sobering",
+          "example": "The recent list of incidents is sobering."
+        },
+        {
+          "word": "breach",
+          "pos": "v.",
+          "zh": "入侵；攻破",
+          "match": "breached",
+          "example": "A State Department payment system for overseas transactions was reportedly breached about two weeks ago, and the FBI's criminal information database was reportedly hacked in November."
+        },
+        {
+          "word": "cryptography",
+          "pos": "n.",
+          "zh": "密碼學",
+          "match": "cryptography",
+          "example": "Separately, the National Security Agency urged businesses on December 2 to upgrade their systems against AI risks to cryptography, and firms including Amazon, Google, Microsoft and OpenAI backed that message."
+        },
+        {
+          "word": "outpace",
+          "pos": "v.",
+          "zh": "超越；跑贏",
+          "match": "outpaced",
+          "example": "With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx4t34sr20dc",
+          "word": "sheer",
+          "match": "sheer",
+          "zh": "純粹的",
+          "kind": "review"
+        },
+        {
+          "id": "mx4tq04phdel",
+          "word": "adequately",
+          "match": "adequately",
+          "zh": "充分地",
+          "kind": "review"
+        },
+        {
+          "id": "mx8n0suibzi6",
+          "word": "step up",
+          "match": "stepping up",
+          "zh": "加強",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班途中走進一家咖啡店，店員正等著你點餐。你想點一杯飲料和一個小點心。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Is it okay to ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "週末計畫",
+      "scenario_zh": "星期五下班前，同事在茶水間問你這個週末有什麼打算。",
+      "role": "Coworker",
+      "opener": "Any big plans for the weekend?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 3,
+      "title_zh": "網路安全與你",
+      "scenario_zh": "朋友看到新聞說AI讓網路攻擊變得更快，好奇地問你平常怎麼保護自己的帳號與資料。",
+      "role": "Friend",
+      "opener": "I read that AI is making cyberattacks much faster. How do you keep your own accounts safe online?",
+      "hints": [
+        "I always ...",
+        "I try to ...",
+        "To be honest, I should ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx45g2rfnsfx",
+      "word": "excavation",
+      "pos": "n.",
+      "zh": "開挖工程；挖掘",
+      "match": "excavation",
+      "example": "Deep excavation next to the old building forced the contractor to stop work.",
+      "example_zh": "緊鄰舊大樓的深開挖工程迫使承包商停工。",
+      "context": "According to the New Taipei City Fire Department, digging for a diaphragm wall, which is a concrete wall built underground to support deep excavations, probably damaged part of the neighboring building's brick wall.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45gg3vrt3d",
+      "word": "bury",
+      "pos": "v.",
+      "zh": "掩埋",
+      "match": "buried",
+      "example": "Heavy rain and mud buried several roads in the mountain village.",
+      "example_zh": "大雨與泥流掩埋了山村的數條道路。",
+      "context": "The workers were buried in different places, so rescuers had to find them one by one.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45i968z4m1",
+      "word": "rescuer",
+      "pos": "n.",
+      "zh": "救援人員",
+      "match": "Rescuers",
+      "example": "Rescuers worked through the night to reach the trapped passengers.",
+      "example_zh": "救援人員徹夜工作，設法接觸受困的乘客。",
+      "context": "The workers were buried in different places, so rescuers had to find them one by one.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45j4b23i5y",
+      "word": "task force",
+      "pos": "phr.",
+      "zh": "專案小組",
+      "match": "task force",
+      "example": "The ministry set up a task force to investigate the supply delays.",
+      "example_zh": "該部成立專案小組調查供貨延誤。",
+      "context": "The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mnm8txr4",
+      "word": "prosecutor",
+      "pos": "n.",
+      "zh": "檢察官",
+      "match": "prosecutor",
+      "example": "The prosecutor said new evidence would be presented in court next week.",
+      "example_zh": "檢察官表示，新證據將於下週在法庭上提出。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mpj4lumi",
+      "word": "suspicion",
+      "pos": "n.",
+      "zh": "嫌疑",
+      "match": "suspicion",
+      "example": "The manager was questioned on suspicion of falsifying expense reports.",
+      "example_zh": "該經理因涉嫌偽造費用報告而接受訊問。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45n0kexn5e",
+      "word": "occupational",
+      "pos": "adj.",
+      "zh": "職業的",
+      "match": "Occupational",
+      "example": "Occupational safety rules require every factory to train new workers.",
+      "example_zh": "職業安全規定要求每間工廠訓練新進員工。",
+      "context": "The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx4t956cu7mm",
+      "word": "maximize",
+      "pos": "v.",
+      "zh": "使最大化",
+      "match": "maximize",
+      "example": "The company hopes to maximize profits by cutting shipping costs.",
+      "example_zh": "公司希望透過削減運費來使獲利最大化。",
+      "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tkkeuurmw",
+      "word": "universal",
+      "pos": "adj.",
+      "zh": "普遍的；通用的",
+      "match": "universal",
+      "example": "There is no universal solution to the housing shortage.",
+      "example_zh": "對於住宅短缺，並沒有通用的解決方案。",
+      "context": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tkmzh9z4x",
+      "word": "surrender",
+      "pos": "v.",
+      "zh": "回吐",
+      "match": "surrendered",
+      "example": "The stock surrendered all of its gains within a single week.",
+      "example_zh": "該股票在一週內回吐了所有漲幅。",
+      "context": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tr2gqhamk",
+      "word": "multilateral",
+      "pos": "adj.",
+      "zh": "多邊的",
+      "match": "multilateral",
+      "example": "Leaders agreed to settle the trade dispute through multilateral talks.",
+      "example_zh": "各國領袖同意透過多邊會談解決貿易爭端。",
+      "context": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx39xv0v4ffi",
+      "word": "recovery",
+      "pos": "n.",
+      "zh": "反彈；復甦",
+      "match": "recovery",
+      "example": "Analysts expect a slow recovery in consumer spending next year.",
+      "example_zh": "分析師預期明年消費支出將緩慢反彈。",
+      "context": "Technology shares led the recovery.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3bipiqnpyd",
+      "word": "session",
+      "pos": "n.",
+      "zh": "交易時段",
+      "match": "session",
+      "example": "Stocks fell sharply in the final session of the week.",
+      "example_zh": "股市在本週最後一個交易時段大幅下跌。",
+      "context": "During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3cccma4mae",
+      "word": "beforehand",
+      "pos": "adv.",
+      "zh": "事先；預先",
+      "match": "beforehand",
+      "example": "Please send the documents beforehand so we can review them.",
+      "example_zh": "請事先寄出文件，以便我們審閱。",
+      "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cmj6cfj50",
+      "word": "pledge",
+      "pos": "v.",
+      "zh": "承諾",
+      "match": "pledged",
+      "example": "The company pledged to cut its carbon emissions by half by 2035.",
+      "example_zh": "該公司承諾在2035年前將碳排放減半。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mwqltihpd1yf",
+      "word": "on the sidelines of",
+      "pos": "phr.",
+      "zh": "趁……期間",
+      "match": "on the sidelines of",
+      "example": "The two ministers met on the sidelines of the climate conference.",
+      "example_zh": "兩位部長趁氣候會議期間會面。",
+      "context": "The talks took place on the sidelines of the APEC summit and lasted about 90 minutes.",
+      "source": "2026-11-21#1"
+    }
+  ]
+}

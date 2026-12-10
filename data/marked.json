@@ -256,7 +256,8 @@
       "reviews": [
         "2026-11-21",
         "2026-11-26",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-10"
       ],
       "base": "electrification",
       "priority": 2,
@@ -1279,7 +1280,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-24",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-10"
       ],
       "base": "on the sidelines of",
       "priority": 2
@@ -3199,7 +3201,8 @@
       "zh": "反彈；復甦",
       "pos": "n.",
       "reviews": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-10"
       ],
       "base": "recovery",
       "priority": 3
@@ -3213,7 +3216,8 @@
       "zh": "交易時段；會期",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "base": "session",
       "priority": 3
@@ -3241,7 +3245,8 @@
       "zh": "穩健的；堅實的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "base": "solid",
       "priority": 3
@@ -3323,7 +3328,8 @@
       "zh": "事先；預先",
       "pos": "adv.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "base": "beforehand",
       "priority": 3
@@ -3443,7 +3449,8 @@
       "zh": "承諾；保證",
       "pos": "v.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "base": "pledge",
       "priority": 3
@@ -3580,7 +3587,9 @@
       "marked_at": "2026-12-01",
       "zh": "開挖工程；挖掘",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "excavation",
       "priority": 2
     },
@@ -3592,7 +3601,9 @@
       "marked_at": "2026-12-01",
       "zh": "掩埋；埋葬",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "bury",
       "priority": 2
     },
@@ -3616,7 +3627,9 @@
       "marked_at": "2026-12-01",
       "zh": "救援人員；救難人員",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "rescuer",
       "priority": 2
     },
@@ -3628,7 +3641,9 @@
       "marked_at": "2026-12-01",
       "zh": "專案小組；特遣部隊",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "task force",
       "priority": 2
     },
@@ -3652,7 +3667,9 @@
       "marked_at": "2026-12-01",
       "zh": "檢察官",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "prosecutor",
       "priority": 2
     },
@@ -3664,7 +3681,9 @@
       "marked_at": "2026-12-01",
       "zh": "嫌疑；懷疑",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "suspicion",
       "priority": 2
     },
@@ -3676,7 +3695,9 @@
       "marked_at": "2026-12-01",
       "zh": "職業的；職業上的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "occupational",
       "priority": 2
     },
@@ -3688,7 +3709,9 @@
       "marked_at": "2026-12-01",
       "zh": "研究機構；學會",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "institute",
       "priority": 2
     },
@@ -3714,7 +3737,9 @@
       "marked_at": "2026-12-01",
       "zh": "重視；珍視",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "prize",
       "priority": 2
     },
@@ -3726,7 +3751,9 @@
       "marked_at": "2026-12-01",
       "zh": "純粹的；絕對的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "sheer",
       "priority": 2
     },
@@ -3738,7 +3765,9 @@
       "marked_at": "2026-12-01",
       "zh": "使最大化；盡量擴大",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "maximize",
       "priority": 2
     },
@@ -3762,7 +3791,9 @@
       "marked_at": "2026-12-01",
       "zh": "整合；融合",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "integration",
       "priority": 2
     },
@@ -3826,7 +3857,9 @@
       "marked_at": "2026-12-01",
       "zh": "普遍的；通用的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "universal",
       "priority": 2
     },
@@ -3838,7 +3871,9 @@
       "marked_at": "2026-12-01",
       "zh": "回吐；投降",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "surrender",
       "priority": 2
     },
@@ -3850,7 +3885,9 @@
       "marked_at": "2026-12-01",
       "zh": "充分地；適當地",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "adequately",
       "priority": 2
     },
@@ -3862,7 +3899,9 @@
       "marked_at": "2026-12-01",
       "zh": "多邊的；多國的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "multilateral",
       "priority": 2
     },
@@ -4704,7 +4743,9 @@
       "marked_at": "2026-12-04",
       "zh": "加強；加劇",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "step up",
       "priority": 3
     },
@@ -4788,7 +4829,9 @@
       "marked_at": "2026-12-04",
       "zh": "危機；困境",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-10"
+      ],
       "base": "crisis",
       "priority": 3
     },
@@ -5929,7 +5972,8 @@
       "zh": "軍隊；部隊",
       "pos": "n.",
       "reviews": [],
-      "base": "troop"
+      "base": "troop",
+      "priority": 3
     },
     {
       "id": "mxfiqfx0pz6y",
@@ -5940,7 +5984,8 @@
       "zh": "聯邦的；中央政府的",
       "pos": "adj.",
       "reviews": [],
-      "base": "federal"
+      "base": "federal",
+      "priority": 2
     },
     {
       "id": "mxfisok1mcr6",
@@ -5951,7 +5996,8 @@
       "zh": "未簽署的；未具名的",
       "pos": "adj.",
       "reviews": [],
-      "base": "unsigned"
+      "base": "unsigned",
+      "priority": 1
     },
     {
       "id": "mxfiyz62jk3t",
@@ -5962,7 +6008,8 @@
       "zh": "進攻的；攻擊性的",
       "pos": "adj.",
       "reviews": [],
-      "base": "offensive"
+      "base": "offensive",
+      "priority": 2
     },
     {
       "id": "mxfj1ndl23wp",
@@ -5973,7 +6020,8 @@
       "zh": "嚇阻；阻止",
       "pos": "v.",
       "reviews": [],
-      "base": "deter"
+      "base": "deter",
+      "priority": 2
     },
     {
       "id": "mxfjcwxdn7w2",
@@ -5984,7 +6032,8 @@
       "zh": "中庭；天井",
       "pos": "n.",
       "reviews": [],
-      "base": "atrium"
+      "base": "atrium",
+      "priority": 1
     },
     {
       "id": "mxfjerbvcir3",
@@ -5995,7 +6044,8 @@
       "zh": "與…並列；在…旁邊",
       "pos": "adv.",
       "reviews": [],
-      "base": "alongside"
+      "base": "alongside",
+      "priority": 3
     },
     {
       "id": "mxfjf1yy98v4",
@@ -6006,7 +6056,8 @@
       "zh": "按時間順序的；依年代的",
       "pos": "adj.",
       "reviews": [],
-      "base": "chronological"
+      "base": "chronological",
+      "priority": 2
     },
     {
       "id": "mxfjfmg55epx",
@@ -6017,7 +6068,8 @@
       "zh": "抽象藝術；抽象化",
       "pos": "n.",
       "reviews": [],
-      "base": "abstraction"
+      "base": "abstraction",
+      "priority": 1
     },
     {
       "id": "mxfkj562w02s",
@@ -6028,7 +6080,8 @@
       "zh": "研究方法；方法論",
       "pos": "n.",
       "reviews": [],
-      "base": "methodology"
+      "base": "methodology",
+      "priority": 2
     },
     {
       "id": "mxfkjdops293",
@@ -6039,7 +6092,8 @@
       "zh": "明顯地；引人注目地",
       "pos": "adv.",
       "reviews": [],
-      "base": "strikingly"
+      "base": "strikingly",
+      "priority": 2
     },
     {
       "id": "mxfwwfg4i7a5",
@@ -6050,7 +6104,8 @@
       "zh": "隱藏；掩蓋",
       "pos": "v.",
       "reviews": [],
-      "base": "conceal"
+      "base": "conceal",
+      "priority": 2
     },
     {
       "id": "mxfwwi9a0h35",
@@ -6061,7 +6116,8 @@
       "zh": "共存；並存",
       "pos": "v.",
       "reviews": [],
-      "base": "coexist"
+      "base": "coexist",
+      "priority": 2
     },
     {
       "id": "mxfwx3mjl1fw",
@@ -6072,7 +6128,8 @@
       "zh": "變化；差異",
       "pos": "n.",
       "reviews": [],
-      "base": "variation"
+      "base": "variation",
+      "priority": 2
     },
     {
       "id": "mxfwxqsv5m5h",
@@ -6083,7 +6140,8 @@
       "zh": "奢華的；揮霍的",
       "pos": "adj.",
       "reviews": [],
-      "base": "lavish"
+      "base": "lavish",
+      "priority": 1
     },
     {
       "id": "mxgadr72b05a",
@@ -6094,7 +6152,8 @@
       "zh": "經濟吃緊；手頭拮据",
       "pos": "phr.",
       "reviews": [],
-      "base": "financially stretched"
+      "base": "financially stretched",
+      "priority": 2
     },
     {
       "id": "mxgaedvf976z",
@@ -6105,7 +6164,8 @@
       "zh": "調整；適應",
       "pos": "v.",
       "reviews": [],
-      "base": "adapt"
+      "base": "adapt",
+      "priority": 3
     }
   ]
 }

@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-10",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "lilly-retatrutide-beats-zepbound-trial",
+        "title": "Lilly's New Obesity Drug Beats Zepbound in Head-to-Head Trial",
+        "title_zh": "禮來新肥胖藥在直接對比試驗中勝過 Zepbound"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Environment",
+        "topic": "china-cleantech-exports-vs-emissions",
+        "title": "China Leads in Green Technology but Still Burns Huge Amounts of Coal",
+        "title_zh": "中國領先綠能科技，卻仍大量燒煤"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "fbi-ai-machine-speed-cyberattacks",
+        "title": "FBI Warns That AI Is Compressing Cyberattacks From Weeks to Hours",
+        "title_zh": "FBI警告：AI讓網路攻擊從數週縮短為數小時"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "reviews": 25,
     "articles": [
