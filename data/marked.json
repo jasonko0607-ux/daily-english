@@ -6225,9 +6225,10 @@
       "context": "For Lilly, these results provide a solid base for seeking approval from regulators.",
       "article": "2026-12-10#1",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "監管機構；監管者",
+      "pos": "n.",
+      "reviews": [],
+      "base": "regulator"
     },
     {
       "id": "mxh7d0hiwg3h",
@@ -6235,9 +6236,10 @@
       "context": "Retatrutide targets three hormones, GLP-1, GIP and glucagon, which has earned it the nickname \"triple G\" drug.",
       "article": "2026-12-10#1",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "荷爾蒙；激素",
+      "pos": "n.",
+      "reviews": [],
+      "base": "hormone"
     },
     {
       "id": "mxh7d6s8dvmo",
@@ -6245,9 +6247,10 @@
       "context": "Zepbound's active ingredient, tirzepatide, targets two of them, while Wegovy from Novo Nordisk targets only GLP-1.",
       "article": "2026-12-10#1",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "有效成分；活性成分",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "active ingredient"
     }
   ]
 }
