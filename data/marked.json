@@ -6412,9 +6412,10 @@
       "context": "Speaking to CNBC on Tuesday, Jason Bilnoski, a deputy assistant director in the bureau's Cyber Division, said attacks that once unfolded over weeks or months are now reaching the stage of data exfiltration in under three hours.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "展開；逐漸發展",
+      "pos": "v.",
+      "reviews": [],
+      "base": "unfold"
     },
     {
       "id": "mxh81iyt3dsi",
@@ -6422,9 +6423,10 @@
       "context": "Speaking to CNBC on Tuesday, Jason Bilnoski, a deputy assistant director in the bureau's Cyber Division, said attacks that once unfolded over weeks or months are now reaching the stage of data exfiltration in under three hours.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "資料外洩；資料竊取",
+      "pos": "n.",
+      "reviews": [],
+      "base": "exfiltration"
     },
     {
       "id": "mxh81tc9svoo",
@@ -6432,9 +6434,10 @@
       "context": "\"We are no longer in a place where humans can defend against machine agentic attacks,\" he said.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "自主代理式的；具代理能力的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "agentic"
     },
     {
       "id": "mxh822iihgis",
@@ -6442,9 +6445,10 @@
       "context": "Part of the explanation lies in ARTEX, an open-source penetration-testing framework that uses large language models to automate routine tasks.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "滲透測試；資安攻防測試",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "penetration-testing"
     },
     {
       "id": "mxh82bxtc7kz",
@@ -6452,9 +6456,10 @@
       "context": "Part of the explanation lies in ARTEX, an open-source penetration-testing framework that uses large language models to automate routine tasks.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "框架；架構",
+      "pos": "n.",
+      "reviews": [],
+      "base": "framework"
     },
     {
       "id": "mxh82yze3q8r",
