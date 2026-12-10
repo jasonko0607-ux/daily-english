@@ -6195,9 +6195,10 @@
       "context": "The study lasted 80 weeks and included patients with obesity, with or without type 2 diabetes.",
       "article": "2026-12-10#1",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "肥胖症；肥胖",
+      "pos": "n.",
+      "reviews": [],
+      "base": "obesity"
     }
   ]
 }
