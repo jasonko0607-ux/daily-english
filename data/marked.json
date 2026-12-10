@@ -5841,7 +5841,15 @@
       "pos": "v.",
       "reviews": [],
       "base": "breach",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-10",
+          "context": "A State Department payment system for overseas transactions was reportedly breached about two weeks ago, and the FBI's criminal information database was reportedly hacked in November.",
+          "article": "2026-12-10#3"
+        }
+      ],
+      "cycle_start": "2026-12-10"
     },
     {
       "id": "mxex2vmelx9e",
