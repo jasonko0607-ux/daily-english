@@ -6280,9 +6280,10 @@
       "context": "Kenneth Custer, who leads Lilly's cardiometabolic health business, said retatrutide \"could be another major advance in obesity care.\"",
       "article": "2026-12-10#1",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "心臟代謝的；心血管與代謝的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "cardiometabolic"
     }
   ]
 }
