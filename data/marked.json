@@ -6368,9 +6368,10 @@
       "context": "China's five-year plan, published in March, identifies the challenge of an energy system designed to prize security over flexibility, which makes the integration of wind and solar power difficult.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "靈活性；彈性",
+      "pos": "n.",
+      "reviews": [],
+      "base": "flexibility"
     },
     {
       "id": "mxh7t9ydk8ev",
@@ -6378,9 +6379,10 @@
       "context": "The government's own goal is a cut of 7 to 10 percent by 2035 from an undefined peak, while CREA says emissions must fall at least 30 percent from 2025 levels to match the Paris Agreement.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "未明確界定的；不確定的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "undefined"
     }
   ]
 }
