@@ -6291,9 +6291,10 @@
       "context": "That contradiction sits at the center of a recent CNBC analysis.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "矛盾；牴觸",
+      "pos": "n.",
+      "reviews": [],
+      "base": "contradiction"
     },
     {
       "id": "mxh7kp2di1ax",
@@ -6301,9 +6302,10 @@
       "context": "China produces about a third of the world's carbon dioxide emissions, mostly from burning fossil fuels, and by 2019 its greenhouse gas emissions were larger than those of the whole developed world combined.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "二氧化物",
+      "pos": "n.",
+      "reviews": [],
+      "base": "dioxide"
     },
     {
       "id": "mxh7kqvg0ulq",
@@ -6311,9 +6313,10 @@
       "context": "China produces about a third of the world's carbon dioxide emissions, mostly from burning fossil fuels, and by 2019 its greenhouse gas emissions were larger than those of the whole developed world combined.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "溫室氣體",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "greenhouse gas"
     }
   ]
 }
