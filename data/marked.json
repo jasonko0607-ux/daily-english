@@ -6207,6 +6207,16 @@
       "pos": "n.",
       "reviews": [],
       "base": "obesity"
+    },
+    {
+      "id": "mxh7brxkfypr",
+      "word": "threshold",
+      "context": "By the end of the trial, about half of the retatrutide group no longer met the threshold for obesity, a body mass index of 30 or higher, compared with 32.7 percent of the Zepbound group.",
+      "article": "2026-12-10#1",
+      "marked_at": "2026-12-10",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
