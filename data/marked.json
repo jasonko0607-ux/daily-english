@@ -6546,9 +6546,10 @@
       "context": "With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "使現代化；更新",
+      "pos": "v.",
+      "reviews": [],
+      "base": "modernize"
     },
     {
       "id": "mxh88u9r5v6j",
@@ -6556,9 +6557,10 @@
       "context": "With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings.",
       "article": "2026-12-10#3",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "超越；勝過",
+      "pos": "v.",
+      "reviews": [],
+      "base": "outpace"
     }
   ]
 }
