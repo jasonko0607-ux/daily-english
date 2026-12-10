@@ -6445,6 +6445,16 @@
       "zh": "",
       "pos": "",
       "reviews": []
+    },
+    {
+      "id": "mxh82bxtc7kz",
+      "word": "framework",
+      "context": "Part of the explanation lies in ARTEX, an open-source penetration-testing framework that uses large language models to automate routine tasks.",
+      "article": "2026-12-10#3",
+      "marked_at": "2026-12-10",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
