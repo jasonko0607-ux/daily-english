@@ -6324,9 +6324,10 @@
       "context": "In September alone, it exported more than $30 billion of solar panels, wind equipment and other green products, according to the think tank Ember.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "智庫；智囊團",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "think tank"
     },
     {
       "id": "mxh7mbsc89ce",
@@ -6334,9 +6335,10 @@
       "context": "The Centre for Research on Energy and Clean Air (CREA) estimates that these exports will cut emissions outside China by about 2 percent, roughly the yearly emissions of Brazil.",
       "article": "2026-12-10#2",
       "marked_at": "2026-12-10",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "研究中心；中心",
+      "pos": "n.",
+      "reviews": [],
+      "base": "centre"
     }
   ]
 }
