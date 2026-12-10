@@ -6517,6 +6517,16 @@
       "pos": "adj.",
       "reviews": [],
       "base": "sobering"
+    },
+    {
+      "id": "mxh86g8uc1lj",
+      "word": "refrigeration",
+      "context": "A cyberattack forced LG Energy Solution, a battery supplier to Tesla, to halt production at plants worldwide on Sunday, while attacks on refrigeration systems at hundreds of European supermarkets spoiled food and caused losses running to tens of millions of euros.",
+      "article": "2026-12-10#3",
+      "marked_at": "2026-12-10",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
