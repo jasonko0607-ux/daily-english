@@ -6718,9 +6718,10 @@
       "context": "The win also secured the team's place in the knockout stages with a perfect 18 points.",
       "article": "2026-12-11#2",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "確保；取得",
+      "pos": "v.",
+      "reviews": [],
+      "base": "secure"
     },
     {
       "id": "mxj4re6a8p5a",
@@ -6728,9 +6729,10 @@
       "context": "He added that Arsenal gave the game away through the goals they conceded.",
       "article": "2026-12-11#2",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "失（球）；讓步",
+      "pos": "v.",
+      "reviews": [],
+      "base": "concede"
     }
   ]
 }
