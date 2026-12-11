@@ -2918,7 +2918,15 @@
       "pos": "adj.",
       "reviews": [],
       "base": "territorial",
-      "priority": 1
+      "priority": 1,
+      "marks": [
+        {
+          "marked_at": "2026-12-11",
+          "context": "Barred owls are territorial, but a male and a female sometimes share the same hunting area, so a second owl could still be nearby.",
+          "article": "2026-12-11#1"
+        }
+      ],
+      "cycle_start": "2026-12-11"
     },
     {
       "id": "mx20f3nsmyzf",
