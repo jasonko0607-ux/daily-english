@@ -6644,9 +6644,10 @@
       "context": "It was unharmed.",
       "article": "2026-12-11#1",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "未受傷的；安然無恙的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "unharmed"
     },
     {
       "id": "mxj3vk6x7cum",
@@ -6654,9 +6655,10 @@
       "context": "Officials plan to release it in a heavily forested area and fit it with an identifying band, so that people can recognize it in the future.",
       "article": "2026-12-11#1",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "林木茂密的；森林覆蓋廣的",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "heavily forested"
     },
     {
       "id": "mxj3vz5qxbz8",
@@ -6664,9 +6666,10 @@
       "context": "Officials plan to release it in a heavily forested area and fit it with an identifying band, so that people can recognize it in the future.",
       "article": "2026-12-11#1",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "識別環；辨識用腳環",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "identifying band"
     }
   ]
 }
