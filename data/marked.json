@@ -6696,9 +6696,10 @@
       "context": "Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before.",
       "article": "2026-12-11#2",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "助攻；安排",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "set up"
     },
     {
       "id": "mxj4n89p85o2",
@@ -6706,9 +6707,10 @@
       "context": "He has also scored in eight consecutive games in the competition.",
       "article": "2026-12-11#2",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "連續的；接連的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "consecutive"
     }
   ]
 }
