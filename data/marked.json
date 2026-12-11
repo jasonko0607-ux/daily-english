@@ -6677,9 +6677,10 @@
       "context": "The attacks left people shaken, but nobody was seriously hurt, and the injuries reported were minor.",
       "article": "2026-12-11#1",
       "marked_at": "2026-12-11",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "受驚的；心神不定",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "shaken"
     }
   ]
 }
