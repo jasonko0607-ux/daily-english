@@ -1296,7 +1296,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-11-24",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-11"
       ],
       "base": "afterward",
       "priority": 2
@@ -1311,7 +1312,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-24",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-11"
       ],
       "base": "identical",
       "priority": 2
@@ -1351,7 +1353,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-24",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-11"
       ],
       "base": "jurisdiction",
       "priority": 2
@@ -1398,7 +1401,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-24",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-11"
       ],
       "base": "omission",
       "priority": 2
@@ -2514,7 +2518,8 @@
       "zh": "宮殿；王宮",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "base": "palace",
       "priority": 2
@@ -2555,7 +2560,8 @@
       "zh": "骨幹；主幹",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "base": "backbone",
       "priority": 2
@@ -2569,7 +2575,8 @@
       "zh": "集團；政治經濟聯盟",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "base": "bloc",
       "priority": 2
@@ -2598,7 +2605,8 @@
       "zh": "軍艦；戰艦",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "base": "warship",
       "priority": 2
@@ -2685,7 +2693,8 @@
       "zh": "收購；接管",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "takeover",
       "priority": 2
@@ -2699,7 +2708,8 @@
       "zh": "自…起往後；往後",
       "pos": "adv.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "onward",
       "priority": 2
@@ -2735,7 +2745,8 @@
       "zh": "停飛；暫停營運",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "suspension",
       "priority": 2
@@ -2764,7 +2775,8 @@
       "zh": "長期的；拖延的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "prolonged",
       "priority": 2
@@ -2793,7 +2805,8 @@
       "zh": "過度地；過分",
       "pos": "adv.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "overly",
       "priority": 2
@@ -2807,7 +2820,8 @@
       "zh": "試探性提出；漂浮",
       "pos": "v.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "float",
       "priority": 2
@@ -2821,7 +2835,8 @@
       "zh": "補救方法；治療（藥物）",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "remedy",
       "priority": 2
@@ -2835,7 +2850,8 @@
       "zh": "過剩的；過量的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "excess",
       "priority": 2
@@ -2849,7 +2865,8 @@
       "zh": "陡峭的；高昂的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "steep",
       "priority": 2
@@ -2863,7 +2880,8 @@
       "zh": "源於；起因於",
       "pos": "phr.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "base": "stem from",
       "priority": 2
@@ -3921,7 +3939,9 @@
       "marked_at": "2026-12-02",
       "zh": "殘暴的；殘酷的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "brutal",
       "priority": 2
     },
@@ -3933,7 +3953,9 @@
       "marked_at": "2026-12-02",
       "zh": "侵略；攻擊性",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "aggression",
       "priority": 2
     },
@@ -3959,7 +3981,9 @@
       "marked_at": "2026-12-02",
       "zh": "被捲入；遭牽連",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "pull in",
       "priority": 2
     },
@@ -3991,7 +4015,9 @@
       "marked_at": "2026-12-02",
       "zh": "禁藥使用；興奮劑",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "doping",
       "priority": 2
     },
@@ -4003,7 +4029,9 @@
       "marked_at": "2026-12-02",
       "zh": "興奮劑；刺激物",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "stimulant",
       "priority": 2
     },
@@ -4015,7 +4043,9 @@
       "marked_at": "2026-12-02",
       "zh": "暫時的；臨時的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "provisional",
       "priority": 2
     },
@@ -4051,7 +4081,9 @@
       "marked_at": "2026-12-02",
       "zh": "回升；挽回（損失）",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-11"
+      ],
       "base": "claw back",
       "priority": 2
     },
@@ -6208,7 +6240,8 @@
       "zh": "瑞他魯肽；實驗性減重藥",
       "pos": "n.",
       "reviews": [],
-      "base": "retatrutide"
+      "base": "retatrutide",
+      "priority": 1
     },
     {
       "id": "mxh78j7lvfs6",
@@ -6219,7 +6252,8 @@
       "zh": "後期的；晚期的",
       "pos": "adj.",
       "reviews": [],
-      "base": "late-stage"
+      "base": "late-stage",
+      "priority": 2
     },
     {
       "id": "mxh79nuk83qy",
@@ -6230,7 +6264,8 @@
       "zh": "肥胖症；肥胖",
       "pos": "n.",
       "reviews": [],
-      "base": "obesity"
+      "base": "obesity",
+      "priority": 2
     },
     {
       "id": "mxh7brxkfypr",
@@ -6241,7 +6276,8 @@
       "zh": "臨界值；門檻",
       "pos": "n.",
       "reviews": [],
-      "base": "threshold"
+      "base": "threshold",
+      "priority": 3
     },
     {
       "id": "mxh7cjqcvl15",
@@ -6252,7 +6288,8 @@
       "zh": "監管機構；監管者",
       "pos": "n.",
       "reviews": [],
-      "base": "regulator"
+      "base": "regulator",
+      "priority": 2
     },
     {
       "id": "mxh7d0hiwg3h",
@@ -6263,7 +6300,8 @@
       "zh": "荷爾蒙；激素",
       "pos": "n.",
       "reviews": [],
-      "base": "hormone"
+      "base": "hormone",
+      "priority": 2
     },
     {
       "id": "mxh7d6s8dvmo",
@@ -6274,7 +6312,8 @@
       "zh": "有效成分；活性成分",
       "pos": "phr.",
       "reviews": [],
-      "base": "active ingredient"
+      "base": "active ingredient",
+      "priority": 2
     },
     {
       "id": "mxh7ekhzlle3",
@@ -6285,7 +6324,8 @@
       "zh": "噁心；作嘔",
       "pos": "n.",
       "reviews": [],
-      "base": "nausea"
+      "base": "nausea",
+      "priority": 2
     },
     {
       "id": "mxh7en4164mn",
@@ -6296,7 +6336,8 @@
       "zh": "嘔吐",
       "pos": "n.",
       "reviews": [],
-      "base": "vomiting"
+      "base": "vomiting",
+      "priority": 2
     },
     {
       "id": "mxh7ga5bfo9c",
@@ -6307,7 +6348,8 @@
       "zh": "心臟代謝的；心血管與代謝的",
       "pos": "adj.",
       "reviews": [],
-      "base": "cardiometabolic"
+      "base": "cardiometabolic",
+      "priority": 1
     },
     {
       "id": "mxh7juj7aox0",
@@ -6318,7 +6360,8 @@
       "zh": "矛盾；牴觸",
       "pos": "n.",
       "reviews": [],
-      "base": "contradiction"
+      "base": "contradiction",
+      "priority": 2
     },
     {
       "id": "mxh7kp2di1ax",
@@ -6329,7 +6372,8 @@
       "zh": "二氧化物",
       "pos": "n.",
       "reviews": [],
-      "base": "dioxide"
+      "base": "dioxide",
+      "priority": 1
     },
     {
       "id": "mxh7kqvg0ulq",
@@ -6340,7 +6384,8 @@
       "zh": "溫室氣體",
       "pos": "phr.",
       "reviews": [],
-      "base": "greenhouse gas"
+      "base": "greenhouse gas",
+      "priority": 2
     },
     {
       "id": "mxh7lh0al78n",
@@ -6351,7 +6396,8 @@
       "zh": "智庫；智囊團",
       "pos": "phr.",
       "reviews": [],
-      "base": "think tank"
+      "base": "think tank",
+      "priority": 2
     },
     {
       "id": "mxh7mbsc89ce",
@@ -6362,7 +6408,8 @@
       "zh": "研究中心；中心",
       "pos": "n.",
       "reviews": [],
-      "base": "centre"
+      "base": "centre",
+      "priority": 1
     },
     {
       "id": "mxh7o57w00e8",
@@ -6373,7 +6420,8 @@
       "zh": "趨於平穩；停滯",
       "pos": "v.",
       "reviews": [],
-      "base": "plateau"
+      "base": "plateau",
+      "priority": 2
     },
     {
       "id": "mxh7qww0l8qq",
@@ -6384,7 +6432,8 @@
       "zh": "煤炭；燃煤",
       "pos": "n.",
       "reviews": [],
-      "base": "coal"
+      "base": "coal",
+      "priority": 2
     },
     {
       "id": "mxh7shxxasnz",
@@ -6395,7 +6444,8 @@
       "zh": "靈活性；彈性",
       "pos": "n.",
       "reviews": [],
-      "base": "flexibility"
+      "base": "flexibility",
+      "priority": 3
     },
     {
       "id": "mxh7t9ydk8ev",
@@ -6406,7 +6456,8 @@
       "zh": "未明確界定的；不確定的",
       "pos": "adj.",
       "reviews": [],
-      "base": "undefined"
+      "base": "undefined",
+      "priority": 2
     },
     {
       "id": "mxh809a5iq70",
@@ -6417,7 +6468,8 @@
       "zh": "嚴厲的；赤裸裸的",
       "pos": "adj.",
       "reviews": [],
-      "base": "stark"
+      "base": "stark",
+      "priority": 2
     },
     {
       "id": "mxh80owxca9e",
@@ -6428,7 +6480,8 @@
       "zh": "副職的；副手",
       "pos": "n.",
       "reviews": [],
-      "base": "deputy"
+      "base": "deputy",
+      "priority": 2
     },
     {
       "id": "mxh81eh4z6l8",
@@ -6439,7 +6492,8 @@
       "zh": "展開；逐漸發展",
       "pos": "v.",
       "reviews": [],
-      "base": "unfold"
+      "base": "unfold",
+      "priority": 2
     },
     {
       "id": "mxh81iyt3dsi",
@@ -6450,7 +6504,8 @@
       "zh": "資料外洩；資料竊取",
       "pos": "n.",
       "reviews": [],
-      "base": "exfiltration"
+      "base": "exfiltration",
+      "priority": 1
     },
     {
       "id": "mxh81tc9svoo",
@@ -6461,7 +6516,8 @@
       "zh": "自主代理式的；具代理能力的",
       "pos": "adj.",
       "reviews": [],
-      "base": "agentic"
+      "base": "agentic",
+      "priority": 1
     },
     {
       "id": "mxh822iihgis",
@@ -6472,7 +6528,8 @@
       "zh": "滲透測試；資安攻防測試",
       "pos": "phr.",
       "reviews": [],
-      "base": "penetration-testing"
+      "base": "penetration-testing",
+      "priority": 1
     },
     {
       "id": "mxh82bxtc7kz",
@@ -6483,7 +6540,8 @@
       "zh": "框架；架構",
       "pos": "n.",
       "reviews": [],
-      "base": "framework"
+      "base": "framework",
+      "priority": 3
     },
     {
       "id": "mxh82yze3q8r",
@@ -6494,7 +6552,8 @@
       "zh": "合法的；正當的",
       "pos": "adj.",
       "reviews": [],
-      "base": "legitimate"
+      "base": "legitimate",
+      "priority": 3
     },
     {
       "id": "mxh84szzfi0k",
@@ -6505,7 +6564,8 @@
       "zh": "令人憂心的；發人深省的",
       "pos": "adj.",
       "reviews": [],
-      "base": "sobering"
+      "base": "sobering",
+      "priority": 2
     },
     {
       "id": "mxh86g8uc1lj",
@@ -6516,7 +6576,8 @@
       "zh": "冷藏設備；冷藏",
       "pos": "n.",
       "reviews": [],
-      "base": "refrigeration"
+      "base": "refrigeration",
+      "priority": 2
     },
     {
       "id": "mxh87p23v6l6",
@@ -6527,7 +6588,8 @@
       "zh": "另外；分開地",
       "pos": "adv.",
       "reviews": [],
-      "base": "separately"
+      "base": "separately",
+      "priority": 3
     },
     {
       "id": "mxh880o093y2",
@@ -6538,7 +6600,8 @@
       "zh": "密碼學；加密技術",
       "pos": "n.",
       "reviews": [],
-      "base": "cryptography"
+      "base": "cryptography",
+      "priority": 1
     },
     {
       "id": "mxh88rptp7c5",
@@ -6549,7 +6612,8 @@
       "zh": "使現代化；更新",
       "pos": "v.",
       "reviews": [],
-      "base": "modernize"
+      "base": "modernize",
+      "priority": 2
     },
     {
       "id": "mxh88u9r5v6j",
@@ -6560,7 +6624,8 @@
       "zh": "超越；勝過",
       "pos": "v.",
       "reviews": [],
-      "base": "outpace"
+      "base": "outpace",
+      "priority": 2
     }
   ]
 }

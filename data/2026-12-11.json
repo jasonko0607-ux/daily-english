@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Odd News",
+      "topic": "brookline-barred-owl-captured-after-attacks",
+      "story_date": "2026-12-08",
+      "title": "Owl Suspected in Swooping Attacks Is Captured Near Boston",
+      "title_zh": "涉嫌俯衝攻擊的貓頭鷹在波士頓近郊落網",
+      "paragraphs": [
+        "Residents of Brookline, a town near Boston, can walk through their neighborhood a little more calmly this week. On Tuesday, December 8, officials captured a barred owl that they believe was behind a series of swooping attacks near Griggs Park.",
+        "Brookline Animal Control worked with the state's Department of Conservation and Recreation and MassWildlife to catch the bird. Afterward, the owl was taken to the Tufts Wildlife Clinic. It was unharmed. Officials plan to release it in a heavily forested area and fit it with an identifying band, so that people can recognize it in the future.",
+        "The attacks left people shaken, but nobody was seriously hurt, and the injuries reported were minor. Milena Fernsler, a writer for the local news site Brookline.News, said she was attacked herself and then heard from at least 20 other people with similar experiences. That suggests the problem was larger than the first reports showed.",
+        "Officials admit they cannot be completely sure they caught the right bird. Barred owls are territorial, but a male and a female sometimes share the same hunting area, so a second owl could still be nearby. These birds are large and usually quiet, and they normally avoid people. Such aggression usually stems from a bird defending its home or its nest, not from any wish to hurt people.",
+        "People in the area do not need to be overly worried, but it may be wise to keep an eye on the trees when walking at dusk, just in case. For wildlife officials, the case is also a reminder that wild animals and city residents often share more space than people realize."
+      ],
+      "paragraphs_zh": [
+        "波士頓附近的小鎮布魯克萊恩（Brookline）居民，本週可以比較安心地在社區裡散步了。12月8日星期二，官方捕獲了一隻他們認為是格里格斯公園（Griggs Park）附近一連串俯衝攻擊事件元凶的橫斑林鴞。",
+        "布魯克萊恩動物管制單位與州政府的保育及休閒部（Department of Conservation and Recreation）和麻州野生動物局（MassWildlife）合作捕捉這隻鳥。隨後，這隻貓頭鷹被送往塔夫茨野生動物診所（Tufts Wildlife Clinic），牠毫髮無傷。官員計畫把牠放生到林木茂密的地區，並為牠戴上識別環，以便日後辨認。",
+        "這些攻擊讓人心有餘悸，但沒有人受到嚴重傷害，通報的傷勢都很輕微。當地新聞網站 Brookline.News 的作者米蓮娜·費恩斯勒（Milena Fernsler）說，她自己也遭到攻擊，後來至少有20人向她表示有類似經歷。這顯示問題比最初的報導所呈現的更嚴重。",
+        "官員坦承，他們無法完全確定抓到的是不是正確的那隻鳥。橫斑林鴞有領域性，但雄鳥和雌鳥有時會共用同一片獵食區，所以附近仍可能有另一隻貓頭鷹。這種鳥體型大、通常很安靜，一般會避開人類。這類攻擊行為通常源於鳥類在保護自己的地盤或鳥巢，而不是想傷害人。",
+        "當地民眾不必過度擔心，但在黃昏散步時留意一下樹上的動靜，或許是明智之舉，以防萬一。對野生動物官員來說，這個案例也提醒我們，野生動物與城市居民共用的空間，往往比人們想像的還多。"
+      ],
+      "sources": [
+        {
+          "name": "CBS Boston",
+          "url": "https://www.cbsnews.com/boston/news/brookline-massachusetts-owl-captured/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/owl-captured-series-attacks-brookline-according-animal-control-rcna613876"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "swooping",
+          "pos": "adj.",
+          "zh": "俯衝的",
+          "match": "swooping",
+          "example": "On Tuesday, December 8, officials captured a barred owl that they believe was behind a series of swooping attacks near Griggs Park."
+        },
+        {
+          "word": "unharmed",
+          "pos": "adj.",
+          "zh": "未受傷的",
+          "match": "unharmed",
+          "example": "It was unharmed."
+        },
+        {
+          "word": "heavily forested",
+          "pos": "phr.",
+          "zh": "林木茂密的",
+          "match": "heavily forested",
+          "example": "Officials plan to release it in a heavily forested area and fit it with an identifying band, so that people can recognize it in the future."
+        },
+        {
+          "word": "identifying band",
+          "pos": "phr.",
+          "zh": "識別環",
+          "match": "identifying band",
+          "example": "Officials plan to release it in a heavily forested area and fit it with an identifying band, so that people can recognize it in the future."
+        },
+        {
+          "word": "shaken",
+          "pos": "adj.",
+          "zh": "受驚嚇的；心神不寧的",
+          "match": "shaken",
+          "example": "The attacks left people shaken, but nobody was seriously hurt, and the injuries reported were minor."
+        },
+        {
+          "word": "minor",
+          "pos": "adj.",
+          "zh": "輕微的",
+          "match": "minor",
+          "example": "The attacks left people shaken, but nobody was seriously hurt, and the injuries reported were minor."
+        },
+        {
+          "word": "territorial",
+          "pos": "adj.",
+          "zh": "有領域性的",
+          "match": "territorial",
+          "example": "Barred owls are territorial, but a male and a female sometimes share the same hunting area, so a second owl could still be nearby."
+        },
+        {
+          "word": "nearby",
+          "pos": "adj.",
+          "zh": "附近的",
+          "match": "nearby",
+          "example": "Barred owls are territorial, but a male and a female sometimes share the same hunting area, so a second owl could still be nearby."
+        },
+        {
+          "word": "keep an eye on",
+          "pos": "phr.",
+          "zh": "留意；注視",
+          "match": "keep an eye on",
+          "example": "People in the area do not need to be overly worried, but it may be wise to keep an eye on the trees when walking at dusk, just in case."
+        },
+        {
+          "word": "dusk",
+          "pos": "n.",
+          "zh": "黃昏",
+          "match": "dusk",
+          "example": "People in the area do not need to be overly worried, but it may be wise to keep an eye on the trees when walking at dusk, just in case."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwqltxlsiysd",
+          "word": "afterward",
+          "match": "Afterward",
+          "zh": "之後；隨後",
+          "kind": "review"
+        },
+        {
+          "id": "mx5jn49oirmo",
+          "word": "aggression",
+          "match": "aggression",
+          "zh": "攻擊性；攻擊行為",
+          "kind": "review"
+        },
+        {
+          "id": "mx0ai75plcjg",
+          "word": "overly",
+          "match": "overly",
+          "zh": "過度地",
+          "kind": "review"
+        },
+        {
+          "id": "mx0ggob7qfwd",
+          "word": "stem from",
+          "match": "stems from",
+          "zh": "源於；起因於",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "mbappe-breaks-messi-champions-league-goals-record",
+      "story_date": "2026-12-09",
+      "title": "Mbappé Breaks Messi's Champions League Record in Win at Arsenal",
+      "title_zh": "姆巴佩客場擊敗兵工廠，打破梅西歐冠紀錄",
+      "paragraphs": [
+        "Real Madrid forward Kylian Mbappé wrote his name into the Champions League record books on Wednesday night. He scored twice as Real Madrid beat Arsenal 4-2 at the Emirates Stadium in London, and one of his goals made him the player with the most Champions League goals before turning 28.",
+        "Mbappé now has 78 goals in the competition. Lionel Messi scored 77 before his 28th birthday, so the Frenchman has passed him. Mbappé turns 28 on December 20, which means he may still add to the total. It took Mbappé 104 games to reach the mark, while Messi got there in 99 matches.",
+        "Another record fell as well. Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before. The run goes past the earlier mark shared by Cristiano Ronaldo and Vinícius Júnior. He has also scored in eight consecutive games in the competition.",
+        "He needed just 88 seconds to give Real Madrid the lead, and the early goal set the tone for the match. The win also secured the team's place in the knockout stages with a perfect 18 points.",
+        "It was a brutal night for Arsenal. Their manager, Mikel Arteta, said the team was very disappointed with the result and the way it happened. He added that Arsenal gave the game away through the goals they conceded. The London club will need a quick remedy for those defensive mistakes if it wants to go deep in the competition."
+      ],
+      "paragraphs_zh": [
+        "皇家馬德里前鋒基利安·姆巴佩（Kylian Mbappé）週三晚間在歐洲冠軍聯賽寫下新紀錄。他梅開二度，皇馬在倫敦阿聯酋球場以4比2擊敗兵工廠，其中一球讓他成為28歲前進最多歐冠球的球員。",
+        "姆巴佩目前在這項賽事累積78球。里奧·梅西（Lionel Messi）在28歲生日前進了77球，因此這位法國球星已經超越了他。姆巴佩將於12月20日滿28歲，這表示他還有機會增加進球數。姆巴佩花了104場比賽達到這個數字，而梅西則是在99場比賽內達成。",
+        "另一項紀錄也被刷新。姆巴佩如今已連續12場歐冠比賽有進球或助攻，超過先前任何球員的表現。這個連續紀錄超越了克里斯蒂亞諾·羅納度（Cristiano Ronaldo）與文尼修斯（Vinícius Júnior）共同保持的舊紀錄。他也已在這項賽事連續八場進球。",
+        "他只花了88秒就為皇馬取得領先，這個早早到來的進球定下了比賽的基調。這場勝利也讓球隊以全勝的18分確保晉級淘汰賽。",
+        "對兵工廠來說，這是殘酷的一晚。球隊教練米克爾·阿爾特塔（Mikel Arteta）表示，球隊對結果和比賽過程都非常失望。他補充說，兵工廠是因為丟球而把比賽拱手讓人。這支倫敦球隊若想在賽事中走得更遠，需要盡快找出補救這些防守失誤的辦法。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "forward",
+          "pos": "n.",
+          "zh": "前鋒",
+          "match": "forward",
+          "example": "Real Madrid forward Kylian Mbappé wrote his name into the Champions League record books on Wednesday night."
+        },
+        {
+          "word": "set up",
+          "pos": "phr.",
+          "zh": "助攻；製造機會",
+          "match": "set up",
+          "example": "Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before."
+        },
+        {
+          "word": "in a row",
+          "pos": "phr.",
+          "zh": "連續",
+          "match": "in a row",
+          "example": "Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before."
+        },
+        {
+          "word": "consecutive",
+          "pos": "adj.",
+          "zh": "連續的",
+          "match": "consecutive",
+          "example": "He has also scored in eight consecutive games in the competition."
+        },
+        {
+          "word": "set the tone",
+          "pos": "phr.",
+          "zh": "定下基調",
+          "match": "set the tone",
+          "example": "He needed just 88 seconds to give Real Madrid the lead, and the early goal set the tone for the match."
+        },
+        {
+          "word": "secure",
+          "pos": "v.",
+          "zh": "確保；鞏固",
+          "match": "secured",
+          "example": "The win also secured the team's place in the knockout stages with a perfect 18 points."
+        },
+        {
+          "word": "knockout stage",
+          "pos": "n.",
+          "zh": "淘汰賽階段",
+          "match": "knockout stages",
+          "example": "The win also secured the team's place in the knockout stages with a perfect 18 points."
+        },
+        {
+          "word": "concede",
+          "pos": "v.",
+          "zh": "失（球）",
+          "match": "conceded",
+          "example": "He added that Arsenal gave the game away through the goals they conceded."
+        },
+        {
+          "word": "defensive",
+          "pos": "adj.",
+          "zh": "防守的",
+          "match": "defensive",
+          "example": "The London club will need a quick remedy for those defensive mistakes if it wants to go deep in the competition."
+        },
+        {
+          "word": "go deep",
+          "pos": "phr.",
+          "zh": "（在賽事中）走得很遠",
+          "match": "go deep",
+          "example": "The London club will need a quick remedy for those defensive mistakes if it wants to go deep in the competition."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5jmyo3j9n5",
+          "word": "brutal",
+          "match": "brutal",
+          "zh": "殘酷的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0e5w17ljcy",
+          "word": "remedy",
+          "match": "remedy",
+          "zh": "補救方法",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "wall-street-selloff-fed-hike-inflation-ai-fears",
+      "story_date": "2026-12-10",
+      "title": "Wall Street Slumps as Fed Hawkishness, Inflation and AI Worries Collide",
+      "title_zh": "聯準會鷹派、通膨與AI疑慮夾擊，華爾街重挫",
+      "paragraphs": [
+        "Wall Street endured its worst session in more than a month on Thursday, as a hawkish Federal Reserve and stubborn inflation combined with mounting unease over artificial intelligence. The Dow Jones Industrial Average closed down 1,507 points, or nearly 3 percent, at 49,227.79, while the S&P 500 and the Nasdaq Composite each shed close to 3 percent.",
+        "The tone had been set a day earlier, when the Fed unanimously raised its benchmark rate by a quarter point to a range of 4 percent to 4.25 percent and signaled at least two more increases in 2027. Goldman Sachs described the outlook as \"much more hawkish than we expected.\" Thursday's inflation data offered investors little consolation: consumer prices slipped 0.1 percent in November, but the annual rate remained at an uncomfortable 3.7 percent, and core inflation also rose.",
+        "Technology shares bore the brunt of the retreat. Nvidia suffered a steep drop of more than 5 percent and came close to a new low for 2026, while the Nasdaq's gain for the year shrank to just 0.4 percent. Coverage tied the decline to fears that the artificial intelligence boom, financed partly by heavy borrowing, may be running out of steam. With borrowing costs set to climb further, the arithmetic behind costly data-center projects looks far less comfortable than it did a few months ago.",
+        "President Donald Trump weighed in on Truth Social, branding the Fed's policy \"INSANE\" and arguing that it had driven the market down by about 1,500 points. Such public pressure on the central bank is hardly new, but it adds a political edge to an already tense moment.",
+        "Markets abroad took their cue from New York. Futures pointed to a fall of roughly 2.4 percent for Japan's Nikkei 225 at Friday's open, and Australia's benchmark index slipped 1.58 percent in early trading. Investors hoping to claw back their losses may need patience. If inflation proves prolonged, the Fed may have little room to ease, and richly valued equities could remain under pressure well into the new year."
+      ],
+      "paragraphs_zh": [
+        "週四，華爾街經歷了一個多月來最糟的交易日，立場鷹派的聯準會、居高不下的通膨，加上市場對人工智慧日益不安，多重因素交織。道瓊工業指數收盤下跌1,507點，跌幅近3%，收在49,227.79點，標普500指數與那斯達克綜合指數也各自下挫近3%。",
+        "市場基調在前一天就已底定：聯準會一致決議將基準利率調升一碼至4%到4.25%的區間，並暗示2027年至少還會再升息兩次。高盛形容這個前景「比我們預期的鷹派得多」。週四公布的通膨數據也沒能給投資人多少安慰：11月消費者物價下滑0.1%，但年增率仍維持在令人不安的3.7%，核心通膨也上升。",
+        "科技股首當其衝。輝達大跌逾5%，一度逼近2026年的新低，那斯達克今年以來的漲幅則縮減到僅剩0.4%。報導將這波下挫與外界擔憂連結，認為部分靠大舉借貸支撐的人工智慧熱潮可能正在失去動能。隨著借貸成本預料進一步上升，昂貴資料中心專案背後的盤算，看起來遠不如幾個月前那麼讓人安心。",
+        "美國總統唐納·川普（Donald Trump）在 Truth Social 上發表意見，痛批聯準會的政策「瘋狂」（INSANE），並稱這已讓股市下跌約1,500點。這類對央行的公開施壓並不新鮮，但為本已緊繃的時刻增添了政治色彩。",
+        "海外市場則跟隨紐約的腳步。日經225指數期貨顯示週五開盤可能下跌約2.4%，澳洲基準指數早盤下滑1.58%。希望挽回損失的投資人可能需要耐心。如果通膨持續過久，聯準會可能沒有太多降息空間，而估值偏高的股票可能在進入新年後仍承受壓力。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6273145-stocks-nosedive-inflation-ai-debt/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hawkish",
+          "pos": "adj.",
+          "zh": "鷹派的（主張緊縮貨幣政策）",
+          "match": "hawkish",
+          "example": "Wall Street endured its worst session in more than a month on Thursday, as a hawkish Federal Reserve and stubborn inflation combined with mounting unease over artificial intelligence."
+        },
+        {
+          "word": "mounting",
+          "pos": "adj.",
+          "zh": "與日俱增的",
+          "match": "mounting",
+          "example": "Wall Street endured its worst session in more than a month on Thursday, as a hawkish Federal Reserve and stubborn inflation combined with mounting unease over artificial intelligence."
+        },
+        {
+          "word": "unanimously",
+          "pos": "adv.",
+          "zh": "一致地",
+          "match": "unanimously",
+          "example": "The tone had been set a day earlier, when the Fed unanimously raised its benchmark rate by a quarter point to a range of 4 percent to 4.25 percent and signaled at least two more increases in 2027."
+        },
+        {
+          "word": "consolation",
+          "pos": "n.",
+          "zh": "安慰",
+          "match": "consolation",
+          "example": "Thursday's inflation data offered investors little consolation: consumer prices slipped 0.1 percent in November, but the annual rate remained at an uncomfortable 3.7 percent, and core inflation also rose."
+        },
+        {
+          "word": "bear the brunt",
+          "pos": "phr.",
+          "zh": "首當其衝",
+          "match": "bore the brunt",
+          "example": "Technology shares bore the brunt of the retreat."
+        },
+        {
+          "word": "run out of steam",
+          "pos": "phr.",
+          "zh": "失去動力",
+          "match": "running out of steam",
+          "example": "Coverage tied the decline to fears that the artificial intelligence boom, financed partly by heavy borrowing, may be running out of steam."
+        },
+        {
+          "word": "weigh in",
+          "pos": "phr.",
+          "zh": "公開表態；發表意見",
+          "match": "weighed in",
+          "example": "President Donald Trump weighed in on Truth Social, branding the Fed's policy \"INSANE\" and arguing that it had driven the market down by about 1,500 points."
+        },
+        {
+          "word": "take one's cue",
+          "pos": "phr.",
+          "zh": "仿效；依照示意行事",
+          "match": "took their cue",
+          "example": "Markets abroad took their cue from New York."
+        },
+        {
+          "word": "richly valued",
+          "pos": "phr.",
+          "zh": "估值偏高的",
+          "match": "richly valued",
+          "example": "If inflation proves prolonged, the Fed may have little room to ease, and richly valued equities could remain under pressure well into the new year."
+        },
+        {
+          "word": "equity",
+          "pos": "n.",
+          "zh": "股票；股權",
+          "match": "equities",
+          "example": "If inflation proves prolonged, the Fed may have little room to ease, and richly valued equities could remain under pressure well into the new year."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx0g57rbthqe",
+          "word": "steep",
+          "match": "steep",
+          "zh": "陡峭的；大幅的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0afh6glbme",
+          "word": "prolonged",
+          "match": "prolonged",
+          "zh": "長期的；拖延的",
+          "kind": "review"
+        },
+        {
+          "id": "mx5klm44b5ls",
+          "word": "claw back",
+          "match": "claw back",
+          "zh": "挽回（損失）",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在早上上班前走進一家咖啡店，店員正等著幫你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "Can I get that to go?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "詢問同事週末計畫",
+      "scenario_zh": "星期五下午，同事在茶水間遇到你，閒聊起週末要做什麼。",
+      "role": "Coworker",
+      "opener": "Hey, the week is almost over. Do you have any plans for the weekend?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "聊聊體育紀錄",
+      "scenario_zh": "朋友剛看完姆巴佩打破梅西歐冠紀錄的新聞，想聽聽你對運動員創紀錄的看法。",
+      "role": "Friend",
+      "opener": "Did you see that Mbappé broke Messi's Champions League record? Do you think sports records like that matter a lot?",
+      "hints": [
+        "I think records ...",
+        "Personally, I ...",
+        "For me, the most exciting thing is ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwqltzmzcfqa",
+      "word": "identical",
+      "pos": "adj.",
+      "zh": "相同的；一模一樣的",
+      "match": "identical",
+      "example": "The two companies released identical statements about the merger.",
+      "example_zh": "兩家公司就合併案發表了一模一樣的聲明。",
+      "context": "Afterward, the three governments issued identical statements called a \"Heads of State Declaration toward Peace.\" The text was short and general.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlvthjjh5w",
+      "word": "jurisdiction",
+      "pos": "n.",
+      "zh": "管轄權；司法權",
+      "match": "jurisdiction",
+      "example": "The court said the case fell outside its jurisdiction.",
+      "example_zh": "法院表示此案不屬其管轄範圍。",
+      "context": "In addition, it said the International Criminal Court and similar bodies must not abuse their jurisdiction.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwqlxgt2f2en",
+      "word": "omission",
+      "pos": "n.",
+      "zh": "遺漏；省略",
+      "match": "omission",
+      "example": "The omission of key figures from the report worried investors.",
+      "example_zh": "報告遺漏關鍵數據，令投資人憂心。",
+      "context": "This omission underscores how far apart the three powers remain on the most urgent conflicts.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mx08235mv31v",
+      "word": "palace",
+      "pos": "n.",
+      "zh": "宮殿；王宮",
+      "match": "palace",
+      "example": "The king announced the plan in a statement from the royal palace.",
+      "example_zh": "國王透過王宮發表的聲明宣布了這項計畫。",
+      "context": "According to the Belgian royal palace, that would make it the third-largest satellite production site in the world.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx084ri29bqi",
+      "word": "backbone",
+      "pos": "n.",
+      "zh": "骨幹；主幹",
+      "match": "backbone",
+      "example": "Fiber-optic cables form the backbone of the country's internet.",
+      "example_zh": "光纖電纜是該國網際網路的骨幹。",
+      "context": "The company says they will form the backbone of Europe's secure communications by 2030.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx0867tmvu8i",
+      "word": "bloc",
+      "pos": "n.",
+      "zh": "集團；政治經濟聯盟",
+      "match": "bloc",
+      "example": "The trading bloc agreed to lower tariffs on farm goods.",
+      "example_zh": "這個貿易集團同意調降農產品關稅。",
+      "context": "The European Commission calls the project a strategic asset that will give the bloc independence from commercial networks such as Starlink.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx088jfg95ma",
+      "word": "warship",
+      "pos": "n.",
+      "zh": "軍艦；戰艦",
+      "match": "warship",
+      "example": "A warship was sent to protect cargo vessels in the area.",
+      "example_zh": "一艘軍艦被派往該海域保護貨船。",
+      "context": "Governments and armies use it to send secure messages when ground networks are broken or unavailable, and it supports equipment such as warships and fighter jets.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx09hk9d05se",
+      "word": "takeover",
+      "pos": "n.",
+      "zh": "收購；接管",
+      "match": "takeover",
+      "example": "The board rejected the takeover bid as too low.",
+      "example_zh": "董事會認為收購報價過低而予以拒絕。",
+      "context": "The board said it is looking for short-term financing and is also talking to selected parties about a possible takeover.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0abi074ali",
+      "word": "onward",
+      "pos": "adv.",
+      "zh": "自…起往後",
+      "match": "onward",
+      "example": "The new rules will apply from January onward.",
+      "example_zh": "新規定將自一月起實施。",
+      "context": "Meanwhile, CNBC found that the airline was still selling tickets for flights from Friday onward.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0acntb1bto",
+      "word": "suspension",
+      "pos": "n.",
+      "zh": "停飛；暫停營運",
+      "match": "suspension",
+      "example": "The suspension of flights left thousands of passengers stranded.",
+      "example_zh": "航班停飛使數千名旅客受困。",
+      "context": "Pakistan International Airlines cancelled two flights that Norse was supposed to operate for it, citing an unexpected operational suspension.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0e5n5j29fj",
+      "word": "float",
+      "pos": "v.",
+      "zh": "試探性提出",
+      "match": "floated",
+      "example": "Officials floated the idea of a new tax on imports.",
+      "example_zh": "官員試探性地提出對進口品課徵新稅的構想。",
+      "context": "The Trump administration has floated fresh tariffs on more than a dozen trading partners, casting them as a remedy for excess industrial capacity.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mx0e615ns5wp",
+      "word": "excess",
+      "pos": "adj.",
+      "zh": "過剩的；過量的",
+      "match": "excess",
+      "example": "The factory sold its excess inventory at a discount.",
+      "example_zh": "工廠以折扣價出售過剩的庫存。",
+      "context": "The Trump administration has floated fresh tariffs on more than a dozen trading partners, casting them as a remedy for excess industrial capacity.",
+      "source": "2026-11-27#3"
+    },
+    {
+      "id": "mx5jrtiim8vm",
+      "word": "pull in",
+      "pos": "phr.",
+      "zh": "被捲入；遭牽連",
+      "match": "pulled in",
+      "example": "Several neighboring countries were pulled in as the dispute widened.",
+      "example_zh": "隨著爭端擴大，幾個鄰國也被捲入其中。",
+      "context": "It began in late February, when the United States and Israel attacked Iran, and Gulf countries have been pulled in since then.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jxq4tynx1",
+      "word": "doping",
+      "pos": "n.",
+      "zh": "禁藥使用",
+      "match": "doping",
+      "example": "The athlete was banned for two years after a doping test.",
+      "example_zh": "這名運動員因藥檢結果被禁賽兩年。",
+      "context": "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5jz7m0y5iq",
+      "word": "stimulant",
+      "pos": "n.",
+      "zh": "興奮劑；刺激物",
+      "match": "stimulant",
+      "example": "Caffeine is a mild stimulant found in coffee and tea.",
+      "example_zh": "咖啡因是存在於咖啡和茶中的溫和興奮劑。",
+      "context": "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5k0sdravz1",
+      "word": "provisional",
+      "pos": "adj.",
+      "zh": "暫時的；臨時的",
+      "match": "provisional",
+      "example": "The two sides signed a provisional agreement to end the strike.",
+      "example_zh": "雙方簽署臨時協議以結束罷工。",
+      "context": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period.",
+      "source": "2026-12-02#2"
+    }
+  ]
+}
