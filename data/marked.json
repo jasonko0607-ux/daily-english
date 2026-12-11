@@ -3131,7 +3131,15 @@
         "2026-12-06"
       ],
       "base": "retreat",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-11",
+          "context": "Technology shares bore the brunt of the retreat.",
+          "article": "2026-12-11#3"
+        }
+      ],
+      "cycle_start": "2026-12-11"
     },
     {
       "id": "mx21hd0d040z",
