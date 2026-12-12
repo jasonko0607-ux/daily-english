@@ -821,7 +821,8 @@
       "reviews": [
         "2026-11-22",
         "2026-11-27",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-12"
       ],
       "base": "stall",
       "priority": 2,
@@ -965,7 +966,8 @@
       "reviews": [
         "2026-11-22",
         "2026-11-27",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-12"
       ],
       "base": "allege",
       "priority": 2,
@@ -1456,7 +1458,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-12"
       ],
       "base": "trajectory",
       "priority": 2
@@ -1495,7 +1498,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-12"
       ],
       "base": "in practice",
       "priority": 2
@@ -1510,7 +1514,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-12"
       ],
       "base": "sensible",
       "priority": 2
@@ -2723,7 +2728,8 @@
       "zh": "援引為理由；引述",
       "pos": "v.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "cite",
       "priority": 2,
@@ -3590,7 +3596,8 @@
       "zh": "佔（比例）；說明（原因）",
       "pos": "phr.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "account for",
       "priority": 3
@@ -3604,7 +3611,8 @@
       "zh": "方法；途徑；做法",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "approach",
       "priority": 3
@@ -3766,7 +3774,8 @@
       "zh": "發布；頒布",
       "pos": "adj.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "issue",
       "priority": 3
@@ -3848,7 +3857,8 @@
       "zh": "轉變；換班",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "shift",
       "priority": 3
@@ -3862,7 +3872,8 @@
       "zh": "物流；後勤",
       "pos": "n.",
       "reviews": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "base": "logistics",
       "priority": 3
@@ -4111,7 +4122,9 @@
       "marked_at": "2026-12-02",
       "zh": "驅散；消除",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "dispel",
       "priority": 2
     },
@@ -4123,7 +4136,9 @@
       "marked_at": "2026-12-02",
       "zh": "不安；憂慮",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "unease",
       "priority": 2
     },
@@ -4161,7 +4176,9 @@
       "marked_at": "2026-12-02",
       "zh": "背景；背景環境",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "backdrop",
       "priority": 2
     },
@@ -4173,7 +4190,9 @@
       "marked_at": "2026-12-02",
       "zh": "美國公債；財政部",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "Treasury",
       "priority": 2
     },
@@ -4199,7 +4218,9 @@
       "marked_at": "2026-12-02",
       "zh": "為…做準備；bracing 指準備承受壓力或衝擊",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "brace for",
       "priority": 2
     },
@@ -4211,7 +4232,9 @@
       "marked_at": "2026-12-02",
       "zh": "徘徊；維持在附近",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "hover",
       "priority": 2
     },
@@ -4223,7 +4246,9 @@
       "marked_at": "2026-12-02",
       "zh": "不確定因素；變數",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "wild card",
       "priority": 2
     },
@@ -4247,7 +4272,9 @@
       "marked_at": "2026-12-02",
       "zh": "共和國；共和政體",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "republic",
       "priority": 2
     },
@@ -4273,7 +4300,9 @@
       "marked_at": "2026-12-02",
       "zh": "致死率；死亡率",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "fatality rate",
       "priority": 2
     },
@@ -4299,7 +4328,9 @@
       "marked_at": "2026-12-02",
       "zh": "情節；劇情",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "plot",
       "priority": 2
     },
@@ -4311,7 +4342,9 @@
       "marked_at": "2026-12-02",
       "zh": "描繪；刻畫",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "portray",
       "priority": 2
     },
@@ -5071,7 +5104,9 @@
       "marked_at": "2026-12-05",
       "zh": "員工總數；勞動力",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "workforce",
       "priority": 3
     },
@@ -5143,7 +5178,9 @@
       "marked_at": "2026-12-05",
       "zh": "同類的；可相比的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "comparable",
       "priority": 3
     },
@@ -5227,7 +5264,9 @@
       "marked_at": "2026-12-05",
       "zh": "途徑；手段；機制",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-12"
+      ],
       "base": "mechanism",
       "priority": 3
     },
@@ -6652,7 +6691,8 @@
       "zh": "俯衝的；猛撲的",
       "pos": "adj.",
       "reviews": [],
-      "base": "swoop"
+      "base": "swoop",
+      "priority": 2
     },
     {
       "id": "mxj3vhtb4i7l",
@@ -6663,7 +6703,8 @@
       "zh": "未受傷的；安然無恙的",
       "pos": "adj.",
       "reviews": [],
-      "base": "unharmed"
+      "base": "unharmed",
+      "priority": 2
     },
     {
       "id": "mxj3vk6x7cum",
@@ -6674,7 +6715,8 @@
       "zh": "林木茂密的；森林覆蓋廣的",
       "pos": "phr.",
       "reviews": [],
-      "base": "heavily forested"
+      "base": "heavily forested",
+      "priority": 1
     },
     {
       "id": "mxj3vz5qxbz8",
@@ -6685,7 +6727,8 @@
       "zh": "識別環；辨識用腳環",
       "pos": "phr.",
       "reviews": [],
-      "base": "identifying band"
+      "base": "identifying band",
+      "priority": 1
     },
     {
       "id": "mxj3xcwyflhy",
@@ -6696,7 +6739,8 @@
       "zh": "受驚的；心神不定",
       "pos": "adj.",
       "reviews": [],
-      "base": "shaken"
+      "base": "shaken",
+      "priority": 2
     },
     {
       "id": "mxj4mimla5cq",
@@ -6707,7 +6751,8 @@
       "zh": "助攻；安排",
       "pos": "phr.",
       "reviews": [],
-      "base": "set up"
+      "base": "set up",
+      "priority": 3
     },
     {
       "id": "mxj4n89p85o2",
@@ -6718,7 +6763,8 @@
       "zh": "連續的；接連的",
       "pos": "adj.",
       "reviews": [],
-      "base": "consecutive"
+      "base": "consecutive",
+      "priority": 3
     },
     {
       "id": "mxj4qn26kz8v",
@@ -6729,7 +6775,8 @@
       "zh": "確保；取得",
       "pos": "v.",
       "reviews": [],
-      "base": "secure"
+      "base": "secure",
+      "priority": 3
     },
     {
       "id": "mxj4re6a8p5a",
@@ -6740,7 +6787,8 @@
       "zh": "失（球）；讓步",
       "pos": "v.",
       "reviews": [],
-      "base": "concede"
+      "base": "concede",
+      "priority": 2
     },
     {
       "id": "mxj4w943kkub",
@@ -6751,7 +6799,8 @@
       "zh": "日益增加的；攀升的",
       "pos": "adj.",
       "reviews": [],
-      "base": "mount"
+      "base": "mount",
+      "priority": 2
     },
     {
       "id": "mxj4xsz4lxu8",
@@ -6762,7 +6811,8 @@
       "zh": "安慰；慰藉",
       "pos": "n.",
       "reviews": [],
-      "base": "consolation"
+      "base": "consolation",
+      "priority": 2
     },
     {
       "id": "mxj5fdluyw2k",
@@ -6773,7 +6823,8 @@
       "zh": "承受主要衝擊；首當其衝",
       "pos": "phr.",
       "reviews": [],
-      "base": "bear the brunt"
+      "base": "bear the brunt",
+      "priority": 2
     }
   ]
 }

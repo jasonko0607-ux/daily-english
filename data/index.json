@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-12",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "taiwan-nuclear-waste-public-consensus-cho",
+        "title": "Taiwan's Premier Says Nuclear Waste Plans Need Public Consensus",
+        "title_zh": "卓榮泰：核廢料處理須有社會共識"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "nipah-telangana-outbreak-quarantine",
+        "title": "Nipah Virus Kills Five in India as Nearly 700 Are Quarantined",
+        "title_zh": "尼帕病毒在印度造成五人死亡，近700人被隔離"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "quantum-computing-crypto-threat-post-quantum",
+        "title": "Quantum Computers Loom Over the Foundations of Digital Security",
+        "title_zh": "量子電腦逼近數位安全的根基"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "reviews": 25,
     "articles": [
