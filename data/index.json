@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-13",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "International",
+        "topic": "france-lisnard-2027-presidential-poll-surge",
+        "title": "Cannes Mayor's Surge Shakes Up the Race for the French Presidency",
+        "title_zh": "坎城市長民調急升，攪動法國總統大選"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "subaru-earliest-quiescent-galaxy-group-cosmos-1047519",
+        "title": "Astronomers Find a Galaxy That Stopped Making Stars 12.5 Billion Years Ago",
+        "title_zh": "天文學家發現125億年前就停止造星的星系"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "europe-energy-startups-ai-power-demand-asia-reliance",
+        "title": "Europe Bets on Homegrown Energy Startups to Power Its AI Ambitions",
+        "title_zh": "歐洲押注本土能源新創，為AI野心供電"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "reviews": 25,
     "articles": [

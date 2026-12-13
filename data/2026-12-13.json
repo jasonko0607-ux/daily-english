@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "france-lisnard-2027-presidential-poll-surge",
+      "story_date": "2026-12-12",
+      "title": "Cannes Mayor's Surge Shakes Up the Race for the French Presidency",
+      "title_zh": "坎城市長民調急升，攪動法國總統大選",
+      "paragraphs": [
+        "David Lisnard, the mayor of Cannes since 2014, has become one of the most talked-about figures in French politics ahead of next year's presidential election. A pro-business politician who calls himself a \"security-minded liberal,\" he was polling at about 2 percent before the summer, according to one analyst, and now stands close to 22 percent.",
+        "Several polls now place him third. In one survey by Toluna Harris Interactive, he tied for second place with the far-left leader Jean-Luc Mélenchon at 18 percent, although he still trails Marine Le Pen, who leads most polls. In a separate Odoxa poll for Public Sénat, he beat Le Pen by 53 percent to 47 percent in one possible runoff.",
+        "His program is bold. Lisnard wants to cut 450,000 public-sector jobs, which he says would save about 30 billion euros, and to temporarily limit pension increases for pensions above 2,200 euros a month. He also proposes simpler labor rules, tighter rules on student visas and an end to automatic eligibility for family reunification. On Ukraine, he would keep supporting the country without sending French troops. His plan to reduce state outlay is central to his appeal.",
+        "Financial markets have noticed. On Friday, the yield on France's 10-year government bond fell by about 16 basis points, and the gap with German bonds was the narrowest since early October. Analysts linked this partly to hopes that Lisnard could be a market-friendly candidate.",
+        "Experts caution that it is still early. Julien Hoez calls his support \"incredibly soft\" and says spending cuts would be hard to pass without a solid majority in parliament, a problem France has faced since the 2024 election produced none. Mujtaba Rahman of Eurasia Group argues that Lisnard's rise has weakened three centrist candidates and so raised the chance of a runoff between the far left and the far right. Voters go to the polls next April, and rivals and investors will scrutinize every proposal until then."
+      ],
+      "paragraphs_zh": [
+        "戴維．利斯納（David Lisnard）自2014年起擔任坎城市長，如今已成為明年法國總統大選前最受矚目的人物之一。他是支持企業的政治人物，自稱「重視安全的自由派」；據一位分析師說，他在夏季前的支持度約為2%，現在已接近22%。",
+        "目前有數項民調把他排在第三位。在Toluna Harris Interactive的一項調查中，他與極左派領袖尚呂克．梅蘭雄（Jean-Luc Mélenchon）並列第二，支持率各為18%，不過他仍落後在多數民調中領先的瑪琳．勒潘（Marine Le Pen）。在Odoxa為Public Sénat所做的另一項民調中，他在一種可能的決選情境裡以53%對47%擊敗勒潘。",
+        "他的政見相當大膽。利斯納想裁減45萬個公部門職位，他說這能省下約300億歐元，並暫時限制每月超過2,200歐元之退休金的調漲幅度。他也主張簡化勞動法規、收緊學生簽證規定，並終止家庭團聚的自動申請資格。在烏克蘭問題上，他會繼續支持該國，但不派法國軍隊。縮減國家支出的計畫是他吸引選民的核心。",
+        "金融市場已經注意到這一點。週五，法國10年期公債殖利率下滑約16個基點，與德國公債的利差降至10月初以來最窄。分析師認為，這部分是因為市場期待利斯納可能成為對市場友善的候選人。",
+        "專家提醒，現在仍言之過早。朱利安．奧斯（Julien Hoez）稱他的支持度「非常脆弱」，並表示若國會沒有穩固的多數，削減開支將很難通過，而法國自2024年大選未產生多數黨以來便一直面臨這個問題。歐亞集團的穆吉塔巴．拉赫曼（Mujtaba Rahman）則認為，利斯納的崛起削弱了三位中間派候選人，因此提高了極左派與極右派對決的可能性。選民將在明年四月投票，在此之前，對手與投資人都會仔細審視他的每一項主張。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pro-business",
+          "pos": "adj.",
+          "zh": "支持企業的；親商的",
+          "match": "pro-business",
+          "example": "A pro-business politician who calls himself a \"security-minded liberal,\" he was polling at about 2 percent before the summer, according to one analyst, and now stands close to 22 percent."
+        },
+        {
+          "word": "runoff",
+          "pos": "n.",
+          "zh": "決選",
+          "match": "runoff",
+          "example": "In a separate Odoxa poll for Public Sénat, he beat Le Pen by 53 percent to 47 percent in one possible runoff."
+        },
+        {
+          "word": "pension",
+          "pos": "n.",
+          "zh": "退休金；年金",
+          "match": "pensions",
+          "example": "Lisnard wants to cut 450,000 public-sector jobs, which he says would save about 30 billion euros, and to temporarily limit pension increases for pensions above 2,200 euros a month."
+        },
+        {
+          "word": "eligibility",
+          "pos": "n.",
+          "zh": "資格",
+          "match": "eligibility",
+          "example": "He also proposes simpler labor rules, tighter rules on student visas and an end to automatic eligibility for family reunification."
+        },
+        {
+          "word": "yield",
+          "pos": "n.",
+          "zh": "殖利率；收益",
+          "match": "yield",
+          "example": "On Friday, the yield on France's 10-year government bond fell by about 16 basis points, and the gap with German bonds was the narrowest since early October."
+        },
+        {
+          "word": "centrist",
+          "pos": "adj.",
+          "zh": "中間派的",
+          "match": "centrist",
+          "example": "Mujtaba Rahman of Eurasia Group argues that Lisnard's rise has weakened three centrist candidates and so raised the chance of a runoff between the far left and the far right."
+        },
+        {
+          "word": "majority",
+          "pos": "n.",
+          "zh": "多數",
+          "match": "majority",
+          "example": "Julien Hoez calls his support \"incredibly soft\" and says spending cuts would be hard to pass without a solid majority in parliament, a problem France has faced since the 2024 election produced none."
+        },
+        {
+          "word": "tight",
+          "pos": "adj.",
+          "zh": "嚴格的；收緊的",
+          "match": "tighter",
+          "example": "He also proposes simpler labor rules, tighter rules on student visas and an end to automatic eligibility for family reunification."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx20ip4qz45f",
+          "word": "trail",
+          "match": "trails",
+          "zh": "落後",
+          "kind": "review"
+        },
+        {
+          "id": "mws24ytrpp6h",
+          "word": "caution",
+          "match": "caution",
+          "zh": "提醒；警告",
+          "kind": "review"
+        },
+        {
+          "id": "mx6ylnl8ri0s",
+          "word": "scrutinize",
+          "match": "scrutinize",
+          "zh": "仔細審視",
+          "kind": "review"
+        },
+        {
+          "id": "mx6yla9a2pko",
+          "word": "outlay",
+          "match": "outlay",
+          "zh": "支出",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "subaru-earliest-quiescent-galaxy-group-cosmos-1047519",
+      "story_date": "2026-12-08",
+      "title": "Astronomers Find a Galaxy That Stopped Making Stars 12.5 Billion Years Ago",
+      "title_zh": "天文學家發現125億年前就停止造星的星系",
+      "paragraphs": [
+        "Astronomers have unveiled evidence of a very old galaxy that had already stopped making new stars. The galaxy, called COSMOS-1047519, sits in a small group of galaxies seen as they were about 12.5 billion years ago, when the universe was only about 1.3 billion years old.",
+        "Galaxies that no longer form stars are called quiescent. They are a little like a factory that has run out of raw material: the gas needed to build new stars is no longer available. Scientists want to know how early in cosmic history this halt first took place and what caused it.",
+        "The team was led by Takumi Kakimoto, a doctoral student at SOKENDAI in Japan. It used ground-based telescopes, including the Subaru Telescope, for follow-up observations. These confirmed the find as the earliest known small-scale galaxy group that contains a quiescent galaxy. The results appear in The Astrophysical Journal.",
+        "The researchers suggest that crowded surroundings may speed up the end of star formation. In dense groups, galaxies often collide and merge. Such events may first boost star formation and the activity of supermassive black holes, and in the end shut down future star formation. The team attributes the early shutdown to these violent encounters, although this remains an idea rather than a proven fact.",
+        "The result is not final. The team found no strong evidence that quiescent galaxies were more common in group regions at that early time, so more data are needed. Kakimoto said that future Subaru observations should help settle the question. The effort to understand how galaxies grew and aged is still under way, and this group is one more piece of the puzzle."
+      ],
+      "paragraphs_zh": [
+        "天文學家公布了一個非常古老的星系的證據，這個星系早已停止製造新恆星。這個名為COSMOS-1047519的星系，位於一個小型星系群中，我們看到的是它約125億年前的樣貌，當時宇宙才約13億歲。",
+        "不再形成恆星的星系稱為靜止星系（quiescent）。它們有點像原料用完的工廠：建造新恆星所需的氣體已不再可得。科學家想知道，在宇宙歷史的多早期，這種停擺就已經發生，以及原因是什麼。",
+        "研究團隊由日本總合研究大學院大學（SOKENDAI）的博士生柿本拓海（Takumi Kakimoto）領導。他們使用包括昴星團望遠鏡（Subaru Telescope）在內的地面望遠鏡進行後續觀測。這些觀測證實，這是已知最早、含有靜止星系的小規模星系群。研究成果刊登於《天體物理期刊》（The Astrophysical Journal）。",
+        "研究人員認為，擁擠的環境可能加速恆星形成的終結。在密集的星系群中，星系常會碰撞與合併。這類事件可能先提升恆星形成與超大質量黑洞的活動，最終卻讓未來的恆星形成停止。研究團隊把這個早期的停擺歸因於這些劇烈的碰撞，不過這仍只是一種想法，而非已證實的事實。",
+        "這項結果並非定論。研究團隊並未發現強力證據顯示，在那個早期時代，靜止星系在星系群區域中更為常見，因此還需要更多資料。柿本表示，未來的昴星團望遠鏡觀測應有助於解決這個問題。要理解星系如何成長與老化的努力仍在進行中，而這個星系群是拼圖中又一塊碎片。"
+      ],
+      "sources": [
+        {
+          "name": "NAOJ",
+          "url": "https://www.nao.ac.jp/en/news/science/2026/20261208-subaru.html"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quiescent",
+          "pos": "adj.",
+          "zh": "靜止的；不活躍的",
+          "match": "quiescent",
+          "example": "Galaxies that no longer form stars are called quiescent."
+        },
+        {
+          "word": "raw material",
+          "pos": "n.",
+          "zh": "原料",
+          "match": "raw material",
+          "example": "They are a little like a factory that has run out of raw material: the gas needed to build new stars is no longer available."
+        },
+        {
+          "word": "follow-up",
+          "pos": "adj.",
+          "zh": "後續的",
+          "match": "follow-up",
+          "example": "It used ground-based telescopes, including the Subaru Telescope, for follow-up observations."
+        },
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "證實",
+          "match": "confirmed",
+          "example": "These confirmed the find as the earliest known small-scale galaxy group that contains a quiescent galaxy."
+        },
+        {
+          "word": "dense",
+          "pos": "adj.",
+          "zh": "密集的",
+          "match": "dense",
+          "example": "In dense groups, galaxies often collide and merge."
+        },
+        {
+          "word": "collide",
+          "pos": "v.",
+          "zh": "碰撞",
+          "match": "collide",
+          "example": "In dense groups, galaxies often collide and merge."
+        },
+        {
+          "word": "merge",
+          "pos": "v.",
+          "zh": "合併",
+          "match": "merge",
+          "example": "In dense groups, galaxies often collide and merge."
+        },
+        {
+          "word": "boost",
+          "pos": "v.",
+          "zh": "提升；促進",
+          "match": "boost",
+          "example": "Such events may first boost star formation and the activity of supermassive black holes, and in the end shut down future star formation."
+        },
+        {
+          "word": "supermassive",
+          "pos": "adj.",
+          "zh": "超大質量的",
+          "match": "supermassive",
+          "example": "Such events may first boost star formation and the activity of supermassive black holes, and in the end shut down future star formation."
+        },
+        {
+          "word": "shut down",
+          "pos": "phr.",
+          "zh": "關閉；停止運作",
+          "match": "shut down",
+          "example": "Such events may first boost star formation and the activity of supermassive black holes, and in the end shut down future star formation."
+        },
+        {
+          "word": "settle",
+          "pos": "v.",
+          "zh": "解決；了結",
+          "match": "settle",
+          "example": "Kakimoto said that future Subaru observations should help settle the question."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx6ydj8dkwz4",
+          "word": "unveil",
+          "match": "unveiled",
+          "zh": "公開發表",
+          "kind": "review"
+        },
+        {
+          "id": "mx21ejk7s856",
+          "word": "halt",
+          "match": "halt",
+          "zh": "停止",
+          "kind": "review"
+        },
+        {
+          "id": "mx21m08nnsvx",
+          "word": "attribute to",
+          "match": "attributes",
+          "zh": "歸因於",
+          "kind": "review"
+        },
+        {
+          "id": "mx21elvnrcdj",
+          "word": "under way",
+          "match": "under way",
+          "zh": "進行中",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "europe-energy-startups-ai-power-demand-asia-reliance",
+      "story_date": "2026-12-12",
+      "title": "Europe Bets on Homegrown Energy Startups to Power Its AI Ambitions",
+      "title_zh": "歐洲押注本土能源新創，為AI野心供電",
+      "paragraphs": [
+        "Europe is hoping that a new generation of homegrown energy companies can solve two problems at once: its dependence on Asian suppliers and the voracious appetite of artificial intelligence for electricity. Investors are channelling money into battery, fuel and storage startups, and equity funding for European storage-hardware firms has reached 2.14 billion euros, nearly half of it raised in the past three years, according to Avnet Silica.",
+        "The vulnerability is plain. China produces more than 90 percent of the world's polysilicon, wafers and photovoltaic cells, and Asia accounts for over 80 percent of global lithium-ion battery capacity. Europe, meanwhile, endures some of the highest energy costs anywhere, leans heavily on imports and struggles to put its own renewable power to use. Grid bottlenecks are costly: Octopus Energy says Britain has spent £2 billion so far this year switching off wind farms and firing up gas plants.",
+        "Plural, a London-based early-stage venture capital firm whose partners include Wise co-founder Taavet Hinrikus and Ian Hogarth, chair of the UK AI Security Institute, raised 1 billion euros in November for a frontier technology fund that targets storage, batteries, fuels and fusion. Hogarth argues that every advance in AI is now an energy question, and that Europe should not leave the answer to others. With data centres consuming vast amounts of power, energy has become the main constraint on scaling AI.",
+        "The portfolio illustrates the range of bets. Molyon, a Cambridge spinout, is developing lithium-sulfur batteries that it claims could double the performance of standard lithium-ion cells. Rivan Industries is working on synthetic natural gas to displace imported fuels. Ore Energy, a Dutch company, builds iron-air batteries that can store renewable energy for up to 100 hours without lithium or cobalt, and it has signed a 1 GWh storage agreement with energy supplier Budget Thuis. Its chief executive, Aytac Yilmaz, says the batteries can capture wind power that would otherwise be curtailed and release it days later.",
+        "Hogarth contends that mastering these technologies could confer a measure of regional sovereignty and create an export industry. Whether European startups can scale quickly enough to dent Asian dominance remains to be seen, but the bet reflects a growing conviction that energy security and technological ambition are now inseparable."
+      ],
+      "paragraphs_zh": [
+        "歐洲希望新一代本土能源公司能同時解決兩個問題：對亞洲供應商的依賴，以及人工智慧對電力的龐大需求。投資人正把資金投入電池、燃料與儲能新創公司；根據Avnet Silica的資料，歐洲儲能硬體公司的股權融資總額已達21.4億歐元，其中近半數是在過去三年募得。",
+        "這種脆弱性顯而易見。中國生產全球逾90%的多晶矽、矽晶圓與光伏電池，亞洲則佔全球鋰離子電池產能的80%以上。與此同時，歐洲承受著全球最高之列的能源成本，高度仰賴進口，而且難以善用自己產生的再生能源。電網瓶頸代價高昂：Octopus Energy表示，英國今年迄今已花費20億英鎊，用於關閉風力發電場並啟動燃氣電廠。",
+        "Plural是一家總部位於倫敦的早期創投公司，合夥人包括Wise共同創辦人塔維特．欣里庫斯（Taavet Hinrikus）以及英國AI安全研究所主席伊恩．霍加思（Ian Hogarth）。該公司11月為一檔鎖定儲能、電池、燃料與核融合的前沿科技基金募得10億歐元。霍加思主張，AI的每一項進展如今都是能源問題，歐洲不該把答案留給別人。隨著資料中心消耗大量電力，能源已成為擴大AI規模的主要限制。",
+        "這些投資組合顯示出下注範圍之廣。劍橋大學的衍生新創Molyon正在開發鋰硫電池，聲稱其性能可達標準鋰離子電池的兩倍。Rivan Industries正研發合成天然氣，以取代進口燃料。荷蘭公司Ore Energy製造鐵空氣電池，可在不使用鋰與鈷的情況下儲存再生能源長達100小時，並已與能源供應商Budget Thuis簽署1 GWh儲能協議。該公司執行長艾塔奇．伊爾馬茲（Aytac Yilmaz）表示，這些電池能儲存原本會被限電的風電，並在數日後釋放。",
+        "霍加思主張，掌握這些技術可望帶來一定程度的區域自主權，並催生出口產業。歐洲新創能否快速擴張到足以削弱亞洲的主導地位，仍有待觀察，但這項押注反映出一個日益強烈的信念：能源安全與科技雄心如今密不可分。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "homegrown",
+          "pos": "adj.",
+          "zh": "本土的；自產的",
+          "match": "homegrown",
+          "example": "Europe is hoping that a new generation of homegrown energy companies can solve two problems at once: its dependence on Asian suppliers and the voracious appetite of artificial intelligence for electricity."
+        },
+        {
+          "word": "channel",
+          "pos": "v.",
+          "zh": "投入；導入（資金）",
+          "match": "channelling",
+          "example": "Investors are channelling money into battery, fuel and storage startups, and equity funding for European storage-hardware firms has reached 2.14 billion euros, nearly half of it raised in the past three years, according to Avnet Silica."
+        },
+        {
+          "word": "vulnerability",
+          "pos": "n.",
+          "zh": "脆弱性；弱點",
+          "match": "vulnerability",
+          "example": "The vulnerability is plain."
+        },
+        {
+          "word": "lean on",
+          "pos": "phr.",
+          "zh": "高度仰賴",
+          "match": "leans heavily on",
+          "example": "Europe, meanwhile, endures some of the highest energy costs anywhere, leans heavily on imports and struggles to put its own renewable power to use."
+        },
+        {
+          "word": "bottleneck",
+          "pos": "n.",
+          "zh": "瓶頸",
+          "match": "bottlenecks",
+          "example": "Grid bottlenecks are costly: Octopus Energy says Britain has spent £2 billion so far this year switching off wind farms and firing up gas plants."
+        },
+        {
+          "word": "spinout",
+          "pos": "n.",
+          "zh": "（由大學或母公司分拆出的）衍生公司",
+          "match": "spinout",
+          "example": "Molyon, a Cambridge spinout, is developing lithium-sulfur batteries that it claims could double the performance of standard lithium-ion cells."
+        },
+        {
+          "word": "displace",
+          "pos": "v.",
+          "zh": "取代",
+          "match": "displace",
+          "example": "Rivan Industries is working on synthetic natural gas to displace imported fuels."
+        },
+        {
+          "word": "curtail",
+          "pos": "v.",
+          "zh": "削減；限制",
+          "match": "curtailed",
+          "example": "Its chief executive, Aytac Yilmaz, says the batteries can capture wind power that would otherwise be curtailed and release it days later."
+        },
+        {
+          "word": "sovereignty",
+          "pos": "n.",
+          "zh": "主權；自主權",
+          "match": "sovereignty",
+          "example": "Hogarth contends that mastering these technologies could confer a measure of regional sovereignty and create an export industry."
+        },
+        {
+          "word": "dent",
+          "pos": "v.",
+          "zh": "削弱；使受損",
+          "match": "dent",
+          "example": "Whether European startups can scale quickly enough to dent Asian dominance remains to be seen, but the bet reflects a growing conviction that energy security and technological ambition are now inseparable."
+        },
+        {
+          "word": "inseparable",
+          "pos": "adj.",
+          "zh": "密不可分的",
+          "match": "inseparable",
+          "example": "Whether European startups can scale quickly enough to dent Asian dominance remains to be seen, but the bet reflects a growing conviction that energy security and technological ambition are now inseparable."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx6ydfprbxhw",
+          "word": "frontier",
+          "match": "frontier",
+          "zh": "前沿的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在機場報到櫃檯",
+      "scenario_zh": "你在機場的航空公司櫃檯辦理報到，櫃檯人員正在確認你的行李與座位。",
+      "role": "Airline check-in agent",
+      "opener": "Good morning! May I see your passport, and do you have any bags to check in?",
+      "hints": [
+        "Here is my passport.",
+        "I have one suitcase.",
+        "Could I have a window seat?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "跟同事決定午餐",
+      "scenario_zh": "中午快到了，同事走到你的座位旁，想和你一起決定去哪裡吃午餐。",
+      "role": "Coworker",
+      "opener": "It's almost noon. What kind of food are you in the mood for today?",
+      "hints": [
+        "I feel like ...",
+        "How about trying ...?",
+        "I'd rather not eat ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "能源與人工智慧",
+      "scenario_zh": "朋友讀到歐洲正投資本土能源新創來支應AI的用電需求，好奇你的看法。",
+      "role": "Friend",
+      "opener": "Europe is investing in its own energy startups to power AI. Do you think your country should make more of its own energy?",
+      "hints": [
+        "I think ... because ...",
+        "One advantage is ...",
+        "In my opinion, the biggest problem is ..."
+      ],
+      "article": 3
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mws1w74hedyj",
+      "word": "themed",
+      "pos": "adj.",
+      "zh": "以主題設計的",
+      "match": "themed",
+      "example": "The hotel hosted a themed dinner to mark the opening of its new restaurant.",
+      "example_zh": "飯店舉辦了一場主題晚宴，慶祝新餐廳開幕。",
+      "context": "Rockstar Games partnered with YouTube on a 24-hour launch stream and even offered themed gifts that viewers could send during select broadcasts.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws1wiias8oi",
+      "word": "broadcast",
+      "pos": "n.",
+      "zh": "直播節目；廣播",
+      "match": "broadcasts",
+      "example": "The company's earnings call was carried on several live broadcasts.",
+      "example_zh": "該公司的財報電話會議在多個直播節目中播出。",
+      "context": "Rockstar Games partnered with YouTube on a 24-hour launch stream and even offered themed gifts that viewers could send during select broadcasts.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws24ig7392s",
+      "word": "clip",
+      "pos": "n.",
+      "zh": "片段；剪輯影片",
+      "match": "clip",
+      "example": "A short clip of the CEO's speech spread quickly online.",
+      "example_zh": "執行長演講的一小段影片在網路上迅速傳開。",
+      "context": "Clips of this kind circulate quickly across platforms, multiplying the game's exposure.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mws27x6aej5t",
+      "word": "nomination",
+      "pos": "n.",
+      "zh": "提名；入圍",
+      "match": "nominations",
+      "example": "The film received five nominations at this year's awards.",
+      "example_zh": "這部電影在今年的頒獎典禮上獲得五項提名。",
+      "context": "Whether that long-term revenue will outweigh the pressure of a thirteen-year build-up of expectation is an open question, but the game already has eight Game Awards nominations, including Game of the Year.",
+      "source": "2026-11-22#3"
+    },
+    {
+      "id": "mx20f3nsmyzf",
+      "word": "title",
+      "pos": "n.",
+      "zh": "冠軍頭銜",
+      "match": "title",
+      "example": "The young player won her first title after a tense final.",
+      "example_zh": "這位年輕選手在一場緊張的決賽後贏得了她的第一個冠軍頭銜。",
+      "context": "It was Hsu's third title of 2026, after the Taiwan Tengen and the Taiwan Meijin.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20gec34f4q",
+      "word": "edition",
+      "pos": "n.",
+      "zh": "屆；版本",
+      "match": "edition",
+      "example": "The latest edition of the trade fair drew record crowds.",
+      "example_zh": "這屆貿易展吸引了創紀錄的人潮。",
+      "context": "Hsu won the last eight editions of that event.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20m08rf0u7",
+      "word": "dementia",
+      "pos": "n.",
+      "zh": "失智症",
+      "match": "dementia",
+      "example": "Doctors say regular exercise may lower the risk of dementia.",
+      "example_zh": "醫師表示，規律運動可能降低罹患失智症的風險。",
+      "context": "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx20nzyajyy8",
+      "word": "chronic",
+      "pos": "adj.",
+      "zh": "長期的；慢性的",
+      "match": "chronic",
+      "example": "The factory suffers from chronic shortages of skilled workers.",
+      "example_zh": "這家工廠長期面臨技術工人短缺的問題。",
+      "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx21hd0d040z",
+      "word": "beneath",
+      "pos": "adv.",
+      "zh": "在下方；底下",
+      "match": "beneath",
+      "example": "The old city lies buried beneath a modern shopping district.",
+      "example_zh": "這座古城被埋在一個現代購物區的底下。",
+      "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx6x84g4xogk",
+      "word": "administration",
+      "pos": "n.",
+      "zh": "管理局；行政機關",
+      "match": "administration",
+      "example": "The aviation administration approved the new safety rules on Monday.",
+      "example_zh": "航空管理局週一核准了新的安全規定。",
+      "context": "The Central Weather Administration said on Wednesday that the capital could see three straight days above 30°C, from Saturday to Monday.",
+      "source": "2026-12-03#1"
+    },
+    {
+      "id": "mx6xde5rzmin",
+      "word": "spell",
+      "pos": "n.",
+      "zh": "一段時期（天氣）",
+      "match": "spell",
+      "example": "A cold spell forced many outdoor events to be canceled.",
+      "example_zh": "一段寒冷天氣迫使許多戶外活動取消。",
+      "context": "Early December normally marks the start of Taiwan's cooler season, so a warm spell like this feels out of place.",
+      "source": "2026-12-03#1"
+    },
+    {
+      "id": "mx6xe53n04nk",
+      "word": "front",
+      "pos": "n.",
+      "zh": "鋒面",
+      "match": "front",
+      "example": "A cold front is expected to bring heavy rain to the north this weekend.",
+      "example_zh": "預計這個週末一道冷鋒將為北部帶來大雨。",
+      "context": "A weather front is expected to approach on Tuesday and Wednesday, and temperatures should slip afterward.",
+      "source": "2026-12-03#1"
+    },
+    {
+      "id": "mx6xlbvig8mw",
+      "word": "personalized",
+      "pos": "adj.",
+      "zh": "個人化的",
+      "match": "personalized",
+      "example": "The app offers personalized travel plans based on your interests.",
+      "example_zh": "這款應用程式會依據你的興趣提供個人化的旅遊行程。",
+      "context": "Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday.",
+      "source": "2026-12-03#2"
+    },
+    {
+      "id": "mx6yf0t98ycy",
+      "word": "vice",
+      "pos": "adj.",
+      "zh": "副的",
+      "match": "vice",
+      "example": "The vice president of sales will present the quarterly results.",
+      "example_zh": "業務副總將報告季度業績。",
+      "context": "Kari Briski, a vice president for generative AI software, told reporters that open models are \"a long-term commitment for Nvidia\".",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yft1qjadd",
+      "word": "tier",
+      "pos": "n.",
+      "zh": "層級；等級",
+      "match": "tier",
+      "example": "The airline added a new tier to its loyalty program.",
+      "example_zh": "這家航空公司在其會員計畫中新增了一個等級。",
+      "context": "The Nemotron 4 family comes in several tiers.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yfupod05u",
+      "word": "excel",
+      "pos": "v.",
+      "zh": "擅長；勝過",
+      "match": "excel",
+      "example": "Our new hires excel at solving problems under pressure.",
+      "example_zh": "我們的新進員工擅長在壓力下解決問題。",
+      "context": "Ultra is the largest and costliest to run, and it excels at advanced planning.",
+      "source": "2026-12-03#3"
+    }
+  ]
+}
