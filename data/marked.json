@@ -7017,9 +7017,10 @@
       "context": "Chen and Huang show that, with the right training and supervision, people in their eighties and nineties can get stronger and stay independent.",
       "article": "2026-12-14#2",
       "marked_at": "2026-12-14",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "監督；看管",
+      "pos": "n.",
+      "reviews": [],
+      "base": "supervision"
     }
   ]
 }
