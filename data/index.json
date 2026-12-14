@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-14",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Culture",
+        "topic": "memphis-art-museum-new-riverfront-campus-opens",
+        "title": "Memphis Art Museum Opens a New Home on the Mississippi",
+        "title_zh": "孟菲斯藝術博物館在密西西比河畔啟用新館"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "taipei-senior-functional-fitness-91-year-old-deadlift",
+        "title": "A 91-Year-Old Lifts 50 Kilograms at Taipei Senior Fitness Contest",
+        "title_zh": "91歲阿嬤硬舉50公斤 台北長者體適能賽登場"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Environment",
+        "topic": "shanghai-december-heat-record-beijing-snow",
+        "title": "Shanghai Breaks a Century-Old December Heat Record as Beijing Gets Snow",
+        "title_zh": "上海打破逾百年十二月高溫紀錄 北京同時降雪"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "reviews": 25,
     "articles": [

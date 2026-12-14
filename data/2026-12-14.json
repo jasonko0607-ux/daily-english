@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "memphis-art-museum-new-riverfront-campus-opens",
+      "story_date": "2026-12-06",
+      "title": "Memphis Art Museum Opens a New Home on the Mississippi",
+      "title_zh": "孟菲斯藝術博物館在密西西比河畔啟用新館",
+      "paragraphs": [
+        "The Memphis Art Museum opened its new home on the Mississippi River on December 6, ending 110 years in Overton Park. The museum, formerly known as the Memphis Brooks Museum of Art, now stands on a bluff in the city's downtown. The building was designed by the Swiss firm Herzog & de Meuron, with archimania as the architect of record and OLIN in charge of the landscape.",
+        "The new campus covers 123,500 square feet and gives the museum about 50 percent more gallery space than before. Outdoor areas include a courtyard of 10,000 square feet and a rooftop garden of 50,000 square feet. The site looks out over the river, which gives the museum a very different setting from its old home in the park.",
+        "Many local people are especially pleased by one rule. Admission will always be free for residents of Shelby County, which includes the city. Reports say the museum hopes to more than double its yearly attendance, and free entry is a big part of that plan.",
+        "The project was not without trouble. One report put the cost of the building at about $222 million, a large sum for a regional museum, and a legal case seeking to block the project was reported to be ongoing before the opening. That uncertainty hung over the final stage of construction, although the doors opened on the date the museum had announced in June.",
+        "For the city, the move is about more than art. The idea is that a downtown location, free entry for locals and a bigger building will bring in people who never visited the old museum in the park. Whether those hopes come true will become clear over the next year, as visitors begin to fill the new galleries."
+      ],
+      "paragraphs_zh": [
+        "孟菲斯藝術博物館於12月6日在密西西比河畔啟用新館，結束了在奧弗頓公園110年的歷史。該館先前名為孟菲斯布魯克斯藝術博物館，如今坐落在市中心的一處河岸高地上。建築由瑞士事務所赫爾佐格與德梅隆設計，archimania擔任執行建築師，OLIN負責景觀設計。",
+        "新園區占地12萬3,500平方英尺，館內展覽空間比以前多了約50%。戶外空間包括一座1萬平方英尺的中庭和一座5萬平方英尺的屋頂花園。館址俯瞰河流，與過去位於公園內的舊館環境大不相同。",
+        "許多當地人特別高興的是一項規定：什列比郡（涵蓋該市）的居民將永遠可免費入場。報導指出，博物館希望每年的參觀人數增加一倍以上，而免費入場是這項計畫的重要一環。",
+        "這項計畫並非一帆風順。有報導指出，這棟建築的造價約為2億2,200萬美元，對一間區域性博物館而言是一筆鉅款；而且據報導，一起試圖阻止該計畫的訴訟在開幕前仍在進行。這種不確定性籠罩著施工的最後階段，不過博物館仍在6月所宣布的日期開幕。",
+        "對這座城市而言，這次搬遷的意義不只在藝術。這樣的構想是：市中心的位置、對當地人免費入場，以及更大的建築，將吸引從未造訪過公園裡舊館的人。這些期望能否實現，將在未來一年看出分曉，屆時訪客將開始走進新的展廳。"
+      ],
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2026/12/03/new-memphis-art-museum-opens-2026"
+        },
+        {
+          "name": "Designboom",
+          "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bluff",
+          "pos": "n.",
+          "zh": "河岸高地；懸崖",
+          "match": "bluff",
+          "example": "The museum, formerly known as the Memphis Brooks Museum of Art, now stands on a bluff in the city's downtown."
+        },
+        {
+          "word": "architect of record",
+          "pos": "phr.",
+          "zh": "執行建築師",
+          "match": "architect of record",
+          "example": "The building was designed by the Swiss firm Herzog & de Meuron, with archimania as the architect of record and OLIN in charge of the landscape."
+        },
+        {
+          "word": "campus",
+          "pos": "n.",
+          "zh": "園區",
+          "match": "campus",
+          "example": "The new campus covers 123,500 square feet and gives the museum about 50 percent more gallery space than before."
+        },
+        {
+          "word": "gallery",
+          "pos": "n.",
+          "zh": "展廳；畫廊",
+          "match": "gallery",
+          "example": "The new campus covers 123,500 square feet and gives the museum about 50 percent more gallery space than before."
+        },
+        {
+          "word": "admission",
+          "pos": "n.",
+          "zh": "入場；入場費",
+          "match": "Admission",
+          "example": "Admission will always be free for residents of Shelby County, which includes the city."
+        },
+        {
+          "word": "attendance",
+          "pos": "n.",
+          "zh": "出席人數；參觀人次",
+          "match": "attendance",
+          "example": "Reports say the museum hopes to more than double its yearly attendance, and free entry is a big part of that plan."
+        },
+        {
+          "word": "regional",
+          "pos": "adj.",
+          "zh": "區域性的",
+          "match": "regional",
+          "example": "One report put the cost of the building at about $222 million, a large sum for a regional museum, and a legal case seeking to block the project was reported to be ongoing before the opening."
+        },
+        {
+          "word": "uncertainty",
+          "pos": "n.",
+          "zh": "不確定性",
+          "match": "uncertainty",
+          "example": "That uncertainty hung over the final stage of construction, although the doors opened on the date the museum had announced in June."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx6ynjsvlwvy",
+          "word": "hang over",
+          "match": "hung over",
+          "zh": "籠罩；懸而未決地影響",
+          "kind": "review"
+        },
+        {
+          "id": "mwtfp4nhe1aa",
+          "word": "site",
+          "match": "site",
+          "zh": "場址；據點",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "taipei-senior-functional-fitness-91-year-old-deadlift",
+      "story_date": "2026-12-13",
+      "title": "A 91-Year-Old Lifts 50 Kilograms at Taipei Senior Fitness Contest",
+      "title_zh": "91歲阿嬤硬舉50公斤 台北長者體適能賽登場",
+      "paragraphs": [
+        "On Sunday, 133 people aged 60 and above took part in the sixth Santa Claus Functional Fitness Championship in Taipei. Ten of them were 80 or older. Many of the competitors live with health problems such as osteoporosis, Parkinson's disease, kidney disease or dementia, and others have had heart stents, spinal surgery or joint replacements.",
+        "The star of the day was Chen Yue-mei, 91, who became the oldest person to finish the senior course. She has artificial knees and has had surgery on both wrists. At the event, she lifted a bar loaded with 30, 40 and finally 50 kilograms in the deadlift. She then pushed a 20-kilogram sled back and forth, carried a 12-kilogram kettlebell in one hand and rode an air bike for three kilometers. She rested several times, but she completed the whole course.",
+        "Chen's story began only a year ago. She had spent much of her life caring for her family, and her own health suffered. After her husband died last year, her younger sister suggested strength training. Chen hesitated for three months, but she started once a coach decided she could train safely. A rookie at the gym, she slowly built momentum. Today she says she walks and climbs stairs with more confidence and travels alone by public transport. Her workout videos on Instagram have made her an online role model.",
+        "Another standout was Huang Yi-chang, 85, who lifted 85 kilograms and came second in his age group. It was his fourth time at the event, which he calls his yearly final exam. He trains with a coach for about an hour a week and works around old shoulder and back injuries. His wife stopped exercising after a fall, but she began strength training this year, inspired by him.",
+        "\"Exercise is not just for young people,\" Chen said. Older adults are often seen as vulnerable, and many families worry about injuries. Chen and Huang show that, with the right training and supervision, people in their eighties and nineties can get stronger and stay independent."
+      ],
+      "paragraphs_zh": [
+        "週日，133位60歲以上的民眾參加了在台北舉行的第六屆聖誕老人功能性體適能錦標賽，其中有10人年滿80歲。許多參賽者患有骨質疏鬆、帕金森氏症、腎臟病或失智症等健康問題，另有人曾接受心臟支架、脊椎手術或關節置換。",
+        "當天的焦點是91歲的陳月美，她成為完成長者賽程的年紀最大者。她裝有人工膝關節，雙手腕也動過手術。比賽中，她在硬舉項目中將槓鈴重量依序加到30、40，最後是50公斤。接著她推著20公斤的雪橇來回走，單手提著12公斤的壺鈴，並騎了三公里的風扇車。她中間休息了好幾次，但仍完成了整個賽程。",
+        "陳女士的故事只從一年前開始。她大半輩子都在照顧家人，自己的健康也因此受損。去年丈夫過世後，妹妹建議她做肌力訓練。陳女士猶豫了三個月，直到教練判斷她能安全訓練才開始。身為健身房的新手，她慢慢累積起動力。如今她說自己走路和爬樓梯更有信心，也能獨自搭乘大眾運輸。她在Instagram上的運動影片讓她成為網路上的模範。",
+        "另一位表現亮眼的是85歲的黃義彰，他舉起85公斤，在年齡組拿下第二名。這是他第四次參加這項賽事，他稱之為每年的「期末考」。他每週跟教練訓練約一小時，並設法避開肩膀和背部的舊傷。他的妻子曾在跌倒後停止運動，但今年在他的啟發下開始了肌力訓練。",
+        "「運動不只是年輕人的事，」陳女士說。長者常被視為容易受傷的族群，許多家庭也擔心受傷。陳女士和黃先生證明，只要有適當的訓練和監督，八、九十歲的人也能變得更強壯，並維持自主生活。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/sports/202612130012"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "osteoporosis",
+          "pos": "n.",
+          "zh": "骨質疏鬆症",
+          "match": "osteoporosis",
+          "example": "Many of the competitors live with health problems such as osteoporosis, Parkinson's disease, kidney disease or dementia, and others have had heart stents, spinal surgery or joint replacements."
+        },
+        {
+          "word": "dementia",
+          "pos": "n.",
+          "zh": "失智症",
+          "match": "dementia",
+          "example": "Many of the competitors live with health problems such as osteoporosis, Parkinson's disease, kidney disease or dementia, and others have had heart stents, spinal surgery or joint replacements."
+        },
+        {
+          "word": "joint replacement",
+          "pos": "phr.",
+          "zh": "關節置換",
+          "match": "joint replacements",
+          "example": "Many of the competitors live with health problems such as osteoporosis, Parkinson's disease, kidney disease or dementia, and others have had heart stents, spinal surgery or joint replacements."
+        },
+        {
+          "word": "deadlift",
+          "pos": "n.",
+          "zh": "硬舉",
+          "match": "deadlift",
+          "example": "At the event, she lifted a bar loaded with 30, 40 and finally 50 kilograms in the deadlift."
+        },
+        {
+          "word": "hesitate",
+          "pos": "v.",
+          "zh": "猶豫",
+          "match": "hesitated",
+          "example": "Chen hesitated for three months, but she started once a coach decided she could train safely."
+        },
+        {
+          "word": "role model",
+          "pos": "phr.",
+          "zh": "模範；榜樣",
+          "match": "role model",
+          "example": "Her workout videos on Instagram have made her an online role model."
+        },
+        {
+          "word": "age group",
+          "pos": "phr.",
+          "zh": "年齡組",
+          "match": "age group",
+          "example": "Another standout was Huang Yi-chang, 85, who lifted 85 kilograms and came second in his age group."
+        },
+        {
+          "word": "supervision",
+          "pos": "n.",
+          "zh": "監督；指導",
+          "match": "supervision",
+          "example": "Chen and Huang show that, with the right training and supervision, people in their eighties and nineties can get stronger and stay independent."
+        },
+        {
+          "word": "independent",
+          "pos": "adj.",
+          "zh": "獨立自主的",
+          "match": "independent",
+          "example": "Chen and Huang show that, with the right training and supervision, people in their eighties and nineties can get stronger and stay independent."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxbdogv0baga",
+          "word": "vulnerable",
+          "match": "vulnerable",
+          "zh": "易受傷害的；脆弱的",
+          "kind": "review"
+        },
+        {
+          "id": "mxbdcccoep3e",
+          "word": "momentum",
+          "match": "momentum",
+          "zh": "勢頭；動力",
+          "kind": "review"
+        },
+        {
+          "id": "mwtfbnov5ate",
+          "word": "rookie",
+          "match": "rookie",
+          "zh": "新手；菜鳥",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Environment",
+      "topic": "shanghai-december-heat-record-beijing-snow",
+      "story_date": "2026-12-06",
+      "title": "Shanghai Breaks a Century-Old December Heat Record as Beijing Gets Snow",
+      "title_zh": "上海打破逾百年十二月高溫紀錄 北京同時降雪",
+      "paragraphs": [
+        "Residents of Shanghai were reaching for T-shirts in early December, when the city did something it had not done in more than a century: it broke its record for the warmest December day, not once but twice. On Saturday, December 5, the mercury at the Xujiahui weather station climbed to 25.2 degrees Celsius, eclipsing the 24.1 degrees recorded there on December 16, 1921. A day later it reached 26.6, according to the Shanghai Meteorological Service.",
+        "The contrast with the north was striking. While Shanghai basked in unseasonable warmth, a snowstorm arrived in Beijing. Meteorologists said that warm southerly winds had met only weak cold air from the north, allowing heat to pile up along the east coast. Days earlier, Hong Kong, a Chinese territory to the south, had logged 28.9 degrees, its hottest December day since records began more than a century ago.",
+        "A local climate expert also pointed, indirectly, to the El Niño event now under way. El Niño, a periodic warming of the tropical Pacific, tends to nudge weather patterns around the world and lift global temperatures. It would be easy to overstate its role here, however. Scientists are wary of pinning any single record on one cause, and the forecasters' own explanation was a straightforward matter of wind direction.",
+        "Even so, the episode fits a wider pattern. Records now fall more often than a stable climate would allow, and the cumulative effect of long-term warming is that every warm spell starts from a higher baseline. A natural swing such as El Niño can then compound the problem, pushing already elevated temperatures into unfamiliar ground.",
+        "For ordinary people, a mild December weekend may seem a pleasant surprise. Yet abrupt swings between warmth and cold can disrupt farming, strain energy supplies and test public health systems, and planners must prepare for both extremes. The weekend's records are a reminder that climate change, long regarded as a slow background trend, increasingly makes itself felt in the rhythm of everyday life."
+      ],
+      "paragraphs_zh": [
+        "十二月初，上海居民紛紛換上T恤，這座城市做到了一件逾一世紀未見的事：它不只一次，而是連續兩次打破十二月最暖日的紀錄。12月5日週六，徐家匯氣象站的氣溫攀升至攝氏25.2度，超越了1921年12月16日在該站記錄的24.1度。據上海市氣象局表示，隔天氣溫更達到26.6度。",
+        "與北方的對比格外鮮明。上海沐浴在不合時節的暖意中，北京卻迎來一場暴風雪。氣象人員表示，溫暖的南風只遇上微弱的北方冷空氣，讓熱氣得以堆積在東部沿海。幾天前，南方的中國屬地香港也記錄到28.9度，是有紀錄以來逾一世紀間最熱的十二月天。",
+        "當地一位氣候專家也間接指出，目前正在發生的聖嬰現象是原因之一。聖嬰現象是熱帶太平洋週期性的增溫，往往會推動全球天氣型態變化並抬高全球氣溫。不過，若誇大它在此事中的角色就太容易了。科學家向來謹慎，不會把單一紀錄歸咎於單一原因，而預報人員自己的說明也只是單純的風向問題。",
+        "即便如此，這件事仍符合更廣泛的趨勢。如今紀錄被打破的頻率高於穩定氣候下應有的程度，而長期暖化的累積效應，就是每一波暖期都從更高的基準線開始。像聖嬰現象這樣的自然擺盪，便會加劇問題，把本已偏高的氣溫推向前所未見的境地。",
+        "對一般人而言，十二月一個溫暖的週末也許是個愉快的驚喜。然而，冷暖之間的劇烈起伏可能擾亂農業、使能源供應吃緊，並考驗公共衛生系統，規劃者必須同時為兩個極端做準備。這個週末的紀錄提醒我們，氣候變遷長期被視為緩慢的背景趨勢，卻越來越常出現在日常生活的節奏之中。"
+      ],
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-06/Shanghai-breaks-century-old-December-temperature-record-1SEbC2ryI80/p.html"
+        },
+        {
+          "name": "The Star (Malaysia)",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/shanghai-breaks-heat-record-as-beijing-freezes"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "eclipse",
+          "pos": "v.",
+          "zh": "超越；使黯然失色",
+          "match": "eclipsing",
+          "example": "On Saturday, December 5, the mercury at the Xujiahui weather station climbed to 25.2 degrees Celsius, eclipsing the 24.1 degrees recorded there on December 16, 1921."
+        },
+        {
+          "word": "bask",
+          "pos": "v.",
+          "zh": "沐浴（在陽光等中）",
+          "match": "basked",
+          "example": "While Shanghai basked in unseasonable warmth, a snowstorm arrived in Beijing."
+        },
+        {
+          "word": "unseasonable",
+          "pos": "adj.",
+          "zh": "不合時節的",
+          "match": "unseasonable",
+          "example": "While Shanghai basked in unseasonable warmth, a snowstorm arrived in Beijing."
+        },
+        {
+          "word": "meteorologist",
+          "pos": "n.",
+          "zh": "氣象人員",
+          "match": "Meteorologists",
+          "example": "Meteorologists said that warm southerly winds had met only weak cold air from the north, allowing heat to pile up along the east coast."
+        },
+        {
+          "word": "indirectly",
+          "pos": "adv.",
+          "zh": "間接地",
+          "match": "indirectly",
+          "example": "A local climate expert also pointed, indirectly, to the El Niño event now under way."
+        },
+        {
+          "word": "nudge",
+          "pos": "v.",
+          "zh": "輕推；推動",
+          "match": "nudge",
+          "example": "El Niño, a periodic warming of the tropical Pacific, tends to nudge weather patterns around the world and lift global temperatures."
+        },
+        {
+          "word": "wary",
+          "pos": "adj.",
+          "zh": "謹慎的；提防的",
+          "match": "wary",
+          "example": "Scientists are wary of pinning any single record on one cause, and the forecasters' own explanation was a straightforward matter of wind direction."
+        },
+        {
+          "word": "baseline",
+          "pos": "n.",
+          "zh": "基準線",
+          "match": "baseline",
+          "example": "Records now fall more often than a stable climate would allow, and the cumulative effect of long-term warming is that every warm spell starts from a higher baseline."
+        },
+        {
+          "word": "abrupt",
+          "pos": "adj.",
+          "zh": "突然的；劇烈的",
+          "match": "abrupt",
+          "example": "Yet abrupt swings between warmth and cold can disrupt farming, strain energy supplies and test public health systems, and planners must prepare for both extremes."
+        },
+        {
+          "word": "disrupt",
+          "pos": "v.",
+          "zh": "擾亂",
+          "match": "disrupt",
+          "example": "Yet abrupt swings between warmth and cold can disrupt farming, strain energy supplies and test public health systems, and planners must prepare for both extremes."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwtfcs5rsa4v",
+          "word": "territory",
+          "match": "territory",
+          "zh": "屬地；地區",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgn0zitsxx",
+          "word": "overstate",
+          "match": "overstate",
+          "zh": "誇大；誇張",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgmx8x1lwt",
+          "word": "cumulative",
+          "match": "cumulative",
+          "zh": "累積的；累計的",
+          "kind": "review"
+        },
+        {
+          "id": "mwm0xcaitq5k",
+          "word": "compound",
+          "match": "compound",
+          "zh": "加劇；使惡化",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你走進一家咖啡店，店員問你想喝什麼，你想點一杯咖啡和一個點心。",
+      "role": "Barista",
+      "opener": "Hi there! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Is there a ... in it?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "向同事請假",
+      "scenario_zh": "你下週五想請一天假去辦事，在辦公室向主管說明並詢問可不可以。",
+      "role": "Manager",
+      "opener": "You wanted to talk to me about next week. What's up?",
+      "hints": [
+        "I'd like to take a day off ...",
+        "Would it be possible to ...?",
+        "I'll finish my work before ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "運動與年齡",
+      "scenario_zh": "朋友看了91歲阿嬤硬舉的新聞，想知道你對運動的看法和習慣。",
+      "role": "Friend",
+      "opener": "Did you see the story about the 91-year-old woman who lifted 50 kilograms? Do you think you will still exercise when you are that old?",
+      "hints": [
+        "I think exercise is ...",
+        "I usually ...",
+        "When I'm older, I'd like to ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx6yp5a7e3td",
+      "word": "congress",
+      "pos": "n.",
+      "zh": "國會",
+      "match": "Congress",
+      "example": "Congress will vote on the new trade bill before the holiday break.",
+      "example_zh": "國會將在假期前就新貿易法案進行表決。",
+      "context": "Chief executive Jensen Huang, who returned to his post last week after 11 days away, has urged Congress and President Donald Trump to back American open-weight efforts, and he faced questions on Capitol Hill this week.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mwu9tsxw78rj",
+      "word": "intercept",
+      "pos": "v.",
+      "zh": "攔截；截獲",
+      "match": "intercepted",
+      "example": "Customs officers intercepted a shipment of fake electronics at the port.",
+      "example_zh": "海關人員在港口攔截了一批仿冒電子產品。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9tz13ecmz",
+      "word": "drone",
+      "pos": "n.",
+      "zh": "無人機",
+      "match": "drone",
+      "example": "The company plans to deliver small packages by drone next year.",
+      "example_zh": "該公司計畫明年以無人機運送小包裹。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vdz98rv2",
+      "word": "maritime",
+      "pos": "adj.",
+      "zh": "海事的；海上的",
+      "match": "maritime",
+      "example": "The two countries signed a maritime safety agreement to protect shipping lanes.",
+      "example_zh": "兩國簽署了海事安全協議，以保護航道。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mx3cgdsq1wna",
+      "word": "coalition",
+      "pos": "n.",
+      "zh": "聯合政府；聯盟",
+      "match": "coalition",
+      "example": "The coalition government survived a vote of no confidence on Tuesday.",
+      "example_zh": "聯合政府在週二的不信任投票中過關。",
+      "context": "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx5joudr0e1n",
+      "word": "ally",
+      "pos": "n.",
+      "zh": "盟友",
+      "match": "allies",
+      "example": "The president thanked her allies for supporting the proposal.",
+      "example_zh": "總統感謝盟友支持這項提案。",
+      "context": "Iran and its allies have targeted places that host American forces or hold energy equipment.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5kpniqg5y4",
+      "word": "relief",
+      "pos": "n.",
+      "zh": "鬆了一口氣；寬慰",
+      "match": "relief",
+      "example": "Investors felt relief when the central bank left interest rates unchanged.",
+      "example_zh": "央行維持利率不變，讓投資人鬆了一口氣。",
+      "context": "The relief came against an unflattering backdrop.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5krhw3gogh",
+      "word": "benchmark",
+      "pos": "adj.",
+      "zh": "基準的；指標性的",
+      "match": "benchmark",
+      "example": "The benchmark stock index closed higher for the third day in a row.",
+      "example_zh": "基準股價指數連續第三天收高。",
+      "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5pifvmvko1",
+      "word": "outbreak",
+      "pos": "n.",
+      "zh": "疫情爆發",
+      "match": "outbreak",
+      "example": "Health officials are trying to contain the outbreak before it spreads to other cities.",
+      "example_zh": "衛生官員正設法在疫情擴散到其他城市前加以控制。",
+      "context": "The decision shows how seriously officials still take an Ebola outbreak that has not slowed down.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx5pmi585ef6",
+      "word": "clinical trial",
+      "pos": "phr.",
+      "zh": "臨床試驗",
+      "match": "clinical trial",
+      "example": "The drugmaker will start a clinical trial with 2,000 patients next spring.",
+      "example_zh": "這家藥廠將於明年春天展開有2,000名病患參與的臨床試驗。",
+      "context": "Clinical trials are underway, but the results are pending and are not expected until early next year.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx8mtgali1zp",
+      "word": "Senate",
+      "pos": "n.",
+      "zh": "參議院",
+      "match": "Senate",
+      "example": "The Senate approved the budget after a long debate.",
+      "example_zh": "參議院在冗長辯論後通過了預算案。",
+      "context": "The United States and Iran are still locked in a conflict with no clear way out, and this week the dispute reached the U.S. Senate.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mwtfecz06d71",
+      "word": "lineup",
+      "pos": "n.",
+      "zh": "陣容；先發名單",
+      "match": "lineup",
+      "example": "The coach changed the lineup before the final game of the season.",
+      "example_zh": "教練在本季最後一場比賽前更動了先發名單。",
+      "context": "His major league debut came in April, and he soon became a regular in Detroit's lineup.",
+      "source": "2026-11-23#1"
+    },
+    {
+      "id": "mwtffxk92s2y",
+      "word": "league",
+      "pos": "n.",
+      "zh": "聯盟；大聯盟",
+      "match": "league",
+      "example": "The league announced that the new season will begin in March.",
+      "example_zh": "聯盟宣布新球季將於三月開打。",
+      "context": "A month later, however, he was in the major leagues.",
+      "source": "2026-11-23#1"
+    },
+    {
+      "id": "mwtfow3v4fyr",
+      "word": "sustainability",
+      "pos": "n.",
+      "zh": "永續性",
+      "match": "sustainability",
+      "example": "Many firms now publish an annual report on sustainability.",
+      "example_zh": "許多公司現在每年都會發布永續報告。",
+      "context": "The paper, published in the journal Nature Sustainability on November 16, looked at 403 so-called hyperscale data centers, the huge facilities run by large cloud and artificial intelligence companies.",
+      "source": "2026-11-23#2"
+    },
+    {
+      "id": "mwtfrolg7xqz",
+      "word": "grid",
+      "pos": "n.",
+      "zh": "電網",
+      "match": "grid",
+      "example": "A storm knocked out part of the power grid and left thousands without electricity.",
+      "example_zh": "暴風雨破壞了部分電網，導致數千人停電。",
+      "context": "Roughly a quarter of the electricity was drawn from grid regions that are dirtier than average.",
+      "source": "2026-11-23#2"
+    },
+    {
+      "id": "mwtghh125di3",
+      "word": "inflict",
+      "pos": "v.",
+      "zh": "造成（打擊、傷害）",
+      "match": "inflicted",
+      "example": "The long strike inflicted heavy losses on the airline.",
+      "example_zh": "這次長時間的罷工對該航空公司造成了重大損失。",
+      "context": "The war involving Iran has inflicted the most severe shock on global oil and gas markets on record, according to the International Energy Agency, which published its latest World Energy Outlook on November 19.",
+      "source": "2026-11-23#3"
+    }
+  ]
+}
