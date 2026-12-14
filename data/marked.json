@@ -6899,9 +6899,10 @@
       "context": "The museum, formerly known as the Memphis Brooks Museum of Art, now stands on a bluff in the city's downtown.",
       "article": "2026-12-14#1",
       "marked_at": "2026-12-14",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "以前；先前",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "formerly"
     },
     {
       "id": "mxng8gll3kma",
@@ -6909,9 +6910,10 @@
       "context": "The museum, formerly known as the Memphis Brooks Museum of Art, now stands on a bluff in the city's downtown.",
       "article": "2026-12-14#1",
       "marked_at": "2026-12-14",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "懸崖；峭壁；斷崖",
+      "pos": "n.",
+      "reviews": [],
+      "base": "bluff"
     },
     {
       "id": "mxng8whc7e6w",
@@ -6919,9 +6921,10 @@
       "context": "The building was designed by the Swiss firm Herzog & de Meuron, with archimania as the architect of record and OLIN in charge of the landscape.",
       "article": "2026-12-14#1",
       "marked_at": "2026-12-14",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "建築師；設計師；負責人（建築師之名）",
+      "pos": "n.",
+      "reviews": [],
+      "base": "architect of record"
     }
   ]
 }
