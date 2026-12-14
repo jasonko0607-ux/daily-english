@@ -6995,9 +6995,10 @@
       "context": "At the event, she lifted a bar loaded with 30, 40 and finally 50 kilograms in the deadlift.",
       "article": "2026-12-14#2",
       "marked_at": "2026-12-14",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "硬舉",
+      "pos": "n.",
+      "reviews": [],
+      "base": "deadlift"
     }
   ]
 }
