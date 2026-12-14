@@ -3042,7 +3042,15 @@
         "2026-12-13"
       ],
       "base": "dementia",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-14",
+          "context": "Many of the competitors live with health problems such as osteoporosis, Parkinson's disease, kidney disease or dementia, and others have had heart stents, spinal surgery or joint replacements.",
+          "article": "2026-12-14#2"
+        }
+      ],
+      "cycle_start": "2026-12-14"
     },
     {
       "id": "mx20nzyajyy8",
