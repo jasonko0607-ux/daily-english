@@ -7166,9 +7166,10 @@
       "context": "Speaking in Florida on Sunday alongside Saudi Arabia's defense minister, Trump said he would have to veto a defense bill that restricts military operations, because Washington \"may go offensive and just finish it all up\".",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "否決；行使否決權",
+      "pos": "v.",
+      "reviews": [],
+      "base": "veto"
     }
   ]
 }
