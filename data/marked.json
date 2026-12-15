@@ -6205,7 +6205,15 @@
       "pos": "adj.",
       "reviews": [],
       "base": "federal",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "Traders also expect the Federal Reserve to raise interest rates next year, and that prospect has reverberated through bank and technology stocks.",
+          "article": "2026-12-15#2"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mxfisok1mcr6",
