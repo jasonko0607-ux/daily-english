@@ -2030,7 +2030,15 @@
         "2026-12-04"
       ],
       "base": "hostilities",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "On Thursday the House passed, by 213 votes to 208, a war-powers resolution that would order American forces out of hostilities with Iran unless lawmakers authorize them; four Republicans joined the majority.",
+          "article": "2026-12-15#3"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mwu9svug80rm",
