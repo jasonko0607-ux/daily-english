@@ -4864,7 +4864,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "blockade",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "Yet peace talks appear stalled while an American naval blockade of Iranian ports continues.",
+          "article": "2026-12-15#3"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mx8mvqk1s2vt",
