@@ -7198,9 +7198,10 @@
       "context": "The administration opposes the measure, warning of immediate and material risks to troops.",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "立即的；即時的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "immediate"
     },
     {
       "id": "mxoy7aa2v72f",
@@ -7208,9 +7209,10 @@
       "context": "Meanwhile, the fighting at sea shows no sign of abating.",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "減弱；平息；減少",
+      "pos": "v.",
+      "reviews": [],
+      "base": "abate"
     }
   ]
 }
