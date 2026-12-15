@@ -2099,9 +2099,14 @@
           "marked_at": "2026-12-02",
           "context": "On Monday, the Houthis launched a drone at a civilian gas facility in southwestern Saudi Arabia, causing a small fire at the site.",
           "article": "2026-12-02#1"
+        },
+        {
+          "marked_at": "2026-12-15",
+          "context": "The Revolutionary Guard said it fired missiles and drones at a US communications center at Kuwait's Ali Al Salem air base and claimed to have destroyed it.",
+          "article": "2026-12-15#3"
         }
       ],
-      "cycle_start": "2026-12-02"
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mwu9v1ne9ynv",
@@ -7220,19 +7225,10 @@
       "context": "Kuwait's army said only that its air defenses were responding to hostile drones, without saying whether the base was hit.",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
-    },
-    {
-      "id": "mxoy8bi7qnj8",
-      "word": "drones",
-      "context": "The Revolutionary Guard said it fired missiles and drones at a US communications center at Kuwait's Ali Al Salem air base and claimed to have destroyed it.",
-      "article": "2026-12-15#3",
-      "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "敵對的；敵意的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "hostile"
     }
   ]
 }
