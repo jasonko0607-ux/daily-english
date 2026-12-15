@@ -7244,9 +7244,10 @@
       "context": "With traffic through the strait substantially squeezed, energy prices remain elevated, and importers that have endured months of disruption have little reason to expect quick relief.",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "大幅地；實質上",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "substantially"
     },
     {
       "id": "mxoy9x0r4q5m",
@@ -7254,9 +7255,10 @@
       "context": "Saudi Arabia, which is itself being targeted by Iran-affiliated Houthi forces, is reportedly pressing for de-escalation, and Trump is due to host Israel's new prime minister this week.",
       "article": "2026-12-15#3",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "緩和衝突；降溫",
+      "pos": "n.",
+      "reviews": [],
+      "base": "de-escalation"
     },
     {
       "id": "mxoyab8bau84",
