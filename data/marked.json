@@ -6237,7 +6237,15 @@
       "pos": "adj.",
       "reviews": [],
       "base": "offensive",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "President Donald Trump has signaled that the United States may go on the offensive against Iran, a warning that has rattled diplomats and markets already worn down by ten months of war.",
+          "article": "2026-12-15#3"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mxfj1ndl23wp",
