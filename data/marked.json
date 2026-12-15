@@ -6201,7 +6201,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "troop",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "The administration opposes the measure, warning of immediate and material risks to troops.",
+          "article": "2026-12-15#3"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mxfiqfx0pz6y",
