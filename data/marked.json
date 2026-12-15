@@ -7058,6 +7058,16 @@
       "reviews": [],
       "base": "supervision",
       "priority": 2
+    },
+    {
+      "id": "mxoxtz0rk18k",
+      "word": "dean",
+      "context": "Chang Li-chieh, dean of the university's College of Liberal Arts, said that watching quick, fragmented clips for long periods can hurt a child's concentration, school results and social skills.",
+      "article": "2026-12-15#1",
+      "marked_at": "2026-12-15",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
