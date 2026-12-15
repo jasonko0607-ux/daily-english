@@ -5827,7 +5827,15 @@
       "pos": "adv.",
       "reviews": [],
       "base": "stubbornly",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-15",
+          "context": "For now the situation remains stubbornly unsettled, and the president's rhetoric suggests that the next step could be a harder one.",
+          "article": "2026-12-15#3"
+        }
+      ],
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mxdj2oc1ljtf",
