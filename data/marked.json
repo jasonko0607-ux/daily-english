@@ -7087,9 +7087,10 @@
       "context": "Chang suggested that busy families start with just 15 minutes a day, and that parents cut down on their own unnecessary phone and TV time, because children are more likely to keep a habit when adults set an example.",
       "article": "2026-12-15#1",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "以身作則；樹立榜樣",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "set an example"
     },
     {
       "id": "mxoxx1nhkyt4",
@@ -7097,9 +7098,10 @@
       "context": "Other ideas include joining morning reading sessions at school and visiting libraries and bookstores together.",
       "article": "2026-12-15#1",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "圖書館",
+      "pos": "n.",
+      "reviews": [],
+      "base": "library"
     },
     {
       "id": "mxoxxr2hpe4x",
@@ -7107,9 +7109,10 @@
       "context": "The company said revenue for its second fiscal quarter rose 38% from a year earlier to $22.1 billion, beating the $21.32 billion that analysts had expected.",
       "article": "2026-12-15#2",
       "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "會計年度的；財政的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "fiscal"
     },
     {
       "id": "mxoxy63f2cxz",
