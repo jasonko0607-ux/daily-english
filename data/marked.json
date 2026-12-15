@@ -1891,7 +1891,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "strait",
       "priority": 2
@@ -1918,7 +1919,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "reverberate",
       "priority": 2
@@ -1933,7 +1935,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "cushion the blow",
       "priority": 2
@@ -1948,7 +1951,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "endure",
       "priority": 2
@@ -1963,7 +1967,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "hasten",
       "priority": 2
@@ -1978,7 +1983,8 @@
       "pos": "v.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "rattle",
       "priority": 2
@@ -1993,7 +1999,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-15"
       ],
       "base": "unsettled",
       "priority": 2
@@ -3272,7 +3279,8 @@
       "zh": "股市修正；回檔",
       "pos": "n.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "correction",
       "priority": 2
@@ -3316,7 +3324,8 @@
       "zh": "調查意見；投票",
       "pos": "v.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "poll",
       "priority": 2
@@ -3345,7 +3354,8 @@
       "zh": "遊行；排隊行進表演",
       "pos": "n.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "parade",
       "priority": 2
@@ -3359,7 +3369,8 @@
       "zh": "吸引人群；引來大批觀眾",
       "pos": "phr.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "draw a crowd",
       "priority": 2
@@ -3373,7 +3384,8 @@
       "zh": "環境豐富化；充實生活",
       "pos": "n.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "enrichment",
       "priority": 2
@@ -3399,7 +3411,8 @@
       "zh": "消毒；殺菌",
       "pos": "v.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "disinfect",
       "priority": 2
@@ -3428,7 +3441,8 @@
       "zh": "絕對多數；過半數",
       "pos": "phr.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "absolute majority",
       "priority": 2
@@ -3465,7 +3479,8 @@
       "zh": "主流的；主流派的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "mainstream",
       "priority": 2
@@ -3479,7 +3494,8 @@
       "zh": "保守派人士；保守的",
       "pos": "n.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "conservative",
       "priority": 2
@@ -3493,7 +3509,8 @@
       "zh": "驅逐；強制遷出",
       "pos": "v.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "evict",
       "priority": 2
@@ -3507,7 +3524,8 @@
       "zh": "提前選舉；突擊大選",
       "pos": "phr.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "snap election",
       "priority": 2
@@ -3521,7 +3539,8 @@
       "zh": "法令；政令",
       "pos": "n.",
       "reviews": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "base": "decree",
       "priority": 2
@@ -3550,7 +3569,8 @@
       "zh": "廢除；撤銷",
       "pos": "v.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "base": "repeal",
       "priority": 2
@@ -3564,7 +3584,8 @@
       "zh": "有補助的；補貼的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "base": "subsidized",
       "priority": 2
@@ -3578,7 +3599,8 @@
       "zh": "衝突；對立",
       "pos": "v.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "base": "clash",
       "priority": 2
@@ -3592,7 +3614,8 @@
       "zh": "有爭議的；引起爭論的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "base": "contentious",
       "priority": 2
@@ -3606,7 +3629,8 @@
       "zh": "未來的；潛在的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ],
       "base": "prospective",
       "priority": 2
@@ -4733,7 +4757,9 @@
       "marked_at": "2026-12-04",
       "zh": "即將到來；在路上",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-15"
+      ],
       "base": "on the way",
       "priority": 2
     },
@@ -6910,7 +6936,8 @@
       "zh": "以前；先前",
       "pos": "adv.",
       "reviews": [],
-      "base": "formerly"
+      "base": "formerly",
+      "priority": 2
     },
     {
       "id": "mxng8gll3kma",
@@ -6921,7 +6948,8 @@
       "zh": "懸崖；峭壁；斷崖",
       "pos": "n.",
       "reviews": [],
-      "base": "bluff"
+      "base": "bluff",
+      "priority": 1
     },
     {
       "id": "mxng8whc7e6w",
@@ -6932,7 +6960,8 @@
       "zh": "建築師；設計師；負責人（建築師之名）",
       "pos": "n.",
       "reviews": [],
-      "base": "architect of record"
+      "base": "architect of record",
+      "priority": 1
     },
     {
       "id": "mxngfojrtbir",
@@ -6943,7 +6972,8 @@
       "zh": "骨質疏鬆症",
       "pos": "n.",
       "reviews": [],
-      "base": "osteoporosis"
+      "base": "osteoporosis",
+      "priority": 1
     },
     {
       "id": "mxngfw9yn65e",
@@ -6954,7 +6984,8 @@
       "zh": "帕金森氏症",
       "pos": "n.",
       "reviews": [],
-      "base": "Parkinson's"
+      "base": "Parkinson's",
+      "priority": 1
     },
     {
       "id": "mxnggfm9yx85",
@@ -6965,7 +6996,8 @@
       "zh": "關節；接合處",
       "pos": "n.",
       "reviews": [],
-      "base": "joint"
+      "base": "joint",
+      "priority": 2
     },
     {
       "id": "mxnggj3xzpi4",
@@ -6976,7 +7008,8 @@
       "zh": "脊椎的；脊髓的",
       "pos": "adj.",
       "reviews": [],
-      "base": "spinal"
+      "base": "spinal",
+      "priority": 1
     },
     {
       "id": "mxnggrb27xhm",
@@ -6987,7 +7020,8 @@
       "zh": "（血管）支架",
       "pos": "n.",
       "reviews": [],
-      "base": "stent"
+      "base": "stent",
+      "priority": 1
     },
     {
       "id": "mxngygja8o1w",
@@ -6998,7 +7032,8 @@
       "zh": "硬舉",
       "pos": "n.",
       "reviews": [],
-      "base": "deadlift"
+      "base": "deadlift",
+      "priority": 1
     },
     {
       "id": "mxnh09nd9jf3",
@@ -7009,7 +7044,8 @@
       "zh": "榜樣；值得效法的人",
       "pos": "phr.",
       "reviews": [],
-      "base": "role model"
+      "base": "role model",
+      "priority": 2
     },
     {
       "id": "mxnh25yv6zhh",
@@ -7020,7 +7056,8 @@
       "zh": "監督；看管",
       "pos": "n.",
       "reviews": [],
-      "base": "supervision"
+      "base": "supervision",
+      "priority": 2
     }
   ]
 }

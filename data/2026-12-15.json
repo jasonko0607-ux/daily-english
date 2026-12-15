@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Lifestyle",
+      "topic": "taiwan-experts-one-hour-daily-reading-short-videos",
+      "story_date": "2026-12-14",
+      "title": "Experts Urge Taiwanese Parents to Get Children Reading One Hour a Day",
+      "title_zh": "專家籲家長帶孩子每天閱讀一小時",
+      "paragraphs": [
+        "Taiwanese experts are asking parents to help their children read for at least one hour every day. The call came on Monday at an event called the Morning Reading Movement, held at National Central University. Organizers said the program already runs in more than 2,400 schools across Taiwan.",
+        "The main worry is short videos. Chang Li-chieh, dean of the university's College of Liberal Arts, said that watching quick, fragmented clips for long periods can hurt a child's concentration, school results and social skills. It may also reduce sleep quality and raise the risk of screen addiction. Short videos are now part of mainstream youth culture, and the right amount of screen time for children remains a contentious topic among parents and teachers.",
+        "University leaders also pointed to artificial intelligence. Shiau Shu-san, the university's president, said research suggests that relying too early or too heavily on smartphones and AI can weaken students' creativity and comprehension. Chan Tak-wai, a professor of learning technology, said deep reading helps children build a personal \"brain database\" and develop independent judgment, especially when they discuss books with others.",
+        "This year, the campaign is reaching beyond classrooms. The target is 30 minutes of reading at school and 30 minutes at home each day. Chang suggested that busy families start with just 15 minutes a day, and that parents cut down on their own unnecessary phone and TV time, because children are more likely to keep a habit when adults set an example. Other ideas include joining morning reading sessions at school and visiting libraries and bookstores together."
+      ],
+      "paragraphs_zh": [
+        "台灣的專家呼籲家長協助孩子每天至少閱讀一小時。這項呼籲是在週一於國立中央大學舉辦的「晨讀運動」活動上提出的。主辦單位表示，這項計畫目前已在台灣兩千四百多所學校推行。",
+        "主要的憂慮在於短影片。中央大學文學院院長張莉捷表示，長時間觀看快速、零碎的影片，可能損害孩子的專注力、學業成績與社交能力，也可能降低睡眠品質，並增加螢幕成癮的風險。短影片如今已是主流的青少年文化，而孩子適合看多少螢幕時間，在家長與老師之間仍是個有爭議的話題。",
+        "校方領導者也提到人工智慧。中央大學校長蕭述三表示，研究顯示，太早或過度依賴智慧型手機與人工智慧，可能削弱學生的創造力與理解力。學習科技教授陳德懷則說，深度閱讀能幫助孩子建立個人的「腦中資料庫」並培養獨立判斷力，尤其是在與他人討論書籍的時候。",
+        "今年，這項活動的觸角延伸到教室之外。目標是每天在學校閱讀三十分鐘、在家閱讀三十分鐘。張莉捷建議，忙碌的家庭可以先從每天十五分鐘開始，家長也應減少自己不必要的手機與電視時間，因為當大人以身作則時，孩子更可能養成持續的習慣。其他做法還包括到學校參加晨讀，以及全家一起逛圖書館和書店。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sci-tech/202612140022"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fragmented",
+          "pos": "adj.",
+          "zh": "零碎的；片段的",
+          "match": "fragmented",
+          "example": "Chang Li-chieh, dean of the university's College of Liberal Arts, said that watching quick, fragmented clips for long periods can hurt a child's concentration, school results and social skills."
+        },
+        {
+          "word": "concentration",
+          "pos": "n.",
+          "zh": "專注力",
+          "match": "concentration",
+          "example": "Chang Li-chieh, dean of the university's College of Liberal Arts, said that watching quick, fragmented clips for long periods can hurt a child's concentration, school results and social skills."
+        },
+        {
+          "word": "addiction",
+          "pos": "n.",
+          "zh": "成癮",
+          "match": "addiction",
+          "example": "It may also reduce sleep quality and raise the risk of screen addiction."
+        },
+        {
+          "word": "rely on",
+          "pos": "phr.",
+          "zh": "依賴",
+          "match": "relying",
+          "example": "Shiau Shu-san, the university's president, said research suggests that relying too early or too heavily on smartphones and AI can weaken students' creativity and comprehension."
+        },
+        {
+          "word": "comprehension",
+          "pos": "n.",
+          "zh": "理解力",
+          "match": "comprehension",
+          "example": "Shiau Shu-san, the university's president, said research suggests that relying too early or too heavily on smartphones and AI can weaken students' creativity and comprehension."
+        },
+        {
+          "word": "judgment",
+          "pos": "n.",
+          "zh": "判斷力",
+          "match": "judgment",
+          "example": "Chan Tak-wai, a professor of learning technology, said deep reading helps children build a personal \"brain database\" and develop independent judgment, especially when they discuss books with others."
+        },
+        {
+          "word": "unnecessary",
+          "pos": "adj.",
+          "zh": "不必要的",
+          "match": "unnecessary",
+          "example": "Chang suggested that busy families start with just 15 minutes a day, and that parents cut down on their own unnecessary phone and TV time, because children are more likely to keep a habit when adults set an example."
+        },
+        {
+          "word": "set an example",
+          "pos": "phr.",
+          "zh": "以身作則",
+          "match": "set an example",
+          "example": "Chang suggested that busy families start with just 15 minutes a day, and that parents cut down on their own unnecessary phone and TV time, because children are more likely to keep a habit when adults set an example."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3ch07eg1jq",
+          "word": "mainstream",
+          "match": "mainstream",
+          "zh": "主流的",
+          "kind": "review"
+        },
+        {
+          "id": "mx3d0jnbbpjf",
+          "word": "contentious",
+          "match": "contentious",
+          "zh": "有爭議的",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Business",
+      "topic": "oracle-q2-cloud-growth-debt-results",
+      "story_date": "2026-12-14",
+      "title": "Oracle Posts Big Cloud Growth, but Its Debt Keeps Rising",
+      "title_zh": "甲骨文雲端業務大幅成長，債務卻持續攀升",
+      "paragraphs": [
+        "Oracle, one of the biggest names in business software, reported strong results on Monday after US markets closed. The company said revenue for its second fiscal quarter rose 38% from a year earlier to $22.1 billion, beating the $21.32 billion that analysts had expected. Adjusted earnings were $2.04 a share, well above the forecast of $1.89.",
+        "The star of the report was cloud computing. Cloud revenue jumped 80% to $14.3 billion, helped by strong demand for the computing power that artificial intelligence needs. Oracle also predicted that revenue growth in the current quarter would be between 36% and 40%. Investors liked the news, and the share price rose about 1% in after-hours trading.",
+        "However, the good numbers came with a warning sign. Oracle's debt is now close to $135 billion, and many investors worry about how companies will pay for the huge data centers that AI requires. Those worries helped push the broader market lower earlier in the day. The S&P 500 and the Nasdaq each fell 1.2%, and the Dow dropped nearly 500 points. Traders also expect the Federal Reserve to raise interest rates next year, and that prospect has reverberated through bank and technology stocks.",
+        "Attention now turns to Tuesday morning, when the government releases its November producer price index, a key measure of wholesale inflation. Economists polled by Dow Jones expect prices to fall 0.1% from October but to be 6% higher than a year ago. In October, the annual rate was 6.5%, the highest in nearly four years. Any surprise in the figures could move markets again."
+      ],
+      "paragraphs_zh": [
+        "以商業軟體聞名的甲骨文（Oracle）週一在美股收盤後公布了亮眼的財報。該公司表示，第二財季營收年增 38%，達到 221 億美元，優於分析師預期的 213.2 億美元。調整後每股盈餘為 2.04 美元，遠高於預測的 1.89 美元。",
+        "這份財報的亮點是雲端運算。雲端營收大增 80%，達到 143 億美元，這得益於市場對人工智慧所需運算能力的強勁需求。甲骨文也預測，本季營收成長率將落在 36% 至 40% 之間。投資人對這項消息表示歡迎，股價在盤後交易中上漲約 1%。",
+        "不過，這些漂亮的數字也伴隨著警訊。甲骨文的債務現已接近 1,350 億美元，許多投資人擔心企業要如何支付人工智慧所需的龐大資料中心。這些憂慮也助長了當天稍早大盤的下跌。標普 500 指數與那斯達克指數各下跌 1.2%，道瓊指數則下跌近 500 點。交易員也預期聯準會明年將升息，這個前景已衝擊到銀行股與科技股。",
+        "市場的目光現在轉向週二早上，政府將公布 11 月生產者物價指數，這是衡量批發通膨的重要指標。接受道瓊調查的經濟學家預期，物價將較 10 月下降 0.1%，但比一年前高出 6%。10 月的年增率為 6.5%，是近四年來的最高點。數據若出現意外，可能再度牽動市場。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "beat",
+          "pos": "v.",
+          "zh": "超越（預期）",
+          "match": "beating",
+          "example": "The company said revenue for its second fiscal quarter rose 38% from a year earlier to $22.1 billion, beating the $21.32 billion that analysts had expected."
+        },
+        {
+          "word": "adjusted",
+          "pos": "adj.",
+          "zh": "調整後的",
+          "match": "Adjusted",
+          "example": "Adjusted earnings were $2.04 a share, well above the forecast of $1.89."
+        },
+        {
+          "word": "forecast",
+          "pos": "n.",
+          "zh": "預測",
+          "match": "forecast",
+          "example": "Adjusted earnings were $2.04 a share, well above the forecast of $1.89."
+        },
+        {
+          "word": "after-hours",
+          "pos": "adj.",
+          "zh": "盤後的",
+          "match": "after-hours",
+          "example": "Investors liked the news, and the share price rose about 1% in after-hours trading."
+        },
+        {
+          "word": "warning sign",
+          "pos": "phr.",
+          "zh": "警訊",
+          "match": "warning sign",
+          "example": "However, the good numbers came with a warning sign."
+        },
+        {
+          "word": "debt",
+          "pos": "n.",
+          "zh": "債務",
+          "match": "debt",
+          "example": "Oracle's debt is now close to $135 billion, and many investors worry about how companies will pay for the huge data centers that AI requires."
+        },
+        {
+          "word": "prospect",
+          "pos": "n.",
+          "zh": "前景；可能性",
+          "match": "prospect",
+          "example": "Traders also expect the Federal Reserve to raise interest rates next year, and that prospect has reverberated through bank and technology stocks."
+        },
+        {
+          "word": "wholesale",
+          "pos": "adj.",
+          "zh": "批發的",
+          "match": "wholesale",
+          "example": "Attention now turns to Tuesday morning, when the government releases its November producer price index, a key measure of wholesale inflation."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3bo078ojlq",
+          "word": "poll",
+          "match": "polled",
+          "zh": "調查意見",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgnonw6pdq",
+          "word": "reverberate",
+          "match": "reverberated",
+          "zh": "波及；衝擊",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "trump-offensive-iran-hormuz-defense-bill-veto",
+      "story_date": "2026-12-14",
+      "title": "Trump Hints at an Offensive Against Iran as Congress and Shipping Lanes Strain",
+      "title_zh": "川普暗示對伊朗發動攻勢，國會與航道同陷緊張",
+      "paragraphs": [
+        "President Donald Trump has signaled that the United States may go on the offensive against Iran, a warning that has rattled diplomats and markets already worn down by ten months of war. Speaking in Florida on Sunday alongside Saudi Arabia's defense minister, Trump said he would have to veto a defense bill that restricts military operations, because Washington \"may go offensive and just finish it all up\". He stopped short of announcing any decision to resume strikes.",
+        "The remarks landed in a Congress that is deeply divided over the conflict. On Thursday the House passed, by 213 votes to 208, a war-powers resolution that would order American forces out of hostilities with Iran unless lawmakers authorize them; four Republicans joined the majority. The administration opposes the measure, warning of immediate and material risks to troops. On Saturday Trump signed a stopgap funding bill that averted a government shutdown, but it omitted Democratic amendments to end funding for offensive action.",
+        "Meanwhile, the fighting at sea shows no sign of abating. The Revolutionary Guard said it fired missiles and drones at a US communications center at Kuwait's Ali Al Salem air base and claimed to have destroyed it. Kuwait's army said only that its air defenses were responding to hostile drones, without saying whether the base was hit. A tanker caught fire off Oman while transiting the Strait of Hormuz, and maritime monitors have logged about ten attacks on vessels this month. The Guard also claimed that five tankers had struck mines, but US Central Command disputed this, and the reports remain unconfirmed.",
+        "With traffic through the strait substantially squeezed, energy prices remain elevated, and importers that have endured months of disruption have little reason to expect quick relief. Saudi Arabia, which is itself being targeted by Iran-affiliated Houthi forces, is reportedly pressing for de-escalation, and Trump is due to host Israel's new prime minister this week. Yet peace talks appear stalled while an American naval blockade of Iranian ports continues. For now the situation remains stubbornly unsettled, and the president's rhetoric suggests that the next step could be a harder one."
+      ],
+      "paragraphs_zh": [
+        "美國總統川普暗示，美國可能對伊朗轉守為攻。這項警告已讓外交官與市場感到震撼，而他們早已被長達十個月的戰爭消耗得疲憊不堪。川普週日在佛羅里達州與沙烏地阿拉伯國防大臣同台時表示，他必須否決一項限制軍事行動的國防法案，因為華府「可能轉為攻勢，把一切徹底了結」。他並未宣布任何恢復攻擊的決定。",
+        "這番談話落在一個對衝突嚴重分歧的國會。週四，眾議院以 213 票對 208 票通過一項戰爭權力決議，要求美軍撤出與伊朗的敵對行動，除非國會授權；四名共和黨議員加入多數。政府反對此措施，警告這將對美軍造成立即且實質的風險。週六，川普簽署一項臨時撥款法案，避免了政府關門，但該法案刪除了民主黨提出、要終止攻勢行動經費的修正案。",
+        "同時，海上的戰事沒有減緩的跡象。革命衛隊表示，已向科威特阿里薩勒姆（Ali Al Salem）空軍基地的一處美軍通訊中心發射飛彈與無人機，並宣稱已將其摧毀。科威特軍方僅表示其防空系統正在應對敵意無人機，並未說明基地是否遭擊中。一艘油輪在通過荷莫茲海峽時於阿曼外海起火，海事監測單位本月已記錄約十起針對船舶的攻擊。革命衛隊還宣稱有五艘油輪觸雷，但美軍中央司令部對此提出異議，相關說法仍未獲證實。",
+        "由於通過海峽的航運量大幅受到壓縮，能源價格仍居高不下，而已忍受數月供應中斷的進口國，也沒什麼理由期待很快獲得緩解。沙烏地阿拉伯本身正遭到與伊朗有關聯的胡塞武裝攻擊，據報正在施壓要求緩和情勢，而川普本週將接待以色列新任總理。然而，和談似乎陷入停滯，美國對伊朗港口的海上封鎖仍在持續。目前局勢依舊動盪未決，而總統的言論顯示，下一步可能會更強硬。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "veto",
+          "pos": "v.",
+          "zh": "否決",
+          "match": "veto",
+          "example": "Speaking in Florida on Sunday alongside Saudi Arabia's defense minister, Trump said he would have to veto a defense bill that restricts military operations, because Washington \"may go offensive and just finish it all up\"."
+        },
+        {
+          "word": "restrict",
+          "pos": "v.",
+          "zh": "限制",
+          "match": "restricts",
+          "example": "Speaking in Florida on Sunday alongside Saudi Arabia's defense minister, Trump said he would have to veto a defense bill that restricts military operations, because Washington \"may go offensive and just finish it all up\"."
+        },
+        {
+          "word": "hostilities",
+          "pos": "n.",
+          "zh": "敵對行動；戰事",
+          "match": "hostilities",
+          "example": "On Thursday the House passed, by 213 votes to 208, a war-powers resolution that would order American forces out of hostilities with Iran unless lawmakers authorize them; four Republicans joined the majority."
+        },
+        {
+          "word": "authorize",
+          "pos": "v.",
+          "zh": "授權",
+          "match": "authorize",
+          "example": "On Thursday the House passed, by 213 votes to 208, a war-powers resolution that would order American forces out of hostilities with Iran unless lawmakers authorize them; four Republicans joined the majority."
+        },
+        {
+          "word": "stopgap",
+          "pos": "adj.",
+          "zh": "臨時的；權宜的",
+          "match": "stopgap",
+          "example": "On Saturday Trump signed a stopgap funding bill that averted a government shutdown, but it omitted Democratic amendments to end funding for offensive action."
+        },
+        {
+          "word": "abate",
+          "pos": "v.",
+          "zh": "減弱；緩和",
+          "match": "abating",
+          "example": "Meanwhile, the fighting at sea shows no sign of abating."
+        },
+        {
+          "word": "dispute",
+          "pos": "v.",
+          "zh": "對…提出異議",
+          "match": "disputed",
+          "example": "The Guard also claimed that five tankers had struck mines, but US Central Command disputed this, and the reports remain unconfirmed."
+        },
+        {
+          "word": "substantially",
+          "pos": "adv.",
+          "zh": "大幅地",
+          "match": "substantially",
+          "example": "With traffic through the strait substantially squeezed, energy prices remain elevated, and importers that have endured months of disruption have little reason to expect quick relief."
+        },
+        {
+          "word": "de-escalation",
+          "pos": "n.",
+          "zh": "降級；緩和局勢",
+          "match": "de-escalation",
+          "example": "Saudi Arabia, which is itself being targeted by Iran-affiliated Houthi forces, is reportedly pressing for de-escalation, and Trump is due to host Israel's new prime minister this week."
+        },
+        {
+          "word": "stalled",
+          "pos": "adj.",
+          "zh": "停滯的",
+          "match": "stalled",
+          "example": "Yet peace talks appear stalled while an American naval blockade of Iranian ports continues."
+        },
+        {
+          "word": "blockade",
+          "pos": "n.",
+          "zh": "封鎖",
+          "match": "blockade",
+          "example": "Yet peace talks appear stalled while an American naval blockade of Iranian ports continues."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwtgn6fc3xo6",
+          "word": "strait",
+          "match": "strait",
+          "zh": "海峽",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgqwf7p60w",
+          "word": "rattle",
+          "match": "rattled",
+          "zh": "震撼；使不安",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgq6fhkv4s",
+          "word": "endure",
+          "match": "endured",
+          "zh": "忍受；經歷",
+          "kind": "review"
+        },
+        {
+          "id": "mwtgrmcx4ezc",
+          "word": "unsettled",
+          "match": "unsettled",
+          "zh": "不穩定的；懸而未決的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你早上趕著上班，在公司樓下的咖啡店排隊，店員問你想喝什麼。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "Do you have ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "請同事幫忙",
+      "scenario_zh": "下午你的簡報檔案打不開，隔壁座位的同事注意到你很著急。",
+      "role": "Coworker",
+      "opener": "You look stressed. Is everything okay with your presentation?",
+      "hints": [
+        "Actually, I'm having trouble with ...",
+        "Could you help me ...?",
+        "I need to finish it by ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "孩子的閱讀習慣",
+      "scenario_zh": "朋友看到今天關於每天閱讀一小時的新聞，想聽聽你自己的閱讀與滑手機習慣。",
+      "role": "Friend",
+      "opener": "I read that experts want kids to read an hour a day. How much time do you spend reading or watching short videos?",
+      "hints": [
+        "I usually spend ... on ...",
+        "I think reading is ... because ...",
+        "I'd like to ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwtgofnjmzyh",
+      "word": "cushion the blow",
+      "pos": "phr.",
+      "zh": "減輕衝擊",
+      "match": "cushion the blow",
+      "example": "The government offered tax relief to cushion the blow of higher fuel prices.",
+      "example_zh": "政府提供減稅措施，以減輕燃料價格上漲的衝擊。",
+      "context": "Earlier this year, the agency coordinated a record release of 400 million barrels from emergency stocks to cushion the blow.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mwtgqcbcea6u",
+      "word": "hasten",
+      "pos": "v.",
+      "zh": "加速；促成",
+      "match": "hasten",
+      "example": "Falling battery costs could hasten the switch to electric vehicles.",
+      "example_zh": "電池成本下降可能加速電動車的普及。",
+      "context": "Importers that have just endured a supply scare may well hasten the shift toward electrification, efficiency and domestic energy sources.",
+      "source": "2026-11-23#3"
+    },
+    {
+      "id": "mx39xhs4xqbd",
+      "word": "correction",
+      "pos": "n.",
+      "zh": "股市修正；回檔",
+      "match": "correction",
+      "example": "Analysts said the market was due for a correction after months of rapid gains.",
+      "example_zh": "分析師表示，經過數月快速上漲，市場該回檔修正了。",
+      "context": "The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3c4fywgy4c",
+      "word": "parade",
+      "pos": "n.",
+      "zh": "遊行",
+      "match": "parade",
+      "example": "Thousands of people lined the street to watch the holiday parade.",
+      "example_zh": "數千人沿街排開，觀賞節慶遊行。",
+      "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3c4lw3bm6d",
+      "word": "draw a crowd",
+      "pos": "phr.",
+      "zh": "吸引人群",
+      "match": "draw a crowd",
+      "example": "The new exhibition is expected to draw a crowd on opening weekend.",
+      "example_zh": "新展覽預計在開幕週末吸引大批人潮。",
+      "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cbi0ubhvz",
+      "word": "enrichment",
+      "pos": "n.",
+      "zh": "環境豐富化；充實",
+      "match": "enrichment",
+      "example": "The zoo provides toys and puzzles as enrichment for its animals.",
+      "example_zh": "動物園為園內動物提供玩具與益智器具作為環境豐富化。",
+      "context": "According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cc5omsdxw",
+      "word": "disinfect",
+      "pos": "v.",
+      "zh": "消毒",
+      "match": "disinfect",
+      "example": "Staff must disinfect the meeting room after every use.",
+      "example_zh": "每次使用後，員工必須將會議室消毒。",
+      "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cfnie5u5a",
+      "word": "absolute majority",
+      "pos": "phr.",
+      "zh": "絕對多數",
+      "match": "absolute majority",
+      "example": "The ruling party needs an absolute majority to pass the budget alone.",
+      "example_zh": "執政黨需要取得絕對多數，才能獨力通過預算。",
+      "context": "The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3chc3i4lz2",
+      "word": "conservative",
+      "pos": "n.",
+      "zh": "保守派人士",
+      "match": "conservatives",
+      "example": "Many conservatives in parliament opposed the new tax plan.",
+      "example_zh": "國會中許多保守派人士反對這項新的稅制方案。",
+      "context": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3clva32u32",
+      "word": "evict",
+      "pos": "v.",
+      "zh": "驅逐；強制遷出",
+      "match": "evicted",
+      "example": "The landlord evicted the tenants after they failed to pay rent for six months.",
+      "example_zh": "房東在房客六個月未付房租後將他們逐出。",
+      "context": "Public anger intensified in September, when an 87-year-old woman died two weeks after being evicted from her Madrid flat, triggering nationwide protests.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cm70qztvs",
+      "word": "snap election",
+      "pos": "phr.",
+      "zh": "提前選舉",
+      "match": "snap election",
+      "example": "The prime minister called a snap election to win a stronger mandate.",
+      "example_zh": "首相宣布提前舉行選舉，以取得更強的民意授權。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cmee4gx9g",
+      "word": "decree",
+      "pos": "n.",
+      "zh": "法令；政令",
+      "match": "decree",
+      "example": "The president signed a decree that raised the minimum wage.",
+      "example_zh": "總統簽署了一項調高基本工資的政令。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cmpqqcfzb",
+      "word": "repeal",
+      "pos": "v.",
+      "zh": "廢除；撤銷",
+      "match": "repeal",
+      "example": "Lawmakers voted to repeal the outdated import rule.",
+      "example_zh": "立法者投票廢除這項過時的進口規定。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cn1eqb14z",
+      "word": "subsidized",
+      "pos": "adj.",
+      "zh": "有補助的",
+      "match": "subsidized",
+      "example": "The city offers subsidized housing to low-income families.",
+      "example_zh": "該市為低收入家庭提供有補助的住宅。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cp0vgx5eb",
+      "word": "clash",
+      "pos": "v.",
+      "zh": "衝突；對立",
+      "match": "clashed",
+      "example": "The two directors clashed over the company's hiring plan.",
+      "example_zh": "兩位董事就公司的招聘計畫發生衝突。",
+      "context": "Sánchez repeatedly clashed with Donald Trump over defense spending, the war in Gaza and Spain's refusal to let American forces use its bases for operations against Iran.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3d0mpz2n4r",
+      "word": "prospective",
+      "pos": "adj.",
+      "zh": "潛在的；未來的",
+      "match": "prospective",
+      "example": "The firm held a briefing for prospective investors.",
+      "example_zh": "該公司為潛在投資人舉辦了說明會。",
+      "context": "Immigration is likely to prove the most contentious issue between the prospective partners.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx8kjtat22hj",
+      "word": "on the way",
+      "pos": "phr.",
+      "zh": "即將到來",
+      "match": "on the way",
+      "example": "Heavy rain is on the way, so please bring an umbrella.",
+      "example_zh": "大雨即將來臨，請記得帶傘。",
+      "context": "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way.",
+      "source": "2026-12-04#1"
+    }
+  ]
+}

@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-15",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Lifestyle",
+        "topic": "taiwan-experts-one-hour-daily-reading-short-videos",
+        "title": "Experts Urge Taiwanese Parents to Get Children Reading One Hour a Day",
+        "title_zh": "專家籲家長帶孩子每天閱讀一小時"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Business",
+        "topic": "oracle-q2-cloud-growth-debt-results",
+        "title": "Oracle Posts Big Cloud Growth, but Its Debt Keeps Rising",
+        "title_zh": "甲骨文雲端業務大幅成長，債務卻持續攀升"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "trump-offensive-iran-hormuz-defense-bill-veto",
+        "title": "Trump Hints at an Offensive Against Iran as Congress and Shipping Lanes Strain",
+        "title_zh": "川普暗示對伊朗發動攻勢，國會與航道同陷緊張"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "reviews": 25,
     "articles": [
