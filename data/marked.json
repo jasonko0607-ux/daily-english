@@ -833,9 +833,14 @@
           "marked_at": "2026-11-24",
           "context": "He accused Iranian officials of stalling.",
           "article": "2026-11-24#1"
+        },
+        {
+          "marked_at": "2026-12-15",
+          "context": "Yet peace talks appear stalled while an American naval blockade of Iranian ports continues.",
+          "article": "2026-12-15#3"
         }
       ],
-      "cycle_start": "2026-11-24"
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mwnr45ah2b4d",
@@ -7267,16 +7272,6 @@
       "pos": "n.",
       "reviews": [],
       "base": "de-escalation"
-    },
-    {
-      "id": "mxoyab8bau84",
-      "word": "stalled",
-      "context": "Yet peace talks appear stalled while an American naval blockade of Iranian ports continues.",
-      "article": "2026-12-15#3",
-      "marked_at": "2026-12-15",
-      "zh": "",
-      "pos": "",
-      "reviews": []
     }
   ]
 }
