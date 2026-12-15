@@ -4889,9 +4889,14 @@
           "marked_at": "2026-12-09",
           "context": "Democrats won the House and Senate in the November midterms and take over in early January, so any stopgap deal would give them more influence over the next bill.",
           "article": "2026-12-09#1"
+        },
+        {
+          "marked_at": "2026-12-15",
+          "context": "On Saturday Trump signed a stopgap funding bill that averted a government shutdown, but it omitted Democratic amendments to end funding for offensive action.",
+          "article": "2026-12-15#3"
         }
       ],
-      "cycle_start": "2026-12-09"
+      "cycle_start": "2026-12-15"
     },
     {
       "id": "mx8my8h7lbck",
