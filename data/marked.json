@@ -1537,7 +1537,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-16"
       ],
       "base": "formidable",
       "priority": 2,
@@ -2288,7 +2289,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "election",
       "priority": 3
@@ -2303,7 +2305,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "nationwide",
       "priority": 3
@@ -2372,7 +2375,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-01",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "base": "streak",
       "priority": 2,
@@ -2395,7 +2399,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "project",
       "priority": 3
@@ -2425,7 +2430,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "summit",
       "priority": 3
@@ -2500,7 +2506,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "minister",
       "priority": 3
@@ -2554,7 +2561,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-16"
       ],
       "base": "programme",
       "priority": 3
@@ -4103,7 +4111,9 @@
       "marked_at": "2026-12-02",
       "zh": "力勸；催促",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "urge",
       "priority": 2,
       "marks": [
@@ -4468,7 +4478,8 @@
       "zh": "背景資訊；前後脈絡",
       "pos": "n.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "base": "context",
       "priority": 3
@@ -4524,7 +4535,8 @@
       "zh": "主題；題材",
       "pos": "n.",
       "reviews": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "base": "subject",
       "priority": 3
@@ -4789,7 +4801,9 @@
       "marked_at": "2026-12-04",
       "zh": "封閉；關閉（路段）",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "closure",
       "priority": 2
     },
@@ -4801,7 +4815,9 @@
       "marked_at": "2026-12-04",
       "zh": "抽水；抽出",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "pump",
       "priority": 2
     },
@@ -4813,7 +4829,9 @@
       "marked_at": "2026-12-04",
       "zh": "匹敵；比得上",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "rival",
       "priority": 2
     },
@@ -4964,7 +4982,9 @@
       "marked_at": "2026-12-04",
       "zh": "使恢復；重新啟動",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "revive",
       "priority": 2
     },
@@ -4990,7 +5010,9 @@
       "marked_at": "2026-12-04",
       "zh": "紡織的；紡織品",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "textile",
       "priority": 2
     },
@@ -5002,7 +5024,9 @@
       "marked_at": "2026-12-04",
       "zh": "表面上；看似",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "deceptively",
       "priority": 2
     },
@@ -5026,7 +5050,9 @@
       "marked_at": "2026-12-04",
       "zh": "企業集團；綜合性大企業",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "conglomerate",
       "priority": 2
     },
@@ -5038,7 +5064,9 @@
       "marked_at": "2026-12-04",
       "zh": "重新配置資金；調動（資金）投入新用途",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "redeploy",
       "priority": 2
     },
@@ -5076,7 +5104,9 @@
       "marked_at": "2026-12-04",
       "zh": "來襲；爆發；打擊",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "strike",
       "priority": 2
     },
@@ -5088,7 +5118,9 @@
       "marked_at": "2026-12-04",
       "zh": "大膽地；果斷地",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "boldly",
       "priority": 2
     },
@@ -5112,7 +5144,9 @@
       "marked_at": "2026-12-04",
       "zh": "致敬；致敬文；讚辭",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "tribute",
       "priority": 2
     },
@@ -5136,7 +5170,9 @@
       "marked_at": "2026-12-04",
       "zh": "紛紛湧來；大量湧入",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "pour in",
       "priority": 2
     },
@@ -5148,7 +5184,9 @@
       "marked_at": "2026-12-04",
       "zh": "被低估的；未受重視的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "underrated",
       "priority": 2
     },
@@ -5160,7 +5198,9 @@
       "marked_at": "2026-12-04",
       "zh": "美德；優點；德行",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-16"
+      ],
       "base": "virtue",
       "priority": 2
     },
@@ -7139,7 +7179,8 @@
       "zh": "學院院長；教務長",
       "pos": "n.",
       "reviews": [],
-      "base": "dean"
+      "base": "dean",
+      "priority": 2
     },
     {
       "id": "mxoxugge9v53",
@@ -7150,7 +7191,8 @@
       "zh": "零碎的；支離破碎的",
       "pos": "adj.",
       "reviews": [],
-      "base": "fragmented"
+      "base": "fragmented",
+      "priority": 2
     },
     {
       "id": "mxoxwrafvgv5",
@@ -7161,7 +7203,8 @@
       "zh": "以身作則；樹立榜樣",
       "pos": "phr.",
       "reviews": [],
-      "base": "set an example"
+      "base": "set an example",
+      "priority": 2
     },
     {
       "id": "mxoxx1nhkyt4",
@@ -7172,7 +7215,8 @@
       "zh": "圖書館",
       "pos": "n.",
       "reviews": [],
-      "base": "library"
+      "base": "library",
+      "priority": 3
     },
     {
       "id": "mxoxxr2hpe4x",
@@ -7183,7 +7227,8 @@
       "zh": "會計年度的；財政的",
       "pos": "adj.",
       "reviews": [],
-      "base": "fiscal"
+      "base": "fiscal",
+      "priority": 2
     },
     {
       "id": "mxoxy63f2cxz",
@@ -7194,7 +7239,8 @@
       "zh": "調整後的；經調整的",
       "pos": "adj.",
       "reviews": [],
-      "base": "adjusted"
+      "base": "adjusted",
+      "priority": 2
     },
     {
       "id": "mxoy0pm40hyi",
@@ -7205,7 +7251,8 @@
       "zh": "可能性；前景",
       "pos": "n.",
       "reviews": [],
-      "base": "prospect"
+      "base": "prospect",
+      "priority": 2
     },
     {
       "id": "mxoy3d77preh",
@@ -7216,7 +7263,8 @@
       "zh": "否決；行使否決權",
       "pos": "v.",
       "reviews": [],
-      "base": "veto"
+      "base": "veto",
+      "priority": 2
     },
     {
       "id": "mxoy6cpoom25",
@@ -7227,7 +7275,8 @@
       "zh": "立即的；即時的",
       "pos": "adj.",
       "reviews": [],
-      "base": "immediate"
+      "base": "immediate",
+      "priority": 3
     },
     {
       "id": "mxoy7aa2v72f",
@@ -7238,7 +7287,8 @@
       "zh": "減弱；平息；減少",
       "pos": "v.",
       "reviews": [],
-      "base": "abate"
+      "base": "abate",
+      "priority": 2
     },
     {
       "id": "mxoy89o3d4h1",
@@ -7249,7 +7299,8 @@
       "zh": "敵對的；敵意的",
       "pos": "adj.",
       "reviews": [],
-      "base": "hostile"
+      "base": "hostile",
+      "priority": 2
     },
     {
       "id": "mxoy9dtmvyg9",
@@ -7260,7 +7311,8 @@
       "zh": "大幅地；實質上",
       "pos": "adv.",
       "reviews": [],
-      "base": "substantially"
+      "base": "substantially",
+      "priority": 2
     },
     {
       "id": "mxoy9x0r4q5m",
@@ -7271,7 +7323,8 @@
       "zh": "緩和衝突；降溫",
       "pos": "n.",
       "reviews": [],
-      "base": "de-escalation"
+      "base": "de-escalation",
+      "priority": 2
     }
   ]
 }

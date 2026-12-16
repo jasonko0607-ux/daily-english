@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-16",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "tesla-eu-assisted-driving-approval-vote",
+        "title": "EU Countries Back Tesla's Assisted Driving Software",
+        "title_zh": "歐盟成員國投票支持特斯拉輔助駕駛軟體"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "taiwan-workplace-ai-guidelines-layoff-limits",
+        "title": "Taiwan Sets Workplace AI Rules and Limits on AI-Related Layoffs",
+        "title_zh": "台灣公布職場AI指引　限制以AI為由資遣員工"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Health",
+        "topic": "fda-approves-lilly-foundayo-type-2-diabetes",
+        "title": "FDA Clears Lilly's Obesity Pill for Type 2 Diabetes",
+        "title_zh": "FDA核准禮來減重藥丸用於治療第二型糖尿病"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "reviews": 25,
     "articles": [

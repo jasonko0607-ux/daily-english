@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "tesla-eu-assisted-driving-approval-vote",
+      "story_date": "2026-12-15",
+      "title": "EU Countries Back Tesla's Assisted Driving Software",
+      "title_zh": "歐盟成員國投票支持特斯拉輔助駕駛軟體",
+      "paragraphs": [
+        "European Union countries have voted to allow Tesla's assisted driving software on the continent. The European Commission confirmed on Tuesday, December 15, that a majority of the bloc's 27 member states supported the plan. To pass, it needed the backing of at least 15 countries representing at least 65 percent of the EU's population.",
+        "The system can steer, accelerate and brake, but the driver must supervise it constantly. In October, Tesla changed the name of its product in Europe from \"Full Self-Driving (Supervised)\" to \"Assisted Driving,\" after German regulators called the old name misleading.",
+        "The next step comes in January, when the Commission will adopt a decision allowing the Netherlands to grant EU type approval. After that, the software can be used across the bloc. Tesla said the rollout will begin once the approval is published, adding that \"the software is ready to go.\" Its shares rose about 1 percent on Tuesday, after giving up some larger early gains.",
+        "Analysts welcomed the news. Michael Field of Morningstar called it a big win and a welcome boost after the failed merger talks between Tesla and SpaceX, which ended earlier this month because the two sides could not agree on terms, such as valuation. Morgan Stanley analysts said the rollout should drive additional vehicle demand, and the news may help revive enthusiasm for the carmaker.",
+        "Safety questions remain, however. In the United States, the National Highway Traffic Safety Administration is investigating whether the software is safe when visibility is poor, and it is also following up on complaints that cars using it broke traffic rules. The European approval does not settle those questions."
+      ],
+      "paragraphs_zh": [
+        "歐盟國家已投票同意讓特斯拉的輔助駕駛軟體在歐洲大陸使用。歐盟執行委員會週二（12月15日）證實，歐盟27個成員國中的多數支持這項方案。要通過，必須獲得至少15個國家的支持，且這些國家的人口須占歐盟總人口至少65%。",
+        "這套系統可以轉向、加速和煞車，但駕駛人必須隨時監督。去年10月，特斯拉在歐洲將其產品名稱從「完全自動駕駛（監督式）」改為「輔助駕駛」，原因是德國監管機關認為舊名稱具誤導性。",
+        "下一步在1月，歐盟執行委員會將做出決定，授權荷蘭核發歐盟型式認證。之後，該軟體即可在整個歐盟使用。特斯拉表示，認證一公布就會開始推出，並稱「軟體已準備就緒」。特斯拉股價週二上漲約1%，早盤漲幅較大，後來有所回吐。",
+        "分析師對這項消息表示歡迎。晨星的麥可·菲爾德稱這是一大勝利，也是特斯拉與SpaceX合併談判破局後受歡迎的利多。雙方的談判本月稍早因無法就估值等條件達成共識而結束。摩根士丹利分析師表示，此舉應能帶動更多車輛需求，這項消息也可能有助於重燃外界對這家車廠的熱情。",
+        "不過，安全問題仍然存在。在美國，國家公路交通安全管理局正在調查該軟體在能見度不佳時是否安全，也在追查有關使用該軟體的車輛違反交通規則的投訴。歐洲的核准並不會解決這些疑慮。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bloc",
+          "pos": "n.",
+          "zh": "集團；聯盟",
+          "match": "bloc",
+          "example": "The European Commission confirmed on Tuesday, December 15, that a majority of the bloc's 27 member states supported the plan."
+        },
+        {
+          "word": "backing",
+          "pos": "n.",
+          "zh": "支持",
+          "match": "backing",
+          "example": "To pass, it needed the backing of at least 15 countries representing at least 65 percent of the EU's population."
+        },
+        {
+          "word": "supervise",
+          "pos": "v.",
+          "zh": "監督；監管",
+          "match": "supervise",
+          "example": "The system can steer, accelerate and brake, but the driver must supervise it constantly."
+        },
+        {
+          "word": "misleading",
+          "pos": "adj.",
+          "zh": "誤導的",
+          "match": "misleading",
+          "example": "In October, Tesla changed the name of its product in Europe from \"Full Self-Driving (Supervised)\" to \"Assisted Driving,\" after German regulators called the old name misleading."
+        },
+        {
+          "word": "type approval",
+          "pos": "phr.",
+          "zh": "型式認證",
+          "match": "type approval",
+          "example": "The next step comes in January, when the Commission will adopt a decision allowing the Netherlands to grant EU type approval."
+        },
+        {
+          "word": "rollout",
+          "pos": "n.",
+          "zh": "（產品）推出；上線",
+          "match": "rollout",
+          "example": "Tesla said the rollout will begin once the approval is published, adding that \"the software is ready to go.\""
+        },
+        {
+          "word": "valuation",
+          "pos": "n.",
+          "zh": "估值",
+          "match": "valuation",
+          "example": "Michael Field of Morningstar called it a big win and a welcome boost after the failed merger talks between Tesla and SpaceX, which ended earlier this month because the two sides could not agree on terms, such as valuation."
+        },
+        {
+          "word": "boost",
+          "pos": "n.",
+          "zh": "提振；助力",
+          "match": "boost",
+          "example": "Michael Field of Morningstar called it a big win and a welcome boost after the failed merger talks between Tesla and SpaceX, which ended earlier this month because the two sides could not agree on terms, such as valuation."
+        },
+        {
+          "word": "visibility",
+          "pos": "n.",
+          "zh": "能見度",
+          "match": "visibility",
+          "example": "In the United States, the National Highway Traffic Safety Administration is investigating whether the software is safe when visibility is poor, and it is also following up on complaints that cars using it broke traffic rules."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx8n0az7p2sk",
+          "word": "revive",
+          "match": "revive",
+          "zh": "重新燃起；使恢復",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "taiwan-workplace-ai-guidelines-layoff-limits",
+      "story_date": "2026-12-15",
+      "title": "Taiwan Sets Workplace AI Rules and Limits on AI-Related Layoffs",
+      "title_zh": "台灣公布職場AI指引　限制以AI為由資遣員工",
+      "paragraphs": [
+        "Taiwan's Ministry of Labor has issued guidelines on how companies should use artificial intelligence at work. The ministry announced them on Tuesday at a joint press conference with the Ministry of Digital Affairs in Taipei. The goal is to protect workers' rights while still supporting innovation in industry.",
+        "The guidelines are based on existing labor laws and do not create new legal duties for employers. They draw mainly on the European Union's AI Act and are meant as a practical guide, especially for small and medium-sized businesses. Deputy Labor Minister Lee Chien-hung said AI is \"merely an assistive tool, not a substitute for human decision-making.\"",
+        "For that reason, the guidelines urge employers to keep humans in charge of important decisions such as hiring, performance reviews, supervision and dismissals. Employers are also advised to assess risks, disclose their use of AI, consult labor representatives and set up human review procedures.",
+        "The most closely watched part concerns layoffs. Employers cannot dismiss workers only because they have adopted AI. If a company's business changes, it must first try to redeploy affected employees to suitable positions, and dismissal should be a last resort. The ministry said cases such as animators or illustrators replaced by AI must be judged one by one. If the work is still essential to the business, a change in business nature cannot justify a dismissal.",
+        "The ministry knows of three court rulings on AI-related dismissals in which employers pointed to business changes. In two cases decided in November, the courts sided with the workers because the employers had not looked for alternative jobs for them. The guidelines also apply to foreign and multinational companies operating in Taiwan, and an English version will be published in 2027."
+      ],
+      "paragraphs_zh": [
+        "勞動部發布了企業在職場使用人工智慧的指引。勞動部週二與數位發展部在台北舉行聯合記者會公布這項指引，目標是在支持產業創新的同時，保障勞工權益。",
+        "這份指引以現行勞動法規為基礎，並未替雇主增加新的法律義務。內容主要參考歐盟的《人工智慧法》，定位為實用的操作指南，尤其適合中小企業。勞動部政務次長李建鴻表示，AI「只是輔助工具，不能取代人類的決策」。",
+        "因此，指引呼籲雇主在招聘、績效考核、工作監督與解僱等重要決定上，仍應由人來主導。指引也建議雇主評估風險、揭露AI的使用情形、與勞工代表協商，並建立人工覆核程序。",
+        "最受關注的部分是資遣問題。雇主不得僅因導入AI就解僱員工。企業若業務性質改變，必須先設法將受影響的員工調派到適當職位，解僱應是最後手段。勞動部表示，像動畫師或插畫師被AI取代這類案例，必須逐案判斷。如果該工作對事業仍屬必要，業務性質的改變就不能作為解僱的正當理由。",
+        "勞動部知悉有三件法院判決涉及雇主以業務變更為由、因AI而解僱員工的案件。在11月判決的兩件中，法院判勞工勝訴，因為雇主沒有為他們尋找其他職務。這份指引同樣適用於在台灣營運的外商與跨國企業，英文版將於2027年公布。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612150024"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "innovation",
+          "pos": "n.",
+          "zh": "創新",
+          "match": "innovation",
+          "example": "The goal is to protect workers' rights while still supporting innovation in industry."
+        },
+        {
+          "word": "assistive",
+          "pos": "adj.",
+          "zh": "輔助的",
+          "match": "assistive",
+          "example": "Deputy Labor Minister Lee Chien-hung said AI is \"merely an assistive tool, not a substitute for human decision-making.\""
+        },
+        {
+          "word": "substitute",
+          "pos": "n.",
+          "zh": "替代品；取代者",
+          "match": "substitute",
+          "example": "Deputy Labor Minister Lee Chien-hung said AI is \"merely an assistive tool, not a substitute for human decision-making.\""
+        },
+        {
+          "word": "disclose",
+          "pos": "v.",
+          "zh": "揭露；公開",
+          "match": "disclose",
+          "example": "Employers are also advised to assess risks, disclose their use of AI, consult labor representatives and set up human review procedures."
+        },
+        {
+          "word": "dismissal",
+          "pos": "n.",
+          "zh": "解僱",
+          "match": "dismissals",
+          "example": "For that reason, the guidelines urge employers to keep humans in charge of important decisions such as hiring, performance reviews, supervision and dismissals."
+        },
+        {
+          "word": "essential",
+          "pos": "adj.",
+          "zh": "必要的；不可或缺的",
+          "match": "essential",
+          "example": "If the work is still essential to the business, a change in business nature cannot justify a dismissal."
+        },
+        {
+          "word": "justify",
+          "pos": "v.",
+          "zh": "證明…合理；為…提供正當理由",
+          "match": "justify",
+          "example": "If the work is still essential to the business, a change in business nature cannot justify a dismissal."
+        },
+        {
+          "word": "ruling",
+          "pos": "n.",
+          "zh": "（法院）裁決；判決",
+          "match": "rulings",
+          "example": "The ministry knows of three court rulings on AI-related dismissals in which employers pointed to business changes."
+        },
+        {
+          "word": "side with",
+          "pos": "phr.",
+          "zh": "站在…一方；支持",
+          "match": "sided with",
+          "example": "In two cases decided in November, the courts sided with the workers because the employers had not looked for alternative jobs for them."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwxqimlgkoj1",
+          "word": "minister",
+          "match": "Minister",
+          "zh": "部長；次長",
+          "kind": "review"
+        },
+        {
+          "id": "mx5jvb6icq71",
+          "word": "urge",
+          "match": "urge",
+          "zh": "力勸；呼籲",
+          "kind": "review"
+        },
+        {
+          "id": "mx97gs3mwo0g",
+          "word": "redeploy",
+          "match": "redeploy",
+          "zh": "重新調派",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Health",
+      "topic": "fda-approves-lilly-foundayo-type-2-diabetes",
+      "story_date": "2026-12-11",
+      "title": "FDA Clears Lilly's Obesity Pill for Type 2 Diabetes",
+      "title_zh": "FDA核准禮來減重藥丸用於治療第二型糖尿病",
+      "paragraphs": [
+        "The American drug regulator has handed Eli Lilly another reason to celebrate. On Friday, the Food and Drug Administration approved Foundayo, the company's GLP-1 pill, also known as orforglipron, for Type 2 diabetes. The agency had already cleared the drug for weight management in April, when it became the second such pill for obesity on the American market, after one made by Novo Nordisk.",
+        "The decision arrives with data to back it up. In a head-to-head Phase 3 trial, the 36 mg dose of Foundayo lowered A1C, a key measure of blood sugar, by 2.2 percent, compared with 1.4 percent for Novo's oral semaglutide, and it also produced greater weight loss. To put those numbers in context, the comparison used Novo's 7 mg and 14 mg doses rather than its 25 mg dose, a caveat worth bearing in mind.",
+        "Lilly now enters the diabetes market as a formidable contender. Roughly 40 million American adults have Type 2 diabetes, according to the company's Ken Custer, and Lilly expects doctors to prescribe the pill relatively early in treatment, including as a first therapy and for patients whose blood sugar is not controlled by metformin. Novo's oral semaglutide, sold as Rybelsus until it was recently renamed under the Ozempic brand, reached American patients with the disease in 2019, so Lilly is the challenger in this segment.",
+        "The approval also matters for access. Insurance coverage for weight-loss drugs has been uneven, but a diabetes indication should secure standard Medicare and commercial coverage, and chief executive Dave Ricks said he expects broad payer access early in 2027. One virtue of the pill is that it requires no food or water, unlike Novo's oral drug, which makes it easier to fit into a daily routine."
+      ],
+      "paragraphs_zh": [
+        "美國藥品監管機關為禮來（Eli Lilly）又添一項值得慶祝的消息。美國食品藥物管理局（FDA）週五核准該公司的GLP-1藥丸Foundayo（又稱orforglipron）用於治療第二型糖尿病。該機構早在4月就已核准此藥用於體重管理，當時它成為美國市場上第二款減重藥丸，第一款是諾和諾德（Novo Nordisk）的產品。",
+        "這項決定有數據支持。在一項直接對比的第三期試驗中，36毫克劑量的Foundayo使糖化血色素（A1C，血糖的關鍵指標）降低2.2%，諾和諾德的口服semaglutide則為1.4%，而且Foundayo的減重效果也更好。不過，若要正確理解這些數字，須知該比較採用的是諾和諾德7毫克和14毫克的劑量，而非其25毫克劑量，這個但書值得留意。",
+        "禮來如今以強勁的競爭者之姿進入糖尿病市場。根據該公司的肯·卡斯托（Ken Custer）表示，美國約有4,000萬成年人患有第二型糖尿病，禮來預期醫師會在治療的相對早期開立這款藥丸，包括作為首線療法，以及用於以二甲雙胍（metformin）無法控制血糖的患者。諾和諾德的口服semaglutide原以Rybelsus名稱販售，最近才改用Ozempic品牌，2019年即已上市供美國糖尿病患者使用，因此禮來在這個領域是後來的挑戰者。",
+        "這項核准對用藥可及性也很重要。減重藥物的保險給付一直不穩定，但糖尿病適應症應能確保取得標準的聯邦醫療保險（Medicare）及商業保險給付，執行長戴夫·瑞克斯（Dave Ricks）表示，預期2027年初將有廣泛的給付方支持。這款藥丸的一項優點是服用時不需搭配食物或水，與諾和諾德的口服藥不同，更容易融入日常作息。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "head-to-head",
+          "pos": "adj.",
+          "zh": "直接對決的；正面比較的",
+          "match": "head-to-head",
+          "example": "In a head-to-head Phase 3 trial, the 36 mg dose of Foundayo lowered A1C, a key measure of blood sugar, by 2.2 percent, compared with 1.4 percent for Novo's oral semaglutide, and it also produced greater weight loss."
+        },
+        {
+          "word": "caveat",
+          "pos": "n.",
+          "zh": "但書；警示",
+          "match": "caveat",
+          "example": "To put those numbers in context, the comparison used Novo's 7 mg and 14 mg doses rather than its 25 mg dose, a caveat worth bearing in mind."
+        },
+        {
+          "word": "bear in mind",
+          "pos": "phr.",
+          "zh": "記住；留意",
+          "match": "bearing in mind",
+          "example": "To put those numbers in context, the comparison used Novo's 7 mg and 14 mg doses rather than its 25 mg dose, a caveat worth bearing in mind."
+        },
+        {
+          "word": "contender",
+          "pos": "n.",
+          "zh": "競爭者",
+          "match": "contender",
+          "example": "Lilly now enters the diabetes market as a formidable contender."
+        },
+        {
+          "word": "segment",
+          "pos": "n.",
+          "zh": "（市場）區塊",
+          "match": "segment",
+          "example": "Novo's oral semaglutide, sold as Rybelsus until it was recently renamed under the Ozempic brand, reached American patients with the disease in 2019, so Lilly is the challenger in this segment."
+        },
+        {
+          "word": "uneven",
+          "pos": "adj.",
+          "zh": "不穩定的；參差不齊的",
+          "match": "uneven",
+          "example": "Insurance coverage for weight-loss drugs has been uneven, but a diabetes indication should secure standard Medicare and commercial coverage, and chief executive Dave Ricks said he expects broad payer access early in 2027."
+        },
+        {
+          "word": "indication",
+          "pos": "n.",
+          "zh": "（藥物的）適應症",
+          "match": "indication",
+          "example": "Insurance coverage for weight-loss drugs has been uneven, but a diabetes indication should secure standard Medicare and commercial coverage, and chief executive Dave Ricks said he expects broad payer access early in 2027."
+        },
+        {
+          "word": "secure",
+          "pos": "v.",
+          "zh": "確保；取得",
+          "match": "secure",
+          "example": "Insurance coverage for weight-loss drugs has been uneven, but a diabetes indication should secure standard Medicare and commercial coverage, and chief executive Dave Ricks said he expects broad payer access early in 2027."
+        },
+        {
+          "word": "payer",
+          "pos": "n.",
+          "zh": "（醫療費用的）給付方",
+          "match": "payer",
+          "example": "Insurance coverage for weight-loss drugs has been uneven, but a diabetes indication should secure standard Medicare and commercial coverage, and chief executive Dave Ricks said he expects broad payer access early in 2027."
+        }
+      ],
+      "review": [
+        {
+          "id": "mws1ulp5eo2v",
+          "word": "formidable",
+          "match": "formidable",
+          "zh": "強勁的；令人敬畏的",
+          "kind": "review"
+        },
+        {
+          "id": "mx6xc80hcads",
+          "word": "context",
+          "match": "context",
+          "zh": "背景資訊；脈絡",
+          "kind": "review"
+        },
+        {
+          "id": "mx97mrr83j1c",
+          "word": "virtue",
+          "match": "virtue",
+          "zh": "優點；美德",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "早上上班前，你走進一家咖啡店，店員正準備為你點餐。你想點一杯飲料和一份早餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also get ...?",
+        "For here, please."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "約朋友週末聚餐",
+      "scenario_zh": "你想在週末約朋友一起吃晚餐，朋友正好打電話來問你有什麼計畫。",
+      "role": "Friend",
+      "opener": "Hey, are you free this weekend? What do you feel like doing?",
+      "hints": [
+        "How about we ...?",
+        "I'm free on ...",
+        "I'd love to try ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "AI 會取代你的工作嗎？",
+      "scenario_zh": "同事讀到台灣新公布的職場AI指引，好奇地問你對AI進入工作場所的看法。",
+      "role": "Coworker",
+      "opener": "Did you see the new guidelines on using AI at work? Do you think AI will change your job?",
+      "hints": [
+        "I think AI could help me ...",
+        "I'm worried that ...",
+        "In my experience, ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx8klka4nh1u",
+      "word": "closure",
+      "pos": "n.",
+      "zh": "封閉；關閉（路段）",
+      "match": "closure",
+      "example": "Heavy snow forced the closure of several highways on Monday.",
+      "example_zh": "大雪使數條公路週一封閉。",
+      "context": "On Thanksgiving, water covered walking paths and beaches and forced partial closures on parts of Pacific Coast Highway.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx8km7vq8plw",
+      "word": "pump",
+      "pos": "v.",
+      "zh": "抽水；抽出",
+      "match": "pump",
+      "example": "Crews worked through the night to pump water out of the flooded basement.",
+      "example_zh": "工作人員徹夜將淹水地下室裡的水抽出。",
+      "context": "One restaurant owner in Newport Beach and her crew came in on Thanksgiving to pump floodwater out of the building.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx8ko2zsux68",
+      "word": "rival",
+      "pos": "v.",
+      "zh": "匹敵；比得上",
+      "match": "rival",
+      "example": "No other airline can rival its record for on-time departures.",
+      "example_zh": "沒有其他航空公司的準點起飛紀錄能與它匹敵。",
+      "context": "The next king tides are expected on December 23 to 25 and again on January 21 and 22, and they could rival the recent records.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx97b7ipo34x",
+      "word": "textile",
+      "pos": "adj.",
+      "zh": "紡織的；紡織品",
+      "match": "textile",
+      "example": "The textile industry employs thousands of workers in the region.",
+      "example_zh": "紡織業在該地區僱用了數千名工人。",
+      "context": "Warren Buffett, the soft-spoken investor who turned a struggling textile maker into one of the most valuable companies on earth, died on Tuesday at the age of 96.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97eru7hj3c",
+      "word": "deceptively",
+      "pos": "adv.",
+      "zh": "表面上；看似",
+      "match": "deceptively",
+      "example": "The plan looks deceptively simple, but it will take months to carry out.",
+      "example_zh": "這項計畫看似簡單，實際上要花好幾個月才能執行。",
+      "context": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97gocuv2nz",
+      "word": "conglomerate",
+      "pos": "n.",
+      "zh": "企業集團；綜合性大企業",
+      "match": "conglomerate",
+      "example": "The conglomerate owns hotels, shipping lines and a chain of supermarkets.",
+      "example_zh": "這家企業集團擁有飯店、航運公司和一家連鎖超市。",
+      "context": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97ht5npghb",
+      "word": "strike",
+      "pos": "v.",
+      "zh": "來襲；爆發；打擊",
+      "match": "struck",
+      "example": "The company was already short of cash when the financial crisis struck.",
+      "example_zh": "金融危機爆發時，這家公司已經現金吃緊。",
+      "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97hyjvjis7",
+      "word": "boldly",
+      "pos": "adv.",
+      "zh": "大膽地；果斷地",
+      "match": "boldly",
+      "example": "The new CEO moved boldly to cut costs in her first month.",
+      "example_zh": "新任執行長上任第一個月就果斷採取行動削減成本。",
+      "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97jfiv3p3r",
+      "word": "tribute",
+      "pos": "n.",
+      "zh": "致敬；致敬文；讚辭",
+      "match": "tribute",
+      "example": "Colleagues paid tribute to the retiring director at a farewell dinner.",
+      "example_zh": "同事們在歡送晚宴上向即將退休的主任致敬。",
+      "context": "Greg Abel, the energy executive who succeeded him as chief executive, released a tribute letter on Tuesday.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97kq4iswj3",
+      "word": "pour in",
+      "pos": "phr.",
+      "zh": "紛紛湧來；大量湧入",
+      "match": "poured in",
+      "example": "Orders poured in as soon as the new phone went on sale.",
+      "example_zh": "新手機一開賣，訂單就大量湧入。",
+      "context": "Tributes poured in from finance and politics.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97mme3gcuu",
+      "word": "underrated",
+      "pos": "adj.",
+      "zh": "被低估的；未受重視的",
+      "match": "underrated",
+      "example": "Many analysts think the smaller supplier is an underrated stock.",
+      "example_zh": "許多分析師認為這家規模較小的供應商是被低估的股票。",
+      "context": "On Wednesday, the New York Stock Exchange displayed a tribute on its trading floor, a fitting farewell for a man who spent his life arguing that, in markets as elsewhere, patience is the most underrated virtue.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mwxpnopbjlac",
+      "word": "election",
+      "pos": "n.",
+      "zh": "選舉；當選",
+      "match": "election",
+      "example": "Voters will go to the polls for the city election next month.",
+      "example_zh": "選民下個月將前往投票所參加市長選舉。",
+      "context": "Taiwan will hold nationwide local elections on Saturday, and party leaders spent Wednesday traveling around the island to win last-minute support.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxpns950lgc",
+      "word": "nationwide",
+      "pos": "adj.",
+      "zh": "全國性的；全國各地的",
+      "match": "nationwide",
+      "example": "The chain plans a nationwide sale starting this Friday.",
+      "example_zh": "這家連鎖店計畫從本週五起在全國各地舉辦特賣。",
+      "context": "Taiwan will hold nationwide local elections on Saturday, and party leaders spent Wednesday traveling around the island to win last-minute support.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxq7s91jwr8",
+      "word": "streak",
+      "pos": "n.",
+      "zh": "連續紀錄；連勝",
+      "match": "streak",
+      "example": "The team's winning streak ended after a surprise loss at home.",
+      "example_zh": "球隊的連勝紀錄在主場意外落敗後中斷。",
+      "context": "That number is a little below last year's, so it ends a three-year streak of record Thanksgiving travel that began in 2023.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mwxq9cgovqyt",
+      "word": "project",
+      "pos": "n.",
+      "zh": "計畫；專案；工程",
+      "match": "project",
+      "example": "The bridge project is expected to be finished ahead of schedule.",
+      "example_zh": "這項橋梁工程預計將提前完工。",
+      "context": "AAA projects that 5.96 million Americans will take domestic flights.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mwxqdcc7c3na",
+      "word": "summit",
+      "pos": "n.",
+      "zh": "最高層級會議；高峰",
+      "match": "summit",
+      "example": "Leaders from twenty countries will attend the economic summit in March.",
+      "example_zh": "二十國的領袖將出席三月的經濟高峰會。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqn9qdte9f",
+      "word": "programme",
+      "pos": "n.",
+      "zh": "計畫；方案",
+      "match": "programme",
+      "example": "The government launched a training programme for young engineers.",
+      "example_zh": "政府推出了一項針對年輕工程師的培訓計畫。",
+      "context": "Delegates did approve decisions on a just transition and on adaptation, and they agreed to continue the climate finance work programme in 2027 and 2028.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mx6xldnkd5s6",
+      "word": "subject",
+      "pos": "n.",
+      "zh": "主題；題材",
+      "match": "subject",
+      "example": "Climate change was the main subject of the conference.",
+      "example_zh": "氣候變遷是這場會議的主要議題。",
+      "context": "Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday.",
+      "source": "2026-12-03#2"
+    }
+  ]
+}
