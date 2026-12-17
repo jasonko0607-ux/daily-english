@@ -7356,6 +7356,16 @@
       "reviews": [],
       "base": "de-escalation",
       "priority": 2
+    },
+    {
+      "id": "mxr5bi9lad4m",
+      "word": "lap",
+      "context": "Runners completed 34 laps of a route that covered two floors of the vast store and passed through its room sets.",
+      "article": "2026-12-17#1",
+      "marked_at": "2026-12-17",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
