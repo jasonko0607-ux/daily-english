@@ -7495,9 +7495,10 @@
       "context": "The paper's title describes the body plan of theropods as a mosaic, built piece by piece rather than changed all at once.",
       "article": "2026-12-17#2",
       "marked_at": "2026-12-17",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "身體構造；體制",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "body plan"
     },
     {
       "id": "mxr5t67ihev6",
@@ -7505,9 +7506,10 @@
       "context": "The paper's title describes the body plan of theropods as a mosaic, built piece by piece rather than changed all at once.",
       "article": "2026-12-17#2",
       "marked_at": "2026-12-17",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "拼湊組合；馬賽克",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mosaic"
     }
   ]
 }
