@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Odd News",
+      "topic": "ikea-croydon-indoor-marathon-charity",
+      "story_date": "2026-12-13",
+      "title": "Runners Race a Full Marathon Inside an IKEA Store",
+      "title_zh": "宜家賣場變賽道　120人室內跑完全馬",
+      "paragraphs": [
+        "On Sunday, 120 runners lined up for a very unusual race inside an IKEA store in Croydon, south London. Most marathons close roads and send thousands of people through a city, but this one took place in a furniture store. The runners ran the full 42 kilometres through the showrooms and the market hall. The event was organised by Sussex Trail Events together with IKEA UK.",
+        "The course was a challenge in itself. Runners completed 34 laps of a route that covered two floors of the vast store and passed through its room sets. Running so many laps meant seeing the same room sets again and again. Among the 120 entrants were 20 IKEA employees, and places in the race sold out within minutes when they went on sale in June.",
+        "Marcus Forsman from Sweden won the race in three hours, 17 minutes and 40 seconds. Mary Lloyd was the fastest woman, finishing in four hours, 12 minutes and eight seconds. The other runners eventually reached the finish line too, ending a long day on their feet.",
+        "Fittingly, the finishers received meatballs and medals. The medals came in pieces, so runners had to assemble them by themselves, just like flat-pack furniture. The race also helped a good cause: it raised more than £1,200 for Shelter, a British charity that supports people facing homelessness.",
+        "Indoor races like this are rare, and the story attracted attention far beyond London. An indoor course has no rain or wind, but it also has many turns, so runners must stay careful. For many entrants, the mix of sport, charity and a little humour made the day special."
+      ],
+      "paragraphs_zh": [
+        "週日，120名跑者在倫敦南部克羅伊登（Croydon）的一家宜家家居（IKEA）門市內，參加了一場非常特別的比賽。大多數馬拉松會封閉道路，讓數千人穿越城市，但這場比賽卻在一間家具賣場裡舉行。跑者們穿過展示間和市集區，跑完42公里的全程。這項活動由Sussex Trail Events與英國宜家共同舉辦。",
+        "賽道本身就是一項挑戰。跑者要跑34圈，路線涵蓋這間廣大賣場的兩個樓層，並穿過其中的樣品屋展示區。跑了這麼多圈，意味著要一再看到同樣的樣品屋展示。120名參賽者中有20名是宜家員工，6月開放報名時，名額在幾分鐘內就被搶光。",
+        "來自瑞典的馬庫斯·福爾斯曼（Marcus Forsman）以3小時17分40秒贏得比賽。瑪麗·勞埃德（Mary Lloyd）是最快完賽的女性，成績為4小時12分8秒。其他跑者最終也抵達終點，結束了漫長而需要一直雙腳奔跑的一天。",
+        "很貼切的是，完賽者拿到了肉丸和獎牌。獎牌是拆開的零件，所以跑者得自己組裝，就像平板包裝的家具一樣。這場比賽也做了件好事：為英國的遊民關懷慈善機構Shelter募得超過1,200英鎊。",
+        "像這樣的室內賽事很少見，這則消息的關注度遠遠超出了倫敦。室內賽道沒有風雨，但轉彎很多，所以跑者必須小心。對許多參賽者來說，運動、公益與一點幽默交織在一起，讓這一天格外特別。"
+      ],
+      "sources": [
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/lifestyle/article/for-120-runners-a-spin-through-an-ikea-store-in-london-becomes-a-real-marathon/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity"
+        }
+      ],
+      "review": [
+        {
+          "id": "mxdibyksv8fg",
+          "word": "eventually",
+          "match": "eventually",
+          "zh": "最終；終於",
+          "kind": "review"
+        },
+        {
+          "id": "mxdj96ikv0lg",
+          "word": "vast",
+          "match": "vast",
+          "zh": "廣大的；巨大的",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "showroom",
+          "pos": "n.",
+          "zh": "展示間；陳列室",
+          "match": "showrooms",
+          "example": "The runners ran the full 42 kilometres through the showrooms and the market hall."
+        },
+        {
+          "word": "organise",
+          "pos": "v.",
+          "zh": "籌辦；舉辦",
+          "match": "organised",
+          "example": "The event was organised by Sussex Trail Events together with IKEA UK."
+        },
+        {
+          "word": "lap",
+          "pos": "n.",
+          "zh": "（跑道的）一圈",
+          "match": "laps",
+          "example": "Runners completed 34 laps of a route that covered two floors of the vast store and passed through its room sets."
+        },
+        {
+          "word": "entrant",
+          "pos": "n.",
+          "zh": "參賽者",
+          "match": "entrants",
+          "example": "Among the 120 entrants were 20 IKEA employees, and places in the race sold out within minutes when they went on sale in June."
+        },
+        {
+          "word": "sell out",
+          "pos": "phr.",
+          "zh": "售罄",
+          "match": "sold out",
+          "example": "Among the 120 entrants were 20 IKEA employees, and places in the race sold out within minutes when they went on sale in June."
+        },
+        {
+          "word": "fittingly",
+          "pos": "adv.",
+          "zh": "很貼切地；恰如其分地",
+          "match": "Fittingly",
+          "example": "Fittingly, the finishers received meatballs and medals."
+        },
+        {
+          "word": "assemble",
+          "pos": "v.",
+          "zh": "組裝",
+          "match": "assemble",
+          "example": "The medals came in pieces, so runners had to assemble them by themselves, just like flat-pack furniture."
+        },
+        {
+          "word": "flat-pack",
+          "pos": "adj.",
+          "zh": "平板包裝的（需自行組裝）",
+          "match": "flat-pack",
+          "example": "The medals came in pieces, so runners had to assemble them by themselves, just like flat-pack furniture."
+        },
+        {
+          "word": "charity",
+          "pos": "n.",
+          "zh": "慈善機構",
+          "match": "charity",
+          "example": "The race also helped a good cause: it raised more than £1,200 for Shelter, a British charity that supports people facing homelessness."
+        },
+        {
+          "word": "homelessness",
+          "pos": "n.",
+          "zh": "無家可歸（的狀態）",
+          "match": "homelessness",
+          "example": "The race also helped a good cause: it raised more than £1,200 for Shelter, a British charity that supports people facing homelessness."
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "vividavenatrix-short-armed-troodontid-mongolia",
+      "story_date": "2026-12-14",
+      "title": "A Horse-Sized Cousin of Birds Had Surprisingly Short Arms",
+      "title_zh": "馬一般大的鳥類近親　手臂卻出奇地短",
+      "paragraphs": [
+        "Scientists have described a new dinosaur from Mongolia that was about the size of a horse but had surprisingly short arms. Named Vividavenatrix pandonyx, it belonged to the troodontids, a group of predators closely related to modern birds. It lived about 85 to 100 million years ago.",
+        "The research, led by Matteo Fabbri and published in the journal PNAS on 14 December, is based on the only known skeleton of the species. The skeleton is almost complete, from the neck to the tip of the tail, and only the skull is missing. After lying buried for tens of millions of years, it was recovered in an excavation in Mongolia. Its claws still carried traces of the keratin sheaths that covered them in life, and these sheaths made most of the claws about 30 percent longer.",
+        "To understand the animal's unusual shape, the team compared it with data from 247 dinosaurs. They found no simple rule linking body size to the proportions of the limbs across theropods, the large group of mostly meat-eating dinosaurs that also gave rise to birds. Within the troodontids, however, larger species tended to have shorter arms.",
+        "Short arms are best known from Tyrannosaurus rex, but this new animal shows that the same feature appeared in other families of dinosaurs. The paper's title describes the body plan of theropods as a mosaic, built piece by piece rather than changed all at once. The discovery reinforces the idea that different parts of the body can evolve at different speeds."
+      ],
+      "paragraphs_zh": [
+        "科學家描述了一種來自蒙古的新恐龍，體型約與馬相當，手臂卻出奇地短。這種恐龍被命名為Vividavenatrix pandonyx，屬於傷齒龍類，這是一群與現代鳥類關係密切的掠食者。牠生活在約8,500萬至1億年前。",
+        "這項研究由馬泰奧·法布里（Matteo Fabbri）領導，於12月14日發表在《美國國家科學院院刊》（PNAS）上，依據的是該物種唯一已知的骨骼。這具骨骼幾乎完整，從頸部到尾巴末端都保存下來，只缺頭骨。在被埋藏數千萬年後，牠在蒙古的一次挖掘工作中被發現。牠的爪子上仍留有生前包覆爪子的角蛋白鞘的痕跡，這些鞘使大部分爪子加長了約30%。",
+        "為了了解這種動物不尋常的外形，研究團隊把牠與247種恐龍的資料做了比較。他們發現，在獸腳類恐龍中，體型大小與四肢比例之間並沒有簡單的規律；獸腳類是一大類以肉食為主的恐龍，鳥類也由其演化而來。然而在傷齒龍類之中，體型較大的物種往往手臂較短。",
+        "短手臂最著名的是暴龍，但這種新動物顯示，同樣的特徵也出現在其他恐龍家族中。論文標題把獸腳類的身體結構形容為一幅馬賽克，是一塊一塊拼起來的，而不是一次全部改變。這項發現強化了一種看法：身體的不同部位可以用不同的速度演化。"
+      ],
+      "sources": [
+        {
+          "name": "Popular Science",
+          "url": "https://popsci.com/science/new-dinosaur-short-arms"
+        },
+        {
+          "name": "Sci.News",
+          "url": "https://sci.news/paleontology/vividavenatrix-pandonyx-15264.html"
+        }
+      ],
+      "review": [
+        {
+          "id": "mx45gg3vrt3d",
+          "word": "bury",
+          "match": "buried",
+          "zh": "掩埋；埋葬",
+          "kind": "review"
+        },
+        {
+          "id": "mx45g2rfnsfx",
+          "word": "excavation",
+          "match": "excavation",
+          "zh": "開挖工程；挖掘",
+          "kind": "review"
+        },
+        {
+          "id": "mwuabvcqmx0h",
+          "word": "reinforce",
+          "match": "reinforces",
+          "zh": "加強；強化",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "predator",
+          "pos": "n.",
+          "zh": "掠食者",
+          "match": "predators",
+          "example": "Named Vividavenatrix pandonyx, it belonged to the troodontids, a group of predators closely related to modern birds."
+        },
+        {
+          "word": "closely related",
+          "pos": "phr.",
+          "zh": "關係密切的；親緣相近的",
+          "match": "closely related",
+          "example": "Named Vividavenatrix pandonyx, it belonged to the troodontids, a group of predators closely related to modern birds."
+        },
+        {
+          "word": "skeleton",
+          "pos": "n.",
+          "zh": "骨骼",
+          "match": "skeleton",
+          "example": "The research, led by Matteo Fabbri and published in the journal PNAS on 14 December, is based on the only known skeleton of the species."
+        },
+        {
+          "word": "sheath",
+          "pos": "n.",
+          "zh": "鞘；套",
+          "match": "sheaths",
+          "example": "Its claws still carried traces of the keratin sheaths that covered them in life, and these sheaths made most of the claws about 30 percent longer."
+        },
+        {
+          "word": "proportion",
+          "pos": "n.",
+          "zh": "比例",
+          "match": "proportions",
+          "example": "They found no simple rule linking body size to the proportions of the limbs across theropods, the large group of mostly meat-eating dinosaurs that also gave rise to birds."
+        },
+        {
+          "word": "limb",
+          "pos": "n.",
+          "zh": "四肢；肢體",
+          "match": "limbs",
+          "example": "They found no simple rule linking body size to the proportions of the limbs across theropods, the large group of mostly meat-eating dinosaurs that also gave rise to birds."
+        },
+        {
+          "word": "theropod",
+          "pos": "n.",
+          "zh": "獸腳類恐龍",
+          "match": "theropods",
+          "example": "They found no simple rule linking body size to the proportions of the limbs across theropods, the large group of mostly meat-eating dinosaurs that also gave rise to birds."
+        },
+        {
+          "word": "tend to",
+          "pos": "phr.",
+          "zh": "往往；傾向於",
+          "match": "tended to",
+          "example": "Within the troodontids, however, larger species tended to have shorter arms."
+        },
+        {
+          "word": "body plan",
+          "pos": "phr.",
+          "zh": "身體構造；體型結構",
+          "match": "body plan",
+          "example": "The paper's title describes the body plan of theropods as a mosaic, built piece by piece rather than changed all at once."
+        },
+        {
+          "word": "evolve",
+          "pos": "v.",
+          "zh": "演化；進化",
+          "match": "evolve",
+          "example": "The discovery reinforces the idea that different parts of the body can evolve at different speeds."
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "rba-gold-sale-first-since-1997",
+      "story_date": "2026-12-15",
+      "title": "Reserve Bank of Australia Sells Almost Half Its Gold in a Rare Move",
+      "title_zh": "澳洲央行出售近半黃金存量　近三十年來首見",
+      "paragraphs": [
+        "The Reserve Bank of Australia has sold roughly 36 metric tons of gold, almost half of its holdings, in its first disposal of the metal since 1997. The sales raised about A$7.2 billion, or around US$4.65 billion, and were disclosed by Assistant Governor Christopher Kent in a speech in Sydney. For three decades the bank's stockpile had hovered at about 80 tons.",
+        "According to Kent, the selling began in late September at an average price of US$4,140 per troy ounce and was completed before volatility picked up in mid-November. The proceeds are held as foreign currency that the bank could deploy quickly to prop up the Australian dollar, something it has not done since 2008. Kent argued that gold's rising share of the reserves had heightened market risk, because the metal is more volatile and less liquid than the major currencies. Trimming it eased the portfolio's vulnerability to sudden price swings. The bank also cut the Canadian dollar's benchmark weighting from 5% to 0%.",
+        "The timing is striking. The Australian dollar has lost almost 10% against its American counterpart over three months, and the central bank has raised rates five times this year, to an 18-year high of 4.85%, even as inflation stands at 4.9% and unemployment has reached a five-year high. With the Federal Reserve tightening as well, a stronger dollar and higher Treasury yields have weighed on gold, which trades just above US$3,700 an ounce, about 14% below its level a year ago.",
+        "The decision also runs against the grain. Central banks have been net buyers this year, adding 675 tons through the third quarter, according to the World Gold Council. Kent insisted that the sales \"did not reflect a view on the prevailing gold price nor its future direction\", but were meant to keep the reserves \"sufficiently liquid and appropriately diversified\". He added that further trades may follow to keep the portfolio close to its benchmark."
+      ],
+      "paragraphs_zh": [
+        "澳洲央行（Reserve Bank of Australia）已出售約36公噸黃金，幾乎是其持有量的一半，這是自1997年以來首次處分黃金。這些交易募得約72億澳元，約合46.5億美元，由助理總裁克里斯多福·肯特（Christopher Kent）在雪梨的一場演講中披露。三十年來，該行的黃金庫存一直徘徊在約80公噸。",
+        "據肯特表示，賣出行動從9月下旬開始，平均價格為每金衡盎司4,140美元，並在11月中旬波動加劇之前完成。所得款項以外幣形式持有，央行可迅速動用來支撐澳幣，這是自2008年以來未曾有過的動作。肯特主張，黃金在外匯存底中的占比上升，增加了市場風險，因為這種金屬比主要貨幣更不穩定、流動性也較差。減持黃金降低了投資組合面對價格驟變時的脆弱度。該行也把加幣的基準權重從5%調降為0%。",
+        "時機引人注目。澳幣兌美元三個月來已貶值近10%，而央行今年已升息五次，升至18年來最高的4.85%，同時通膨率為4.9%，失業率也升至五年來新高。隨著美國聯準會同樣緊縮，美元走強與美國公債殖利率走高壓低了金價，目前金價略高於每盎司3,700美元，比一年前低約14%。",
+        "這項決定也有違潮流。今年各國央行一直是黃金的淨買家，據世界黃金協會（World Gold Council）統計，截至第三季已增持675公噸。肯特強調，這些出售「並非反映對當前金價或其未來走向的看法」，而是為了讓外匯存底保持「足夠的流動性與適度的分散」。他補充說，後續可能還會有進一步交易，以使投資組合維持接近基準。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
+        }
+      ],
+      "review": [
+        {
+          "id": "mx6ym9gjgfmu",
+          "word": "vulnerability",
+          "match": "vulnerability",
+          "zh": "弱點；脆弱性",
+          "kind": "review"
+        },
+        {
+          "id": "mwubi0oxrvfp",
+          "word": "counterpart",
+          "match": "counterpart",
+          "zh": "對應者；對等貨幣",
+          "kind": "review"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stockpile",
+          "pos": "n.",
+          "zh": "庫存；儲備",
+          "match": "stockpile",
+          "example": "For three decades the bank's stockpile had hovered at about 80 tons."
+        },
+        {
+          "word": "hover",
+          "pos": "v.",
+          "zh": "徘徊；在……附近浮動",
+          "match": "hovered",
+          "example": "For three decades the bank's stockpile had hovered at about 80 tons."
+        },
+        {
+          "word": "disclose",
+          "pos": "v.",
+          "zh": "披露；公開",
+          "match": "disclosed",
+          "example": "The sales raised about A$7.2 billion, or around US$4.65 billion, and were disclosed by Assistant Governor Christopher Kent in a speech in Sydney."
+        },
+        {
+          "word": "deploy",
+          "pos": "v.",
+          "zh": "部署；動用",
+          "match": "deploy",
+          "example": "The proceeds are held as foreign currency that the bank could deploy quickly to prop up the Australian dollar, something it has not done since 2008."
+        },
+        {
+          "word": "prop up",
+          "pos": "phr.",
+          "zh": "支撐；扶持",
+          "match": "prop up",
+          "example": "The proceeds are held as foreign currency that the bank could deploy quickly to prop up the Australian dollar, something it has not done since 2008."
+        },
+        {
+          "word": "volatile",
+          "pos": "adj.",
+          "zh": "波動劇烈的；不穩定的",
+          "match": "volatile",
+          "example": "Kent argued that gold's rising share of the reserves had heightened market risk, because the metal is more volatile and less liquid than the major currencies."
+        },
+        {
+          "word": "liquid",
+          "pos": "adj.",
+          "zh": "流動性高的；易變現的",
+          "match": "liquid",
+          "example": "Kent argued that gold's rising share of the reserves had heightened market risk, because the metal is more volatile and less liquid than the major currencies."
+        },
+        {
+          "word": "benchmark",
+          "pos": "n.",
+          "zh": "基準",
+          "match": "benchmark",
+          "example": "The bank also cut the Canadian dollar's benchmark weighting from 5% to 0%."
+        },
+        {
+          "word": "tighten",
+          "pos": "v.",
+          "zh": "緊縮；收緊",
+          "match": "tightening",
+          "example": "With the Federal Reserve tightening as well, a stronger dollar and higher Treasury yields have weighed on gold, which trades just above US$3,700 an ounce, about 14% below its level a year ago."
+        },
+        {
+          "word": "run against the grain",
+          "pos": "phr.",
+          "zh": "違背常理；逆勢而行",
+          "match": "runs against the grain",
+          "example": "The decision also runs against the grain."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "早上上班前，你走進一家咖啡店，店員正在櫃台等你點餐。你想點一杯飲料和一份早餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Is it okay to ... ?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "向同事請求協助",
+      "scenario_zh": "你正在趕一份報告，但不太會用公司的新軟體。你走向隔壁的同事，想請他幫忙。",
+      "role": "Coworker",
+      "opener": "Hey, you look busy. Is everything okay with your report?",
+      "hints": [
+        "I'm having trouble with ...",
+        "Could you show me how to ...?",
+        "That would be a big help."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你會跑室內馬拉松嗎？",
+      "scenario_zh": "朋友看到宜家賣場內舉辦馬拉松的新聞，好奇地問你，願不願意參加這種特別的比賽。",
+      "role": "Friend",
+      "opener": "Did you see the news about the marathon inside an IKEA store? Would you ever run a race like that?",
+      "hints": [
+        "I think it would be ...",
+        "I would/wouldn't join because ...",
+        "I once ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx6ypuusdd8r",
+      "word": "route",
+      "pos": "v.",
+      "zh": "分派；導向",
+      "match": "routes",
+      "example": "The software routes each customer call to the agent with the right skills.",
+      "example_zh": "這套軟體會把每通客戶來電分派給具備合適技能的客服人員。",
+      "context": "A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mxdegal8ifj3",
+      "word": "initiative",
+      "pos": "n.",
+      "zh": "主動權；主動性",
+      "match": "initiative",
+      "example": "The new manager took the initiative and fixed the schedule without being asked.",
+      "example_zh": "新任經理主動出擊，在無人要求下修正了時程。",
+      "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
+      "source": "2026-12-07#1"
+    },
+    {
+      "id": "mxdil149x0w4",
+      "word": "compliance",
+      "pos": "n.",
+      "zh": "合規；遵循",
+      "match": "compliance",
+      "example": "The bank hired extra staff to improve its compliance with the new reporting rules.",
+      "example_zh": "這家銀行增聘人手，以加強對新申報規定的合規。",
+      "context": "Huang said Nvidia's compliance team had investigated and found no evidence that the company sent chips to China.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdj32ygnfkf",
+      "word": "devastating",
+      "pos": "adj.",
+      "zh": "毀滅性的；極具破壞力的",
+      "match": "devastating",
+      "example": "The factory fire had a devastating effect on the town's economy.",
+      "example_zh": "那場工廠大火對小鎮經濟造成毀滅性的打擊。",
+      "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxex2faztja4",
+      "word": "breach",
+      "pos": "v.",
+      "zh": "違反；破壞",
+      "match": "breached",
+      "example": "The supplier breached the contract by delivering the goods three months late.",
+      "example_zh": "供應商延遲三個月交貨，違反了合約。",
+      "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mwu9svug80rm",
+      "word": "refinery",
+      "pos": "n.",
+      "zh": "煉油廠；精煉廠",
+      "match": "refinery",
+      "example": "The refinery shut down for two weeks of maintenance, pushing fuel prices higher.",
+      "example_zh": "這座煉油廠停工兩週進行維修，推高了燃料價格。",
+      "context": "Yemen's Houthi movement, which is aligned with Iran, said on Sunday that it had attacked an oil refinery in Saudi Arabia, adding to a weekend of rising hostilities in the Gulf region.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9v1ne9ynv",
+      "word": "civilian",
+      "pos": "adj.",
+      "zh": "平民的；民用的",
+      "match": "civilian",
+      "example": "The agency said the airport would be reopened for civilian flights next month.",
+      "example_zh": "該機構表示，機場下個月將重新開放民用航班。",
+      "context": "Bahrain said an Iranian attack on a civilian industrial site injured two people on Saturday, and British maritime monitors said two tankers had been hit by unknown projectiles near the Gulf of Oman.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9vupv7c1w",
+      "word": "vigilant",
+      "pos": "adj.",
+      "zh": "警覺的；警戒的",
+      "match": "vigilant",
+      "example": "Customers should remain vigilant against emails that ask for their passwords.",
+      "example_zh": "客戶應對索取密碼的電子郵件保持警覺。",
+      "context": "They urged ships to stay vigilant.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9x5mkqv8x",
+      "word": "mediator",
+      "pos": "n.",
+      "zh": "調解人；居中斡旋者",
+      "match": "mediator",
+      "example": "A neutral mediator helped the union and the company reach an agreement.",
+      "example_zh": "一位中立的調解人協助工會與公司達成協議。",
+      "context": "Iran says it is open to dialogue and is in contact with mediators, including Qatar.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwu9xlosvfs1",
+      "word": "inclined",
+      "pos": "adj.",
+      "zh": "有意的；傾向的",
+      "match": "inclined",
+      "example": "Investors are inclined to wait until the central bank announces its decision.",
+      "example_zh": "投資人傾向於等到央行宣布決定後再行動。",
+      "context": "However, President Donald Trump said in a television interview that he was inclined to order strikes on Tehran next year if no deal is reached.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mwuabt9ls2qa",
+      "word": "crate",
+      "pos": "n.",
+      "zh": "運輸箱；板條箱",
+      "match": "crates",
+      "example": "The exporter packed the fruit in wooden crates before loading the ship.",
+      "example_zh": "出口商在裝船前，把水果裝進木板條箱。",
+      "context": "Because he is a strong adult male, his transport crate was reinforced, and he trained to get used to it.",
+      "source": "2026-11-24#2"
+    },
+    {
+      "id": "mx44d4vte4lp",
+      "word": "advocate",
+      "pos": "n.",
+      "zh": "倡導者；擁護者",
+      "match": "advocates",
+      "example": "Safety advocates are calling for stricter rules on factory inspections.",
+      "example_zh": "安全倡議者呼籲對工廠檢查訂定更嚴格的規定。",
+      "context": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe.",
+      "source": "2026-12-01#1"
+    },
+    {
+      "id": "mx45i968z4m1",
+      "word": "rescuer",
+      "pos": "n.",
+      "zh": "救援人員；救難人員",
+      "match": "rescuers",
+      "example": "Rescuers worked through the night to reach the people trapped in the building.",
+      "example_zh": "救援人員徹夜工作，設法救出受困大樓內的民眾。",
+      "context": "The workers were buried in different places, so rescuers had to find them one by one.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45j4b23i5y",
+      "word": "task force",
+      "pos": "phr.",
+      "zh": "專案小組；特遣部隊",
+      "match": "task force",
+      "example": "The ministry formed a task force to investigate the cause of the power outage.",
+      "example_zh": "部會成立專案小組，調查停電的原因。",
+      "context": "The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mnm8txr4",
+      "word": "prosecutor",
+      "pos": "n.",
+      "zh": "檢察官",
+      "match": "prosecutors",
+      "example": "Prosecutors said they would announce the charges against the company next week.",
+      "example_zh": "檢察官表示，將於下週公布對該公司的起訴內容。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mpj4lumi",
+      "word": "suspicion",
+      "pos": "n.",
+      "zh": "嫌疑；懷疑",
+      "match": "suspicion",
+      "example": "The manager was questioned on suspicion of leaking confidential information.",
+      "example_zh": "這名經理因涉嫌洩漏機密資訊而接受偵訊。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45n0kexn5e",
+      "word": "occupational",
+      "pos": "adj.",
+      "zh": "職業的；職業上的",
+      "match": "occupational",
+      "example": "Employers must follow occupational safety rules to protect their workers.",
+      "example_zh": "雇主必須遵守職業安全規定以保護員工。",
+      "context": "The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx4ndyx4iea7",
+      "word": "institute",
+      "pos": "n.",
+      "zh": "研究機構；學會",
+      "match": "institute",
+      "example": "A research institute published a report on the future of electric vehicles.",
+      "example_zh": "一家研究機構發表了一份關於電動車未來的報告。",
+      "context": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
+      "source": "2026-12-01#3"
+    }
+  ]
+}

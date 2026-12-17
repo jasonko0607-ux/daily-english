@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-17",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Odd News",
+        "topic": "ikea-croydon-indoor-marathon-charity",
+        "title": "Runners Race a Full Marathon Inside an IKEA Store",
+        "title_zh": "宜家賣場變賽道　120人室內跑完全馬"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "vividavenatrix-short-armed-troodontid-mongolia",
+        "title": "A Horse-Sized Cousin of Birds Had Surprisingly Short Arms",
+        "title_zh": "馬一般大的鳥類近親　手臂卻出奇地短"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "rba-gold-sale-first-since-1997",
+        "title": "Reserve Bank of Australia Sells Almost Half Its Gold in a Rare Move",
+        "title_zh": "澳洲央行出售近半黃金存量　近三十年來首見"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "reviews": 25,
     "articles": [
