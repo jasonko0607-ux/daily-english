@@ -7385,9 +7385,10 @@
       "context": "The medals came in pieces, so runners had to assemble them by themselves, just like flat-pack furniture.",
       "article": "2026-12-17#1",
       "marked_at": "2026-12-17",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "需自行組裝的；平板包裝的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "flat-pack"
     }
   ]
 }
