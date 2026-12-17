@@ -7363,9 +7363,10 @@
       "context": "Runners completed 34 laps of a route that covered two floors of the vast store and passed through its room sets.",
       "article": "2026-12-17#1",
       "marked_at": "2026-12-17",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "圈；繞行一周",
+      "pos": "n.",
+      "reviews": [],
+      "base": "lap"
     },
     {
       "id": "mxr5bkip0ias",
@@ -7373,9 +7374,10 @@
       "context": "Among the 120 entrants were 20 IKEA employees, and places in the race sold out within minutes when they went on sale in June.",
       "article": "2026-12-17#1",
       "marked_at": "2026-12-17",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "參賽者；報名者",
+      "pos": "n.",
+      "reviews": [],
+      "base": "entrant"
     },
     {
       "id": "mxr5dey2eg3p",
