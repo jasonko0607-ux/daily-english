@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "tiktok-eu-dsa-addictive-design-fine",
+      "story_date": "2026-12-17",
+      "title": "EU Fines TikTok a Record 1.91 Billion Euros Over Addictive Design",
+      "title_zh": "歐盟因成癮式設計重罰 TikTok 19.1 億歐元，創紀錄",
+      "paragraphs": [
+        "The European Union has fined TikTok 1.91 billion euros, about 2.04 billion US dollars, over the way its app is designed. The European Commission announced the decision on Thursday, December 17. It said the video app breached the Digital Services Act by neglecting the harmful effect of its addictive design on users' well-being.",
+        "The Commission pointed to infinite scroll, autoplay and highly personalised feeds. It said these features encourage excessive and compulsive use. Henna Virkkunen, an executive vice-president of the Commission, said the app works like a slot machine that even minors can use around the clock. She added that social media platforms must not put profits ahead of well-being.",
+        "The fine is the largest ever under the law. Its sheer size stands out: the previous record was a 550 million euro fine on AliExpress in July. The case is also a prominent test of how Europe plans to control the design of popular apps.",
+        "TikTok, which is owned by ByteDance of Beijing, strongly disagrees and says it will appeal to the EU courts. A spokesperson said the company had offered meaningful proposals, but the Commission ignored them and acted for political reasons rather than objective evidence. The investigation began in February 2024, and in November the Commission reached a preliminary finding about the app's recommendation system.",
+        "TikTok has more than 189 million users in the EU. It has until the end of May 2027 to give the Commission an action plan. Regulators will check whether the plan adequately deals with their concerns. If the company fails to comply, the bloc warned, it could face periodic penalty payments."
+      ],
+      "paragraphs_zh": [
+        "歐盟因 TikTok 的應用程式設計方式，對其處以 19.1 億歐元（約 20.4 億美元）罰款。歐盟執行委員會於 12 月 17 日星期四宣布此項決定，指這款影音應用程式忽視其成癮式設計對用戶身心健康的有害影響，違反了《數位服務法》。",
+        "執委會點出無限滾動、自動播放和高度個人化的推薦內容，指這些功能助長過度與強迫性的使用。執委會執行副主席維爾庫寧（Henna Virkkunen）表示，這款應用程式的運作方式就像吃角子老虎機，連未成年人也能全天候使用。她補充說，社群媒體平台不應把利潤置於用戶福祉之上。",
+        "這是該法規下有史以來最大的罰款。其金額之龐大格外引人注目：先前的紀錄是 7 月對速賣通（AliExpress）開出的 5.5 億歐元罰款。此案也是檢驗歐洲打算如何管控熱門應用程式設計的重要案例。",
+        "TikTok 由北京的字節跳動擁有，對此強烈反對，並表示將向歐盟法院提出上訴。一名發言人說，公司已提出有意義的方案，但執委會置之不理，是出於政治原因而非客觀證據行事。調查始於 2024 年 2 月，執委會在 11 月就該應用程式的推薦系統作出初步認定。",
+        "TikTok 在歐盟擁有逾 1.89 億名用戶。公司須在 2027 年 5 月底前向執委會提交行動計畫。監管機構將檢視該計畫是否充分回應其疑慮。歐盟警告，若公司未能遵守規定，可能面臨定期罰款。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "breach",
+          "pos": "v.",
+          "zh": "違反",
+          "match": "breached",
+          "example": "It said the video app breached the Digital Services Act by neglecting the harmful effect of its addictive design on users' well-being."
+        },
+        {
+          "word": "neglect",
+          "pos": "v.",
+          "zh": "忽視",
+          "match": "neglecting",
+          "example": "It said the video app breached the Digital Services Act by neglecting the harmful effect of its addictive design on users' well-being."
+        },
+        {
+          "word": "addictive",
+          "pos": "adj.",
+          "zh": "令人上癮的",
+          "match": "addictive",
+          "example": "It said the video app breached the Digital Services Act by neglecting the harmful effect of its addictive design on users' well-being."
+        },
+        {
+          "word": "personalised",
+          "pos": "adj.",
+          "zh": "個人化的",
+          "match": "personalised",
+          "example": "The Commission pointed to infinite scroll, autoplay and highly personalised feeds."
+        },
+        {
+          "word": "compulsive",
+          "pos": "adj.",
+          "zh": "強迫性的",
+          "match": "compulsive",
+          "example": "It said these features encourage excessive and compulsive use."
+        },
+        {
+          "word": "minor",
+          "pos": "n.",
+          "zh": "未成年人",
+          "match": "minors",
+          "example": "Henna Virkkunen, an executive vice-president of the Commission, said the app works like a slot machine that even minors can use around the clock."
+        },
+        {
+          "word": "appeal",
+          "pos": "v.",
+          "zh": "上訴",
+          "match": "appeal",
+          "example": "TikTok, which is owned by ByteDance of Beijing, strongly disagrees and says it will appeal to the EU courts."
+        },
+        {
+          "word": "preliminary",
+          "pos": "adj.",
+          "zh": "初步的",
+          "match": "preliminary",
+          "example": "The investigation began in February 2024, and in November the Commission reached a preliminary finding about the app's recommendation system."
+        },
+        {
+          "word": "comply",
+          "pos": "v.",
+          "zh": "遵守",
+          "match": "comply",
+          "example": "If the company fails to comply, the bloc warned, it could face periodic penalty payments."
+        },
+        {
+          "word": "penalty",
+          "pos": "n.",
+          "zh": "罰款；處罰",
+          "match": "penalty",
+          "example": "If the company fails to comply, the bloc warned, it could face periodic penalty payments."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx4t34sr20dc",
+          "word": "sheer",
+          "match": "sheer",
+          "zh": "純粹的；絕對的（此處指規模之大）",
+          "kind": "review"
+        },
+        {
+          "id": "mxajziyobmz2",
+          "word": "prominent",
+          "match": "prominent",
+          "zh": "重要的；顯著的",
+          "kind": "review"
+        },
+        {
+          "id": "mx4tq04phdel",
+          "word": "adequately",
+          "match": "adequately",
+          "zh": "充分地",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "taiwan-first-local-zika-case-23-years",
+      "story_date": "2026-12-17",
+      "title": "Taiwan Reports First Locally Acquired Zika Case in 23 Years",
+      "title_zh": "台灣睽違 23 年再現本土茲卡病毒病例",
+      "paragraphs": [
+        "Taiwan's Centers for Disease Control reported on Thursday that a man in his sixties in Taichung has tested positive for the Zika virus. It is the first locally acquired case in Taiwan in 23 years. The man had not traveled abroad, so officials treated the infection as a local one.",
+        "According to the CDC, he developed body aches, a fever, a cough and a sore throat on December 11 and visited a clinic that day. His symptoms grew worse on December 12 and 13, and he sought hospital treatment, where laboratory tests confirmed the virus. He was still in hospital on Thursday. Seven close contacts, including his roommates, have shown no symptoms. Crucially, the source of his infection is still under investigation.",
+        "Health officials have stepped up mosquito control around his home and the places he visited, including a hiking trail in Taiping District. Workers are checking for mosquitoes, removing places where they breed and spraying insecticide. Warning banners at several trail entrances advise people to avoid the area unless necessary, and they will stay up until January 17, 2027.",
+        "Zika is usually mild in adults. Its symptoms, such as fever, rash, joint pain and muscle aches, can resemble those of other common illnesses. The virus spreads mainly through mosquito bites, but it can also pass through sexual contact and from a mother to her baby. Infection during pregnancy can cause microcephaly or even fetal death.",
+        "Taiwan has recorded three Zika cases this year: two imported ones, from Thailand and the Maldives, and this local case. The CDC advises people to wear light-colored, long-sleeved clothing, use mosquito repellent and stay in rooms with screens on the windows and doors. Travelers returning from affected areas should guard against mosquito bites for at least three weeks."
+      ],
+      "paragraphs_zh": [
+        "衛生福利部疾病管制署週四表示，一名住在台中、六十多歲的男子茲卡病毒檢驗呈陽性。這是台灣 23 年來首例本土感染病例。該名男子沒有出國史，因此官員將此感染認定為本土病例。",
+        "疾管署指出，他在 12 月 11 日出現全身痠痛、發燒、咳嗽和喉嚨痛，當天便到診所就醫。12 月 12 日和 13 日病情加重，他前往醫院就診，經實驗室檢驗確認感染該病毒。週四他仍住院中。包括室友在內的七名密切接觸者目前沒有出現症狀。關鍵的是，他的感染源仍在調查中。",
+        "衛生官員已加強他住家周邊及其曾前往地點（包括太平區的一條登山步道）的蚊蟲防治。工作人員正在調查蚊蟲、清除孳生源並噴灑殺蟲劑。數個步道入口掛上警示布條，提醒民眾非必要不要進入該區域，布條將懸掛至 2027 年 1 月 17 日。",
+        "茲卡病毒對成人通常症狀輕微。其症狀如發燒、皮疹、關節痛和肌肉痠痛，可能與其他常見疾病相似。這種病毒主要透過蚊蟲叮咬傳播，但也可能經由性接觸以及母嬰途徑傳染。孕期感染可能造成小頭症，甚至胎兒死亡。",
+        "台灣今年已有三例茲卡病例：兩例境外移入，分別來自泰國和馬爾地夫，另一例即為這起本土病例。疾管署建議民眾穿著淺色長袖衣物、使用防蚊液，並待在門窗裝有紗網的室內。從疫區返國的旅客應至少三週內防範蚊蟲叮咬。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612170018"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "test positive",
+          "pos": "phr.",
+          "zh": "檢驗呈陽性",
+          "match": "tested positive",
+          "example": "Taiwan's Centers for Disease Control reported on Thursday that a man in his sixties in Taichung has tested positive for the Zika virus."
+        },
+        {
+          "word": "locally acquired",
+          "pos": "adj.",
+          "zh": "本土感染的",
+          "match": "locally acquired",
+          "example": "It is the first locally acquired case in Taiwan in 23 years."
+        },
+        {
+          "word": "close contact",
+          "pos": "n.",
+          "zh": "密切接觸者",
+          "match": "close contacts",
+          "example": "Seven close contacts, including his roommates, have shown no symptoms."
+        },
+        {
+          "word": "investigation",
+          "pos": "n.",
+          "zh": "調查",
+          "match": "investigation",
+          "example": "Crucially, the source of his infection is still under investigation."
+        },
+        {
+          "word": "breed",
+          "pos": "v.",
+          "zh": "孳生；繁殖",
+          "match": "breed",
+          "example": "Workers are checking for mosquitoes, removing places where they breed and spraying insecticide."
+        },
+        {
+          "word": "insecticide",
+          "pos": "n.",
+          "zh": "殺蟲劑",
+          "match": "insecticide",
+          "example": "Workers are checking for mosquitoes, removing places where they breed and spraying insecticide."
+        },
+        {
+          "word": "mild",
+          "pos": "adj.",
+          "zh": "輕微的",
+          "match": "mild",
+          "example": "Zika is usually mild in adults."
+        },
+        {
+          "word": "imported",
+          "pos": "adj.",
+          "zh": "境外移入的",
+          "match": "imported",
+          "example": "Taiwan has recorded three Zika cases this year: two imported ones, from Thailand and the Maldives, and this local case."
+        },
+        {
+          "word": "repellent",
+          "pos": "n.",
+          "zh": "驅蟲劑；防蚊液",
+          "match": "repellent",
+          "example": "The CDC advises people to wear light-colored, long-sleeved clothing, use mosquito repellent and stay in rooms with screens on the windows and doors."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx8n0suibzi6",
+          "word": "step up",
+          "match": "stepped up",
+          "zh": "加強",
+          "kind": "review"
+        },
+        {
+          "id": "mxao6hi80qet",
+          "word": "crucially",
+          "match": "Crucially",
+          "zh": "關鍵的是",
+          "kind": "review"
+        },
+        {
+          "id": "mxao67dhklqg",
+          "word": "resemble",
+          "match": "resemble",
+          "zh": "與……相似",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "lutnick-senate-hearing-nvidia-megaspeed-chips",
+      "story_date": "2026-12-17",
+      "title": "Lutnick Is Grilled Over How Nvidia Chips Reached China",
+      "title_zh": "盧特尼克就輝達晶片如何流入中國遭參議員質詢",
+      "paragraphs": [
+        "Commerce Secretary Howard Lutnick spent a little more than three hours on Thursday defending his department before the Senate Banking Committee, where senators from both parties pressed him on how advanced Nvidia chips were diverted to China. At the heart of the hearing was Megaspeed, a Singapore-based company that warnings had reportedly flagged for smuggling chips. The session stretched across an afternoon of pointed exchanges.",
+        "Lutnick was frequently on the defensive. He repeatedly deflected responsibility onto what he called the administration's trade team, led by Treasury Secretary Scott Bessent and the United States Trade Representative, Jamieson Greer, and insisted that he was not part of it. Lawmakers wanted to know why Commerce did not add Megaspeed to its trade blacklist until late November, after the scandal had broken.",
+        "A central dispute concerned two lists. Lutnick argued that Nvidia's private no-sell list, which he said the company created in June 2025, carries the same legal weight as the government's public entity list. Several senators, among them Republican Katie Britt, disagreed, and acceptance of his reasoning was far from universal. His timeline also clashed with that of Nvidia's general counsel, Tim Teter, who told House committees on December 2 that he was certain the list had been created in October 2025.",
+        "Lutnick also said he expected two people linked to Megaspeed, Alice Huang and Kang Wei, to be indicted \"very soon.\" The Justice Department declined to comment, and Attorney General Todd Blanche said he had not authorized anyone to discuss possible charges. Lutnick said he did not think Nvidia's chief executive, Jensen Huang, should be indicted, though he conceded that questions about Huang were worthy of investigation.",
+        "The committee chairman, Tim Scott, said he would call Teter and Jeffrey Kessler, who heads the Bureau of Industry and Security, and threatened subpoenas if they refused to appear voluntarily. With Democrats taking control of Congress on January 3, scrutiny is likely to intensify. Markets, meanwhile, shrugged off the grilling: Nvidia shares rose more than 11 percent on Thursday afternoon, and the Nasdaq Composite gained just under 4 percent."
+      ],
+      "paragraphs_zh": [
+        "商務部長盧特尼克（Howard Lutnick）週四花了三個多小時在參議院銀行委員會為其部門辯護，兩黨參議員追問先進的輝達晶片是如何被轉運至中國。聽證會的核心是總部位於新加坡的公司 Megaspeed，據報有警示指出該公司涉嫌走私晶片。這場會議在一個下午中歷經多次尖銳交鋒。",
+        "盧特尼克經常處於守勢。他一再把責任推給他所稱的政府貿易團隊，該團隊由財政部長貝森特（Scott Bessent）和美國貿易代表格里爾（Jamieson Greer）領導，他堅稱自己不屬於該團隊。議員們想知道，為何商務部直到 11 月底、醜聞爆發之後，才把 Megaspeed 列入貿易黑名單。",
+        "一項核心爭議圍繞兩份清單。盧特尼克主張，輝達內部的禁售名單（他說公司於 2025 年 6 月建立）與政府公開的實體清單具有相同的法律效力。包括共和黨籍的布里特（Katie Britt）在內的數名參議員並不同意，他的說法遠未獲得普遍接受。他提出的時間點也與輝達總法律顧問泰特（Tim Teter）的說法相互衝突；泰特 12 月 2 日對眾議院委員會表示，他確定該名單是在 2025 年 10 月建立的。",
+        "盧特尼克還表示，他預期與 Megaspeed 有關的兩人，即 Alice Huang 和 Kang Wei，「很快」就會被起訴。司法部拒絕置評，司法部長布蘭奇（Todd Blanche）表示，他並未授權任何人討論可能的指控。盧特尼克說，他不認為輝達執行長黃仁勳應該被起訴，但承認有關黃仁勳的疑問值得調查。",
+        "委員會主席提姆·史考特（Tim Scott）表示，他將傳喚泰特以及主管工業與安全局的凱斯勒（Jeffrey Kessler），並威脅若他們不自願出席，將發出傳票。隨著民主黨 1 月 3 日將取得國會控制權，外界預期監督力道將加大。同時，市場對這場嚴厲質詢不以為意：輝達股價週四下午上漲逾 11%，那斯達克綜合指數也上漲近 4%。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "divert",
+          "pos": "v.",
+          "zh": "轉移；轉運",
+          "match": "diverted",
+          "example": "Commerce Secretary Howard Lutnick spent a little more than three hours on Thursday defending his department before the Senate Banking Committee, where senators from both parties pressed him on how advanced Nvidia chips were diverted to China."
+        },
+        {
+          "word": "flag",
+          "pos": "v.",
+          "zh": "標示；示警",
+          "match": "flagged",
+          "example": "At the heart of the hearing was Megaspeed, a Singapore-based company that warnings had reportedly flagged for smuggling chips."
+        },
+        {
+          "word": "on the defensive",
+          "pos": "phr.",
+          "zh": "處於守勢",
+          "match": "on the defensive",
+          "example": "Lutnick was frequently on the defensive."
+        },
+        {
+          "word": "deflect",
+          "pos": "v.",
+          "zh": "推卸（責任）；轉移",
+          "match": "deflected",
+          "example": "He repeatedly deflected responsibility onto what he called the administration's trade team, led by Treasury Secretary Scott Bessent and the United States Trade Representative, Jamieson Greer, and insisted that he was not part of it."
+        },
+        {
+          "word": "blacklist",
+          "pos": "n.",
+          "zh": "黑名單",
+          "match": "blacklist",
+          "example": "Lawmakers wanted to know why Commerce did not add Megaspeed to its trade blacklist until late November, after the scandal had broken."
+        },
+        {
+          "word": "clash with",
+          "pos": "phr.",
+          "zh": "與……衝突",
+          "match": "clashed with",
+          "example": "His timeline also clashed with that of Nvidia's general counsel, Tim Teter, who told House committees on December 2 that he was certain the list had been created in October 2025."
+        },
+        {
+          "word": "indict",
+          "pos": "v.",
+          "zh": "起訴",
+          "match": "indicted",
+          "example": "Lutnick also said he expected two people linked to Megaspeed, Alice Huang and Kang Wei, to be indicted \"very soon.\""
+        },
+        {
+          "word": "subpoena",
+          "pos": "n.",
+          "zh": "傳票",
+          "match": "subpoenas",
+          "example": "The committee chairman, Tim Scott, said he would call Teter and Jeffrey Kessler, who heads the Bureau of Industry and Security, and threatened subpoenas if they refused to appear voluntarily."
+        },
+        {
+          "word": "voluntarily",
+          "pos": "adv.",
+          "zh": "自願地",
+          "match": "voluntarily",
+          "example": "The committee chairman, Tim Scott, said he would call Teter and Jeffrey Kessler, who heads the Bureau of Industry and Security, and threatened subpoenas if they refused to appear voluntarily."
+        },
+        {
+          "word": "scrutiny",
+          "pos": "n.",
+          "zh": "嚴格審查；監督",
+          "match": "scrutiny",
+          "example": "With Democrats taking control of Congress on January 3, scrutiny is likely to intensify."
+        },
+        {
+          "word": "shrug off",
+          "pos": "phr.",
+          "zh": "對……不以為意",
+          "match": "shrugged off",
+          "example": "Markets, meanwhile, shrugged off the grilling: Nvidia shares rose more than 11 percent on Thursday afternoon, and the Nasdaq Composite gained just under 4 percent."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxao0w2tm6tw",
+          "word": "stretch",
+          "match": "stretched",
+          "zh": "持續；延續",
+          "kind": "review"
+        },
+        {
+          "id": "mx4tkkeuurmw",
+          "word": "universal",
+          "match": "universal",
+          "zh": "普遍的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "機場報到劃位",
+      "scenario_zh": "你在機場櫃檯準備辦理登機，地勤人員正在確認你的行程。",
+      "role": "Airline check-in agent",
+      "opener": "Good morning! Where are you flying to today, and do you have any bags to check in?",
+      "hints": [
+        "I'm flying to ...",
+        "I have one bag to ...",
+        "Could I have a window seat?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "約朋友吃晚餐",
+      "scenario_zh": "朋友打電話來，想約你這週末一起吃晚餐，你需要決定時間和餐廳。",
+      "role": "Friend",
+      "opener": "Are you free on Saturday evening? What kind of food do you feel like having?",
+      "hints": [
+        "I'd love to ...",
+        "How about ...?",
+        "I'm not a big fan of ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你會滑多久手機？",
+      "scenario_zh": "歐盟因 TikTok 的成癮式設計重罰它。朋友好奇你自己使用社群媒體的習慣。",
+      "role": "Friend",
+      "opener": "I read that the EU fined TikTok over addictive design. Do you ever feel like you spend too much time on social media apps?",
+      "hints": [
+        "I usually spend ...",
+        "I think apps should ...",
+        "To use my phone less, I ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx4t2zkecrge",
+      "word": "prize",
+      "pos": "v.",
+      "zh": "重視；珍視",
+      "match": "prize",
+      "example": "Many investors prize steady dividends more than fast growth.",
+      "example_zh": "許多投資人重視穩定的股息勝過快速成長。",
+      "context": "Beijing and Chinese companies are responding by prizing efficiency over sheer scale.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4t956cu7mm",
+      "word": "maximize",
+      "pos": "v.",
+      "zh": "使最大化",
+      "match": "maximizing",
+      "example": "The company is maximizing profit by cutting unnecessary costs.",
+      "example_zh": "這家公司正透過削減不必要的成本來使獲利最大化。",
+      "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tabgl7l56",
+      "word": "integration",
+      "pos": "n.",
+      "zh": "整合；融合",
+      "match": "integration",
+      "example": "The integration of the two banks' computer systems took more than a year.",
+      "example_zh": "兩家銀行電腦系統的整合花了一年多的時間。",
+      "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tkmzh9z4x",
+      "word": "surrender",
+      "pos": "v.",
+      "zh": "回吐；投降",
+      "match": "surrendered",
+      "example": "The index surrendered all of its weekly gains on Friday afternoon.",
+      "example_zh": "該指數在週五下午回吐了本週所有漲幅。",
+      "context": "The enthusiasm is far from universal, however: Z.ai's stock has surrendered its summer gains since its initial public offering nearly a year ago, and Minimax has fallen below its IPO price.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tr2gqhamk",
+      "word": "multilateral",
+      "pos": "adj.",
+      "zh": "多邊的",
+      "match": "multilateral",
+      "example": "The minister called for a multilateral agreement on trade rules.",
+      "example_zh": "部長呼籲就貿易規則達成多邊協議。",
+      "context": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mxajx6db3fad",
+      "word": "anonymous",
+      "pos": "adj.",
+      "zh": "匿名的",
+      "match": "anonymous",
+      "example": "An anonymous donor gave the library one million dollars.",
+      "example_zh": "一位匿名捐贈者捐給圖書館一百萬美元。",
+      "context": "Thanks to an anonymous gift, officials said, admission will always be free for residents of Shelby County, which is home to more than 900,000 people.",
+      "source": "2026-12-05#1"
+    },
+    {
+      "id": "mxajxgumsfrw",
+      "word": "admission",
+      "pos": "n.",
+      "zh": "入場；入場費",
+      "match": "Admission",
+      "example": "Admission to the exhibition is free for students.",
+      "example_zh": "學生免費入場參觀展覽。",
+      "context": "Thanks to an anonymous gift, officials said, admission will always be free for residents of Shelby County, which is home to more than 900,000 people.",
+      "source": "2026-12-05#1"
+    },
+    {
+      "id": "mxajzakh47n9",
+      "word": "archive",
+      "pos": "n.",
+      "zh": "檔案；典藏文件",
+      "match": "archive",
+      "example": "The newspaper opened its archive to the public last month.",
+      "example_zh": "這家報社上個月向大眾開放了它的典藏檔案。",
+      "context": "The studio was a Memphis photography business that captured the beauty of Black life in the South, and its archive was once hidden away.",
+      "source": "2026-12-05#1"
+    },
+    {
+      "id": "mxao13ceqswx",
+      "word": "sprint",
+      "pos": "n.",
+      "zh": "短暫衝刺",
+      "match": "sprints",
+      "example": "The team works in two-week sprints to finish each software update.",
+      "example_zh": "團隊以兩週為一個衝刺期來完成每次軟體更新。",
+      "context": "Another trend, called microshifting, splits work into many short sprints during the day instead of one eight-hour block.",
+      "source": "2026-12-05#2"
+    },
+    {
+      "id": "mxao2y7fyuoq",
+      "word": "astronomer",
+      "pos": "n.",
+      "zh": "天文學家",
+      "match": "Astronomers",
+      "example": "Astronomers announced the discovery of a new planet this week.",
+      "example_zh": "天文學家本週宣布發現一顆新行星。",
+      "context": "Astronomers have recorded a record-breaking magnetic outburst on a star other than the Sun, and it came from an aging giant about 330 light-years from Earth.",
+      "source": "2026-12-05#3"
+    },
+    {
+      "id": "mxao3oxwsfig",
+      "word": "eruption",
+      "pos": "n.",
+      "zh": "爆發；噴發",
+      "match": "eruption",
+      "example": "The volcanic eruption forced airlines to cancel hundreds of flights.",
+      "example_zh": "火山爆發迫使航空公司取消了數百個航班。",
+      "context": "The star, Mira A, is a red giant in the late stage of its life, and the eruption, first detected in 2023, appears to have been brighter than any flare yet observed from a comparable star.",
+      "source": "2026-12-05#3"
+    },
+    {
+      "id": "mxao51je3268",
+      "word": "loop",
+      "pos": "n.",
+      "zh": "迴圈；環狀物",
+      "match": "loop",
+      "example": "The software got stuck in an endless loop and crashed.",
+      "example_zh": "該軟體陷入無止盡的迴圈而當機。",
+      "context": "From 2023 onward, the flare produced an expanding loop of gas that eventually stretched across roughly ten astronomical units, about the distance from the Sun to Saturn.",
+      "source": "2026-12-05#3"
+    },
+    {
+      "id": "mxao6e9ea53l",
+      "word": "vastly",
+      "pos": "adv.",
+      "zh": "大幅地",
+      "match": "vastly",
+      "example": "Sales of electric vehicles are vastly higher than five years ago.",
+      "example_zh": "電動車的銷量比五年前大幅增加。",
+      "context": "The event may resemble the coronal mass ejections that burst from our own Sun, but on a vastly larger scale.",
+      "source": "2026-12-05#3"
+    },
+    {
+      "id": "mx08ao7o33mh",
+      "word": "orbit",
+      "pos": "n.",
+      "zh": "軌道",
+      "match": "orbit",
+      "example": "The satellite will enter orbit early next month.",
+      "example_zh": "這顆衛星將於下個月初進入軌道。",
+      "context": "SpaceX operates more than 11,000 satellites in low Earth orbit and plans to launch up to 100,000.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx8kic2t3bvv",
+      "word": "tide",
+      "pos": "n.",
+      "zh": "潮汐；漲潮",
+      "match": "tides",
+      "example": "High tides flooded several streets in the port city.",
+      "example_zh": "漲潮淹沒了這座港口城市的幾條街道。",
+      "context": "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx97hp482jfv",
+      "word": "crisis",
+      "pos": "n.",
+      "zh": "危機",
+      "match": "crises",
+      "example": "The government has faced several financial crises in the past decade.",
+      "example_zh": "政府在過去十年間面臨過數次金融危機。",
+      "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mxe3a5psu09l",
+      "word": "premium",
+      "pos": "n.",
+      "zh": "溢價",
+      "match": "premium",
+      "example": "Shareholders were offered a 20% premium over the current share price.",
+      "example_zh": "股東獲得了高於目前股價 20% 的溢價報價。",
+      "context": "Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides.",
+      "source": "2026-12-08#1"
+    }
+  ]
+}

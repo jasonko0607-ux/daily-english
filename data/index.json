@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-18",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "tiktok-eu-dsa-addictive-design-fine",
+        "title": "EU Fines TikTok a Record 1.91 Billion Euros Over Addictive Design",
+        "title_zh": "歐盟因成癮式設計重罰 TikTok 19.1 億歐元，創紀錄"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "taiwan-first-local-zika-case-23-years",
+        "title": "Taiwan Reports First Locally Acquired Zika Case in 23 Years",
+        "title_zh": "台灣睽違 23 年再現本土茲卡病毒病例"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "lutnick-senate-hearing-nvidia-megaspeed-chips",
+        "title": "Lutnick Is Grilled Over How Nvidia Chips Reached China",
+        "title_zh": "盧特尼克就輝達晶片如何流入中國遭參議員質詢"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "reviews": 25,
     "articles": [

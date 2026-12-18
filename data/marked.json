@@ -2722,7 +2722,8 @@
       "zh": "軌道；繞行",
       "pos": "n.",
       "reviews": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-18"
       ],
       "base": "orbit",
       "priority": 2,
@@ -3894,7 +3895,8 @@
       "zh": "重視；珍視",
       "pos": "v.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "prize",
       "priority": 2
@@ -3908,7 +3910,8 @@
       "zh": "純粹的；絕對的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "sheer",
       "priority": 2
@@ -3922,7 +3925,8 @@
       "zh": "使最大化；盡量擴大",
       "pos": "v.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "maximize",
       "priority": 2
@@ -3948,7 +3952,8 @@
       "zh": "整合；融合",
       "pos": "n.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "integration",
       "priority": 2
@@ -4016,7 +4021,8 @@
       "zh": "普遍的；通用的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "universal",
       "priority": 2
@@ -4030,7 +4036,8 @@
       "zh": "回吐；投降",
       "pos": "v.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "surrender",
       "priority": 2
@@ -4044,7 +4051,8 @@
       "zh": "充分地；適當地",
       "pos": "adv.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "adequately",
       "priority": 2
@@ -4058,7 +4066,8 @@
       "zh": "多邊的；多國的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "multilateral",
       "priority": 2
@@ -4786,7 +4795,9 @@
       "marked_at": "2026-12-04",
       "zh": "潮汐；漲潮",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "tide",
       "priority": 2,
       "marks": [
@@ -5016,7 +5027,8 @@
       "zh": "加強；加劇",
       "pos": "phr.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "step up",
       "priority": 3
@@ -5110,7 +5122,8 @@
       "zh": "危機；困境",
       "pos": "n.",
       "reviews": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "base": "crisis",
       "priority": 3
@@ -5243,7 +5256,9 @@
       "marked_at": "2026-12-05",
       "zh": "匿名的；無名的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "anonymous",
       "priority": 2
     },
@@ -5255,7 +5270,9 @@
       "marked_at": "2026-12-05",
       "zh": "入場；入場費",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "admission",
       "priority": 2
     },
@@ -5267,7 +5284,9 @@
       "marked_at": "2026-12-05",
       "zh": "檔案；典藏文件；保存",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "archive",
       "priority": 2
     },
@@ -5279,7 +5298,9 @@
       "marked_at": "2026-12-05",
       "zh": "顯著的；突出的；著名的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "prominent",
       "priority": 2
     },
@@ -5305,7 +5326,9 @@
       "marked_at": "2026-12-05",
       "zh": "延展；拉長",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "stretch",
       "priority": 2
     },
@@ -5317,7 +5340,9 @@
       "marked_at": "2026-12-05",
       "zh": "短暫衝刺；短跑",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "sprint",
       "priority": 2
     },
@@ -5329,7 +5354,9 @@
       "marked_at": "2026-12-05",
       "zh": "天文學家",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "astronomer",
       "priority": 2
     },
@@ -5353,7 +5380,9 @@
       "marked_at": "2026-12-05",
       "zh": "爆發；噴發",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "eruption",
       "priority": 2
     },
@@ -5379,7 +5408,9 @@
       "marked_at": "2026-12-05",
       "zh": "環狀物；迴圈",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "loop",
       "priority": 2
     },
@@ -5403,7 +5434,9 @@
       "marked_at": "2026-12-05",
       "zh": "像；類似於",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "resemble",
       "priority": 2
     },
@@ -5415,7 +5448,9 @@
       "marked_at": "2026-12-05",
       "zh": "極大地；大幅地",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "vastly",
       "priority": 2
     },
@@ -5427,7 +5462,9 @@
       "marked_at": "2026-12-05",
       "zh": "關鍵的是；至關重要地",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "crucially",
       "priority": 2
     },
@@ -6051,7 +6088,9 @@
       "marked_at": "2026-12-08",
       "zh": "溢價；加價",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-18"
+      ],
       "base": "premium",
       "priority": 3
     },
@@ -7366,7 +7405,8 @@
       "zh": "圈；繞行一周",
       "pos": "n.",
       "reviews": [],
-      "base": "lap"
+      "base": "lap",
+      "priority": 2
     },
     {
       "id": "mxr5bkip0ias",
@@ -7377,7 +7417,8 @@
       "zh": "參賽者；報名者",
       "pos": "n.",
       "reviews": [],
-      "base": "entrant"
+      "base": "entrant",
+      "priority": 2
     },
     {
       "id": "mxr5dey2eg3p",
@@ -7388,7 +7429,8 @@
       "zh": "需自行組裝的；平板包裝的",
       "pos": "adj.",
       "reviews": [],
-      "base": "flat-pack"
+      "base": "flat-pack",
+      "priority": 1
     },
     {
       "id": "mxr5otasii0z",
@@ -7399,7 +7441,8 @@
       "zh": "暴龍類恐龍（獸腳亞目的一支，與鳥類親緣關係近）",
       "pos": "n.",
       "reviews": [],
-      "base": "troodontid"
+      "base": "troodontid",
+      "priority": 1
     },
     {
       "id": "mxr5oxasu2qo",
@@ -7410,7 +7453,8 @@
       "zh": "掠食者；捕食者",
       "pos": "n.",
       "reviews": [],
-      "base": "predator"
+      "base": "predator",
+      "priority": 2
     },
     {
       "id": "mxr5ply5uxr7",
@@ -7421,7 +7465,8 @@
       "zh": "骨骼；骨架",
       "pos": "n.",
       "reviews": [],
-      "base": "skeleton"
+      "base": "skeleton",
+      "priority": 2
     },
     {
       "id": "mxr5qptzxpya",
@@ -7432,7 +7477,8 @@
       "zh": "劍鞘；刀鞘",
       "pos": "n.",
       "reviews": [],
-      "base": "sheath"
+      "base": "sheath",
+      "priority": 1
     },
     {
       "id": "mxr5r9bq02sn",
@@ -7443,7 +7489,8 @@
       "zh": "爪子；利爪",
       "pos": "n.",
       "reviews": [],
-      "base": "claw"
+      "base": "claw",
+      "priority": 2
     },
     {
       "id": "mxr5rp9jj2zj",
@@ -7454,7 +7501,8 @@
       "zh": "比例；部分",
       "pos": "n.",
       "reviews": [],
-      "base": "proportion"
+      "base": "proportion",
+      "priority": 3
     },
     {
       "id": "mxr5rshuvjoq",
@@ -7465,7 +7513,8 @@
       "zh": "肢；四肢之一",
       "pos": "n.",
       "reviews": [],
-      "base": "limb"
+      "base": "limb",
+      "priority": 2
     },
     {
       "id": "mxr5rvf4mwbs",
@@ -7476,7 +7525,8 @@
       "zh": "獸腳類恐龍",
       "pos": "n.",
       "reviews": [],
-      "base": "theropod"
+      "base": "theropod",
+      "priority": 1
     },
     {
       "id": "mxr5sg0b32ci",
@@ -7487,7 +7537,8 @@
       "zh": "傾向於；往往會",
       "pos": "phr.",
       "reviews": [],
-      "base": "tend to"
+      "base": "tend to",
+      "priority": 3
     },
     {
       "id": "mxr5sxekq4ei",
@@ -7498,7 +7549,8 @@
       "zh": "身體構造；體制",
       "pos": "phr.",
       "reviews": [],
-      "base": "body plan"
+      "base": "body plan",
+      "priority": 1
     },
     {
       "id": "mxr5t67ihev6",
@@ -7509,7 +7561,8 @@
       "zh": "拼湊組合；馬賽克",
       "pos": "n.",
       "reviews": [],
-      "base": "mosaic"
+      "base": "mosaic",
+      "priority": 2
     }
   ]
 }
