@@ -7668,9 +7668,10 @@
       "context": "A 2025 survey by Key Production Group found that 71 percent of Gen Z and 75 percent of millennials choose physical music to reduce the time they spend on screens.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "千禧世代（約 1981–1996 年出生的人）",
+      "pos": "n.",
+      "reviews": [],
+      "base": "millennial"
     },
     {
       "id": "mxulbdd0egaj",
@@ -7678,9 +7679,10 @@
       "context": "For the backers of the revival, the appeal is simple: owning your music and spending a little less time looking at a phone.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "復興；復甦；重新流行",
+      "pos": "n.",
+      "reviews": [],
+      "base": "revival"
     }
   ]
 }
