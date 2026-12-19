@@ -7734,9 +7734,10 @@
       "context": "The main driver is El Niño, a periodic warming of the tropical Pacific that releases vast amounts of stored heat into the atmosphere.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "驅動因素；推動者",
+      "pos": "n.",
+      "reviews": [],
+      "base": "driver"
     },
     {
       "id": "mxulw5omjytp",
@@ -7744,9 +7745,10 @@
       "context": "The main driver is El Niño, a periodic warming of the tropical Pacific that releases vast amounts of stored heat into the atmosphere.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "週期性的；定期的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "periodic"
     }
   ]
 }
