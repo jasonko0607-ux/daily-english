@@ -7602,9 +7602,10 @@
       "context": "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "過時之物；遺物",
+      "pos": "n.",
+      "reviews": [],
+      "base": "relic"
     },
     {
       "id": "mxul5ntfdeqr",
@@ -7612,9 +7613,10 @@
       "context": "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "被視為不值一提；駁回",
+      "pos": "v.",
+      "reviews": [],
+      "base": "dismiss"
     },
     {
       "id": "mxul6brogbzc",
@@ -7622,9 +7624,10 @@
       "context": "Roughly half of Gen Z buyers said that nostalgia influenced their decision to buy.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "懷舊之情；鄉愁",
+      "pos": "n.",
+      "reviews": [],
+      "base": "nostalgia"
     }
   ]
 }
