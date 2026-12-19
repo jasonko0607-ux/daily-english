@@ -7635,9 +7635,10 @@
       "context": "The company linked the surge to young people's affection for the early 2000s and their wish to disconnect from the internet.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "斷開；脫離",
+      "pos": "v.",
+      "reviews": [],
+      "base": "disconnect"
     },
     {
       "id": "mxul7bzq7q4z",
@@ -7645,9 +7646,10 @@
       "context": "The company linked the surge to young people's affection for the early 2000s and their wish to disconnect from the internet.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "激增；暴增",
+      "pos": "n.",
+      "reviews": [],
+      "base": "surge"
     },
     {
       "id": "mxul8h0tol0s",
