@@ -7690,9 +7690,10 @@
       "context": "Among the elite runners, Kenya's Bethwel Kibet Chumba is returning to defend his men's title and to challenge the course record.",
       "article": "2026-12-19#2",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "精英；菁英",
+      "pos": "n.",
+      "reviews": [],
+      "base": "elite"
     },
     {
       "id": "mxuleqty30b1",
@@ -7700,9 +7701,10 @@
       "context": "In the women's race, Kenya's Winfridah Moraa Moseti is one of the contenders.",
       "article": "2026-12-19#2",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "競爭者；爭奪者；有實力爭勝的人",
+      "pos": "n.",
+      "reviews": [],
+      "base": "contender"
     }
   ]
 }
