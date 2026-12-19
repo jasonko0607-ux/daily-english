@@ -7595,6 +7595,16 @@
       "reviews": [],
       "base": "mosaic",
       "priority": 2
+    },
+    {
+      "id": "mxul5kv5a9im",
+      "word": "relic",
+      "context": "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people.",
+      "article": "2026-12-19#1",
+      "marked_at": "2026-12-19",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
