@@ -7712,9 +7712,10 @@
       "context": "Its central estimate puts the global average temperature at 1.70°C above the 1850-1900 baseline, with a plausible range of 1.58°C to 1.82°C.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "合理的；可信的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "plausible"
     },
     {
       "id": "mxulpbldssoe",
@@ -7722,9 +7723,10 @@
       "context": "On December 10, Britain's Met Office stated that 2027 is very likely to be the warmest year since records began, and probably by a wide margin.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "大幅地；明顯地",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "by a wide margin"
     }
   ]
 }
