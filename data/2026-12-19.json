@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "cd-sales-gen-z-physical-music-revival",
+      "story_date": "2026-12-18",
+      "title": "Why Gen Z Is Buying CDs Again",
+      "title_zh": "為什麼Z世代又開始買CD了",
+      "paragraphs": [
+        "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people. According to a midyear report from the analytics firm Luminate, CD sales in the United States rose 16 percent in the first half of 2026 compared with a year earlier, reaching 16.3 million units. Roughly half of Gen Z buyers said that nostalgia influenced their decision to buy.",
+        "The trend is visible in shops, too. In August, the British retailer John Lewis reported that searches for CD players on its website jumped 96 percent in a single month. The company linked the surge to young people's affection for the early 2000s and their wish to disconnect from the internet. Mark Burgess, who owns Flashback Records in London, told CNBC in October that he has noticed more CD buyers, especially customers aged 20 to 30. A new CD costs about a third as much as a new vinyl record, he said.",
+        "Money and trust also play a role. Burgess believes that Gen Z has a greater mistrust of streaming services, set against a backdrop of rising prices and fewer available titles. With a physical copy, listeners keep the music for good, and nobody can remove it or raise its price later. Karen Emanuel, chief executive of Key Production Group, added that artists earn a larger share of profits from physical sales than from streaming. \"If you want to support somebody, buying something physical is better than streaming it all the time,\" she said.",
+        "Screen time is another reason. A 2025 survey by Key Production Group found that 71 percent of Gen Z and 75 percent of millennials choose physical music to reduce the time they spend on screens. The article ties this to a growing number of young adults who are quitting social media in 2026 because of unease about loneliness and mental health. For the backers of the revival, the appeal is simple: owning your music and spending a little less time looking at a phone."
+      ],
+      "paragraphs_zh": [
+        "光碟片曾被視為九〇年代的過時產物，如今卻在年輕人之間捲土重來。根據分析公司 Luminate 的年中報告，美國 2026 年上半年的 CD 銷量比去年同期成長 16%，達到 1,630 萬張。大約一半的 Z 世代買家表示，懷舊情懷影響了他們的購買決定。",
+        "這股趨勢在店裡也看得到。英國零售商 John Lewis 在 8 月表示，其網站上搜尋 CD 播放器的次數在一個月內暴增 96%。該公司認為，這波熱潮與年輕人對 2000 年代初期的喜愛，以及想要擺脫網路連線的心態有關。倫敦 Flashback Records 唱片行的老闆馬克．伯吉斯（Mark Burgess）在 10 月告訴 CNBC，他注意到買 CD 的人變多了，尤其是 20 到 30 歲的顧客。他說，一張新的 CD 價格大約只有一張新黑膠唱片的三分之一。",
+        "金錢與信任也是原因之一。伯吉斯認為，在價格上漲、可聽曲目變少的背景下，Z 世代對串流平台更加不信任。擁有實體專輯，聽眾就能永久保有音樂，也沒有人能把它下架或日後漲價。Key Production Group 的執行長卡倫．艾曼紐（Karen Emanuel）補充說，藝術家從實體銷售中拿到的利潤比例，高於串流。她說：「如果你想支持某個人，買實體專輯比一直用串流聽更好。」",
+        "減少螢幕時間是另一個原因。Key Production Group 在 2025 年的一項調查發現，71% 的 Z 世代與 75% 的千禧世代選擇聽實體音樂，以減少看螢幕的時間。文章指出，這與 2026 年愈來愈多年輕人因擔心孤獨感與心理健康而退出社群媒體有關。對這波復興的支持者來說，吸引力很簡單：擁有自己的音樂，並且少花一點時間盯著手機。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "relic",
+          "pos": "n.",
+          "zh": "遺物；過時的東西",
+          "match": "relic",
+          "example": "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people."
+        },
+        {
+          "word": "comeback",
+          "pos": "n.",
+          "zh": "捲土重來；東山再起",
+          "match": "comeback",
+          "example": "Compact discs, once dismissed as a relic of the 1990s, are making a comeback among young people."
+        },
+        {
+          "word": "nostalgia",
+          "pos": "n.",
+          "zh": "懷舊",
+          "match": "nostalgia",
+          "example": "Roughly half of Gen Z buyers said that nostalgia influenced their decision to buy."
+        },
+        {
+          "word": "retailer",
+          "pos": "n.",
+          "zh": "零售商",
+          "match": "retailer",
+          "example": "In August, the British retailer John Lewis reported that searches for CD players on its website jumped 96 percent in a single month."
+        },
+        {
+          "word": "surge",
+          "pos": "n.",
+          "zh": "激增；暴漲",
+          "match": "surge",
+          "example": "The company linked the surge to young people's affection for the early 2000s and their wish to disconnect from the internet."
+        },
+        {
+          "word": "disconnect",
+          "pos": "v.",
+          "zh": "斷開連線；脫離",
+          "match": "disconnect",
+          "example": "The company linked the surge to young people's affection for the early 2000s and their wish to disconnect from the internet."
+        },
+        {
+          "word": "mistrust",
+          "pos": "n.",
+          "zh": "不信任",
+          "match": "mistrust",
+          "example": "Burgess believes that Gen Z has a greater mistrust of streaming services, set against a backdrop of rising prices and fewer available titles."
+        },
+        {
+          "word": "profit",
+          "pos": "n.",
+          "zh": "利潤",
+          "match": "profits",
+          "example": "Karen Emanuel, chief executive of Key Production Group, added that artists earn a larger share of profits from physical sales than from streaming."
+        },
+        {
+          "word": "quit",
+          "pos": "v.",
+          "zh": "退出；戒掉",
+          "match": "quitting",
+          "example": "The article ties this to a growing number of young adults who are quitting social media in 2026 because of unease about loneliness and mental health."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5kpr7pwcgv",
+          "word": "backdrop",
+          "match": "backdrop",
+          "zh": "背景",
+          "kind": "review"
+        },
+        {
+          "id": "mx5km5y8jav1",
+          "word": "unease",
+          "match": "unease",
+          "zh": "不安；憂慮",
+          "kind": "review"
+        },
+        {
+          "id": "mxbcvzlj67vp",
+          "word": "backer",
+          "match": "backers",
+          "zh": "支持者",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "taipei-marathon-record-foreign-runners",
+      "story_date": "2026-12-18",
+      "title": "Taipei Marathon Draws a Record Number of Foreign Runners",
+      "title_zh": "台北馬拉松外籍跑者人數創新高",
+      "paragraphs": [
+        "The Taipei Marathon will start early on Sunday, December 20, at Taipei City Hall Plaza. This year's race, which includes full and half marathon events, holds a World Athletics Gold Label, the second-highest rating in the organization's system for road races, below only the Platinum Label. A record 5,309 foreign runners have registered, and about 28,000 people from 58 countries are expected to compete.",
+        "The race is run by the Taipei City government together with the Chinese Taipei Athletics Association and the Chinese Taipei Road Running Association. Among the elite runners, Kenya's Bethwel Kibet Chumba is returning to defend his men's title and to challenge the course record. In the women's race, Kenya's Winfridah Moraa Moseti is one of the contenders.",
+        "Local fans will be watching two Taiwanese men closely. Chou Ting-yin, nicknamed \"Indy,\" leads the domestic field after running 2:19:56 at the Berlin Marathon in September, his personal best. His main challenger is Shih Yu-tso, who is defending his Taiwanese title. At last year's Taipei Marathon, Shih's time was 2:22:59, and his main goal this time is to improve on it.",
+        "Among the women, Lisa Ries, who won the domestic women's title at the 2026 New Taipei City Wan Jin Shi Marathon, will face Chang Chih-hsuan, Hsieh Chien-ho and other top runners. The weather could be the wild card. Because of a cold air mass, runners may have to brace for a chilly morning, but Shih is not worried. \"Cool weather is more favorable for marathon running,\" he said."
+      ],
+      "paragraphs_zh": [
+        "台北馬拉松將於 12 月 20 日星期日清晨在台北市政府廣場起跑。今年的賽事包含全程與半程馬拉松，獲得世界田徑金標籤認證，這是該組織路跑賽事分級中的第二高等級，僅次於白金標籤。今年有創紀錄的 5,309 名外籍跑者報名，預計來自 58 個國家、約 2 萬 8 千人參賽。",
+        "賽事由台北市政府與中華民國田徑協會及中華民國路跑協會共同主辦。在菁英選手中，肯亞的貝特威爾．基比特．秋巴（Bethwel Kibet Chumba）將回來衛冕男子組冠軍，並挑戰大會紀錄。女子組方面，肯亞的溫妮弗里達．莫拉．莫塞蒂（Winfridah Moraa Moseti）是奪冠熱門之一。",
+        "本地球迷將密切關注兩位台灣男選手。綽號「Indy」的周庭印在 9 月的柏林馬拉松跑出 2 小時 19 分 56 秒的個人最佳成績，領先國內選手群。他的主要挑戰者是施育佐，他正在衛冕台灣男子組冠軍。在去年的台北馬拉松，施育佐的成績是 2 小時 22 分 59 秒，他這次的主要目標是突破這個成績。",
+        "女子組方面，在 2026 年新北市萬金石馬拉松奪得國內女子組冠軍的雷理莎，將與張芷瑄、謝千鶴等頂尖跑者較勁。天氣可能是變數。由於冷氣團來襲，跑者可能得為寒冷的早晨做好準備，但施育佐並不擔心。他說：「涼爽的天氣對跑馬拉松更有利。」"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sports/202612180016"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "register",
+          "pos": "v.",
+          "zh": "報名；登記",
+          "match": "registered",
+          "example": "A record 5,309 foreign runners have registered, and about 28,000 people from 58 countries are expected to compete."
+        },
+        {
+          "word": "elite",
+          "pos": "adj.",
+          "zh": "菁英的；頂尖的",
+          "match": "elite",
+          "example": "Among the elite runners, Kenya's Bethwel Kibet Chumba is returning to defend his men's title and to challenge the course record."
+        },
+        {
+          "word": "defend",
+          "pos": "v.",
+          "zh": "衛冕；防守",
+          "match": "defend",
+          "example": "Among the elite runners, Kenya's Bethwel Kibet Chumba is returning to defend his men's title and to challenge the course record."
+        },
+        {
+          "word": "course record",
+          "pos": "phr.",
+          "zh": "賽道紀錄",
+          "match": "course record",
+          "example": "Among the elite runners, Kenya's Bethwel Kibet Chumba is returning to defend his men's title and to challenge the course record."
+        },
+        {
+          "word": "contender",
+          "pos": "n.",
+          "zh": "競爭者；奪冠熱門",
+          "match": "contenders",
+          "example": "In the women's race, Kenya's Winfridah Moraa Moseti is one of the contenders."
+        },
+        {
+          "word": "domestic",
+          "pos": "adj.",
+          "zh": "國內的",
+          "match": "domestic",
+          "example": "Chou Ting-yin, nicknamed \"Indy,\" leads the domestic field after running 2:19:56 at the Berlin Marathon in September, his personal best."
+        },
+        {
+          "word": "personal best",
+          "pos": "phr.",
+          "zh": "個人最佳成績",
+          "match": "personal best",
+          "example": "Chou Ting-yin, nicknamed \"Indy,\" leads the domestic field after running 2:19:56 at the Berlin Marathon in September, his personal best."
+        },
+        {
+          "word": "challenger",
+          "pos": "n.",
+          "zh": "挑戰者",
+          "match": "challenger",
+          "example": "His main challenger is Shih Yu-tso, who is defending his Taiwanese title."
+        },
+        {
+          "word": "favorable",
+          "pos": "adj.",
+          "zh": "有利的",
+          "match": "favorable",
+          "example": "\"Cool weather is more favorable for marathon running,\" he said."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5l1a5185oq",
+          "word": "wild card",
+          "match": "wild card",
+          "zh": "變數；不確定因素",
+          "kind": "review"
+        },
+        {
+          "id": "mx5kxx9bc2a8",
+          "word": "brace for",
+          "match": "brace for",
+          "zh": "為…做好準備",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Environment",
+      "topic": "met-office-2027-hottest-year-el-nino",
+      "story_date": "2026-12-10",
+      "title": "Forecasters Warn That 2027 Will Probably Set a Heat Record",
+      "title_zh": "預報：2027年恐創下高溫紀錄",
+      "paragraphs": [
+        "The world has barely absorbed the heat of 2024, yet forecasters now say the next record is almost upon it. On December 10, Britain's Met Office stated that 2027 is very likely to be the warmest year since records began, and probably by a wide margin. Its central estimate puts the global average temperature at 1.70°C above the 1850-1900 baseline, with a plausible range of 1.58°C to 1.82°C. The previous high, set in 2024, was 1.55°C.",
+        "The main driver is El Niño, a periodic warming of the tropical Pacific that releases vast amounts of stored heat into the atmosphere. Adam Scaife, who leads the Met Office's forecasting team, described the current event as the most powerful ever observed; in August the agency had already warned that it could become the strongest in more than a century. Because the oceans respond slowly, the effect on global temperatures usually peaks the year after the event, which is why attention has shifted to 2027. As a rule of thumb, each degree of El Niño can add up to 0.1°C to the following year's global mean.",
+        "Yet it would be a mistake to blame the Pacific alone. The Met Office stresses that the El Niño effect is temporary and small compared with the steady warming caused by greenhouse gases, which trap heat near the surface. Even if El Niño were stripped out, 2027 would still rank among the warmest years on record. The figures should therefore dispel any hope that a passing climate cycle explains the trend.",
+        "For governments, the message is uncomfortable. Temperatures are set to hover well above the 1.5°C threshold that the Paris Agreement treats as its aspirational limit, although a single year above it does not by itself mean the long-term goal has been lost. What matters is the trajectory, and that depends on how quickly emissions fall."
+      ],
+      "paragraphs_zh": [
+        "全球才剛消化 2024 年的高溫，預報人員現在卻表示，下一個紀錄即將到來。英國氣象局（Met Office）在 12 月 10 日表示，2027 年極有可能成為有紀錄以來最溫暖的一年，而且很可能大幅刷新紀錄。其中位估計值顯示，全球平均氣溫將比 1850 至 1900 年的基準高出 1.70°C，合理範圍為 1.58°C 至 1.82°C。先前的最高紀錄是 2024 年的 1.55°C。",
+        "主要推手是聖嬰現象（El Niño），這是熱帶太平洋週期性的增暖現象，會把大量儲存的熱量釋放到大氣中。氣象局預報團隊負責人亞當．斯凱夫（Adam Scaife）形容，這次事件是有觀測紀錄以來最強的一次；該機構在 8 月就已警告，它可能成為一個多世紀以來最強的一次。由於海洋反應緩慢，聖嬰現象對全球氣溫的影響通常在事件發生後的隔年達到高峰，這也是為什麼關注焦點已轉向 2027 年。依經驗法則，聖嬰現象每增強一度，最多可讓隔年的全球平均氣溫上升 0.1°C。",
+        "然而，只怪罪太平洋是錯誤的。氣象局強調，聖嬰效應是暫時的，與溫室氣體造成的持續暖化相比影響很小，而溫室氣體會把熱量困在地表附近。即使排除聖嬰現象，2027 年仍會名列有紀錄以來最溫暖的年份之一。因此，這些數據應該能打消一種期望，即認為只是短暫的氣候週期造成了這個趨勢。",
+        "對各國政府來說，這個訊息令人不安。氣溫預計將在遠高於 1.5°C 門檻的水準徘徊，《巴黎協定》將該數字視為期望達成的限制，不過單一年份超過它，並不代表長期目標就此落空。重要的是整體走向，而這取決於排放量減少的速度有多快。"
+      ],
+      "sources": [
+        {
+          "name": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+        },
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-10/2027-set-to-be-hottest-year-on-record-says-met-office"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "by a wide margin",
+          "pos": "phr.",
+          "zh": "大幅度地",
+          "match": "by a wide margin",
+          "example": "On December 10, Britain's Met Office stated that 2027 is very likely to be the warmest year since records began, and probably by a wide margin."
+        },
+        {
+          "word": "baseline",
+          "pos": "n.",
+          "zh": "基準線",
+          "match": "baseline",
+          "example": "Its central estimate puts the global average temperature at 1.70°C above the 1850-1900 baseline, with a plausible range of 1.58°C to 1.82°C."
+        },
+        {
+          "word": "plausible",
+          "pos": "adj.",
+          "zh": "合理的；可信的",
+          "match": "plausible",
+          "example": "Its central estimate puts the global average temperature at 1.70°C above the 1850-1900 baseline, with a plausible range of 1.58°C to 1.82°C."
+        },
+        {
+          "word": "periodic",
+          "pos": "adj.",
+          "zh": "週期性的",
+          "match": "periodic",
+          "example": "The main driver is El Niño, a periodic warming of the tropical Pacific that releases vast amounts of stored heat into the atmosphere."
+        },
+        {
+          "word": "rule of thumb",
+          "pos": "phr.",
+          "zh": "經驗法則",
+          "match": "rule of thumb",
+          "example": "As a rule of thumb, each degree of El Niño can add up to 0.1°C to the following year's global mean."
+        },
+        {
+          "word": "stress",
+          "pos": "v.",
+          "zh": "強調",
+          "match": "stresses",
+          "example": "The Met Office stresses that the El Niño effect is temporary and small compared with the steady warming caused by greenhouse gases, which trap heat near the surface."
+        },
+        {
+          "word": "strip out",
+          "pos": "phr.",
+          "zh": "剔除；排除",
+          "match": "stripped out",
+          "example": "Even if El Niño were stripped out, 2027 would still rank among the warmest years on record."
+        },
+        {
+          "word": "uncomfortable",
+          "pos": "adj.",
+          "zh": "令人不安的",
+          "match": "uncomfortable",
+          "example": "For governments, the message is uncomfortable."
+        },
+        {
+          "word": "aspirational",
+          "pos": "adj.",
+          "zh": "期望達成的；有抱負的",
+          "match": "aspirational",
+          "example": "Temperatures are set to hover well above the 1.5°C threshold that the Paris Agreement treats as its aspirational limit, although a single year above it does not by itself mean the long-term goal has been lost."
+        },
+        {
+          "word": "trajectory",
+          "pos": "n.",
+          "zh": "軌跡；走向",
+          "match": "trajectory",
+          "example": "What matters is the trajectory, and that depends on how quickly emissions fall."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5kz1z1hjbj",
+          "word": "hover",
+          "match": "hover",
+          "zh": "徘徊；維持在附近",
+          "kind": "review"
+        },
+        {
+          "id": "mx5klv7n6yjr",
+          "word": "dispel",
+          "match": "dispel",
+          "zh": "消除；驅散",
+          "kind": "review"
+        },
+        {
+          "id": "mxbcxux6yk44",
+          "word": "trap",
+          "match": "trap",
+          "zh": "困住（熱量）",
+          "kind": "review"
+        },
+        {
+          "id": "mxe6ersc6v2z",
+          "word": "atmosphere",
+          "match": "atmosphere",
+          "zh": "大氣層",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxe3h7zy1li9",
+      "word": "resume",
+      "pos": "v.",
+      "zh": "恢復；重新開始",
+      "match": "resume",
+      "example": "Trade talks are expected to resume next month after a short break.",
+      "example_zh": "貿易談判預計在短暫休會後於下個月恢復。",
+      "context": "Former Tesla executive Jon McNeill said the talks could resume in about six months, since both companies are investing heavily in artificial intelligence.",
+      "source": "2026-12-08#1"
+    },
+    {
+      "id": "mx5jmyo3j9n5",
+      "word": "brutal",
+      "pos": "adj.",
+      "zh": "殘酷的；嚴酷的",
+      "match": "brutal",
+      "example": "The company's brutal winter forced it to close several stores.",
+      "example_zh": "這家公司度過了嚴酷的冬天，被迫關閉數家門市。",
+      "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jn49oirmo",
+      "word": "aggression",
+      "pos": "n.",
+      "zh": "侵略；攻擊性",
+      "match": "aggression",
+      "example": "The government condemned the act of aggression against its neighbor.",
+      "example_zh": "政府譴責這起針對鄰國的侵略行為。",
+      "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jrtiim8vm",
+      "word": "pull in",
+      "pos": "phr.",
+      "zh": "被捲入；遭牽連",
+      "match": "pulled in",
+      "example": "Several small suppliers were pulled in when the larger firm collapsed.",
+      "example_zh": "大公司倒閉時，幾家小供應商也被牽連其中。",
+      "context": "It began in late February, when the United States and Israel attacked Iran, and Gulf countries have been pulled in since then.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jxq4tynx1",
+      "word": "doping",
+      "pos": "n.",
+      "zh": "禁藥使用",
+      "match": "doping",
+      "example": "The athlete denied any doping and asked for a second test.",
+      "example_zh": "這位運動員否認使用禁藥，並要求再次檢驗。",
+      "context": "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5jz7m0y5iq",
+      "word": "stimulant",
+      "pos": "n.",
+      "zh": "興奮劑；刺激物",
+      "match": "stimulant",
+      "example": "Coffee is the most common stimulant in the office.",
+      "example_zh": "咖啡是辦公室裡最常見的提神物。",
+      "context": "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5k0sdravz1",
+      "word": "provisional",
+      "pos": "adj.",
+      "zh": "暫時的；臨時的",
+      "match": "provisional",
+      "example": "The two sides signed a provisional agreement while talks continued.",
+      "example_zh": "在談判持續進行期間，雙方簽署了一份臨時協議。",
+      "context": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5klm44b5ls",
+      "word": "claw back",
+      "pos": "phr.",
+      "zh": "挽回；奪回",
+      "match": "clawed back",
+      "example": "The retailer clawed back part of its losses in the holiday season.",
+      "example_zh": "這家零售商在假期旺季挽回了一部分損失。",
+      "context": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5krebuecey",
+      "word": "Treasury",
+      "pos": "n.",
+      "zh": "美國公債；財政部",
+      "match": "Treasury",
+      "example": "Investors moved money into Treasury bonds as stocks fell.",
+      "example_zh": "隨著股市下跌，投資人把資金轉進美國公債。",
+      "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5pi54yyfj4",
+      "word": "republic",
+      "pos": "n.",
+      "zh": "共和國",
+      "match": "republic",
+      "example": "The country became a republic after the monarchy was abolished.",
+      "example_zh": "君主制廢除後，該國成為共和國。",
+      "context": "Taiwan's Centers for Disease Control said on Tuesday that it will extend temporary border controls on the Democratic Republic of the Congo for another 90 days, until February 26, 2027.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx5pj81w636k",
+      "word": "fatality rate",
+      "pos": "phr.",
+      "zh": "致死率",
+      "match": "fatality rate",
+      "example": "Doctors said the fatality rate dropped after the new treatment began.",
+      "example_zh": "醫師表示，新療法開始後致死率下降了。",
+      "context": "More than 11,000 cases have been reported, and more than 5,000 people have died, so the fatality rate is close to 50 percent.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx5tk2q6kjai",
+      "word": "plot",
+      "pos": "n.",
+      "zh": "情節；劇情",
+      "match": "plot",
+      "example": "The film's plot is simple, but the acting is excellent.",
+      "example_zh": "這部電影的劇情簡單，但演技出色。",
+      "context": "Netflix's new drama The Altruists, released on November 19, has set off an argument that has little to do with its plot.",
+      "source": "2026-11-25#2"
+    },
+    {
+      "id": "mx5tkp6f2k9x",
+      "word": "portray",
+      "pos": "v.",
+      "zh": "描繪；刻畫",
+      "match": "portrays",
+      "example": "The documentary portrays the CEO as a careful leader.",
+      "example_zh": "這部紀錄片把執行長刻畫成一位謹慎的領導者。",
+      "context": "The eight-episode series retells the collapse of the crypto exchange FTX, and several well-known figures in the crypto world are unhappy with the way it portrays them.",
+      "source": "2026-11-25#2"
+    },
+    {
+      "id": "mxbcxaopylxx",
+      "word": "mate",
+      "pos": "n.",
+      "zh": "配偶；伴侶",
+      "match": "mates",
+      "example": "Many birds travel thousands of kilometers to find mates.",
+      "example_zh": "許多鳥類會遷徙數千公里去尋找配偶。",
+      "context": "Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way.",
+      "source": "2026-12-06#1"
+    },
+    {
+      "id": "mxbczjtfo4y9",
+      "word": "mammal",
+      "pos": "n.",
+      "zh": "哺乳動物",
+      "match": "mammal",
+      "example": "The whale is the largest mammal on Earth.",
+      "example_zh": "鯨魚是地球上最大的哺乳動物。",
+      "context": "In November, it captured a lone coyote that is believed to be the first mammal to cross the bridge.",
+      "source": "2026-12-06#1"
+    },
+    {
+      "id": "mxbd0shtno5q",
+      "word": "shield",
+      "pos": "v.",
+      "zh": "保護；遮蔽",
+      "match": "shield",
+      "example": "The new policy aims to shield small businesses from sudden price rises.",
+      "example_zh": "這項新政策旨在保護小型企業免受價格突然上漲的衝擊。",
+      "context": "Wildlife experts say such bridges work best when they are covered with native plants and shielded from noise and light.",
+      "source": "2026-12-06#1"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "預訂餐廳座位",
+      "scenario_zh": "你想在週五晚上和朋友聚餐，打電話到一家餐廳訂位，接電話的是餐廳櫃檯人員。",
+      "role": "Restaurant host",
+      "opener": "Good afternoon, Bella's Kitchen. How can I help you today?",
+      "hints": [
+        "I'd like to book a table for ...",
+        "Do you have anything at ...?",
+        "Could we sit near the window?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "在車站問路",
+      "scenario_zh": "你在陌生城市的火車站，想前往機場，向站務人員詢問該搭哪一班車。",
+      "role": "Station staff",
+      "opener": "Hello, you look a little lost. Where are you trying to go?",
+      "hints": [
+        "How do I get to ...?",
+        "Which platform ...?",
+        "How long does it take?"
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "你還會聽實體音樂嗎",
+      "scenario_zh": "朋友看到一篇Z世代重新買CD的報導，好奇地問你平常怎麼聽音樂，也想知道你對實體專輯的看法。",
+      "role": "Friend",
+      "opener": "Did you see that story about young people buying CDs again? How do you usually listen to music?",
+      "hints": [
+        "I usually listen to music on ...",
+        "I think CDs are ...",
+        "One reason I'd buy a CD is ..."
+      ],
+      "article": 1
+    }
+  ]
+}

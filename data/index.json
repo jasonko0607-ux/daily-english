@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-19",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Culture",
+        "topic": "cd-sales-gen-z-physical-music-revival",
+        "title": "Why Gen Z Is Buying CDs Again",
+        "title_zh": "為什麼Z世代又開始買CD了"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "taipei-marathon-record-foreign-runners",
+        "title": "Taipei Marathon Draws a Record Number of Foreign Runners",
+        "title_zh": "台北馬拉松外籍跑者人數創新高"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Environment",
+        "topic": "met-office-2027-hottest-year-el-nino",
+        "title": "Forecasters Warn That 2027 Will Probably Set a Heat Record",
+        "title_zh": "預報：2027年恐創下高溫紀錄"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "reviews": 25,
     "articles": [
