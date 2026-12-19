@@ -7778,9 +7778,10 @@
       "context": "Even if El Niño were stripped out, 2027 would still rank among the warmest years on record.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "剔除；去除",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "strip out"
     }
   ]
 }
