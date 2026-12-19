@@ -7657,9 +7657,10 @@
       "context": "Burgess believes that Gen Z has a greater mistrust of streaming services, set against a backdrop of rising prices and fewer available titles.",
       "article": "2026-12-19#1",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "不信任；懷疑",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mistrust"
     }
   ]
 }
