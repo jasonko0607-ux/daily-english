@@ -1469,7 +1469,15 @@
         "2026-12-12"
       ],
       "base": "trajectory",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-19",
+          "context": "What matters is the trajectory, and that depends on how quickly emissions fall.",
+          "article": "2026-12-19#3"
+        }
+      ],
+      "cycle_start": "2026-12-19"
     },
     {
       "id": "mwry10bbm52f",
