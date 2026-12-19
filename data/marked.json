@@ -7782,6 +7782,16 @@
       "pos": "phr.",
       "reviews": [],
       "base": "strip out"
+    },
+    {
+      "id": "mxum4aipqkhh",
+      "word": "aspirational",
+      "context": "Temperatures are set to hover well above the 1.5°C threshold that the Paris Agreement treats as its aspirational limit, although a single year above it does not by itself mean the long-term goal has been lost.",
+      "article": "2026-12-19#3",
+      "marked_at": "2026-12-19",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
