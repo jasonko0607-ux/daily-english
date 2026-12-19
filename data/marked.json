@@ -7756,9 +7756,10 @@
       "context": "As a rule of thumb, each degree of El Niño can add up to 0.1°C to the following year's global mean.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "經驗法則；大致的原則",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "rule of thumb"
     },
     {
       "id": "mxulzcvcbcsd",
@@ -7766,9 +7767,10 @@
       "context": "As a rule of thumb, each degree of El Niño can add up to 0.1°C to the following year's global mean.",
       "article": "2026-12-19#3",
       "marked_at": "2026-12-19",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "平均值；均值",
+      "pos": "n.",
+      "reviews": [],
+      "base": "mean"
     }
   ]
 }
