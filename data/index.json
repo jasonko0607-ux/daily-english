@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-20",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "star-of-bethlehem-mit-orbit-simulation-study",
+        "title": "Physicist Finds No Natural Object That Could Explain the Star of Bethlehem",
+        "title_zh": "物理學家：找不到任何自然天體能解釋伯利恆之星"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "saxony-taiwan-hub-letter-of-intent",
+        "title": "Germany's Saxony Plans a \"Taiwan-Hub\" to Attract Taiwanese Firms",
+        "title_zh": "德國薩克森邦擬設「台灣中心」吸引台灣企業"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "smr-nuclear-reactors-uk-china-us-race",
+        "title": "The Nuclear Industry Bets on Smaller Reactors to Feed the AI Boom",
+        "title_zh": "核能業押注小型反應爐，為AI熱潮供電"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "reviews": 25,
     "articles": [

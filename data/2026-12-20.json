@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-20",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "star-of-bethlehem-mit-orbit-simulation-study",
+      "story_date": "2026-12-17",
+      "title": "Physicist Finds No Natural Object That Could Explain the Star of Bethlehem",
+      "title_zh": "物理學家：找不到任何自然天體能解釋伯利恆之星",
+      "paragraphs": [
+        "Every December, nativity scenes around the world show a bright star hanging over the stable in Bethlehem. For centuries, astronomers and historians have asked a simple question: what was the Gospel of Matthew describing? A new study suggests the answer may be nothing in the sky at all.",
+        "The paper, published this week in the journal npj Heritage Science, was written by Aaron Adair, a physicist affiliated with MIT. Instead of arguing over ancient texts, he built a computer model. He simulated about 529 million possible orbits for objects that could have been visible between 12 and 1 BCE, and he also tested close flybys and interstellar objects. It was a sweeping search, far larger than earlier attempts.",
+        "To pass the test, an object had to meet the demands of the story. It needed to stay visible, move ahead of the travelling Magi along the road from Jerusalem to Bethlehem, and then appear to stop over the town. According to the study, none of the simulated objects did all of this. The data contained no comparable object. Because celestial bodies are always in motion, the only possible mechanism would be a fast comet passing very close to Earth.",
+        "Adair also points to language. He says the words Matthew uses for the star's movement never appear in that sense in ancient Greek astronomy, but they are exactly the vocabulary of ancient stories about divine guiding lights. His conclusion is that the star is better understood as a legendary narrative than as a physical event.",
+        "Not everyone agrees. Other specialists have criticised the study for reading the ancient text too literally. Even so, the research has started a fresh round of debate, and it shows how modern computing can be used to test old stories in new ways."
+      ],
+      "paragraphs_zh": [
+        "每年十二月，世界各地的耶穌誕生場景都會呈現一顆明亮的星星懸在伯利恆的馬廄上方。幾個世紀以來，天文學家和歷史學家一直在問一個簡單的問題：《馬太福音》描述的究竟是什麼？一項新研究指出，答案可能根本不在天空中。",
+        "這篇上週發表於《npj Heritage Science》期刊的論文，作者是隸屬麻省理工學院的物理學家亞倫·阿代爾（Aaron Adair）。他沒有爭論古代文獻，而是建立了一套電腦模型。他模擬了約五億兩千九百萬條可能的軌道，涵蓋西元前12年至前1年間可能看得見的天體，同時也測試了近距離掠過的天體和星際天體。這是一次大規模的搜尋，遠比先前的嘗試龐大。",
+        "要通過測試，天體必須符合故事的要求：它得持續可見，沿著從耶路撒冷到伯利恆的道路在東方三博士前方移動，然後看起來停在城鎮上空。根據研究，沒有任何一個模擬天體能完全做到。資料中找不到可相比的天體。由於天體總是在運動，唯一可能的途徑就是一顆非常靠近地球、快速掠過的彗星。",
+        "阿代爾也點出語言的問題。他說，馬太用來描述那顆星移動的詞彙，在古希臘天文學中從未以那樣的意思出現，卻正是古代關於神聖引導之光的故事所用的語彙。他的結論是，這顆星與其說是實際的天文事件，不如說是傳說中的敘事。",
+        "並非人人都同意。其他專家批評這項研究對古代文本的解讀過於字面。即便如此，這項研究仍引發了新一輪的討論，也顯示現代運算能以新方式檢驗古老的故事。"
+      ],
+      "sources": [
+        {
+          "name": "Popular Science",
+          "url": "https://www.popsci.com/science/christmas-star-of-bethlehem-astronomy-explanation/"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/was-the-star-of-bethlehem-real-a-physicist-rules-out-popular-astronomical-explanations/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nativity scene",
+          "pos": "n.",
+          "zh": "耶穌誕生場景",
+          "match": "nativity scenes",
+          "example": "Every December, nativity scenes around the world show a bright star hanging over the stable in Bethlehem."
+        },
+        {
+          "word": "affiliated with",
+          "pos": "phr.",
+          "zh": "隸屬於",
+          "match": "affiliated with",
+          "example": "The paper, published this week in the journal npj Heritage Science, was written by Aaron Adair, a physicist affiliated with MIT."
+        },
+        {
+          "word": "simulate",
+          "pos": "v.",
+          "zh": "模擬",
+          "match": "simulated",
+          "example": "He simulated about 529 million possible orbits for objects that could have been visible between 12 and 1 BCE, and he also tested close flybys and interstellar objects."
+        },
+        {
+          "word": "orbit",
+          "pos": "n.",
+          "zh": "軌道",
+          "match": "orbits",
+          "example": "He simulated about 529 million possible orbits for objects that could have been visible between 12 and 1 BCE, and he also tested close flybys and interstellar objects."
+        },
+        {
+          "word": "flyby",
+          "pos": "n.",
+          "zh": "近距離掠過",
+          "match": "flybys",
+          "example": "He simulated about 529 million possible orbits for objects that could have been visible between 12 and 1 BCE, and he also tested close flybys and interstellar objects."
+        },
+        {
+          "word": "interstellar",
+          "pos": "adj.",
+          "zh": "星際的",
+          "match": "interstellar",
+          "example": "He simulated about 529 million possible orbits for objects that could have been visible between 12 and 1 BCE, and he also tested close flybys and interstellar objects."
+        },
+        {
+          "word": "celestial",
+          "pos": "adj.",
+          "zh": "天體的",
+          "match": "celestial",
+          "example": "Because celestial bodies are always in motion, the only possible mechanism would be a fast comet passing very close to Earth."
+        },
+        {
+          "word": "vocabulary",
+          "pos": "n.",
+          "zh": "詞彙；語彙",
+          "match": "vocabulary",
+          "example": "He says the words Matthew uses for the star's movement never appear in that sense in ancient Greek astronomy, but they are exactly the vocabulary of ancient stories about divine guiding lights."
+        },
+        {
+          "word": "divine",
+          "pos": "adj.",
+          "zh": "神聖的",
+          "match": "divine",
+          "example": "He says the words Matthew uses for the star's movement never appear in that sense in ancient Greek astronomy, but they are exactly the vocabulary of ancient stories about divine guiding lights."
+        },
+        {
+          "word": "legendary",
+          "pos": "adj.",
+          "zh": "傳說中的",
+          "match": "legendary",
+          "example": "His conclusion is that the star is better understood as a legendary narrative than as a physical event."
+        },
+        {
+          "word": "narrative",
+          "pos": "n.",
+          "zh": "敘事",
+          "match": "narrative",
+          "example": "His conclusion is that the star is better understood as a legendary narrative than as a physical event."
+        },
+        {
+          "word": "criticise",
+          "pos": "v.",
+          "zh": "批評",
+          "match": "criticised",
+          "example": "Other specialists have criticised the study for reading the ancient text too literally."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxbdm04gkfoh",
+          "word": "sweeping",
+          "match": "sweeping",
+          "zh": "大規模的；全面的",
+          "kind": "review"
+        },
+        {
+          "id": "mxao47p0g2pz",
+          "word": "comparable",
+          "match": "comparable",
+          "zh": "可相比的",
+          "kind": "review"
+        },
+        {
+          "id": "mxao7e4oaa81",
+          "word": "mechanism",
+          "match": "mechanism",
+          "zh": "途徑；機制",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "saxony-taiwan-hub-letter-of-intent",
+      "story_date": "2026-12-19",
+      "title": "Germany's Saxony Plans a \"Taiwan-Hub\" to Attract Taiwanese Firms",
+      "title_zh": "德國薩克森邦擬設「台灣中心」吸引台灣企業",
+      "paragraphs": [
+        "Germany's eastern state of Saxony wants to become the most popular destination in Germany for Taiwanese companies. On Friday, 21 institutions with links to Taiwan signed a letter of intent to create a \"Taiwan-Hub,\" according to the Central News Agency.",
+        "The signers include the city governments of Dresden, Leipzig and Chemnitz, TU Dresden, Fraunhofer research institutes, the industry group Silicon Saxony and the Taiwan Business Association in Dresden. They plan to attract Taiwanese firms, help Saxon companies enter the Taiwan market, strengthen research cooperation and bring in Taiwanese professionals, trainees and students. They also want to help Taiwanese residents adapt to local life more quickly through cultural and social exchange.",
+        "The hub builds on semiconductor cooperation. The European Semiconductor Manufacturing Company, a joint venture of TSMC, Bosch, Infineon and NXP, is investing more than 10 billion euros in a wafer factory in Dresden. Mass production is due to start in 2027, and the project is expected to create up to 2,000 direct jobs. Saxony's economy minister, Dirk Panter, said Taiwan became an important partner after TSMC decided to form the venture.",
+        "The numbers show how close the ties already are. Saxon exports to Taiwan reached 1.74 billion euros in 2025, making Taiwan the state's 11th-largest export market, and local universities, research institutions and companies have about 65 cooperation arrangements with Taiwanese partners. The Taiwan Desk, a coordinating network launched in July, held its official launch meeting on November 2. Because chip factories need a skilled workforce, the plan's focus on trainees and students is an important part of the project."
+      ],
+      "paragraphs_zh": [
+        "德國東部的薩克森邦希望成為德國最受台灣企業歡迎的落腳地。根據中央社報導，週五有21個與台灣有關聯的機構簽署意向書，要成立「台灣中心」（Taiwan-Hub）。",
+        "簽署單位包括德勒斯登、萊比錫和開姆尼茲的市政府、德勒斯登工業大學、弗勞恩霍夫研究所、產業團體「矽薩克森」，以及德勒斯登台灣商會。他們計畫吸引台灣企業，協助薩克森企業進入台灣市場，加強研究合作，並引進台灣的專業人士、實習生和學生。他們也希望透過文化與社會交流，協助旅居的台灣人更快適應當地生活。",
+        "這個中心建立在半導體合作的基礎上。歐洲半導體製造公司是台積電、博世、英飛凌和恩智浦的合資企業，正投資逾100億歐元在德勒斯登興建晶圓廠。該廠預計2027年開始量產，專案預期創造最多2,000個直接就業機會。薩克森邦經濟部長丹尼斯·潘特（Dirk Panter）表示，台積電決定成立這家合資公司後，台灣就成為重要的夥伴。",
+        "這些數字顯示雙方的連結已經相當緊密。2025年薩克森對台灣的出口達17.4億歐元，台灣因此成為該邦第11大出口市場，當地大學、研究機構和企業與台灣夥伴之間約有65項合作安排。7月成立的協調網絡「台灣辦公室」已在11月2日舉行正式啟動會議。由於晶片工廠需要技術純熟的勞動力，這項計畫著重實習生和學生，是整體專案的重要一環。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612190013"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "letter of intent",
+          "pos": "phr.",
+          "zh": "意向書",
+          "match": "letter of intent",
+          "example": "On Friday, 21 institutions with links to Taiwan signed a letter of intent to create a \"Taiwan-Hub,\" according to the Central News Agency."
+        },
+        {
+          "word": "institution",
+          "pos": "n.",
+          "zh": "機構",
+          "match": "institutions",
+          "example": "On Friday, 21 institutions with links to Taiwan signed a letter of intent to create a \"Taiwan-Hub,\" according to the Central News Agency."
+        },
+        {
+          "word": "strengthen",
+          "pos": "v.",
+          "zh": "加強",
+          "match": "strengthen",
+          "example": "They plan to attract Taiwanese firms, help Saxon companies enter the Taiwan market, strengthen research cooperation and bring in Taiwanese professionals, trainees and students."
+        },
+        {
+          "word": "cooperation",
+          "pos": "n.",
+          "zh": "合作",
+          "match": "cooperation",
+          "example": "They plan to attract Taiwanese firms, help Saxon companies enter the Taiwan market, strengthen research cooperation and bring in Taiwanese professionals, trainees and students."
+        },
+        {
+          "word": "trainee",
+          "pos": "n.",
+          "zh": "實習生；受訓者",
+          "match": "trainees",
+          "example": "They plan to attract Taiwanese firms, help Saxon companies enter the Taiwan market, strengthen research cooperation and bring in Taiwanese professionals, trainees and students."
+        },
+        {
+          "word": "joint venture",
+          "pos": "phr.",
+          "zh": "合資企業",
+          "match": "joint venture",
+          "example": "The European Semiconductor Manufacturing Company, a joint venture of TSMC, Bosch, Infineon and NXP, is investing more than 10 billion euros in a wafer factory in Dresden."
+        },
+        {
+          "word": "wafer",
+          "pos": "n.",
+          "zh": "晶圓",
+          "match": "wafer",
+          "example": "The European Semiconductor Manufacturing Company, a joint venture of TSMC, Bosch, Infineon and NXP, is investing more than 10 billion euros in a wafer factory in Dresden."
+        },
+        {
+          "word": "mass production",
+          "pos": "phr.",
+          "zh": "量產",
+          "match": "Mass production",
+          "example": "Mass production is due to start in 2027, and the project is expected to create up to 2,000 direct jobs."
+        },
+        {
+          "word": "direct jobs",
+          "pos": "phr.",
+          "zh": "直接就業機會",
+          "match": "direct jobs",
+          "example": "Mass production is due to start in 2027, and the project is expected to create up to 2,000 direct jobs."
+        },
+        {
+          "word": "export market",
+          "pos": "phr.",
+          "zh": "出口市場",
+          "match": "export market",
+          "example": "Saxon exports to Taiwan reached 1.74 billion euros in 2025, making Taiwan the state's 11th-largest export market, and local universities, research institutions and companies have about 65 cooperation arrangements with Taiwanese partners."
+        },
+        {
+          "word": "coordinate",
+          "pos": "v.",
+          "zh": "協調",
+          "match": "coordinating",
+          "example": "The Taiwan Desk, a coordinating network launched in July, held its official launch meeting on November 2."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx082la1t9qz",
+          "word": "due to",
+          "match": "due to",
+          "zh": "預計（將）",
+          "kind": "review"
+        },
+        {
+          "id": "mxanz7fmrsv4",
+          "word": "workforce",
+          "match": "workforce",
+          "zh": "勞動力",
+          "kind": "review"
+        },
+        {
+          "id": "mxgaedvf976z",
+          "word": "adapt",
+          "match": "adapt",
+          "zh": "適應",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "smr-nuclear-reactors-uk-china-us-race",
+      "story_date": "2026-12-19",
+      "title": "The Nuclear Industry Bets on Smaller Reactors to Feed the AI Boom",
+      "title_zh": "核能業押注小型反應爐，為AI熱潮供電",
+      "paragraphs": [
+        "Governments racing to power the artificial-intelligence boom have rediscovered an old idea in a new size. Small modular reactors, or SMRs, are nuclear plants built largely in factories rather than on site, and their backers argue that they will be cheaper and quicker to deploy than the giant stations that have a habit of overrunning their budgets. The appeal is sharpest for data centres, which crave clean, reliable electricity around the clock.",
+        "The case rests on the sorry record of conventional projects. Hinkley Point C in Somerset is more than a decade behind schedule and still not generating electricity, although in 2007 EDF's then-chief executive promised power by 2017. The International Energy Agency says SMRs could bring investment costs close to those of offshore wind or large hydropower, making them less daunting to commercial lenders. It counts 76 reactors under construction worldwide, with almost 80 gigawatts of capacity, and estimates that more than 1,000 SMRs could be built by 2050.",
+        "Britain illustrates the contrasting approaches. The government chose Rolls-Royce SMR as its preferred bidder in 2025, and in April 2026 the company signed a contract for three reactors at Wylfa, backed by £2.5bn of public money. A rival bid from Poland's SGE envisages a privately financed fleet of 14 reactors on three sites. China, meanwhile, favours a state-led, build-first, learn-later model, and its Linglong One plant on Hainan Island, the first commercial land-based SMR, is in testing, though behind schedule. The United States relies on private firms, yet it must contend with a lengthy regulatory process and a crowded field of designs."
+      ],
+      "paragraphs_zh": [
+        "為了替人工智慧熱潮供電而競相奔走的各國政府，重新發現了一個舊點子，只是換了新尺寸。小型模組化反應爐（SMR）是主要在工廠內建造、而非在現場興建的核能電廠，支持者認為它們會比動輒超出預算的大型電廠更便宜、部署更快。對渴求全天候潔淨穩定電力的資料中心而言，這種吸引力尤其強烈。",
+        "這項主張建立在傳統核電計畫糟糕的紀錄上。位於索美塞特郡的欣克利角C廠落後進度逾十年，至今仍未發電，儘管法國電力公司（EDF）當時的執行長在2007年曾承諾2017年供電。國際能源總署表示，SMR可使投資成本降到接近離岸風電或大型水力發電的水準，讓商業貸款機構不那麼卻步。該機構統計全球有76座反應爐在興建中，總容量近80吉瓦，並估計到2050年可能建成超過1,000座SMR。",
+        "英國展現了不同的路徑。政府於2025年選定羅爾斯・羅伊斯SMR為優先投標者，該公司並在2026年4月簽下威爾法的三座反應爐合約，並有25億英鎊公帑支持。波蘭SGE的競爭方案則設想由民間出資，在三個場址興建14座反應爐。同時，中國偏好國家主導、先蓋再學的模式，其海南島的「玲龍一號」電廠是全球首座商用陸上SMR，目前在測試階段，但進度落後。美國則仰賴民間企業，卻必須應付冗長的監管程序和眾多競爭設計。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "modular",
+          "pos": "adj.",
+          "zh": "模組化的",
+          "match": "modular",
+          "example": "Small modular reactors, or SMRs, are nuclear plants built largely in factories rather than on site, and their backers argue that they will be cheaper and quicker to deploy than the giant stations that have a habit of overrunning their budgets."
+        },
+        {
+          "word": "backer",
+          "pos": "n.",
+          "zh": "支持者；出資者",
+          "match": "backers",
+          "example": "Small modular reactors, or SMRs, are nuclear plants built largely in factories rather than on site, and their backers argue that they will be cheaper and quicker to deploy than the giant stations that have a habit of overrunning their budgets."
+        },
+        {
+          "word": "overrun",
+          "pos": "v.",
+          "zh": "超出（預算）",
+          "match": "overrunning",
+          "example": "Small modular reactors, or SMRs, are nuclear plants built largely in factories rather than on site, and their backers argue that they will be cheaper and quicker to deploy than the giant stations that have a habit of overrunning their budgets."
+        },
+        {
+          "word": "crave",
+          "pos": "v.",
+          "zh": "渴求",
+          "match": "crave",
+          "example": "The appeal is sharpest for data centres, which crave clean, reliable electricity around the clock."
+        },
+        {
+          "word": "around the clock",
+          "pos": "phr.",
+          "zh": "全天候",
+          "match": "around the clock",
+          "example": "The appeal is sharpest for data centres, which crave clean, reliable electricity around the clock."
+        },
+        {
+          "word": "conventional",
+          "pos": "adj.",
+          "zh": "傳統的",
+          "match": "conventional",
+          "example": "The case rests on the sorry record of conventional projects."
+        },
+        {
+          "word": "daunting",
+          "pos": "adj.",
+          "zh": "令人卻步的",
+          "match": "daunting",
+          "example": "The International Energy Agency says SMRs could bring investment costs close to those of offshore wind or large hydropower, making them less daunting to commercial lenders."
+        },
+        {
+          "word": "lender",
+          "pos": "n.",
+          "zh": "貸款機構",
+          "match": "lenders",
+          "example": "The International Energy Agency says SMRs could bring investment costs close to those of offshore wind or large hydropower, making them less daunting to commercial lenders."
+        },
+        {
+          "word": "preferred bidder",
+          "pos": "phr.",
+          "zh": "優先投標者",
+          "match": "preferred bidder",
+          "example": "The government chose Rolls-Royce SMR as its preferred bidder in 2025, and in April 2026 the company signed a contract for three reactors at Wylfa, backed by £2.5bn of public money."
+        },
+        {
+          "word": "envisage",
+          "pos": "v.",
+          "zh": "設想",
+          "match": "envisages",
+          "example": "A rival bid from Poland's SGE envisages a privately financed fleet of 14 reactors on three sites."
+        },
+        {
+          "word": "contend with",
+          "pos": "phr.",
+          "zh": "應付；對抗",
+          "match": "contend with",
+          "example": "The United States relies on private firms, yet it must contend with a lengthy regulatory process and a crowded field of designs."
+        },
+        {
+          "word": "regulatory",
+          "pos": "adj.",
+          "zh": "監管的",
+          "match": "regulatory",
+          "example": "The United States relies on private firms, yet it must contend with a lengthy regulatory process and a crowded field of designs."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx0872ao9u88",
+          "word": "commercial",
+          "match": "commercial",
+          "zh": "商業的",
+          "kind": "review"
+        },
+        {
+          "id": "mx0afk91z9de",
+          "word": "capacity",
+          "match": "capacity",
+          "zh": "容量",
+          "kind": "review"
+        },
+        {
+          "id": "mxbdp147mgq3",
+          "word": "deploy",
+          "match": "deploy",
+          "zh": "部署；推行",
+          "kind": "review"
+        }
+      ],
+      "new_angle": "This covers small modular nuclear reactors and how the UK, China and US compare, not European energy startups."
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在一家咖啡店櫃檯，店員正準備幫你點飲料和餐點。",
+      "role": "Barista",
+      "opener": "Hi there! Welcome in. What can I get started for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "Is there anything vegetarian?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "聖誕節計畫",
+      "scenario_zh": "聖誕節快到了，同事在午休時問你這個假期有什麼安排。",
+      "role": "Coworker",
+      "opener": "The holidays are almost here. Do you have any plans for the break?",
+      "hints": [
+        "I'm planning to ...",
+        "I'll probably ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你相信伯利恆之星嗎？",
+      "scenario_zh": "朋友看到伯利恆之星的新研究，想聽聽你對古老傳說與科學的看法。",
+      "role": "Friend",
+      "opener": "Did you see that study about the Star of Bethlehem? Do you think science can really test old stories like that?",
+      "hints": [
+        "I think ...",
+        "In my opinion, ...",
+        "I'm not sure, but ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxbd8pxmfkc0",
+      "word": "consolidated",
+      "pos": "adj.",
+      "zh": "合併的；綜合的",
+      "match": "consolidated",
+      "example": "The company reported consolidated revenue of $5 billion, including its overseas subsidiaries.",
+      "example_zh": "該公司公布含海外子公司在內的合併營收為50億美元。",
+      "context": "Consolidated revenue reached NT$1.26 trillion, or about US$38.1 billion, which was 49.33 percent higher than a year earlier.",
+      "source": "2026-12-06#2"
+    },
+    {
+      "id": "mxbdmah6uv54",
+      "word": "legislative",
+      "pos": "adj.",
+      "zh": "立法的",
+      "match": "legislative",
+      "example": "The legislative session ended without a vote on the budget.",
+      "example_zh": "立法會期結束時，預算案仍未進行表決。",
+      "context": "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdmwcn5oob",
+      "word": "rescue",
+      "pos": "v.",
+      "zh": "挽救；搶救",
+      "match": "rescued",
+      "example": "A last-minute loan rescued the airline from bankruptcy.",
+      "example_zh": "一筆最後關頭的貸款讓這家航空公司免於破產。",
+      "context": "The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdngsz06a6",
+      "word": "chamber",
+      "pos": "n.",
+      "zh": "議院",
+      "match": "chamber",
+      "example": "The bill passed the lower chamber but stalled in the Senate.",
+      "example_zh": "該法案通過下議院，卻在參議院卡關。",
+      "context": "The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdosnpq2zs",
+      "word": "oblige",
+      "pos": "v.",
+      "zh": "使有義務",
+      "match": "obliges",
+      "example": "The new rule obliges banks to report large transfers.",
+      "example_zh": "新規定要求銀行必須通報大額轉帳。",
+      "context": "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdpxbbj66t",
+      "word": "far-reaching",
+      "pos": "adj.",
+      "zh": "影響深遠的",
+      "match": "far-reaching",
+      "example": "The merger could have far-reaching consequences for the whole industry.",
+      "example_zh": "這起合併可能對整個產業造成深遠的影響。",
+      "context": "It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbds67t5w52",
+      "word": "catalyst",
+      "pos": "n.",
+      "zh": "促成因素",
+      "match": "catalyst",
+      "example": "The data breach was the catalyst for a company-wide security review.",
+      "example_zh": "這次資料外洩促成了全公司的資安檢討。",
+      "context": "Whatever the catalyst, a unanimous vote suggests that few lawmakers wished to be seen defending the industry.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mx09gnagochl",
+      "word": "suspended",
+      "pos": "adj.",
+      "zh": "暫停的",
+      "match": "suspended",
+      "example": "Flights remain suspended until the storm passes.",
+      "example_zh": "在暴風雨過去前，航班仍然暫停。",
+      "context": "Norse Atlantic Airways, a Norwegian airline that flies across the Atlantic, has suspended all of its flights.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0aenmxeniv",
+      "word": "soar",
+      "pos": "v.",
+      "zh": "飆升",
+      "match": "soared",
+      "example": "Energy prices soared after the supply cut.",
+      "example_zh": "供應縮減後，能源價格飆升。",
+      "context": "Jet fuel prices have soared since the start of the Iran war, and soaring costs have steadily undermined its finances.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx20brcaozqq",
+      "word": "inaugural",
+      "pos": "adj.",
+      "zh": "首屆的",
+      "match": "inaugural",
+      "example": "The inaugural conference drew more than 500 participants.",
+      "example_zh": "首屆會議吸引了500多名與會者。",
+      "context": "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx8mu5ymfy6j",
+      "word": "draft",
+      "pos": "v.",
+      "zh": "起草",
+      "match": "drafted",
+      "example": "Lawyers drafted a new contract for both sides to review.",
+      "example_zh": "律師草擬了一份新合約供雙方審閱。",
+      "context": "On Wednesday, December 2, three senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, drafted an amendment that would cut off Pentagon money for any use of force against Iran unless Congress approves it.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mx8my8h7lbck",
+      "word": "replenish",
+      "pos": "v.",
+      "zh": "補充",
+      "match": "replenish",
+      "example": "The retailer must replenish its stock before the holiday rush.",
+      "example_zh": "零售商必須在假期人潮前補充存貨。",
+      "context": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mwqlv1ybfa66",
+      "word": "dialogue",
+      "pos": "n.",
+      "zh": "對話；談判",
+      "match": "dialogue",
+      "example": "The two governments agreed to open a dialogue on trade.",
+      "example_zh": "兩國政府同意就貿易展開對話。",
+      "context": "They also agreed that \"a nuclear war cannot be won and must never be fought,\" and promised to start a dialogue on reducing nuclear risks.",
+      "source": "2026-11-21#1"
+    },
+    {
+      "id": "mwxpq3hu3tu4",
+      "word": "rally",
+      "pos": "n.",
+      "zh": "集會",
+      "match": "rally",
+      "example": "Thousands of supporters attended the rally on Sunday.",
+      "example_zh": "數千名支持者參加了週日的集會。",
+      "context": "Vice President Hsiao Bi-khim and former President Tsai Ing-wen held a rally in Miaoli County for the party's candidate, Chen Pin-an.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxprsn0rjkt",
+      "word": "incumbent",
+      "pos": "adj.",
+      "zh": "現任的",
+      "match": "incumbent",
+      "example": "The incumbent mayor is seeking a second term.",
+      "example_zh": "現任市長正尋求連任。",
+      "context": "In Taipei, the incumbent mayor, Chiang Wan-an of the Kuomintang, faces a challenger from the Democratic Progressive Party, Puma Shen, and both held motorcades across the city.",
+      "source": "2026-11-26#1"
+    },
+    {
+      "id": "mwxqa5xw4ga3",
+      "word": "trade group",
+      "pos": "phr.",
+      "zh": "同業公會",
+      "match": "trade group",
+      "example": "A trade group for retailers warned of weaker holiday sales.",
+      "example_zh": "一個零售業同業公會警告假期銷售將疲軟。",
+      "context": "Airlines for America, a trade group for major North American airlines, expects nearly 29 million people to travel over the holiday period.",
+      "source": "2026-11-26#2"
+    }
+  ]
+}
