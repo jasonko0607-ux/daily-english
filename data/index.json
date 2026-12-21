@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-21",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Lifestyle",
+        "topic": "aaa-year-end-holiday-travel-forecast-2026",
+        "title": "Fewer Americans Expected to Travel This Holiday Season as Fares Climb",
+        "title_zh": "航空票價上漲，今年底美國出遊人數預料略減"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Odd News",
+        "topic": "somerville-festivus-mystery-pole-davis-square",
+        "title": "A Massachusetts City Turns a Mystery Pole Into a Festivus Celebration",
+        "title_zh": "麻州城市把謎樣金屬柱變成「Festivus」慶典"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "gta-vi-unofficial-pc-ports-ai-coding-tools",
+        "title": "Fans Use AI Tools to Push an Unofficial Grand Theft Auto VI Onto PCs",
+        "title_zh": "粉絲借助AI工具，把非官方版《俠盜獵車手VI》搬上電腦"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "reviews": 25,
     "articles": [

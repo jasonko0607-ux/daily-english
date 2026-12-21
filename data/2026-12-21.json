@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-21",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Lifestyle",
+      "topic": "aaa-year-end-holiday-travel-forecast-2026",
+      "story_date": "2026-12-19",
+      "title": "Fewer Americans Expected to Travel This Holiday Season as Fares Climb",
+      "title_zh": "航空票價上漲，今年底美國出遊人數預料略減",
+      "paragraphs": [
+        "AAA, the American motorists' group, expects 121.46 million Americans to travel at least 50 miles from home between December 23 and January 3. That is slightly lower than last year, when a record 121.52 million people made trips during the same period.",
+        "Most travelers will drive. AAA projects 108.4 million road trips, a drop of 0.1 percent from last year, although it would still be the second-highest figure on record. Air travel looks weaker. The group expects 7.94 million people to take domestic flights, down from 8.1 million a year ago.",
+        "Cost is a major reason. The average round-trip domestic ticket is about $1,000, roughly 14 percent higher than last year. For many families, high fares could prove a stumbling block, and some may decide to drive or stay home instead. Rising prices also hang over the season, since CNBC reported in November that inflation is hitting consumers.",
+        "Timing matters as well. Because Christmas Day and New Year's Day both fall on Fridays, AAA expects the two weekends to be especially busy at airports and on the roads. The traffic data company INRIX lists Wednesday, December 23 as one of the busiest days of the year. NPR reported on December 19 that storms could disrupt flights and highways in the central and eastern parts of the country early in Christmas week.",
+        "Travelers who can leave a little earlier or later than the peak days may avoid the worst delays. Checking the weather forecast before leaving home is also a simple way to reduce stress."
+      ],
+      "paragraphs_zh": [
+        "美國汽車協會（AAA）預估，12月23日至1月3日期間，將有1億2,146萬名美國人出遠門，單程距離至少50英里。這比去年略低，去年同期創下1億2,152萬人次出遊的紀錄。",
+        "多數旅客會自行開車。AAA預估公路旅行將有1億840萬人次，較去年減少0.1%，但仍是史上第二高。航空旅行則顯得疲弱，該組織預期有794萬人搭乘國內航班，低於去年的810萬人。",
+        "成本是主因之一。國內來回機票平均約1,000美元，比去年高出約14%。對許多家庭來說，高昂的票價可能成為一大障礙，有些人可能改為開車或乾脆待在家裡。物價上漲也籠罩著這個假期，因為CNBC在11月就報導通膨正衝擊消費者。",
+        "時間點也很重要。由於聖誕節和元旦都落在星期五，AAA預期這兩個週末機場和道路會特別擁擠。交通數據公司INRIX將12月23日星期三列為一年中最繁忙的日子之一。NPR在12月19日報導，風暴可能在聖誕週初期擾亂美國中部和東部的航班與公路。",
+        "如果能比尖峰日稍早或稍晚出發，或許就能避開最嚴重的延誤。出門前先查看天氣預報，也是減輕壓力的簡單辦法。"
+      ],
+      "sources": [
+        {
+          "name": "AAA Newsroom",
+          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "project",
+          "pos": "v.",
+          "zh": "預估；預測",
+          "match": "projects",
+          "example": "AAA projects 108.4 million road trips, a drop of 0.1 percent from last year, although it would still be the second-highest figure on record."
+        },
+        {
+          "word": "record",
+          "pos": "n.",
+          "zh": "紀錄",
+          "match": "record",
+          "example": "That is slightly lower than last year, when a record 121.52 million people made trips during the same period."
+        },
+        {
+          "word": "domestic",
+          "pos": "adj.",
+          "zh": "國內的",
+          "match": "domestic",
+          "example": "The group expects 7.94 million people to take domestic flights, down from 8.1 million a year ago."
+        },
+        {
+          "word": "round-trip",
+          "pos": "adj.",
+          "zh": "來回的",
+          "match": "round-trip",
+          "example": "The average round-trip domestic ticket is about $1,000, roughly 14 percent higher than last year."
+        },
+        {
+          "word": "fare",
+          "pos": "n.",
+          "zh": "票價；車資",
+          "match": "fares",
+          "example": "For many families, high fares could prove a stumbling block, and some may decide to drive or stay home instead."
+        },
+        {
+          "word": "inflation",
+          "pos": "n.",
+          "zh": "通貨膨脹",
+          "match": "inflation",
+          "example": "Rising prices also hang over the season, since CNBC reported in November that inflation is hitting consumers."
+        },
+        {
+          "word": "disrupt",
+          "pos": "v.",
+          "zh": "擾亂；使中斷",
+          "match": "disrupt",
+          "example": "NPR reported on December 19 that storms could disrupt flights and highways in the central and eastern parts of the country early in Christmas week."
+        },
+        {
+          "word": "peak",
+          "pos": "adj.",
+          "zh": "尖峰的；高峰的",
+          "match": "peak",
+          "example": "Travelers who can leave a little earlier or later than the peak days may avoid the worst delays."
+        },
+        {
+          "word": "especially",
+          "pos": "adv.",
+          "zh": "特別地",
+          "match": "especially",
+          "example": "Because Christmas Day and New Year's Day both fall on Fridays, AAA expects the two weekends to be especially busy at airports and on the roads."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwxqht23l4xt",
+          "word": "stumbling block",
+          "match": "stumbling block",
+          "zh": "絆腳石；障礙",
+          "kind": "review"
+        },
+        {
+          "id": "mx6ynjsvlwvy",
+          "word": "hang over",
+          "match": "hang over",
+          "zh": "籠罩；懸而未決地影響",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Odd News",
+      "topic": "somerville-festivus-mystery-pole-davis-square",
+      "story_date": "2026-12-20",
+      "title": "A Massachusetts City Turns a Mystery Pole Into a Festivus Celebration",
+      "title_zh": "麻州城市把謎樣金屬柱變成「Festivus」慶典",
+      "paragraphs": [
+        "The city of Somerville, Massachusetts, is preparing to hold its first official Festivus, a holiday made famous by the American TV comedy Seinfeld. The event will take place at noon on December 23 at Statue Park in Davis Square.",
+        "The idea began with a puzzle. A metal pole stands in Davis Square, and nobody seems to know why. Mayor Jake Wilson, who is in his first year in office, reached out to the Department of Public Works and to Ward 6 City Councilor Lance Davis for answers. Yet no one could unravel the mystery of the pole's original purpose.",
+        "So the mayor decided to have some fun. \"If we're going to have a mystery metal pole in the middle of Davis Square, let's take advantage of it,\" he said. Councilor Davis reportedly told a meeting that the pole would become the Festivus pole, and the city would make use of it.",
+        "On the show, Festivus was introduced in a 1997 episode and features an undecorated aluminum pole and the \"airing of grievances,\" when people tell their friends and relatives how they have disappointed them. In Somerville, residents are invited to air their own grievances, and staff from the city's 311 service line will be on hand to take note.",
+        "The tone of the event is clearly tongue-in-cheek. Still, the mayor's administration has found a cheerful way to bring neighbors together in the middle of a busy season. After the city unveiled its plan, the story spread quickly beyond Massachusetts, proving that even an unexplained pole can become a talking point."
+      ],
+      "paragraphs_zh": [
+        "麻薩諸塞州的薩默維爾市準備舉辦首次官方「Festivus」，這個節日因美國電視喜劇《歡樂單身派對》而聞名。活動將於12月23日中午在戴維斯廣場的雕像公園舉行。",
+        "這個點子源於一個謎團。戴維斯廣場上矗立著一根金屬柱，似乎沒有人知道它為什麼在那裡。就任第一年的市長傑克·威爾森向公共工程局和第六選區市議員蘭斯·戴維斯詢問答案，但沒有人能解開這根柱子最初用途之謎。",
+        "於是市長決定來點樂趣。他說：「如果戴維斯廣場中央要有一根神祕的金屬柱，那我們就好好利用它吧。」據報導，戴維斯議員在一次會議上表示，這根柱子將成為Festivus柱，市府會加以運用。",
+        "在劇中，Festivus出現於1997年的一集，特色是一根沒有裝飾的鋁柱，以及「申訴大會」，也就是大家向朋友和親人說出對方曾如何讓自己失望。在薩默維爾，市民受邀說出自己的不滿，市府311服務專線的人員也會在場記錄。",
+        "活動的調性顯然帶有幾分戲謔。不過，市長的行政團隊找到了一個愉快的方式，在忙碌的季節裡讓鄰居們聚在一起。市府公開這項計畫後，消息很快傳出麻州，證明連一根來歷不明的柱子也能成為話題。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration"
+        },
+        {
+          "name": "WBUR",
+          "url": "https://www.wbur.org/news/2026/12/18/somerville-311-festivus"
+        },
+        {
+          "name": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/festivus-somerville/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "puzzle",
+          "pos": "n.",
+          "zh": "謎題；難題",
+          "match": "puzzle",
+          "example": "The idea began with a puzzle."
+        },
+        {
+          "word": "reach out to",
+          "pos": "phr.",
+          "zh": "聯繫；向…求助",
+          "match": "reached out to",
+          "example": "Mayor Jake Wilson, who is in his first year in office, reached out to the Department of Public Works and to Ward 6 City Councilor Lance Davis for answers."
+        },
+        {
+          "word": "take advantage of",
+          "pos": "phr.",
+          "zh": "利用",
+          "match": "take advantage of",
+          "example": "\"If we're going to have a mystery metal pole in the middle of Davis Square, let's take advantage of it,\" he said."
+        },
+        {
+          "word": "reportedly",
+          "pos": "adv.",
+          "zh": "據報導",
+          "match": "reportedly",
+          "example": "Councilor Davis reportedly told a meeting that the pole would become the Festivus pole, and the city would make use of it."
+        },
+        {
+          "word": "undecorated",
+          "pos": "adj.",
+          "zh": "沒有裝飾的",
+          "match": "undecorated",
+          "example": "On the show, Festivus was introduced in a 1997 episode and features an undecorated aluminum pole and the \"airing of grievances,\" when people tell their friends and relatives how they have disappointed them."
+        },
+        {
+          "word": "grievance",
+          "pos": "n.",
+          "zh": "不滿；申訴",
+          "match": "grievances",
+          "example": "On the show, Festivus was introduced in a 1997 episode and features an undecorated aluminum pole and the \"airing of grievances,\" when people tell their friends and relatives how they have disappointed them."
+        },
+        {
+          "word": "on hand",
+          "pos": "phr.",
+          "zh": "在場；待命",
+          "match": "on hand",
+          "example": "In Somerville, residents are invited to air their own grievances, and staff from the city's 311 service line will be on hand to take note."
+        },
+        {
+          "word": "tongue-in-cheek",
+          "pos": "adj.",
+          "zh": "戲謔的；半開玩笑的",
+          "match": "tongue-in-cheek",
+          "example": "The tone of the event is clearly tongue-in-cheek."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx6x84g4xogk",
+          "word": "administration",
+          "match": "administration",
+          "zh": "行政團隊；行政機關",
+          "kind": "review"
+        },
+        {
+          "id": "mwxqmhq7ejgh",
+          "word": "unravel",
+          "match": "unravel",
+          "zh": "解開；瓦解",
+          "kind": "review"
+        },
+        {
+          "id": "mx6ydj8dkwz4",
+          "word": "unveil",
+          "match": "unveiled",
+          "zh": "公開發表；推出",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Technology",
+      "topic": "gta-vi-unofficial-pc-ports-ai-coding-tools",
+      "story_date": "2026-12-19",
+      "title": "Fans Use AI Tools to Push an Unofficial Grand Theft Auto VI Onto PCs",
+      "title_zh": "粉絲借助AI工具，把非官方版《俠盜獵車手VI》搬上電腦",
+      "paragraphs": [
+        "Grand Theft Auto VI arrived on PlayStation and Xbox on November 19, and Rockstar says first-day retail sales reached $3.79 billion. Yet the publisher has announced no date for a PC version, an omission that enthusiasts are racing to fill with the help of artificial intelligence.",
+        "Working from a leaked Xbox development build, fans have used AI coding tools to adapt the game for computers. One unofficial version reportedly ran at just under 30 frames per second on a high-end rig, nearly matching the console experience. The creator of PortWatch, a site that aggregates testers' reports, argues that such builds exist because some players are unwilling to buy a console for a single game.",
+        "Take-Two Interactive, Rockstar's parent company, has not stood idly by. On December 15, GitHub published takedown notices that the firm had filed against several bootleg builds, among them \"LARP\" and \"Foxhound.\" Projects that skirt copyright law so openly are an obvious target. The expense is also considerable: one developer posted a dashboard showing $2,026 in AI usage fees after a little over 12 hours of work, an outlay few hobbyists can sustain. Another popular build, \"Leonida Legacy,\" ended development in early December.",
+        "Analysts doubt that the bootlegs will change much. Precedent suggests a PC release will come eventually: Grand Theft Auto V reached computers in April 2015, about 19 months after its console debut. Doug Creutz of TD Cowen expects an official PC version in 2027 and calls the likely effect of the unofficial builds on its sales \"insignificant.\" Narinder Kapur of Niko Partners foresees limited mainstream uptake because the technical steps are cumbersome. Creutz adds that online play generated close to half of the previous game's lifetime revenue, and he expects recurring spending to dominate the new one.",
+        "The episode has thrust AI-assisted software cloning into the spotlight. The overarching question is whether publishers can protect expensive creative works once powerful coding tools make copying cheaper and faster."
+      ],
+      "paragraphs_zh": [
+        "《俠盜獵車手VI》於11月19日登上PlayStation與Xbox，Rockstar表示首日零售銷售額達37.9億美元。然而發行商至今未公布PC版的上市日期，這項疏漏讓一群狂熱玩家藉助人工智慧競相填補空缺。",
+        "粉絲們利用外流的Xbox開發版本，以AI程式工具把遊戲改寫成可在電腦上執行。據報導，其中一個非官方版本在高階電腦上以略低於每秒30格的畫面速度運行，幾乎媲美主機體驗。彙整測試者回報的網站PortWatch的創辦人主張，這類版本之所以出現，是因為有些玩家不願為了一款遊戲買一台主機。",
+        "Rockstar的母公司Take-Two Interactive並未袖手旁觀。12月15日，GitHub公布了該公司針對數個盜版版本提出的下架通知，其中包括「LARP」和「Foxhound」。如此公然規避著作權法的專案，自然成為明顯的目標。成本也相當可觀：一名開發者貼出的儀表板顯示，工作略超過12小時就花掉2,026美元的AI使用費，這筆支出是少有業餘愛好者負擔得起的。另一個頗受歡迎的版本「Leonida Legacy」則在12月初終止開發。",
+        "分析師懷疑這些盜版是否能改變什麼。前例顯示，PC版最終還是會推出：《俠盜獵車手V》於2015年4月登上電腦，距離主機版首發約19個月。TD Cowen的道格·克魯茲預期官方PC版將在2027年問世，並稱非官方版本可能對其銷售造成的影響「微不足道」。Niko Partners的納林德·卡普爾則預見一般大眾的採用率有限，因為技術步驟過於繁瑣。克魯茲補充說，線上遊戲創造了前作終身營收的近一半，他預期持續性的消費將在新作中佔大宗。",
+        "這起事件讓借助AI的軟體複製成為眾所矚目的焦點。更宏觀的問題是：當強大的程式工具使複製變得更便宜、更快速，發行商還能否保護昂貴的創意作品。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "omission",
+          "pos": "n.",
+          "zh": "遺漏；疏漏",
+          "match": "omission",
+          "example": "Yet the publisher has announced no date for a PC version, an omission that enthusiasts are racing to fill with the help of artificial intelligence."
+        },
+        {
+          "word": "enthusiast",
+          "pos": "n.",
+          "zh": "狂熱者；愛好者",
+          "match": "enthusiasts",
+          "example": "Yet the publisher has announced no date for a PC version, an omission that enthusiasts are racing to fill with the help of artificial intelligence."
+        },
+        {
+          "word": "rig",
+          "pos": "n.",
+          "zh": "（高階）電腦設備",
+          "match": "rig",
+          "example": "One unofficial version reportedly ran at just under 30 frames per second on a high-end rig, nearly matching the console experience."
+        },
+        {
+          "word": "aggregate",
+          "pos": "v.",
+          "zh": "彙整；匯集",
+          "match": "aggregates",
+          "example": "The creator of PortWatch, a site that aggregates testers' reports, argues that such builds exist because some players are unwilling to buy a console for a single game."
+        },
+        {
+          "word": "takedown",
+          "pos": "n.",
+          "zh": "（內容）下架",
+          "match": "takedown",
+          "example": "On December 15, GitHub published takedown notices that the firm had filed against several bootleg builds, among them \"LARP\" and \"Foxhound.\""
+        },
+        {
+          "word": "bootleg",
+          "pos": "adj.",
+          "zh": "盜版的",
+          "match": "bootleg",
+          "example": "On December 15, GitHub published takedown notices that the firm had filed against several bootleg builds, among them \"LARP\" and \"Foxhound.\""
+        },
+        {
+          "word": "precedent",
+          "pos": "n.",
+          "zh": "前例；先例",
+          "match": "Precedent",
+          "example": "Precedent suggests a PC release will come eventually: Grand Theft Auto V reached computers in April 2015, about 19 months after its console debut."
+        },
+        {
+          "word": "insignificant",
+          "pos": "adj.",
+          "zh": "微不足道的",
+          "match": "insignificant",
+          "example": "Doug Creutz of TD Cowen expects an official PC version in 2027 and calls the likely effect of the unofficial builds on its sales \"insignificant.\""
+        },
+        {
+          "word": "uptake",
+          "pos": "n.",
+          "zh": "採用率；接受程度",
+          "match": "uptake",
+          "example": "Narinder Kapur of Niko Partners foresees limited mainstream uptake because the technical steps are cumbersome."
+        },
+        {
+          "word": "recurring",
+          "pos": "adj.",
+          "zh": "重複發生的；經常性的",
+          "match": "recurring",
+          "example": "Creutz adds that online play generated close to half of the previous game's lifetime revenue, and he expects recurring spending to dominate the new one."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxdicsxzo998",
+          "word": "skirt",
+          "match": "skirt",
+          "zh": "規避；鑽空子",
+          "kind": "review"
+        },
+        {
+          "id": "mx6yla9a2pko",
+          "word": "outlay",
+          "match": "outlay",
+          "zh": "支出；投入的成本",
+          "kind": "review"
+        },
+        {
+          "id": "mxdiyrporskv",
+          "word": "spotlight",
+          "match": "spotlight",
+          "zh": "備受矚目；聚光燈",
+          "kind": "review"
+        },
+        {
+          "id": "mwxqdmq09wf6",
+          "word": "overarching",
+          "match": "overarching",
+          "zh": "涵蓋一切的；總括的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mwxqeauer5fd",
+      "word": "flagship",
+      "pos": "adj.",
+      "zh": "旗艦的",
+      "match": "flagship",
+      "example": "The company's flagship store reopened after a major renovation.",
+      "example_zh": "這家公司的旗艦店在大規模整修後重新開幕。",
+      "context": "The meeting, which had been scheduled to end on November 20, became the longest-running UN climate summit on record, yet it produced no flagship text.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mwxqfjll7o64",
+      "word": "overtime",
+      "pos": "n.",
+      "zh": "加時；延長的時間",
+      "match": "overtime",
+      "example": "Negotiators went into overtime to settle the contract talks.",
+      "example_zh": "談判代表加時協商，以敲定合約談判。",
+      "context": "The United Nations climate summit in Antalya, Türkiye, closed on Sunday without agreement on an overarching political outcome, after two weeks of negotiations and a further two days of overtime.",
+      "source": "2026-11-26#3"
+    },
+    {
+      "id": "mx6xde5rzmin",
+      "word": "spell",
+      "pos": "n.",
+      "zh": "一段時期（天氣）",
+      "match": "spell",
+      "example": "A cold spell hit the region just before the holidays.",
+      "example_zh": "一波寒流在假期前夕襲擊該地區。",
+      "context": "Early December normally marks the start of Taiwan's cooler season, so a warm spell like this feels out of place.",
+      "source": "2026-12-03#1"
+    },
+    {
+      "id": "mx6xe53n04nk",
+      "word": "front",
+      "pos": "n.",
+      "zh": "鋒面",
+      "match": "front",
+      "example": "A cold front is expected to bring heavy rain to the north on Friday.",
+      "example_zh": "預計一道冷鋒將在星期五為北部帶來大雨。",
+      "context": "A weather front is expected to approach on Tuesday and Wednesday, and temperatures should slip afterward.",
+      "source": "2026-12-03#1"
+    },
+    {
+      "id": "mx6xlbvig8mw",
+      "word": "personalized",
+      "pos": "adj.",
+      "zh": "個人化的；客製化的",
+      "match": "personalized",
+      "example": "The app sends personalized offers based on each customer's past purchases.",
+      "example_zh": "這個應用程式根據每位顧客過去的消費寄送個人化優惠。",
+      "context": "Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday.",
+      "source": "2026-12-03#2"
+    },
+    {
+      "id": "mx6ydfprbxhw",
+      "word": "frontier",
+      "pos": "adj.",
+      "zh": "前沿的；尖端的",
+      "match": "frontier",
+      "example": "The lab released its latest frontier model, designed for advanced coding.",
+      "example_zh": "該實驗室發表了最新的前沿模型，專為進階程式設計而打造。",
+      "context": "Nvidia has unveiled a fresh batch of open-weight artificial intelligence models, led by Nemotron 4, which the company describes as its latest frontier model for coding and agents.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yf0t98ycy",
+      "word": "vice",
+      "pos": "adj.",
+      "zh": "副的",
+      "match": "vice",
+      "example": "She was promoted to vice president of marketing last month.",
+      "example_zh": "她上個月升任行銷副總裁。",
+      "context": "Kari Briski, a vice president for generative AI software, told reporters that open models are \"a long-term commitment for Nvidia\".",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yft1qjadd",
+      "word": "tier",
+      "pos": "n.",
+      "zh": "層級；等級",
+      "match": "tier",
+      "example": "The airline added a new premium tier to its loyalty program.",
+      "example_zh": "這家航空公司在會員計畫中新增了一個高級層級。",
+      "context": "The Nemotron 4 family comes in several tiers.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yfupod05u",
+      "word": "excel",
+      "pos": "v.",
+      "zh": "擅長；勝過",
+      "match": "excels",
+      "example": "She excels at negotiating with difficult clients.",
+      "example_zh": "她擅長與難搞的客戶談判。",
+      "context": "Ultra is the largest and costliest to run, and it excels at advanced planning.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6ylnl8ri0s",
+      "word": "scrutinize",
+      "pos": "v.",
+      "zh": "仔細審查；嚴密檢視",
+      "match": "scrutinize",
+      "example": "Regulators will scrutinize the merger before approving it.",
+      "example_zh": "主管機關在核准這樁合併案之前會嚴密審查。",
+      "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6yp5a7e3td",
+      "word": "congress",
+      "pos": "n.",
+      "zh": "國會",
+      "match": "Congress",
+      "example": "Congress is expected to vote on the budget bill next week.",
+      "example_zh": "國會預計下週就預算法案進行表決。",
+      "context": "Chief executive Jensen Huang, who returned to his post last week after 11 days away, has urged Congress and President Donald Trump to back American open-weight efforts, and he faced questions on Capitol Hill this week.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mxdegikp9533",
+      "word": "counterattack",
+      "pos": "n.",
+      "zh": "反擊；反攻",
+      "match": "counterattack",
+      "example": "The team scored twice on the counterattack in the second half.",
+      "example_zh": "該隊在下半場靠反擊得了兩分。",
+      "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
+      "source": "2026-12-07#1"
+    },
+    {
+      "id": "mxdhud015sma",
+      "word": "transcript",
+      "pos": "n.",
+      "zh": "文字記錄；謄本",
+      "match": "transcript",
+      "example": "The court released a full transcript of the hearing on Monday.",
+      "example_zh": "法院在星期一公布了聽證會的完整文字記錄。",
+      "context": "A 253-page transcript of his closed-door testimony was released on Friday.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdiaywr4las",
+      "word": "affiliate",
+      "pos": "n.",
+      "zh": "關係企業；附屬公司",
+      "match": "affiliate",
+      "example": "The bank sold its insurance affiliate to a rival for two billion dollars.",
+      "example_zh": "這家銀行以20億美元將旗下保險關係企業賣給競爭對手。",
+      "context": "He could not say how many graphics chips Megaspeed and its affiliates had bought, or who Nvidia's largest commercial customer in Southeast Asia was.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdint2cschj",
+      "word": "diversion",
+      "pos": "n.",
+      "zh": "轉移；分流",
+      "match": "diversion",
+      "example": "Officials are investigating the diversion of medical supplies to the black market.",
+      "example_zh": "官員正在調查醫療物資被轉移到黑市的情形。",
+      "context": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdinvnax81z",
+      "word": "smuggling",
+      "pos": "n.",
+      "zh": "走私；偷運",
+      "match": "smuggling",
+      "example": "Customs officers arrested three men for smuggling electronics across the border.",
+      "example_zh": "海關人員因走私電子產品過境逮捕了三名男子。",
+      "context": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026.",
+      "source": "2026-12-07#2"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班前走進一家咖啡店，店員正準備為你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "Do you have any ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "辦公室閒聊",
+      "scenario_zh": "星期一早上，同事在茶水間遇到你，想知道你的週末過得如何。",
+      "role": "Coworker",
+      "opener": "Hey, how was your weekend? Did you do anything fun?",
+      "hints": [
+        "I went to ...",
+        "I mostly stayed ...",
+        "It was ..., because ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你的年末旅行計畫",
+      "scenario_zh": "朋友看到年底旅遊人潮與機票漲價的新聞，好奇你打算怎麼過這個假期。",
+      "role": "Friend",
+      "opener": "Flights are getting so expensive these days. Are you planning to travel during the holidays?",
+      "hints": [
+        "I'm planning to ...",
+        "I'd rather stay ... because ...",
+        "To save money, I will ..."
+      ]
+    }
+  ]
+}
