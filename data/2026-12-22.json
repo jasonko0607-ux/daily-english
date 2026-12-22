@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-22",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "guterres-farewell-un-successor-unsettled",
+      "story_date": "2026-12-18",
+      "title": "UN Chief Guterres Leaves Office With Worries About the World",
+      "title_zh": "聯合國秘書長古特雷斯離任，憂心世局",
+      "paragraphs": [
+        "António Guterres is preparing to leave the United Nations after ten years as its secretary-general. His second term ends on December 31, and he has said clearly that he will not hold the job on January 1. In a farewell speech to the General Assembly on December 14, he said he was leaving with a heavy heart because conflicts around the world are multiplying.",
+        "Guterres listed several problems that worry him. He pointed to wars, climate chaos and artificial intelligence that is not controlled by clear rules. He warned that people who break the rules often face no punishment. In remarks reported by NPR on December 18, he said he was deeply troubled by the state of our world. Even so, he said he still has an abiding faith in multilateralism, which means countries working together to solve shared problems.",
+        "The United Nations has not yet chosen his successor, which is unusual. A spokesman, Stephane Dujarric, said Guterres will not be secretary-general on January 1, even if no replacement is ready. Separately, the spokesman noted that UN staff do not decide who the next leader will be, whether acting, caretaker or permanent. Names mentioned as frontrunners include Rebeca Grynspan of Costa Rica, Lana Nusseibeh of the United Arab Emirates and Rafael Grossi of Argentina. Guterres has not supported any candidate.",
+        "The job is hard because the secretary-general has little direct power. The Security Council has often been paralyzed, and Guterres has said the state of the world is getting worse. The most vulnerable people, including those living in war zones or in countries hit by floods and heat, usually suffer first when cooperation fails. Guterres has urged countries to defend the framework of international cooperation. After he leaves office, he plans to return to Portugal."
+      ],
+      "paragraphs_zh": [
+        "安東尼歐·古特雷斯在擔任聯合國秘書長十年後，即將卸任。他的第二個任期於12月31日結束，而且他明確表示，1月1日起他將不再擔任這個職務。在12月14日向聯合國大會發表的告別演說中，他說自己是帶著沉重的心情離開，因為世界各地的衝突正不斷增加。",
+        "古特雷斯列出了幾個令他擔憂的問題。他點出戰爭、氣候混亂，以及缺乏明確規範約束的人工智慧。他警告說，違反規則的人往往不必受到懲罰。根據NPR 12月18日報導的談話，他說自己對世界現況深感憂慮。即便如此，他說自己仍然對多邊主義抱持堅定不移的信念，也就是各國攜手解決共同問題。",
+        "聯合國尚未選出他的接任者，這種情況並不尋常。發言人杜加里克表示，即使沒有繼任人選就緒，古特雷斯在1月1日也不會再是秘書長。另外，這位發言人指出，聯合國工作人員無法決定下一任領導人是誰，不論是代理、看守還是正式任命。被點名的熱門人選包括哥斯大黎加的葛林斯潘、阿拉伯聯合大公國的努塞貝，以及阿根廷的葛羅西。古特雷斯並未支持任何候選人。",
+        "這份工作很艱難，因為秘書長幾乎沒有直接的權力。安全理事會經常陷入癱瘓，古特雷斯也說過世界局勢正變得更糟。最脆弱的人們，包括生活在戰區或遭受洪水與高溫衝擊國家的人，在合作失敗時通常最先受苦。古特雷斯呼籲各國捍衛國際合作的架構。卸任之後，他打算回到葡萄牙。"
+      ],
+      "sources": [
+        {
+          "name": "NPR (via OPB)",
+          "url": "https://www.opb.org/article/2026/12/18/u-n-chief-guterres-bids-farewell-troubled-by-the-state-of-our-world/"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/outgoing-un-chief-antonio-guterres-speech"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "farewell",
+          "pos": "adj.",
+          "zh": "告別的",
+          "match": "farewell",
+          "example": "In a farewell speech to the General Assembly on December 14, he said he was leaving with a heavy heart because conflicts around the world are multiplying."
+        },
+        {
+          "word": "multiply",
+          "pos": "v.",
+          "zh": "增加；倍增",
+          "match": "multiplying",
+          "example": "In a farewell speech to the General Assembly on December 14, he said he was leaving with a heavy heart because conflicts around the world are multiplying."
+        },
+        {
+          "word": "abiding",
+          "pos": "adj.",
+          "zh": "持久的；堅定不移的",
+          "match": "abiding",
+          "example": "Even so, he said he still has an abiding faith in multilateralism, which means countries working together to solve shared problems."
+        },
+        {
+          "word": "multilateralism",
+          "pos": "n.",
+          "zh": "多邊主義",
+          "match": "multilateralism",
+          "example": "Even so, he said he still has an abiding faith in multilateralism, which means countries working together to solve shared problems."
+        },
+        {
+          "word": "successor",
+          "pos": "n.",
+          "zh": "接任者",
+          "match": "successor",
+          "example": "The United Nations has not yet chosen his successor, which is unusual."
+        },
+        {
+          "word": "spokesman",
+          "pos": "n.",
+          "zh": "發言人",
+          "match": "spokesman",
+          "example": "A spokesman, Stephane Dujarric, said Guterres will not be secretary-general on January 1, even if no replacement is ready."
+        },
+        {
+          "word": "caretaker",
+          "pos": "adj.",
+          "zh": "看守的；臨時的",
+          "match": "caretaker",
+          "example": "Separately, the spokesman noted that UN staff do not decide who the next leader will be, whether acting, caretaker or permanent."
+        },
+        {
+          "word": "frontrunner",
+          "pos": "n.",
+          "zh": "領先者；熱門人選",
+          "match": "frontrunners",
+          "example": "Names mentioned as frontrunners include Rebeca Grynspan of Costa Rica, Lana Nusseibeh of the United Arab Emirates and Rafael Grossi of Argentina."
+        },
+        {
+          "word": "paralyze",
+          "pos": "v.",
+          "zh": "使癱瘓",
+          "match": "paralyzed",
+          "example": "The Security Council has often been paralyzed, and Guterres has said the state of the world is getting worse."
+        },
+        {
+          "word": "defend",
+          "pos": "v.",
+          "zh": "捍衛；保衛",
+          "match": "defend",
+          "example": "Guterres has urged countries to defend the framework of international cooperation."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxbdogv0baga",
+          "word": "vulnerable",
+          "match": "vulnerable",
+          "zh": "易受傷害的；脆弱的",
+          "kind": "review"
+        },
+        {
+          "id": "mxh87p23v6l6",
+          "word": "separately",
+          "match": "Separately",
+          "zh": "另外；分開地",
+          "kind": "review"
+        },
+        {
+          "id": "mxh82bxtc7kz",
+          "word": "framework",
+          "match": "framework",
+          "zh": "框架；架構",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Environment",
+      "topic": "coral-reef-mass-bleaching-risk-study",
+      "story_date": "2026-12-18",
+      "title": "Scientists Forecast Another Mass Coral Bleaching Event",
+      "title_zh": "科學家預測珊瑚將再度大規模白化",
+      "paragraphs": [
+        "Scientists are warning that the world's coral reefs may face another serious ocean heat wave. A new forecast says that between December 2026 and May 2027, about 75 percent of reefs in the Coral Triangle, the Great Barrier Reef and the Indian Ocean face a severe risk of bleaching. Bleaching happens when warm water forces corals to push out the tiny algae that give them color and food.",
+        "The forecast comes from researchers at the University of Cape Town's Climate Risk Lab and the Barcelona Supercomputing Center. They say it is the first time a bleaching event has been predicted ahead of time. The report has not yet been published in a scientific journal, so other experts will need to check the results.",
+        "The immediate trigger is El Niño, a natural pattern that warms the Pacific Ocean. NOAA says El Niño conditions began in June 2026 and should strengthen through the northern winter. The authors conclude, however, that most of the danger comes from human-caused warming. Without it, only 26 percent of reefs in these regions would face severe risk.",
+        "The Coral Triangle, near Indonesia, the Philippines and Papua New Guinea, is known as the epicenter of marine biodiversity, so losses there would be serious for fish and for people who depend on them. The last global bleaching event ran from early 2023 to mid-2025 and affected 84 percent of the world's reef area. When water temperatures cross a certain threshold for several weeks, corals can die. Some reefs did resist bleaching during that period, which gives scientists hope that some can survive."
+      ],
+      "paragraphs_zh": [
+        "科學家警告，全球珊瑚礁可能再度面臨嚴重的海洋熱浪。一項新預測指出，在2026年12月至2027年5月之間，珊瑚三角區、大堡礁和印度洋約75%的珊瑚礁面臨嚴重的白化風險。白化是指海水過熱，迫使珊瑚排出為牠們提供顏色與養分的微小藻類。",
+        "這項預測來自開普敦大學氣候風險實驗室和巴塞隆納超級運算中心的研究人員。他們表示，這是首次有白化事件在發生前就被預測出來。這份報告尚未在科學期刊上發表，因此其他專家還需要檢驗其結果。",
+        "直接的觸發因素是聖嬰現象，這是一種使太平洋變暖的自然模式。美國國家海洋暨大氣總署（NOAA）表示，聖嬰狀態已於2026年6月開始，並預計在北半球冬季期間增強。不過，作者們斷定，大部分的危險來自人為造成的暖化。若沒有人為暖化，這些地區只有26%的珊瑚礁會面臨嚴重風險。",
+        "珊瑚三角區位於印尼、菲律賓和巴布亞紐幾內亞附近，被稱為海洋生物多樣性的中心，因此當地的損失對魚類以及依賴牠們維生的人都會非常嚴重。上一次全球白化事件從2023年初持續到2025年中，影響了全球84%的珊瑚礁面積。當水溫連續數週超過某個臨界值時，珊瑚就可能死亡。在那段期間，有些珊瑚礁確實抵抗了白化，這讓科學家看到一線希望，認為有些珊瑚可以存活。"
+      ],
+      "sources": [
+        {
+          "name": "Carbon Brief",
+          "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://ctvnews.ca/climate-and-environment/article/scientists-warn-coral-reefs-on-brink-of-new-bleaching-event"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "forecast",
+          "pos": "n.",
+          "zh": "預測",
+          "match": "forecast",
+          "example": "A new forecast says that between December 2026 and May 2027, about 75 percent of reefs in the Coral Triangle, the Great Barrier Reef and the Indian Ocean face a severe risk of bleaching."
+        },
+        {
+          "word": "bleaching",
+          "pos": "n.",
+          "zh": "（珊瑚）白化",
+          "match": "bleaching",
+          "example": "A new forecast says that between December 2026 and May 2027, about 75 percent of reefs in the Coral Triangle, the Great Barrier Reef and the Indian Ocean face a severe risk of bleaching."
+        },
+        {
+          "word": "algae",
+          "pos": "n.",
+          "zh": "藻類",
+          "match": "algae",
+          "example": "Bleaching happens when warm water forces corals to push out the tiny algae that give them color and food."
+        },
+        {
+          "word": "severe",
+          "pos": "adj.",
+          "zh": "嚴重的",
+          "match": "severe",
+          "example": "A new forecast says that between December 2026 and May 2027, about 75 percent of reefs in the Coral Triangle, the Great Barrier Reef and the Indian Ocean face a severe risk of bleaching."
+        },
+        {
+          "word": "trigger",
+          "pos": "n.",
+          "zh": "觸發因素",
+          "match": "trigger",
+          "example": "The immediate trigger is El Niño, a natural pattern that warms the Pacific Ocean."
+        },
+        {
+          "word": "strengthen",
+          "pos": "v.",
+          "zh": "增強",
+          "match": "strengthen",
+          "example": "NOAA says El Niño conditions began in June 2026 and should strengthen through the northern winter."
+        },
+        {
+          "word": "biodiversity",
+          "pos": "n.",
+          "zh": "生物多樣性",
+          "match": "biodiversity",
+          "example": "The Coral Triangle, near Indonesia, the Philippines and Papua New Guinea, is known as the epicenter of marine biodiversity, so losses there would be serious for fish and for people who depend on them."
+        },
+        {
+          "word": "resist",
+          "pos": "v.",
+          "zh": "抵抗",
+          "match": "resist",
+          "example": "Some reefs did resist bleaching during that period, which gives scientists hope that some can survive."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx21l3mqcpsr",
+          "word": "conclude",
+          "match": "conclude",
+          "zh": "得出結論；斷定",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7brxkfypr",
+          "word": "threshold",
+          "match": "threshold",
+          "zh": "臨界值；門檻",
+          "kind": "review"
+        },
+        {
+          "id": "mxdj6tbja9ig",
+          "word": "epicenter",
+          "match": "epicenter",
+          "zh": "中心；策源地",
+          "kind": "review"
+        }
+      ],
+      "new_angle": "This story is about a forecast of coral reef bleaching and its marine impact, not the global temperature record forecast covered earlier."
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "boj-rate-hike-1-5-percent-dissent",
+      "story_date": "2026-12-18",
+      "title": "Bank of Japan Lifts Rates to Their Highest Since 1995",
+      "title_zh": "日本央行升息至1995年以來最高水準",
+      "paragraphs": [
+        "The Bank of Japan has taken another step away from the era of free money. On December 18, its policy board raised the benchmark rate by a quarter of a percentage point, to around 1.5 percent from about 1.25 percent, the highest level since 1995. It was the third increase this year, and it came with unusually visible disagreement inside the board.",
+        "The vote was 7-2. Toichiro Asada and Ayano Sato, the two dissenters, preferred to hold rates and wait to see how earlier increases were working through the economy. The majority, however, evidently judged that inflation had gathered enough strength to justify further tightening, and that policymakers risked falling behind the curve if they waited.",
+        "The weak yen loomed over the decision. At Governor Kazuo Ueda's press conference the currency was trading near 161 to the dollar, a level that inflates the cost of imported fuel and food and compounds the pressure from broader price rises. Ueda declined to say when the next increase would come, preserving maximum flexibility, though he signaled that more tightening was likely.",
+        "Markets are now weighing two competing narratives. One holds that Japan is finally escaping decades of deflation, with wages and prices feeding each other. The other warns that higher borrowing costs could squeeze indebted companies and a government long reliant on cheap financing, which carries the heaviest debt burden among rich countries. A Reuters poll cited by one outlet sees the rate reaching 1.75 percent by the end of March 2027 and 2 percent before 2028, suggesting that the momentum of normalization is unlikely to fade soon."
+      ],
+      "paragraphs_zh": [
+        "日本央行再度朝著告別寬鬆貨幣時代邁進一步。12月18日，其政策委員會將基準利率調升0.25個百分點，從約1.25%升至約1.5%，為1995年以來的最高水準。這是今年的第三次升息，而且委員會內部出現了異常明顯的意見分歧。",
+        "表決結果為7比2。兩名反對者淺田統一郎與佐藤綾野主張維持利率不變，並先觀察先前幾次升息如何在經濟中發酵。然而多數委員顯然判斷，通膨已累積足夠力道，足以支持進一步緊縮，而且若再等待，決策者恐怕會落後於情勢。",
+        "疲弱的日圓籠罩著這次決策。在總裁植田和男的記者會上，日圓兌美元的匯率接近161，這個水準推高了進口燃料與食品的成本，並加劇了整體物價上漲帶來的壓力。植田拒絕透露下一次升息的時間，以保留最大的彈性，不過他暗示可能會有更多緊縮。",
+        "市場目前正在權衡兩種相互競爭的說法。一種認為日本終於擺脫數十年的通貨緊縮，薪資與物價正互相推動。另一種則警告，較高的借貸成本可能擠壓負債累累的企業，以及長期仰賴廉價融資的政府，而日本政府的債務負擔是富裕國家中最重的。路透社民調（經一家媒體引述）預期利率在2027年3月底前將達1.75%，並在2028年前升至2%，顯示正常化的勢頭短期內不太可能消退。"
+      ],
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+        },
+        {
+          "name": "Hürriyet Daily News",
+          "url": "https://hurriyetdailynews.com/bank-of-japan-hikes-key-interest-rate-to-31-year-high-230707"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "benchmark",
+          "pos": "adj.",
+          "zh": "基準的",
+          "match": "benchmark",
+          "example": "On December 18, its policy board raised the benchmark rate by a quarter of a percentage point, to around 1."
+        },
+        {
+          "word": "dissenter",
+          "pos": "n.",
+          "zh": "持異議者；反對者",
+          "match": "dissenters",
+          "example": "Toichiro Asada and Ayano Sato, the two dissenters, preferred to hold rates and wait to see how earlier increases were working through the economy."
+        },
+        {
+          "word": "tightening",
+          "pos": "n.",
+          "zh": "（貨幣）緊縮",
+          "match": "tightening",
+          "example": "The majority, however, evidently judged that inflation had gathered enough strength to justify further tightening, and that policymakers risked falling behind the curve if they waited."
+        },
+        {
+          "word": "behind the curve",
+          "pos": "phr.",
+          "zh": "落後於情勢",
+          "match": "behind the curve",
+          "example": "The majority, however, evidently judged that inflation had gathered enough strength to justify further tightening, and that policymakers risked falling behind the curve if they waited."
+        },
+        {
+          "word": "loom",
+          "pos": "v.",
+          "zh": "隱約逼近；籠罩",
+          "match": "loomed",
+          "example": "The weak yen loomed over the decision."
+        },
+        {
+          "word": "inflate",
+          "pos": "v.",
+          "zh": "推高；使膨脹",
+          "match": "inflates",
+          "example": "At Governor Kazuo Ueda's press conference the currency was trading near 161 to the dollar, a level that inflates the cost of imported fuel and food and compounds the pressure from broader price rises."
+        },
+        {
+          "word": "preserve",
+          "pos": "v.",
+          "zh": "保留；維持",
+          "match": "preserving",
+          "example": "Ueda declined to say when the next increase would come, preserving maximum flexibility, though he signaled that more tightening was likely."
+        },
+        {
+          "word": "deflation",
+          "pos": "n.",
+          "zh": "通貨緊縮",
+          "match": "deflation",
+          "example": "One holds that Japan is finally escaping decades of deflation, with wages and prices feeding each other."
+        },
+        {
+          "word": "squeeze",
+          "pos": "v.",
+          "zh": "擠壓；壓縮",
+          "match": "squeeze",
+          "example": "The other warns that higher borrowing costs could squeeze indebted companies and a government long reliant on cheap financing, which carries the heaviest debt burden among rich countries."
+        },
+        {
+          "word": "indebted",
+          "pos": "adj.",
+          "zh": "負債的",
+          "match": "indebted",
+          "example": "The other warns that higher borrowing costs could squeeze indebted companies and a government long reliant on cheap financing, which carries the heaviest debt burden among rich countries."
+        },
+        {
+          "word": "normalization",
+          "pos": "n.",
+          "zh": "正常化",
+          "match": "normalization",
+          "example": "75 percent by the end of March 2027 and 2 percent before 2028, suggesting that the momentum of normalization is unlikely to fade soon."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwm0xcaitq5k",
+          "word": "compound",
+          "match": "compounds",
+          "zh": "加劇；疊加（負面事件）",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7shxxasnz",
+          "word": "flexibility",
+          "match": "flexibility",
+          "zh": "靈活性；彈性",
+          "kind": "review"
+        },
+        {
+          "id": "mxbdcccoep3e",
+          "word": "momentum",
+          "match": "momentum",
+          "zh": "勢頭；氣勢",
+          "kind": "review"
+        },
+        {
+          "id": "mwkqnhqz2mfa",
+          "word": "reliant",
+          "match": "reliant",
+          "zh": "依賴的",
+          "kind": "casual"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxdj2oc1ljtf",
+      "word": "containment",
+      "pos": "n.",
+      "zh": "遏制；圍堵",
+      "match": "containment",
+      "example": "Health officials said better security was needed for the containment of the outbreak.",
+      "example_zh": "衛生官員表示，要遏制疫情，需要更好的安全保障。",
+      "context": "The figures underline how stubbornly the epidemic has resisted containment.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj36pwgc7c",
+      "word": "epidemic",
+      "pos": "n.",
+      "zh": "疫情；流行病",
+      "match": "epidemic",
+      "example": "The epidemic spread quickly through the crowded city.",
+      "example_zh": "疫情在擁擠的城市中迅速蔓延。",
+      "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj3e93fes8",
+      "word": "constitute",
+      "pos": "v.",
+      "zh": "構成；被認定為",
+      "match": "constitute",
+      "example": "Repeated late payments constitute a breach of the contract.",
+      "example_zh": "一再延遲付款構成違約。",
+      "context": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj3l747lyr",
+      "word": "reaffirm",
+      "pos": "v.",
+      "zh": "重申；再次確認",
+      "match": "reaffirmed",
+      "example": "The minister reaffirmed her government's commitment to the trade agreement.",
+      "example_zh": "部長重申了她的政府對該貿易協定的承諾。",
+      "context": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj72xc28t4",
+      "word": "quarantine",
+      "pos": "n.",
+      "zh": "隔離；檢疫",
+      "match": "quarantine",
+      "example": "Passengers who tested positive were placed in quarantine for two weeks.",
+      "example_zh": "檢測呈陽性的乘客被隔離了兩週。",
+      "context": "A single case reported in Nigeria in October prompted officials to monitor 62 contacts, all of whom completed a 21-day quarantine by mid-November, a relief to health authorities.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj90pgrvny",
+      "word": "reconcile",
+      "pos": "v.",
+      "zh": "核對；調和",
+      "match": "reconcile",
+      "example": "Accountants must reconcile the bank statement with the company's own records.",
+      "example_zh": "會計人員必須將銀行對帳單與公司自己的紀錄核對一致。",
+      "context": "Even so, figures differ between agencies because they count confirmed and total cases differently, and data from the Congo are still being reconciled.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mwrxybk307ho",
+      "word": "probe",
+      "pos": "n.",
+      "zh": "探測器；探針",
+      "match": "probe",
+      "example": "The space probe sent back sharp images of the distant moon.",
+      "example_zh": "太空探測器傳回了遙遠衛星的清晰影像。",
+      "context": "The probe passed the mark at about 5:16 a.m.",
+      "source": "2026-11-22#1"
+    },
+    {
+      "id": "mx20gkbmis0d",
+      "word": "qualify",
+      "pos": "v.",
+      "zh": "取得資格；晉級",
+      "match": "qualify",
+      "example": "Only the top four teams will qualify for the final.",
+      "example_zh": "只有前四名的球隊能晉級決賽。",
+      "context": "As the defending champion, he has already qualified for next year's final.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20iiuewadg",
+      "word": "claim",
+      "pos": "v.",
+      "zh": "獲得；宣稱",
+      "match": "claimed",
+      "example": "The team claimed its third straight title on Sunday.",
+      "example_zh": "該隊週日奪得連續第三個冠軍。",
+      "context": "In the Go Grandmaster Tournament, he leads Lai 2-0 and needs one more win in Game 3 next Tuesday to claim a fifth straight title.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20svhjls8c",
+      "word": "develop",
+      "pos": "v.",
+      "zh": "罹患；發展",
+      "match": "develop",
+      "example": "People who sleep badly are more likely to develop heart disease.",
+      "example_zh": "睡眠品質差的人更容易罹患心臟病。",
+      "context": "Researchers found that chronic loneliness after the age of 65 was linked to a 38 percent higher chance of developing the condition.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx6xlkrps0sk",
+      "word": "trial",
+      "pos": "n.",
+      "zh": "試驗；嘗試",
+      "match": "trial",
+      "example": "The company has started a clinical trial of its new vaccine.",
+      "example_zh": "該公司已展開新疫苗的臨床試驗。",
+      "context": "The report described new breakthroughs in mRNA technology, several experimental trials and growing investor backing, all of which suggest that medicine may be about to change.",
+      "source": "2026-12-03#2"
+    },
+    {
+      "id": "mx6ym644lg1u",
+      "word": "exploit",
+      "pos": "v.",
+      "zh": "利用；濫用",
+      "match": "exploited",
+      "example": "Hackers exploited a flaw in the software to steal customer data.",
+      "example_zh": "駭客利用軟體中的漏洞竊取客戶資料。",
+      "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx8mtgali1zp",
+      "word": "Senate",
+      "pos": "n.",
+      "zh": "參議院",
+      "match": "Senate",
+      "example": "The Senate voted on Thursday to approve the budget bill.",
+      "example_zh": "參議院週四投票通過了預算法案。",
+      "context": "The United States and Iran are still locked in a conflict with no clear way out, and this week the dispute reached the U.S. Senate.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mx088vs3kc6o",
+      "word": "military",
+      "pos": "n.",
+      "zh": "軍隊；軍方",
+      "match": "military",
+      "example": "The country's military has increased its spending on drones.",
+      "example_zh": "該國軍方增加了無人機方面的支出。",
+      "context": "Ukraine's military depends heavily on Starlink, and Ukrainian officials recently reported new limits on the service over Russian-occupied territory.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mxh82yze3q8r",
+      "word": "legitimate",
+      "pos": "adj.",
+      "zh": "合法的；正當的",
+      "match": "legitimate",
+      "example": "The firm said the payment was for legitimate business expenses.",
+      "example_zh": "該公司表示，這筆款項用於正當的業務開支。",
+      "context": "Tools of this kind were built for legitimate security work, yet attackers are exploiting them to probe networks at a sheer speed that no human team could match.",
+      "source": "2026-12-10#3"
+    },
+    {
+      "id": "mx8kjtat22hj",
+      "word": "on the way",
+      "pos": "phr.",
+      "zh": "即將到來；在路上",
+      "match": "on the way",
+      "example": "Officials said more aid shipments are on the way.",
+      "example_zh": "官員表示，更多援助物資正在運送途中。",
+      "context": "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way.",
+      "source": "2026-12-04#1"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班途中走進一家咖啡店，店員正在櫃台等你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have it with ...?",
+        "Can I get that to go?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "飯店辦理入住",
+      "scenario_zh": "你出差抵達飯店，櫃台人員要幫你辦理入住手續。",
+      "role": "Hotel receptionist",
+      "opener": "Welcome! Do you have a reservation with us?",
+      "hints": [
+        "Yes, I have a reservation under ...",
+        "I'll be staying for ... nights.",
+        "Could you tell me what time breakfast starts?"
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "保護珊瑚礁",
+      "scenario_zh": "朋友看了珊瑚白化的新聞，想知道你對保護海洋的看法與日常做法。",
+      "role": "Friend",
+      "opener": "Did you see the news about coral reefs facing another bleaching event? What do you think ordinary people can do to help?",
+      "hints": [
+        "I think we should ...",
+        "In my daily life, I try to ...",
+        "I'm worried that ..."
+      ]
+    }
+  ]
+}

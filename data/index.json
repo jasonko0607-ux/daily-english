@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-22",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "International",
+        "topic": "guterres-farewell-un-successor-unsettled",
+        "title": "UN Chief Guterres Leaves Office With Worries About the World",
+        "title_zh": "聯合國秘書長古特雷斯離任，憂心世局"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Environment",
+        "topic": "coral-reef-mass-bleaching-risk-study",
+        "title": "Scientists Forecast Another Mass Coral Bleaching Event",
+        "title_zh": "科學家預測珊瑚將再度大規模白化"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "boj-rate-hike-1-5-percent-dissent",
+        "title": "Bank of Japan Lifts Rates to Their Highest Since 1995",
+        "title_zh": "日本央行升息至1995年以來最高水準"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "reviews": 25,
     "articles": [

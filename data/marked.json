@@ -43,7 +43,8 @@
       "reviews": [
         "2026-11-20",
         "2026-11-24",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-22"
       ],
       "base": "reliant",
       "priority": 3
@@ -327,7 +328,8 @@
       "zh": "加劇；疊加（負面事件）",
       "pos": "n.",
       "reviews": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "base": "compound",
       "priority": 1,
@@ -1427,7 +1429,8 @@
       "pos": "n.",
       "reviews": [
         "2026-11-26",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-22"
       ],
       "base": "probe",
       "priority": 2,
@@ -2719,7 +2722,8 @@
       "reviews": [
         "2026-12-01",
         "2026-12-05",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-22"
       ],
       "base": "military",
       "priority": 3,
@@ -3059,7 +3063,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-22"
       ],
       "base": "qualify",
       "priority": 3
@@ -3074,7 +3079,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-22"
       ],
       "base": "claim",
       "priority": 3
@@ -3142,7 +3148,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-22"
       ],
       "base": "develop",
       "priority": 3
@@ -3284,7 +3291,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-22"
       ],
       "base": "conclude",
       "priority": 3
@@ -4620,7 +4628,9 @@
       "marked_at": "2026-12-03",
       "zh": "試驗；嘗試",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "trial",
       "priority": 2,
       "marks": [
@@ -4757,7 +4767,9 @@
       "marked_at": "2026-12-03",
       "zh": "利用；濫用",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "exploit",
       "priority": 2,
       "marks": [
@@ -4872,7 +4884,8 @@
       "zh": "即將到來；在路上",
       "pos": "phr.",
       "reviews": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-22"
       ],
       "base": "on the way",
       "priority": 2
@@ -4928,7 +4941,8 @@
       "zh": "參議院；（美國）國會上議院",
       "pos": "n.",
       "reviews": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "base": "Senate",
       "priority": 2,
@@ -5660,7 +5674,8 @@
       "zh": "勢頭；氣勢",
       "pos": "n.",
       "reviews": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "base": "momentum",
       "priority": 3
@@ -5754,7 +5769,8 @@
       "zh": "易受傷害的；脆弱的；容易受影響的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "base": "vulnerable",
       "priority": 3
@@ -6055,7 +6071,9 @@
       "marked_at": "2026-12-07",
       "zh": "遏制；圍堵",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "containment",
       "priority": 2
     },
@@ -6081,7 +6099,9 @@
       "marked_at": "2026-12-07",
       "zh": "疫情；流行病",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "epidemic",
       "priority": 2
     },
@@ -6093,7 +6113,9 @@
       "marked_at": "2026-12-07",
       "zh": "構成；被認定為",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "constitute",
       "priority": 2
     },
@@ -6105,7 +6127,9 @@
       "marked_at": "2026-12-07",
       "zh": "重申；再次確認",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "reaffirm",
       "priority": 2
     },
@@ -6117,7 +6141,9 @@
       "marked_at": "2026-12-07",
       "zh": "震央；中心；策源地",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "epicenter",
       "priority": 2
     },
@@ -6129,7 +6155,9 @@
       "marked_at": "2026-12-07",
       "zh": "隔離；檢疫",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "quarantine",
       "priority": 2
     },
@@ -6141,7 +6169,9 @@
       "marked_at": "2026-12-07",
       "zh": "核對；調和；使一致",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "reconcile",
       "priority": 2
     },
@@ -6721,7 +6751,9 @@
       "marked_at": "2026-12-10",
       "zh": "臨界值；門檻",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "threshold",
       "priority": 3
     },
@@ -6889,7 +6921,9 @@
       "marked_at": "2026-12-10",
       "zh": "靈活性；彈性",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "flexibility",
       "priority": 3
     },
@@ -6985,7 +7019,9 @@
       "marked_at": "2026-12-10",
       "zh": "框架；架構",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "framework",
       "priority": 3
     },
@@ -6997,7 +7033,9 @@
       "marked_at": "2026-12-10",
       "zh": "合法的；正當的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "legitimate",
       "priority": 3
     },
@@ -7033,7 +7071,9 @@
       "marked_at": "2026-12-10",
       "zh": "另外；分開地",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-22"
+      ],
       "base": "separately",
       "priority": 3
     },
