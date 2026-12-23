@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "xinjiang-urumqi-mers-three-cases-who-notified",
+      "story_date": "2026-12-22",
+      "title": "China Reports Its First MERS Cases Since 2015",
+      "title_zh": "中國通報2015年以來首批MERS病例 起源不明",
+      "paragraphs": [
+        "China has reported its first cases of Middle East respiratory syndrome, or MERS, since 2015. Officials told the World Health Organization on December 18 that three people in Urumqi, the capital of the Xinjiang region, tested positive for the virus. One of the patients, an elderly woman, has died.",
+        "What worries experts most is that nobody knows how the patients were infected. According to the WHO, none of them had left Urumqi in the 14 days before they fell ill, and none had contact with camels, camel products or known MERS patients. Chinese authorities have found no link among the three cases, and no new infections have been detected so far. The WHO says more investigation is needed to rule out undetected spread between people.",
+        "MERS is usually passed to humans by infected camels, and it can also spread between people, especially in hospitals. The disease tends to strike older people and those with underlying health conditions. Since 2012, the WHO has recorded about 2,650 confirmed cases worldwide, including 967 deaths, although the true death rate is probably lower because mild cases may have gone unnoticed.",
+        "Other places are taking precautions. On December 22, Taiwan's disease control agency asked hospitals to strengthen infection control, check patients' travel histories and isolate suspected cases without waiting for test results. It also stepped up screening of travelers arriving from Xinjiang. In a hospital, even a small lapse in infection control can let a virus spread quickly. Officials want to avoid a repeat of South Korea's 2015 outbreak, which infected 186 people and killed 38 and remains a painful precedent. Taiwan has never had a confirmed MERS case."
+      ],
+      "paragraphs_zh": [
+        "中國通報了自2015年以來首批中東呼吸症候群（MERS）病例。官員在12月18日向世界衛生組織通報，新疆地區首府烏魯木齊有三人病毒檢測呈陽性，其中一名年長女性患者已經死亡。",
+        "專家最擔憂的是，沒有人知道這幾名患者是如何被感染的。根據世衛組織的說法，三人在發病前14天內都沒有離開過烏魯木齊，也都沒有接觸過駱駝、駱駝製品或已知的MERS患者。中國當局找不出這三起病例之間的關聯，目前也沒有偵測到新的感染。世衛組織表示，還需要進一步調查，才能排除人與人之間未被發現的傳播。",
+        "MERS通常由受感染的駱駝傳給人類，也可能在人與人之間傳播，尤其是在醫院裡。這種疾病往往襲擊年長者和有潛在健康問題的人。自2012年以來，世衛組織在全球共記錄了約2,650起確診病例，包括967人死亡；不過實際死亡率可能較低，因為輕症病例可能沒被注意到。",
+        "其他地方也在採取預防措施。12月22日，台灣的疾病管制機關要求醫院加強感染管制、查核病患的旅遊史，並在不等檢驗結果的情況下隔離疑似個案。同時也加強了對來自新疆旅客的篩檢。在醫院裡，即使是一個小小的感染管制疏失，也可能讓病毒迅速擴散。官員希望避免重演2015年南韓的疫情；那次疫情感染了186人、造成38人死亡，至今仍是痛苦的前例。台灣從未出現過確診的MERS病例。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612220019"
+        },
+        {
+          "name": "The Standard (Reuters report)",
+          "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tested positive",
+          "pos": "phr.",
+          "zh": "檢驗呈陽性",
+          "match": "tested positive",
+          "example": "Officials told the World Health Organization on December 18 that three people in Urumqi, the capital of the Xinjiang region, tested positive for the virus."
+        },
+        {
+          "word": "rule out",
+          "pos": "phr.",
+          "zh": "排除",
+          "match": "rule out",
+          "example": "The WHO says more investigation is needed to rule out undetected spread between people."
+        },
+        {
+          "word": "undetected",
+          "pos": "adj.",
+          "zh": "未被發現的",
+          "match": "undetected",
+          "example": "The WHO says more investigation is needed to rule out undetected spread between people."
+        },
+        {
+          "word": "underlying",
+          "pos": "adj.",
+          "zh": "潛在的；根本的",
+          "match": "underlying",
+          "example": "The disease tends to strike older people and those with underlying health conditions."
+        },
+        {
+          "word": "confirmed",
+          "pos": "adj.",
+          "zh": "確診的；經證實的",
+          "match": "confirmed",
+          "example": "Since 2012, the WHO has recorded about 2,650 confirmed cases worldwide, including 967 deaths, although the true death rate is probably lower because mild cases may have gone unnoticed."
+        },
+        {
+          "word": "precaution",
+          "pos": "n.",
+          "zh": "預防措施",
+          "match": "precautions",
+          "example": "Other places are taking precautions."
+        },
+        {
+          "word": "isolate",
+          "pos": "v.",
+          "zh": "隔離",
+          "match": "isolate",
+          "example": "On December 22, Taiwan's disease control agency asked hospitals to strengthen infection control, check patients' travel histories and isolate suspected cases without waiting for test results."
+        },
+        {
+          "word": "screening",
+          "pos": "n.",
+          "zh": "篩檢",
+          "match": "screening",
+          "example": "It also stepped up screening of travelers arriving from Xinjiang."
+        },
+        {
+          "word": "outbreak",
+          "pos": "n.",
+          "zh": "疫情爆發",
+          "match": "outbreak",
+          "example": "Officials want to avoid a repeat of South Korea's 2015 outbreak, which infected 186 people and killed 38 and remains a painful precedent."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxex31gp7cdk",
+          "word": "lapse",
+          "match": "lapse",
+          "zh": "疏失；失誤",
+          "kind": "review"
+        },
+        {
+          "id": "mx97ht5npghb",
+          "word": "strike",
+          "match": "strike",
+          "zh": "侵襲；襲擊",
+          "kind": "review"
+        },
+        {
+          "id": "mwkr41p0mdv8",
+          "word": "precedent",
+          "match": "precedent",
+          "zh": "先例；前例",
+          "kind": "casual"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "gaudi-back-to-the-origins-taipei-exhibition",
+      "story_date": "2026-12-22",
+      "title": "A Taipei Exhibition Marks 100 Years Since Gaudí's Death",
+      "title_zh": "台北展覽紀念高第逝世百年",
+      "paragraphs": [
+        "A new exhibition in Taipei invites visitors to look beyond the famous buildings of Antoni Gaudí, the Spanish architect who died in 1926. The show, called \"Gaudí: Back to the Origins,\" opens on December 23 at the National Taiwan Science Education Center in Shilin District and runs until April 6, 2027. It is a tribute to the architect on the 100th anniversary of his death.",
+        "The exhibition was developed by the Gaudí Foundation together with the Japanese creative company NAKED Inc. Versions of it have already attracted more than 350,000 visitors in Tokyo, Osaka and Seoul. In Taipei, visitors can see 30 original items, including handwritten notes, letters and drawings for the Sagrada Familia, as well as 42 reproductions.",
+        "At a press conference on Tuesday, Carlos Canals, founder and honorary president of the Gaudí Foundation, said the project began about 14 years ago. He had noticed that many tourists in Barcelona admired Gaudí's buildings without understanding the ideas behind them. Canals pointed to Gaudí's attention to everyday objects, such as door handles shaped to fit the human hand and chairs designed around the body. He invited visitors to decide for themselves whether Gaudí was \"a genius or a madman.\"",
+        "Seven sections form the exhibition, covering Gaudí's childhood, his creative development and his philosophy of architecture. Lighting, projections and interactive technology bring the historical materials to life. One installation uses artificial intelligence to let visitors experiment with architectural shapes inspired by Gaudí's hanging models, which used ropes and weights to study how gravity affects a structure. Another is a 3D model of the Sagrada Familia as it looked in 1926, the year he died. Construction of the Barcelona basilica has continued for generations."
+      ],
+      "paragraphs_zh": [
+        "台北有一場新展覽，邀請觀眾看見西班牙建築師安東尼·高第（Antoni Gaudí，1926年逝世）著名建築之外的面貌。這場名為「高第：回到原點」的展覽，12月23日在士林區的國立臺灣科學教育館開幕，展期到2027年4月6日。這是在高第逝世100週年之際，向這位建築師致上的敬意。",
+        "這場展覽由高第基金會與日本創意公司NAKED Inc.共同策劃。它的各個版本已在東京、大阪和首爾吸引了超過35萬名觀眾。在台北，觀眾可以看到30件原件，包括手寫筆記、書信和聖家堂的圖稿，以及42件複製品。",
+        "在週二的記者會上，高第基金會創辦人暨名譽會長卡洛斯·卡納爾斯（Carlos Canals）表示，這個計畫大約14年前開始。他曾注意到，許多到巴塞隆納的遊客欣賞高第的建築，卻不了解建築背後的想法。卡納爾斯指出，高第很用心對待日常物品，例如依手形設計的門把，以及依身體設計的椅子。他邀請觀眾自己判斷，高第究竟是「天才還是瘋子」。",
+        "展覽由七個單元組成，涵蓋高第的童年、創作發展與建築理念。燈光、投影和互動科技讓歷史資料活了起來。其中一件裝置運用人工智慧，讓觀眾體驗以高第的懸掛模型為靈感的建築造型；這種模型利用繩索與重物來研究重力如何影響結構。另一件展品是1926年（高第逝世那年）聖家堂樣貌的3D模型。這座位於巴塞隆納的大教堂已持續興建了好幾代人。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/culture/202612220018"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anniversary",
+          "pos": "n.",
+          "zh": "週年紀念",
+          "match": "anniversary",
+          "example": "It is a tribute to the architect on the 100th anniversary of his death."
+        },
+        {
+          "word": "reproduction",
+          "pos": "n.",
+          "zh": "複製品",
+          "match": "reproductions",
+          "example": "In Taipei, visitors can see 30 original items, including handwritten notes, letters and drawings for the Sagrada Familia, as well as 42 reproductions."
+        },
+        {
+          "word": "honorary",
+          "pos": "adj.",
+          "zh": "名譽的",
+          "match": "honorary",
+          "example": "At a press conference on Tuesday, Carlos Canals, founder and honorary president of the Gaudí Foundation, said the project began about 14 years ago."
+        },
+        {
+          "word": "philosophy",
+          "pos": "n.",
+          "zh": "理念；哲學",
+          "match": "philosophy",
+          "example": "Seven sections form the exhibition, covering Gaudí's childhood, his creative development and his philosophy of architecture."
+        },
+        {
+          "word": "interactive",
+          "pos": "adj.",
+          "zh": "互動的",
+          "match": "interactive",
+          "example": "Lighting, projections and interactive technology bring the historical materials to life."
+        },
+        {
+          "word": "installation",
+          "pos": "n.",
+          "zh": "裝置藝術；裝置",
+          "match": "installation",
+          "example": "One installation uses artificial intelligence to let visitors experiment with architectural shapes inspired by Gaudí's hanging models, which used ropes and weights to study how gravity affects a structure."
+        },
+        {
+          "word": "gravity",
+          "pos": "n.",
+          "zh": "重力",
+          "match": "gravity",
+          "example": "One installation uses artificial intelligence to let visitors experiment with architectural shapes inspired by Gaudí's hanging models, which used ropes and weights to study how gravity affects a structure."
+        },
+        {
+          "word": "basilica",
+          "pos": "n.",
+          "zh": "大教堂",
+          "match": "basilica",
+          "example": "Construction of the Barcelona basilica has continued for generations."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx97jfiv3p3r",
+          "word": "tribute",
+          "match": "tribute",
+          "zh": "致敬；敬意",
+          "kind": "review"
+        },
+        {
+          "id": "mxe39elzkkqq",
+          "word": "form",
+          "match": "form",
+          "zh": "組成；構成",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Technology",
+      "topic": "house-match-act-ai-chip-export-controls-asml",
+      "story_date": "2026-12-22",
+      "title": "Chip Stocks Slide as the House Backs Tougher Export Curbs on China",
+      "title_zh": "眾議院通過更嚴出口管制 晶片股下挫",
+      "paragraphs": [
+        "Semiconductor shares took a beating on Tuesday after the U.S. House of Representatives overwhelmingly approved a package of export-control measures aimed at curbing China's progress in artificial-intelligence chips. The package passed 331-0 on Monday and is reported to be headed for President Donald Trump's desk. Among its provisions is the MATCH Act, which could compel America's allies to tighten controls on their own companies and would curtail the ability of ASML, the Dutch maker of chipmaking machines, to sell less advanced products and services in China.",
+        "The market reaction was punishing. AMD fell 5.8%, Nvidia 4.6% and Micron 3.3%, while ASML's U.S.-listed shares lost 4.2%. Nvidia's slide was compounded by S&P Global's decision to lower its long-term credit rating to AA- from AA, citing risks from potential export-control violations and concerns about executive oversight. The selloff nonetheless followed a spectacular run: the Philadelphia Semiconductor Index is still up 36.4% this year, buoyed by the AI infrastructure build-out.",
+        "ASML, which holds a monopoly on the extreme ultraviolet lithography systems used to make the most advanced chips, responded with a mixture of reassurance and warning. It said the vote does not immediately change its operations, but cautioned that the law could erode its ability to meet servicing obligations in China, jeopardizing its intellectual property and expertise and potentially accelerating the development of alternatives. The company also warned that the restrictions might aggravate chip shortages. Even so, it plans to expand its DUV immersion capacity by 30% in 2027 and is weighing whether to go further in 2028.",
+        "Europe's reaction was sharper. Bernd Lange, who chairs the European Parliament's trade committee, said Washington had crossed a \"red line\" and that European sovereignty is \"nonnegotiable.\" He denounced the legislation as an extraterritorial measure and a \"massive infringement\" of Europe's political and economic sovereignty, noting that it also affects suppliers such as Germany's Zeiss and Trumpf. The episode illustrates how the contest over advanced chips is pitting Washington not only against Beijing but also against its own allies, whose firms sit at the heart of the supply chain."
+      ],
+      "paragraphs_zh": [
+        "週二，美國眾議院以壓倒性票數通過一整套出口管制措施，目的在遏制中國在人工智慧晶片上的進展，半導體類股隨即遭受重挫。這套法案週一以331比0通過，據報導將送交總統川普。其中包括《MATCH法案》，可能迫使美國盟友收緊對本國企業的管制，也會限制荷蘭晶片製造設備商艾司摩爾（ASML）在中國銷售較不先進的產品與服務的能力。",
+        "市場反應十分嚴峻。超微（AMD）下跌5.8%，輝達下跌4.6%，美光下跌3.3%，艾司摩爾在美國掛牌的股價則下跌4.2%。標普全球評級把輝達的長期信用評等從AA調降至AA-，理由是可能違反出口管制的風險，以及對高階主管監督的疑慮，使輝達的跌勢雪上加霜。不過，這波賣壓之前股市才剛經歷亮眼的漲勢：在AI基礎建設熱潮的推動下，費城半導體指數今年仍累計上漲36.4%。",
+        "艾司摩爾壟斷了製造最先進晶片所需的極紫外光（EUV）微影系統，它的回應既有安撫也有警告。公司表示，這項表決不會立即改變其營運，但提醒這項法律可能削弱其在中國履行維修服務義務的能力，使其智慧財產權與專業技術陷入風險，並可能加速替代方案的發展。該公司還警告，這些限制可能加劇晶片短缺。即便如此，它仍計畫在2027年把DUV浸潤式設備產能擴增30%，並評估2028年是否進一步擴大。",
+        "歐洲的反應更為強烈。歐洲議會貿易委員會主席伯恩德·蘭格（Bernd Lange）表示，華府已跨越「紅線」，歐洲的主權「不容談判」。他痛斥這項立法是域外措施，是對歐洲政治與經濟主權的「重大侵犯」，並指出它也影響到德國蔡司（Zeiss）和創浦（Trumpf）等供應商。這起事件顯示，先進晶片之爭正使華府不僅與北京對立，也與自己的盟友對立，而這些盟友的企業正處於供應鏈的核心。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "take a beating",
+          "pos": "phr.",
+          "zh": "遭受重挫",
+          "match": "took a beating",
+          "example": "Semiconductor shares took a beating on Tuesday after the U.S."
+        },
+        {
+          "word": "curb",
+          "pos": "v.",
+          "zh": "遏制；抑制",
+          "match": "curbing",
+          "example": "House of Representatives overwhelmingly approved a package of export-control measures aimed at curbing China's progress in artificial-intelligence chips."
+        },
+        {
+          "word": "compel",
+          "pos": "v.",
+          "zh": "迫使",
+          "match": "compel",
+          "example": "Among its provisions is the MATCH Act, which could compel America's allies to tighten controls on their own companies and would curtail the ability of ASML, the Dutch maker of chipmaking machines, to sell less advanced products and services in China."
+        },
+        {
+          "word": "curtail",
+          "pos": "v.",
+          "zh": "縮減；限制",
+          "match": "curtail",
+          "example": "Among its provisions is the MATCH Act, which could compel America's allies to tighten controls on their own companies and would curtail the ability of ASML, the Dutch maker of chipmaking machines, to sell less advanced products and services in China."
+        },
+        {
+          "word": "compound",
+          "pos": "v.",
+          "zh": "使惡化；加劇",
+          "match": "compounded",
+          "example": "Nvidia's slide was compounded by S&P Global's decision to lower its long-term credit rating to AA- from AA, citing risks from potential export-control violations and concerns about executive oversight."
+        },
+        {
+          "word": "oversight",
+          "pos": "n.",
+          "zh": "監督；監管",
+          "match": "oversight",
+          "example": "Nvidia's slide was compounded by S&P Global's decision to lower its long-term credit rating to AA- from AA, citing risks from potential export-control violations and concerns about executive oversight."
+        },
+        {
+          "word": "buoy",
+          "pos": "v.",
+          "zh": "使上揚；提振",
+          "match": "buoyed",
+          "example": "The selloff nonetheless followed a spectacular run: the Philadelphia Semiconductor Index is still up 36.4% this year, buoyed by the AI infrastructure build-out."
+        },
+        {
+          "word": "monopoly",
+          "pos": "n.",
+          "zh": "壟斷",
+          "match": "monopoly",
+          "example": "ASML, which holds a monopoly on the extreme ultraviolet lithography systems used to make the most advanced chips, responded with a mixture of reassurance and warning."
+        },
+        {
+          "word": "jeopardize",
+          "pos": "v.",
+          "zh": "危及；使陷入危險",
+          "match": "jeopardizing",
+          "example": "It said the vote does not immediately change its operations, but cautioned that the law could erode its ability to meet servicing obligations in China, jeopardizing its intellectual property and expertise and potentially accelerating the development of alternatives."
+        },
+        {
+          "word": "aggravate",
+          "pos": "v.",
+          "zh": "使惡化",
+          "match": "aggravate",
+          "example": "The company also warned that the restrictions might aggravate chip shortages."
+        },
+        {
+          "word": "extraterritorial",
+          "pos": "adj.",
+          "zh": "域外的；治外的",
+          "match": "extraterritorial",
+          "example": "He denounced the legislation as an extraterritorial measure and a \"massive infringement\" of Europe's political and economic sovereignty, noting that it also affects suppliers such as Germany's Zeiss and Trumpf."
+        },
+        {
+          "word": "infringement",
+          "pos": "n.",
+          "zh": "侵犯；侵害",
+          "match": "infringement",
+          "example": "He denounced the legislation as an extraterritorial measure and a \"massive infringement\" of Europe's political and economic sovereignty, noting that it also affects suppliers such as Germany's Zeiss and Trumpf."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxex33h59t9r",
+          "word": "erode",
+          "match": "erode",
+          "zh": "逐漸削弱",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在餐廳點餐",
+      "scenario_zh": "你和朋友在一家小餐館坐下來，服務生走過來準備幫你們點餐。",
+      "role": "Waiter",
+      "opener": "Hi, welcome in! Are you ready to order, or do you need a few more minutes?",
+      "hints": [
+        "I'd like to have ...",
+        "Could you recommend ...?",
+        "Can I get that without ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "請同事幫忙",
+      "scenario_zh": "你正在準備明天的簡報，但投影機連不上筆電，你向坐在旁邊的同事求助。",
+      "role": "Coworker",
+      "opener": "You look a bit stressed. Is everything okay with your presentation?",
+      "hints": [
+        "Could you help me with ...?",
+        "I can't seem to ...",
+        "Do you know how to ...?"
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "你參觀過的展覽",
+      "scenario_zh": "朋友看到台北新開幕的高第展覽，好奇地問你平常會不會去看展覽。",
+      "role": "Friend",
+      "opener": "There's a new Gaudí exhibition in Taipei. Have you ever been to an exhibition or museum that you really enjoyed?",
+      "hints": [
+        "I once visited ...",
+        "What I liked most was ...",
+        "I'd love to see ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx8klka4nh1u",
+      "word": "closure",
+      "pos": "n.",
+      "zh": "封閉；關閉（路段）",
+      "match": "closures",
+      "example": "The city announced several road closures ahead of the marathon.",
+      "example_zh": "市政府宣布了馬拉松賽事前的多處道路封閉。",
+      "context": "On Thanksgiving, water covered walking paths and beaches and forced partial closures on parts of Pacific Coast Highway.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx8km7vq8plw",
+      "word": "pump",
+      "pos": "v.",
+      "zh": "抽水；抽出",
+      "match": "pump",
+      "example": "Crews worked through the night to pump water out of the flooded parking garage.",
+      "example_zh": "工作人員徹夜將淹水停車場裡的水抽出。",
+      "context": "One restaurant owner in Newport Beach and her crew came in on Thanksgiving to pump floodwater out of the building.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx8ko2zsux68",
+      "word": "rival",
+      "pos": "v.",
+      "zh": "匹敵；比得上",
+      "match": "rival",
+      "example": "Few new smartphones can rival the camera quality of the latest flagship model.",
+      "example_zh": "很少有新手機的相機品質能比得上最新的旗艦機種。",
+      "context": "The next king tides are expected on December 23 to 25 and again on January 21 and 22, and they could rival the recent records.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mx8n0az7p2sk",
+      "word": "revive",
+      "pos": "v.",
+      "zh": "使恢復；重新啟動",
+      "match": "revive",
+      "example": "The two governments agreed to revive trade talks after a six-month pause.",
+      "example_zh": "兩國政府同意在暫停六個月後重啟貿易談判。",
+      "context": "Qatar, which acts as a mediator between Washington and Tehran, says it is still working to revive dialogue.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mx97b7ipo34x",
+      "word": "textile",
+      "pos": "adj.",
+      "zh": "紡織的；紡織品",
+      "match": "textile",
+      "example": "The textile industry employs thousands of workers in the region.",
+      "example_zh": "紡織業在該地區雇用了數千名工人。",
+      "context": "Warren Buffett, the soft-spoken investor who turned a struggling textile maker into one of the most valuable companies on earth, died on Tuesday at the age of 96.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97eru7hj3c",
+      "word": "deceptively",
+      "pos": "adv.",
+      "zh": "表面上；看似",
+      "match": "deceptively",
+      "example": "The plan looks deceptively simple, but it requires careful coordination.",
+      "example_zh": "這項計畫看似簡單，實際上需要仔細協調。",
+      "context": "Born in Omaha, Nebraska, in 1930, Buffett built his reputation on a deceptively simple creed: find solid businesses trading below their worth, buy them, and hold on.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97gocuv2nz",
+      "word": "conglomerate",
+      "pos": "n.",
+      "zh": "企業集團；綜合性大企業",
+      "match": "conglomerate",
+      "example": "The conglomerate owns businesses in banking, retail and shipping.",
+      "example_zh": "這家企業集團旗下擁有銀行、零售和航運事業。",
+      "context": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97gs3mwo0g",
+      "word": "redeploy",
+      "pos": "v.",
+      "zh": "重新配置資金；調動（資金）投入新用途",
+      "match": "redeploy",
+      "example": "The company plans to redeploy part of its savings into new factories.",
+      "example_zh": "公司計畫將一部分資金重新投入新工廠。",
+      "context": "Its insurance operations, long the backbone of the conglomerate, generated the cash that Buffett could redeploy wherever he saw value.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97hyjvjis7",
+      "word": "boldly",
+      "pos": "adv.",
+      "zh": "大膽地；果斷地",
+      "match": "boldly",
+      "example": "The new CEO boldly cut prices to win back customers.",
+      "example_zh": "新任執行長大膽降價以贏回客戶。",
+      "context": "He sat out the dot-com boom, drawing derision from critics, and then moved boldly when crises struck, including a $5 billion investment in Goldman Sachs in September 2008.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97kq4iswj3",
+      "word": "pour in",
+      "pos": "phr.",
+      "zh": "紛紛湧來；大量湧入",
+      "match": "poured in",
+      "example": "Congratulations poured in after the team announced its record profit.",
+      "example_zh": "球隊公布創紀錄的獲利後，祝賀紛紛湧來。",
+      "context": "Tributes poured in from finance and politics.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97mme3gcuu",
+      "word": "underrated",
+      "pos": "adj.",
+      "zh": "被低估的；未受重視的",
+      "match": "underrated",
+      "example": "Good communication is an underrated skill in the workplace.",
+      "example_zh": "良好的溝通是職場中被低估的能力。",
+      "context": "On Wednesday, the New York Stock Exchange displayed a tribute on its trading floor, a fitting farewell for a man who spent his life arguing that, in markets as elsewhere, patience is the most underrated virtue.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mx97mrr83j1c",
+      "word": "virtue",
+      "pos": "n.",
+      "zh": "美德；優點",
+      "match": "virtue",
+      "example": "Patience is a virtue when you are negotiating a large contract.",
+      "example_zh": "在洽談大型合約時，耐心是一種美德。",
+      "context": "On Wednesday, the New York Stock Exchange displayed a tribute on its trading floor, a fitting farewell for a man who spent his life arguing that, in markets as elsewhere, patience is the most underrated virtue.",
+      "source": "2026-12-04#3"
+    },
+    {
+      "id": "mxe38mdfs5xt",
+      "word": "standalone",
+      "pos": "adj.",
+      "zh": "獨立的；單獨的",
+      "match": "standalone",
+      "example": "The software is also sold as a standalone product.",
+      "example_zh": "這款軟體也以獨立產品的形式販售。",
+      "context": "Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy.",
+      "source": "2026-12-08#1"
+    },
+    {
+      "id": "mxe5tksqhrp3",
+      "word": "transit",
+      "pos": "n.",
+      "zh": "凌日；通過",
+      "match": "transit",
+      "example": "Astronomers watched Mercury's transit across the face of the Sun.",
+      "example_zh": "天文學家觀測了水星從太陽表面經過的凌日現象。",
+      "context": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere.",
+      "source": "2026-12-08#2"
+    },
+    {
+      "id": "mxex0g6icr3b",
+      "word": "labour",
+      "pos": "n.",
+      "zh": "勞資；勞工",
+      "match": "labour",
+      "example": "The airline is facing a labour dispute over pay and working hours.",
+      "example_zh": "這家航空公司正面臨一場有關薪資與工時的勞資糾紛。",
+      "context": "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex2vmelx9e",
+      "word": "expatriate",
+      "pos": "adj.",
+      "zh": "外派的；僑居海外的",
+      "match": "expatriate",
+      "example": "The firm offers housing support to its expatriate staff.",
+      "example_zh": "公司為外派員工提供住房補助。",
+      "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex4yd4l81h",
+      "word": "retaliation",
+      "pos": "n.",
+      "zh": "報復；報復行為",
+      "match": "retaliation",
+      "example": "Employees should be able to report problems without fear of retaliation.",
+      "example_zh": "員工應該能在不怕遭到報復的情況下通報問題。",
+      "context": "Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex5te4zn6c",
+      "word": "refusal",
+      "pos": "n.",
+      "zh": "拒絕；拒絕接受",
+      "match": "refusal",
+      "example": "The supplier's refusal to lower its price delayed the project.",
+      "example_zh": "供應商拒絕降價，使專案延宕。",
+      "context": "Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex6di0wnge",
+      "word": "dispatch",
+      "pos": "n.",
+      "zh": "勞務派遣；派遣",
+      "match": "dispatch",
+      "example": "Many factories rely on dispatch workers during the busy season.",
+      "example_zh": "許多工廠在旺季時仰賴派遣工。",
+      "context": "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex6i23s5py",
+      "word": "broadly consistent",
+      "pos": "phr.",
+      "zh": "大致相符；大體一致",
+      "match": "broadly consistent",
+      "example": "The audit results were broadly consistent with the company's own figures.",
+      "example_zh": "稽核結果與公司自己的數字大致相符。",
+      "context": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits.",
+      "source": "2026-12-08#3"
+    }
+  ]
+}

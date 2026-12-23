@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-23",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "xinjiang-urumqi-mers-three-cases-who-notified",
+        "title": "China Reports Its First MERS Cases Since 2015",
+        "title_zh": "中國通報2015年以來首批MERS病例 起源不明"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Culture",
+        "topic": "gaudi-back-to-the-origins-taipei-exhibition",
+        "title": "A Taipei Exhibition Marks 100 Years Since Gaudí's Death",
+        "title_zh": "台北展覽紀念高第逝世百年"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Technology",
+        "topic": "house-match-act-ai-chip-export-controls-asml",
+        "title": "Chip Stocks Slide as the House Backs Tougher Export Curbs on China",
+        "title_zh": "眾議院通過更嚴出口管制 晶片股下挫"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "reviews": 26,
     "articles": [
