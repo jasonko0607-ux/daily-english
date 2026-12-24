@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-24",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Sports",
+        "topic": "fairchild-hanwha-eagles-kbo-signing",
+        "title": "Former Major Leaguer Fairchild Signs With Korea's Hanwha Eagles",
+        "title_zh": "前大聯盟球員費爾柴爾德加盟韓華鷹隊"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "International",
+        "topic": "europe-2027-election-supercycle-le-pen-nato",
+        "title": "A Wave of 2027 Elections Could Test the Western Alliance",
+        "title_zh": "2027年選舉浪潮恐考驗西方聯盟"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "nvidia-70-billion-investment-spree-credit-cut",
+        "title": "Nvidia, the Central Banker of the AI Boom, Faces Rising Scrutiny",
+        "title_zh": "AI熱潮中的「央行」輝達面臨更多審視"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "reviews": 26,
     "articles": [

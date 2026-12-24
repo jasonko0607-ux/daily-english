@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "fairchild-hanwha-eagles-kbo-signing",
+      "story_date": "2026-12-23",
+      "title": "Former Major Leaguer Fairchild Signs With Korea's Hanwha Eagles",
+      "title_zh": "前大聯盟球員費爾柴爾德加盟韓華鷹隊",
+      "paragraphs": [
+        "The Hanwha Eagles of South Korea's KBO League have secured a new outfielder for the 2027 season. Stuart Fairchild, a former Major League Baseball player, agreed to a one-year contract worth up to US$800,000, according to reports on Wednesday, December 23. The package includes a US$100,000 signing bonus, a US$400,000 salary and US$300,000 in performance bonuses.",
+        "Fairchild is 30 years old and was born in Seattle. He made his major league debut with the Arizona Diamondbacks in 2021 and later played for the Mariners, Giants, Reds, Braves and Guardians. Over six seasons he appeared in 292 games, hitting .221 with 18 home runs and 27 stolen bases. In 2026 he played 14 games for Cleveland and one for Seattle.",
+        "The Eagles describe him as an athletic center fielder who can cover a vast amount of ground. They expect him to build a solid defense and to help younger outfielders improve. Fairchild called the move an honor and said he was grateful for the opportunity in the KBO League.",
+        "Taiwanese baseball fans may remember him from the World Baseball Classic in March. Because of his mother, he was able to play for Taiwan. At the Tokyo Dome he hit a grand slam against the Czech Republic and a go-ahead two-run homer against South Korea. Taiwan was knocked out in the group stage, but Fairchild batted .250 with two home runs.",
+        "He will join Taiwanese left-hander Wang Yan-cheng on the Eagles' roster. Wang, 25, re-signed with the team in October. He was the only Hanwha pitcher to win more than ten games, finishing 11-6 with a 3.97 earned run average."
+      ],
+      "paragraphs_zh": [
+        "南韓職棒（KBO）的韓華鷹隊為2027球季簽下一名新外野手。據週三（12月23日）的報導，前美國職棒大聯盟球員費爾柴爾德（Stuart Fairchild）同意簽下一份最高80萬美元的一年合約。這份合約包含10萬美元簽約金、40萬美元年薪，以及30萬美元的績效獎金。",
+        "費爾柴爾德今年30歲，出生於西雅圖。他2021年在亞利桑那響尾蛇隊締造大聯盟初登場，後來陸續效力於水手、巨人、紅人、勇士和守護者隊。六個球季中他出賽292場，打擊率2成21，擊出18支全壘打、盜壘27次。2026年，他為克里夫蘭出賽14場，為西雅圖出賽1場。",
+        "老鷹隊形容他是一名身手矯健、守備範圍廣大的中外野手。球團期待他打造穩健的防守，並協助較年輕的外野手進步。費爾柴爾德稱這次轉換是一項榮譽，並表示很感激能在韓國職棒獲得機會。",
+        "台灣棒球迷可能對他在3月的世界棒球經典賽留有印象。因為母親的關係，他得以代表台灣出賽。在東京巨蛋，他曾對捷克擊出滿貫全壘打，並對南韓擊出領先的兩分全壘打。台灣在分組賽遭到淘汰，但費爾柴爾德打擊率2成50，擊出兩支全壘打。",
+        "他將與台灣左投王彥程一同列名老鷹隊的名單。25歲的王彥程於10月與球團續約。他是韓華唯一一位勝投超過10場的投手，戰績為11勝6敗，防禦率3.97。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/sports/202612230010"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "package",
+          "pos": "n.",
+          "zh": "整套條件；一籃子方案",
+          "match": "package",
+          "example": "The package includes a US$100,000 signing bonus, a US$400,000 salary and US$300,000 in performance bonuses."
+        },
+        {
+          "word": "signing bonus",
+          "pos": "phr.",
+          "zh": "簽約金",
+          "match": "signing bonus",
+          "example": "The package includes a US$100,000 signing bonus, a US$400,000 salary and US$300,000 in performance bonuses."
+        },
+        {
+          "word": "performance bonus",
+          "pos": "phr.",
+          "zh": "績效獎金",
+          "match": "performance bonuses",
+          "example": "The package includes a US$100,000 signing bonus, a US$400,000 salary and US$300,000 in performance bonuses."
+        },
+        {
+          "word": "debut",
+          "pos": "n.",
+          "zh": "初登場；首次亮相",
+          "match": "debut",
+          "example": "He made his major league debut with the Arizona Diamondbacks in 2021 and later played for the Mariners, Giants, Reds, Braves and Guardians."
+        },
+        {
+          "word": "athletic",
+          "pos": "adj.",
+          "zh": "身手矯健的；運動能力強的",
+          "match": "athletic",
+          "example": "The Eagles describe him as an athletic center fielder who can cover a vast amount of ground."
+        },
+        {
+          "word": "grand slam",
+          "pos": "phr.",
+          "zh": "滿貫全壘打",
+          "match": "grand slam",
+          "example": "At the Tokyo Dome he hit a grand slam against the Czech Republic and a go-ahead two-run homer against South Korea."
+        },
+        {
+          "word": "go-ahead",
+          "pos": "adj.",
+          "zh": "領先的；取得領先的",
+          "match": "go-ahead",
+          "example": "At the Tokyo Dome he hit a grand slam against the Czech Republic and a go-ahead two-run homer against South Korea."
+        },
+        {
+          "word": "knock out",
+          "pos": "phr.",
+          "zh": "淘汰",
+          "match": "knocked out",
+          "example": "Taiwan was knocked out in the group stage, but Fairchild batted .250 with two home runs."
+        },
+        {
+          "word": "roster",
+          "pos": "n.",
+          "zh": "球員名單",
+          "match": "roster",
+          "example": "He will join Taiwanese left-hander Wang Yan-cheng on the Eagles' roster."
+        },
+        {
+          "word": "re-sign",
+          "pos": "v.",
+          "zh": "續約",
+          "match": "re-signed",
+          "example": "Wang, 25, re-signed with the team in October."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxj4qn26kz8v",
+          "word": "secure",
+          "match": "secured",
+          "zh": "確保；取得",
+          "kind": "review"
+        },
+        {
+          "id": "mx3boi65rcdd",
+          "word": "solid",
+          "match": "solid",
+          "zh": "穩健的；堅實的",
+          "kind": "review"
+        },
+        {
+          "id": "mxdj96ikv0lg",
+          "word": "vast",
+          "match": "vast",
+          "zh": "廣大的；巨大的",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "International",
+      "topic": "europe-2027-election-supercycle-le-pen-nato",
+      "story_date": "2026-12-23",
+      "title": "A Wave of 2027 Elections Could Test the Western Alliance",
+      "title_zh": "2027年選舉浪潮恐考驗西方聯盟",
+      "paragraphs": [
+        "Voters across Europe and beyond will go to the polls in 2027, and analysts say the results could reshape the West's alliances. CNBC calls the coming period an electoral \"supercycle\". It follows the American midterm elections on November 3, when Democrats made major gains and won both houses of Congress. In Spain, a snap election brought the far-right Vox into a coalition with the center-right PP, ending Pedro Sánchez's eight years in power.",
+        "The most closely watched contest is in France, where the presidential election will be held in April and May. Marine Le Pen of the National Rally is the current frontrunner. She has pledged to take France out of NATO's integrated command and to reduce French financial support for Ukraine. Analysts warn that a Le Pen victory could strain the Franco-German partnership, which is the backbone of decision-making in the European Union.",
+        "Sophia Besch of the German Marshall Fund called France \"the most important race\" of 2027. Sébastien Maillard of the Institut Jacques Delors said that if Le Pen or the far-left leader Jean-Luc Mélenchon moves into the Élysée Palace, Europe would not be speaking with one voice on foreign policy. He also expects Russia to use social media to divide French voters during the campaign.",
+        "Other votes are due in Greece, Italy, Switzerland and Poland. In Poland, a far-right party is gaining support while right-wing candidates try to unseat Prime Minister Donald Tusk. Italy's governing party, led by Giorgia Meloni, is pro-NATO and pro-Ukraine, which contrasts with Le Pen's position. Argentina and Mexico will also hold elections, and Javier Milei is running for reelection in Argentina.",
+        "Still, Maillard noted that French voters are more worried about the cost of living than about NATO or the war in Ukraine. Meanwhile, the EU is trying to reduce its dependence on Chinese imports. Earlier this year the bloc reached a deal with Beijing to halve Chinese exports of hybrid vehicles to Europe. The next American presidential election is due in November 2028."
+      ],
+      "paragraphs_zh": [
+        "歐洲及其他地區的選民將在2027年前往投票所，分析人士表示，結果可能重塑西方的聯盟關係。CNBC稱接下來這段時期為選舉「超級週期」。它緊接在11月3日的美國期中選舉之後，當時民主黨大有斬獲，同時贏得國會兩院。在西班牙，一場閃電大選讓極右翼的呼聲黨（Vox）與中右派的人民黨（PP）組成聯合政府，結束了桑傑士（Pedro Sánchez）八年的執政。",
+        "最受矚目的選戰在法國，總統大選將於4月和5月舉行。國民聯盟的勒朋（Marine Le Pen）是目前的領先者。她承諾讓法國退出北約整合指揮體系，並減少法國對烏克蘭的財政支持。分析人士警告，勒朋勝選可能會使法德夥伴關係承受壓力，而這項關係正是歐盟決策的骨幹。",
+        "德國馬歇爾基金會的貝施（Sophia Besch）稱法國是2027年「最重要的一場選戰」。雅克．德洛爾研究所的馬亞爾（Sébastien Maillard）表示，如果勒朋或極左派領袖梅蘭雄（Jean-Luc Mélenchon）入主愛麗舍宮，歐洲在外交政策上將無法用同一個聲音說話。他也預期俄羅斯會利用社群媒體，在競選期間分化法國選民。",
+        "希臘、義大利、瑞士和波蘭也將舉行投票。在波蘭，一個極右翼政黨的支持度正在上升，而右翼候選人則試圖推翻總理圖斯克（Donald Tusk）。由梅洛尼（Giorgia Meloni）領導的義大利執政黨親北約、挺烏克蘭，與勒朋的立場形成對比。阿根廷和墨西哥也將舉行選舉，而米雷（Javier Milei）正在阿根廷競選連任。",
+        "不過，馬亞爾指出，法國選民更擔心的是生活成本，而不是北約或烏克蘭戰爭。與此同時，歐盟正努力降低對中國進口商品的依賴。今年稍早，歐盟與北京達成協議，將中國輸往歐洲的油電混合車出口量減半。下一次美國總統大選預定於2028年11月舉行。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "go to the polls",
+          "pos": "phr.",
+          "zh": "前往投票",
+          "match": "go to the polls",
+          "example": "Voters across Europe and beyond will go to the polls in 2027, and analysts say the results could reshape the West's alliances."
+        },
+        {
+          "word": "reshape",
+          "pos": "v.",
+          "zh": "重塑",
+          "match": "reshape",
+          "example": "Voters across Europe and beyond will go to the polls in 2027, and analysts say the results could reshape the West's alliances."
+        },
+        {
+          "word": "snap election",
+          "pos": "phr.",
+          "zh": "閃電大選；提前選舉",
+          "match": "snap election",
+          "example": "In Spain, a snap election brought the far-right Vox into a coalition with the center-right PP, ending Pedro Sánchez's eight years in power."
+        },
+        {
+          "word": "coalition",
+          "pos": "n.",
+          "zh": "聯合政府；聯盟",
+          "match": "coalition",
+          "example": "In Spain, a snap election brought the far-right Vox into a coalition with the center-right PP, ending Pedro Sánchez's eight years in power."
+        },
+        {
+          "word": "frontrunner",
+          "pos": "n.",
+          "zh": "領先者；最被看好的人",
+          "match": "frontrunner",
+          "example": "Marine Le Pen of the National Rally is the current frontrunner."
+        },
+        {
+          "word": "strain",
+          "pos": "v.",
+          "zh": "使緊張；使承受壓力",
+          "match": "strain",
+          "example": "Analysts warn that a Le Pen victory could strain the Franco-German partnership, which is the backbone of decision-making in the European Union."
+        },
+        {
+          "word": "unseat",
+          "pos": "v.",
+          "zh": "使下台；推翻",
+          "match": "unseat",
+          "example": "In Poland, a far-right party is gaining support while right-wing candidates try to unseat Prime Minister Donald Tusk."
+        },
+        {
+          "word": "contrast",
+          "pos": "v.",
+          "zh": "形成對比",
+          "match": "contrasts",
+          "example": "Italy's governing party, led by Giorgia Meloni, is pro-NATO and pro-Ukraine, which contrasts with Le Pen's position."
+        },
+        {
+          "word": "dependence",
+          "pos": "n.",
+          "zh": "依賴",
+          "match": "dependence",
+          "example": "Meanwhile, the EU is trying to reduce its dependence on Chinese imports."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3cmj6cfj50",
+          "word": "pledge",
+          "match": "pledged",
+          "zh": "承諾；保證",
+          "kind": "review"
+        },
+        {
+          "id": "mx084ri29bqi",
+          "word": "backbone",
+          "match": "backbone",
+          "zh": "骨幹；主幹",
+          "kind": "review"
+        },
+        {
+          "id": "mx08235mv31v",
+          "word": "palace",
+          "match": "Palace",
+          "zh": "宮殿；王宮",
+          "kind": "review"
+        },
+        {
+          "id": "mx0867tmvu8i",
+          "word": "bloc",
+          "match": "bloc",
+          "zh": "集團；政治經濟聯盟",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "nvidia-70-billion-investment-spree-credit-cut",
+      "story_date": "2026-12-23",
+      "title": "Nvidia, the Central Banker of the AI Boom, Faces Rising Scrutiny",
+      "title_zh": "AI熱潮中的「央行」輝達面臨更多審視",
+      "paragraphs": [
+        "Nvidia has long sold the picks and shovels of the artificial-intelligence gold rush. This year it has also become one of the boom's most prolific financiers. According to CNBC, the chipmaker has committed at least $70 billion to investments in 2026, mostly in companies tied to the AI build-out, and the report calls it the \"central bank of AI\".",
+        "The numbers are formidable. Equity purchases totalled $58 billion in the first nine months of its fiscal 2027, against just under $5 billion a year earlier, according to a December 9 filing, and Dealroom counts 148 funding rounds involving the company this year, up from 97 in 2025. The beneficiaries include OpenAI, Anthropic, xAI and Meta, as well as so-called neoclouds such as CoreWeave and Nebius, and suppliers of lasers for digital infrastructure such as Lumentum and Coherent.",
+        "Sceptics see a circularity in all this, since much of the money returns to Nvidia as orders for its chips. Nick Patience of The Futurum Group concedes as much, and adds that Nvidia \"can't walk away\" because customers depend on its financing to buy hardware. He expects fewer mega-deals in 2027, though smaller bets on startups will continue.",
+        "Scrutiny is mounting. S&P Global Ratings lowered Nvidia's long-term credit rating by one notch, to AA- from AA, on December 22, and warned of a further cut should the company adopt a more aggressive financial policy. Nvidia is also the subject of investigations by the SEC, the Justice and Commerce departments and several state authorities, which concern export compliance, the conduct of chief executive Jensen Huang and the firm's disclosures. Nvidia declined to comment.",
+        "Whether the strategy proves prescient or precarious may depend on the durability of AI demand. Patrick Wellington of Rothschild & Co suggested that the peak of Nvidia-fuelled private-market sponsorship may already have passed, and any downturn in spending would test a model in which the supplier is also its customers' banker."
+      ],
+      "paragraphs_zh": [
+        "輝達長期以來一直是人工智慧淘金熱中的「賣鏟人」。今年，它也成為這波熱潮中最多產的資金提供者之一。根據CNBC報導，這家晶片大廠今年已承諾投入至少700億美元，多數投向與AI基礎建設擴張相關的公司，報導並稱其為「AI界的中央銀行」。",
+        "這些數字相當驚人。根據12月9日的一份申報文件，輝達在2027會計年度前九個月的股權投資共計580億美元，去年同期則略低於50億美元；而Dealroom統計，今年涉及該公司的募資輪次達148輪，高於2025年的97輪。受惠者包括OpenAI、Anthropic、xAI和Meta，以及CoreWeave和Nebius等所謂的「新興雲端業者」，還有Lumentum和Coherent等數位基礎設施雷射供應商。",
+        "懷疑論者認為這一切存在循環現象，因為大部分資金會以晶片訂單的形式回流輝達。The Futurum Group的派欣斯（Nick Patience）承認確實如此，並補充說輝達「無法抽身」，因為客戶要靠它的融資才買得起硬體。他預期2027年的大型交易會減少，不過對新創公司的小額押注仍會持續。",
+        "外界的審視正在升高。標準普爾全球評級於12月22日將輝達的長期信用評等調降一級，從AA降至AA-，並警告若公司採取更積極的財務政策，可能再度調降。輝達同時受到美國證券交易委員會、司法部與商務部以及數個州政府機關的調查，內容涉及出口合規、執行長黃仁勳的行為以及公司的資訊揭露。輝達拒絕置評。",
+        "這項策略最終證明是有先見之明還是風險重重，可能取決於AI需求的持久性。羅斯柴爾德公司（Rothschild & Co）的威靈頓（Patrick Wellington）認為，由輝達推動的私募市場支持熱潮，高峰期可能已經過去；而任何支出下滑，都將考驗這種供應商同時也是客戶銀行家的模式。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prolific",
+          "pos": "adj.",
+          "zh": "多產的；大量的",
+          "match": "prolific",
+          "example": "This year it has also become one of the boom's most prolific financiers."
+        },
+        {
+          "word": "financier",
+          "pos": "n.",
+          "zh": "資金提供者；金融家",
+          "match": "financiers",
+          "example": "This year it has also become one of the boom's most prolific financiers."
+        },
+        {
+          "word": "build-out",
+          "pos": "n.",
+          "zh": "（基礎設施的）擴建",
+          "match": "build-out",
+          "example": "According to CNBC, the chipmaker has committed at least $70 billion to investments in 2026, mostly in companies tied to the AI build-out, and the report calls it the \"central bank of AI\"."
+        },
+        {
+          "word": "circularity",
+          "pos": "n.",
+          "zh": "循環性",
+          "match": "circularity",
+          "example": "Sceptics see a circularity in all this, since much of the money returns to Nvidia as orders for its chips."
+        },
+        {
+          "word": "concede",
+          "pos": "v.",
+          "zh": "承認；讓步",
+          "match": "concedes",
+          "example": "Nick Patience of The Futurum Group concedes as much, and adds that Nvidia \"can't walk away\" because customers depend on its financing to buy hardware."
+        },
+        {
+          "word": "mounting",
+          "pos": "adj.",
+          "zh": "不斷升高的",
+          "match": "mounting",
+          "example": "Scrutiny is mounting."
+        },
+        {
+          "word": "notch",
+          "pos": "n.",
+          "zh": "（等級的）一級",
+          "match": "notch",
+          "example": "S&P Global Ratings lowered Nvidia's long-term credit rating by one notch, to AA- from AA, on December 22, and warned of a further cut should the company adopt a more aggressive financial policy."
+        },
+        {
+          "word": "prescient",
+          "pos": "adj.",
+          "zh": "有先見之明的",
+          "match": "prescient",
+          "example": "Whether the strategy proves prescient or precarious may depend on the durability of AI demand."
+        },
+        {
+          "word": "precarious",
+          "pos": "adj.",
+          "zh": "不穩定的；風險重重的",
+          "match": "precarious",
+          "example": "Whether the strategy proves prescient or precarious may depend on the durability of AI demand."
+        },
+        {
+          "word": "durability",
+          "pos": "n.",
+          "zh": "持久性；耐久性",
+          "match": "durability",
+          "example": "Whether the strategy proves prescient or precarious may depend on the durability of AI demand."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxdil149x0w4",
+          "word": "compliance",
+          "match": "compliance",
+          "zh": "合規；遵循",
+          "kind": "review"
+        },
+        {
+          "id": "mws1ulp5eo2v",
+          "word": "formidable",
+          "match": "formidable",
+          "zh": "驚人的；令人敬畏的",
+          "kind": "review"
+        },
+        {
+          "id": "mwkr4oj5ovit",
+          "word": "downturn",
+          "match": "downturn",
+          "zh": "衰退；下滑",
+          "kind": "casual"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班前走進一家咖啡店，店員正等著幫你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "How much is it?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "聖誕假期計畫",
+      "scenario_zh": "聖誕節前一天，同事在茶水間問你假期有什麼打算。",
+      "role": "Coworker",
+      "opener": "The holidays are almost here. Do you have any plans for the break?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "選舉與你的看法",
+      "scenario_zh": "朋友看到明年歐洲多國將舉行選舉的新聞，想知道你對選舉和投票的看法。",
+      "role": "Friend",
+      "opener": "Did you see the news about all the elections next year? Do you think it's important for young people to vote?",
+      "hints": [
+        "I think voting is ...",
+        "In my opinion, ...",
+        "In Taiwan, many people ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxex7ofjwgx7",
+      "word": "enroll",
+      "pos": "v.",
+      "zh": "登記加保；招收入學",
+      "match": "enroll",
+      "example": "The company will enroll all new employees in its health insurance plan on their first day.",
+      "example_zh": "公司會在所有新進員工到職第一天為其加保健康保險。",
+      "context": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex8edwdw8i",
+      "word": "seniority",
+      "pos": "n.",
+      "zh": "年資；資歷",
+      "match": "seniority",
+      "example": "Promotions at the firm depend partly on seniority.",
+      "example_zh": "這家公司的升遷部分取決於年資。",
+      "context": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mx21gyr6m8mg",
+      "word": "retreat",
+      "pos": "v.",
+      "zh": "退縮；後退",
+      "match": "retreat",
+      "example": "Glaciers across the region continue to retreat as temperatures rise.",
+      "example_zh": "隨著氣溫上升，該地區的冰川持續後退。",
+      "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx39xv0v4ffi",
+      "word": "recovery",
+      "pos": "n.",
+      "zh": "反彈；復甦",
+      "match": "recovery",
+      "example": "Tourism led the economic recovery after the downturn.",
+      "example_zh": "旅遊業在衰退後帶動了經濟復甦。",
+      "context": "Technology shares led the recovery.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3bipiqnpyd",
+      "word": "session",
+      "pos": "n.",
+      "zh": "交易時段；會期",
+      "match": "session",
+      "example": "Stocks rose for a third straight session on Tuesday.",
+      "example_zh": "週二股市連續第三個交易日上漲。",
+      "context": "During the week, the Dow erased a loss of 1,100 points and closed higher, and it later added nearly 600 points in another strong session.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3cccma4mae",
+      "word": "beforehand",
+      "pos": "adv.",
+      "zh": "事先；預先",
+      "match": "beforehand",
+      "example": "Please book your seat beforehand, as the tour is almost full.",
+      "example_zh": "請事先預訂座位，因為這個行程幾乎額滿了。",
+      "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx5jvb6icq71",
+      "word": "urge",
+      "pos": "v.",
+      "zh": "力勸；催促",
+      "match": "urge",
+      "example": "Health officials urge residents to get vaccinated before they travel.",
+      "example_zh": "衛生官員力勸居民在出遊前接種疫苗。",
+      "context": "Israeli Prime Minister Benjamin Netanyahu reportedly sought President Donald Trump's support for new strikes on Iran, but the Associated Press reported that he paused such a plan this week after American urging.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mxdegal8ifj3",
+      "word": "initiative",
+      "pos": "n.",
+      "zh": "主動權；主動性",
+      "match": "initiative",
+      "example": "The manager took the initiative to reorganize the team's schedule.",
+      "example_zh": "經理主動重新安排了團隊的時程。",
+      "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
+      "source": "2026-12-07#1"
+    },
+    {
+      "id": "mxdibyksv8fg",
+      "word": "eventually",
+      "pos": "adv.",
+      "zh": "最終；終於",
+      "match": "eventually",
+      "example": "The two sides eventually reached a compromise.",
+      "example_zh": "雙方最終達成了妥協。",
+      "context": "He also could not confirm when Nvidia stopped selling to the company, saying only that it was eventually placed on a \"no-sell\" list.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdj32ygnfkf",
+      "word": "devastating",
+      "pos": "adj.",
+      "zh": "毀滅性的；極具破壞力的",
+      "match": "devastating",
+      "example": "The storm had a devastating effect on local farms.",
+      "example_zh": "這場風暴對當地農場造成毀滅性的影響。",
+      "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxj4mimla5cq",
+      "word": "set up",
+      "pos": "phr.",
+      "zh": "助攻；安排",
+      "match": "set up",
+      "example": "She set up two of the team's three goals in the final.",
+      "example_zh": "她在決賽中助攻了球隊三球中的兩球。",
+      "context": "Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before.",
+      "source": "2026-12-11#2"
+    },
+    {
+      "id": "mxj4n89p85o2",
+      "word": "consecutive",
+      "pos": "adj.",
+      "zh": "連續的；接連的",
+      "match": "consecutive",
+      "example": "The company reported profit growth for the fifth consecutive quarter.",
+      "example_zh": "該公司公布利潤連續第五季成長。",
+      "context": "He has also scored in eight consecutive games in the competition.",
+      "source": "2026-12-11#2"
+    },
+    {
+      "id": "mxex2faztja4",
+      "word": "breach",
+      "pos": "v.",
+      "zh": "違反；破壞",
+      "match": "breaching",
+      "example": "The supplier was fined for breaching the terms of its contract.",
+      "example_zh": "這家供應商因違反合約條款而被罰款。",
+      "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mx088jfg95ma",
+      "word": "warship",
+      "pos": "n.",
+      "zh": "軍艦；戰艦",
+      "match": "warship",
+      "example": "A navy warship escorted the cargo vessels through the strait.",
+      "example_zh": "一艘海軍軍艦護送貨輪通過海峽。",
+      "context": "Governments and armies use it to send secure messages when ground networks are broken or unavailable, and it supports equipment such as warships and fighter jets.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx09hk9d05se",
+      "word": "takeover",
+      "pos": "n.",
+      "zh": "收購；接管",
+      "match": "takeover",
+      "example": "Shareholders approved the takeover of the smaller rival.",
+      "example_zh": "股東批准了對規模較小的對手的收購案。",
+      "context": "The board said it is looking for short-term financing and is also talking to selected parties about a possible takeover.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx0abi074ali",
+      "word": "onward",
+      "pos": "adv.",
+      "zh": "自…起往後；往後",
+      "match": "onward",
+      "example": "The new schedule takes effect from March onward.",
+      "example_zh": "新的時程表自3月起生效。",
+      "context": "Meanwhile, CNBC found that the airline was still selling tickets for flights from Friday onward.",
+      "source": "2026-11-27#2"
+    }
+  ]
+}
