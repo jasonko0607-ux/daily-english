@@ -8097,9 +8097,10 @@
       "context": "Rajpurkar believes that general-purpose AI tools should not be used for direct medical advice.",
       "article": "2026-12-25#2",
       "marked_at": "2026-12-25",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "通用型的；多用途的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "general-purpose"
     }
   ]
 }
