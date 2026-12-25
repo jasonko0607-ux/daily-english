@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-25",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "taoyuan-airport-50-million-passengers-record",
+        "title": "Taoyuan Airport Serves More Than 50 Million Passengers in a Single Year",
+        "title_zh": "桃園機場單年旅客量首度突破5000萬人次"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "ai-chatbots-medical-advice-pushback-study",
+        "title": "Study: AI Chatbots Often Drop Safe Medical Advice When Users Push Back",
+        "title_zh": "研究：AI聊天機器人在使用者反駁時常放棄安全的醫療建議"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Environment",
+        "topic": "rosebank-oil-field-decision-delayed",
+        "title": "Britain Puts Off Its Verdict on Rosebank, the Country's Largest Undeveloped Oil Field",
+        "title_zh": "英國延後裁決羅斯班克油田，該國最大的未開發油田"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "reviews": 26,
     "articles": [
