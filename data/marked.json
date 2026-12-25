@@ -917,7 +917,15 @@
         "2026-12-07"
       ],
       "base": "simulated",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-25",
+          "context": "Researchers created simulated patients who talked with chatbots about medical problems.",
+          "article": "2026-12-25#2"
+        }
+      ],
+      "cycle_start": "2026-12-25"
     },
     {
       "id": "mwnreevcpwkx",
