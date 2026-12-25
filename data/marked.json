@@ -8045,9 +8045,10 @@
       "context": "Taoyuan is Taiwan's busiest international gateway, and it is a major base for Taiwanese airlines.",
       "article": "2026-12-25#1",
       "marked_at": "2026-12-25",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "門戶；樞紐",
+      "pos": "n.",
+      "reviews": [],
+      "base": "gateway"
     },
     {
       "id": "my2l3hzo1912",
@@ -8055,9 +8056,10 @@
       "context": "The result is notable because aviation was badly hurt by the Covid-19 pandemic.",
       "article": "2026-12-25#1",
       "marked_at": "2026-12-25",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "值得注意的；顯著的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "notable"
     },
     {
       "id": "my2l3wdbx5t2",
@@ -8065,9 +8067,10 @@
       "context": "Border controls led to the suspension of many international flights, and air travel in Taiwan went through a prolonged slump.",
       "article": "2026-12-25#1",
       "marked_at": "2026-12-25",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "衰退；低迷",
+      "pos": "n.",
+      "reviews": [],
+      "base": "slump"
     },
     {
       "id": "my2l41ova15b",
@@ -8075,9 +8078,10 @@
       "context": "The company said it will continue to advance major infrastructure projects and expand smart services to improve efficiency and the passenger experience.",
       "article": "2026-12-25#1",
       "marked_at": "2026-12-25",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "基礎建設",
+      "pos": "n.",
+      "reviews": [],
+      "base": "infrastructure"
     }
   ]
 }
