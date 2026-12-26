@@ -8220,9 +8220,10 @@
       "context": "Over five years, those who kept taking statins had a 26 percent lower relative risk of atherosclerotic cardiovascular disease, a group of conditions that includes heart attacks and strokes.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "心血管的；心臟血管的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "cardiovascular"
     },
     {
       "id": "my4o1421w4b2",
@@ -8230,9 +8231,10 @@
       "context": "The benefit was tied to good adherence, which means that patients took their pills regularly.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "依從性；遵循",
+      "pos": "n.",
+      "reviews": [],
+      "base": "adherence"
     }
   ]
 }
