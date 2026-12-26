@@ -829,7 +829,8 @@
         "2026-11-22",
         "2026-11-27",
         "2026-12-01",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "stall",
       "priority": 2,
@@ -2121,7 +2122,8 @@
       "reviews": [
         "2026-11-30",
         "2026-12-07",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-26"
       ],
       "base": "drone",
       "priority": 2,
@@ -2762,7 +2764,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-04",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-26"
       ],
       "base": "orbit",
       "priority": 2,
@@ -2833,7 +2836,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "cite",
       "priority": 2,
@@ -3059,7 +3063,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-26"
       ],
       "base": "title",
       "priority": 2
@@ -3074,7 +3079,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-26"
       ],
       "base": "edition",
       "priority": 2
@@ -3121,7 +3127,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-26"
       ],
       "base": "trail",
       "priority": 2
@@ -3159,7 +3166,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-26"
       ],
       "base": "chronic",
       "priority": 2
@@ -3226,7 +3234,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-26"
       ],
       "base": "halt",
       "priority": 2
@@ -3758,7 +3767,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "account for",
       "priority": 3
@@ -3773,7 +3783,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "approach",
       "priority": 3
@@ -3944,7 +3955,8 @@
       "pos": "adj.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "issue",
       "priority": 3
@@ -4031,7 +4043,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "shift",
       "priority": 3
@@ -4046,7 +4059,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-05",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-26"
       ],
       "base": "logistics",
       "priority": 3
@@ -4895,7 +4909,8 @@
       "zh": "潮汐；漲潮",
       "pos": "n.",
       "reviews": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-26"
       ],
       "base": "tide",
       "priority": 2,
@@ -5053,7 +5068,9 @@
       "marked_at": "2026-12-04",
       "zh": "臨時性的；權宜之計",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "stopgap",
       "priority": 2,
       "marks": [
@@ -6292,7 +6309,8 @@
       "zh": "溢價；加價",
       "pos": "n.",
       "reviews": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-26"
       ],
       "base": "premium",
       "priority": 3
@@ -6306,7 +6324,8 @@
       "zh": "恢復；重新開始",
       "pos": "v.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-26"
       ],
       "base": "resume",
       "priority": 3
@@ -6346,7 +6365,8 @@
       "zh": "大氣層；氣氛",
       "pos": "n.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-26"
       ],
       "base": "atmosphere",
       "priority": 3
@@ -6570,7 +6590,9 @@
       "marked_at": "2026-12-09",
       "zh": "軍隊；部隊",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "troop",
       "priority": 3,
       "marks": [
@@ -6668,7 +6690,9 @@
       "marked_at": "2026-12-09",
       "zh": "與…並列；在…旁邊",
       "pos": "adv.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "alongside",
       "priority": 3,
       "marks": [
@@ -6742,7 +6766,9 @@
       "marked_at": "2026-12-09",
       "zh": "隱藏；掩蓋",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "conceal",
       "priority": 2
     },
@@ -6754,7 +6780,9 @@
       "marked_at": "2026-12-09",
       "zh": "共存；並存",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "coexist",
       "priority": 2
     },
@@ -6766,7 +6794,9 @@
       "marked_at": "2026-12-09",
       "zh": "變化；差異",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "variation",
       "priority": 2
     },
@@ -6790,7 +6820,9 @@
       "marked_at": "2026-12-09",
       "zh": "經濟吃緊；手頭拮据",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-26"
+      ],
       "base": "financially stretched",
       "priority": 2
     },
@@ -8045,7 +8077,8 @@
       "zh": "需求；要求",
       "pos": "n.",
       "reviews": [],
-      "base": "demand"
+      "base": "demand",
+      "priority": 3
     },
     {
       "id": "my2l302c4f83",
@@ -8056,7 +8089,8 @@
       "zh": "門戶；樞紐",
       "pos": "n.",
       "reviews": [],
-      "base": "gateway"
+      "base": "gateway",
+      "priority": 2
     },
     {
       "id": "my2l3hzo1912",
@@ -8067,7 +8101,8 @@
       "zh": "值得注意的；顯著的",
       "pos": "adj.",
       "reviews": [],
-      "base": "notable"
+      "base": "notable",
+      "priority": 3
     },
     {
       "id": "my2l3wdbx5t2",
@@ -8078,7 +8113,8 @@
       "zh": "衰退；低迷",
       "pos": "n.",
       "reviews": [],
-      "base": "slump"
+      "base": "slump",
+      "priority": 2
     },
     {
       "id": "my2l41ova15b",
@@ -8089,7 +8125,8 @@
       "zh": "基礎建設",
       "pos": "n.",
       "reviews": [],
-      "base": "infrastructure"
+      "base": "infrastructure",
+      "priority": 3
     },
     {
       "id": "my393a4iprn1",
@@ -8100,7 +8137,8 @@
       "zh": "通用型的；多用途的",
       "pos": "adj.",
       "reviews": [],
-      "base": "general-purpose"
+      "base": "general-purpose",
+      "priority": 2
     }
   ]
 }

@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-26",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "hku-statins-young-adults-annals-study",
+        "title": "Study Suggests Cholesterol Drugs May Help High-Risk Young Adults",
+        "title_zh": "研究指出降膽固醇藥物可能有助高風險年輕成人"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "ai-speeds-cyberattacks-hackers-old-tricks",
+        "title": "AI Speeds Up Cyberattacks, but Hackers Still Use Old Tricks",
+        "title_zh": "AI 讓網路攻擊更快，但駭客仍用老招數"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "finland-shoots-down-russian-cruise-missile",
+        "title": "Finland Says the Object It Shot Down Was a Russian Cruise Missile",
+        "title_zh": "芬蘭稱遭擊落物體是俄羅斯巡弋飛彈"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "reviews": 26,
     "articles": [

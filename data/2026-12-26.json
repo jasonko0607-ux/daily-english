@@ -1,0 +1,606 @@
+{
+  "date": "2026-12-26",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "hku-statins-young-adults-annals-study",
+      "story_date": "2026-12-23",
+      "title": "Study Suggests Cholesterol Drugs May Help High-Risk Young Adults",
+      "title_zh": "研究指出降膽固醇藥物可能有助高風險年輕成人",
+      "paragraphs": [
+        "Doctors usually prescribe statins, drugs that lower cholesterol, to middle-aged and older patients. A new study suggests that some young adults may benefit as well. Researchers at the University of Hong Kong published the findings this week in the journal Annals of Internal Medicine.",
+        "The team examined the health records of about 19,900 adults aged 18 to 39 in Hong Kong. All of them faced a high risk of heart disease, and their LDL cholesterol, often called the bad cholesterol, was at least 100 milligrams per deciliter. People with type 2 diabetes, a chronic condition that damages blood vessels over time, accounted for most of those who started taking statins. To make a fair comparison, the researchers emulated a clinical trial, comparing statin users with similar people who did not take the drugs.",
+        "Over five years, those who kept taking statins had a 26 percent lower relative risk of atherosclerotic cardiovascular disease, a group of conditions that includes heart attacks and strokes. The benefit was tied to good adherence, which means that patients took their pills regularly. The authors therefore warned that writing a prescription is not enough; patients also need support to continue treatment. Heart risk differs greatly from one young person to another, and this variation suggests that doctors would still have to judge each case carefully.",
+        "The study has clear limits. It was observational, so it cannot prove that the drugs caused the lower risk, and other differences between the two groups may have played a part. The authors said the results support considering statins for selected high-risk young adults, not for everyone. In the United States, guidelines have generally reserved the drugs for young adults with very high LDL cholesterol, at 190 or above. This approach could change if future trials confirm the result. For now, the research adds evidence to a growing debate about how early heart disease prevention should begin."
+      ],
+      "paragraphs_zh": [
+        "醫師通常會把他汀類藥物（一種降低膽固醇的藥）開給中年及年長的患者。一項新研究顯示，部分年輕成人或許也能從中受益。香港大學的研究人員本週在《內科學年鑑》期刊上發表了這項研究結果。",
+        "研究團隊檢視了香港約 1 萬 9,900 名 18 至 39 歲成人的健康紀錄。這些人都有心臟病高風險，且低密度脂蛋白（LDL）膽固醇，也就是俗稱的壞膽固醇，每公合至少達 100 毫克。開始服用他汀類藥物的人當中，大多數患有第二型糖尿病，這是一種會隨時間損害血管的慢性疾病。為了做出公平的比較，研究人員模擬了一項臨床試驗，將服用他汀類藥物的人與未服藥的相似者相互比較。",
+        "五年期間，持續服用他汀類藥物的人，罹患動脈粥樣硬化心血管疾病（包括心臟病發作與中風等一類疾病）的相對風險降低了 26%。這項益處與良好的服藥遵從度有關，也就是患者有按時服藥。因此作者提醒，光是開立處方並不夠，患者還需要支持才能持續治療。年輕人之間的心臟風險差異很大，這樣的差異顯示醫師仍須謹慎評估每個個案。",
+        "這項研究有明確的限制。它屬於觀察性研究，因此無法證明是藥物造成風險下降，兩組之間的其他差異也可能有影響。作者表示，研究結果支持對特定的高風險年輕成人考慮使用他汀類藥物，而不是人人適用。在美國，指引向來大致只將這類藥物用於 LDL 膽固醇極高（190 以上）的年輕成人。若未來的試驗證實這項結果，這種做法可能會改變。目前，這項研究為「心臟病預防該多早開始」的日益熱烈的討論增添了證據。"
+      ],
+      "sources": [
+        {
+          "name": "EurekAlert",
+          "url": "https://www.eurekalert.org/news-releases/1156105"
+        },
+        {
+          "name": "Inside Precision Medicine",
+          "url": "https://www.insideprecisionmedicine.com/topics/patient-care/real-world-study-suggests-statins-benefit-high-risk-young-people/"
+        },
+        {
+          "name": "Epocrates",
+          "url": "https://www.epocrates.com/online/article/statins-before-age-40-study-adds-evidence-for-high-risk-adults"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prescribe",
+          "pos": "v.",
+          "zh": "開（藥）處方",
+          "match": "prescribe",
+          "example": "Doctors usually prescribe statins, drugs that lower cholesterol, to middle-aged and older patients."
+        },
+        {
+          "word": "statin",
+          "pos": "n.",
+          "zh": "他汀類藥物（降膽固醇藥）",
+          "match": "statins",
+          "example": "Doctors usually prescribe statins, drugs that lower cholesterol, to middle-aged and older patients."
+        },
+        {
+          "word": "cholesterol",
+          "pos": "n.",
+          "zh": "膽固醇",
+          "match": "cholesterol",
+          "example": "Doctors usually prescribe statins, drugs that lower cholesterol, to middle-aged and older patients."
+        },
+        {
+          "word": "emulate",
+          "pos": "v.",
+          "zh": "模擬；仿效",
+          "match": "emulated",
+          "example": "To make a fair comparison, the researchers emulated a clinical trial, comparing statin users with similar people who did not take the drugs."
+        },
+        {
+          "word": "clinical trial",
+          "pos": "phr.",
+          "zh": "臨床試驗",
+          "match": "clinical trial",
+          "example": "To make a fair comparison, the researchers emulated a clinical trial, comparing statin users with similar people who did not take the drugs."
+        },
+        {
+          "word": "relative risk",
+          "pos": "phr.",
+          "zh": "相對風險",
+          "match": "relative risk",
+          "example": "Over five years, those who kept taking statins had a 26 percent lower relative risk of atherosclerotic cardiovascular disease, a group of conditions that includes heart attacks and strokes."
+        },
+        {
+          "word": "cardiovascular",
+          "pos": "adj.",
+          "zh": "心血管的",
+          "match": "cardiovascular",
+          "example": "Over five years, those who kept taking statins had a 26 percent lower relative risk of atherosclerotic cardiovascular disease, a group of conditions that includes heart attacks and strokes."
+        },
+        {
+          "word": "adherence",
+          "pos": "n.",
+          "zh": "遵從；堅持（服藥）",
+          "match": "adherence",
+          "example": "The benefit was tied to good adherence, which means that patients took their pills regularly."
+        },
+        {
+          "word": "observational",
+          "pos": "adj.",
+          "zh": "觀察性的",
+          "match": "observational",
+          "example": "It was observational, so it cannot prove that the drugs caused the lower risk, and other differences between the two groups may have played a part."
+        },
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "證實",
+          "match": "confirm",
+          "example": "This approach could change if future trials confirm the result."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx20nzyajyy8",
+          "word": "chronic",
+          "match": "chronic",
+          "zh": "慢性的",
+          "kind": "review"
+        },
+        {
+          "id": "mx44f7h0ty97",
+          "word": "approach",
+          "match": "approach",
+          "zh": "做法",
+          "kind": "review"
+        },
+        {
+          "id": "mx44dyb9hr15",
+          "word": "account for",
+          "match": "accounted for",
+          "zh": "佔（比例）",
+          "kind": "review"
+        },
+        {
+          "id": "mxfwx3mjl1fw",
+          "word": "variation",
+          "match": "variation",
+          "zh": "差異",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "ai-speeds-cyberattacks-hackers-old-tricks",
+      "story_date": "2026-12-25",
+      "title": "AI Speeds Up Cyberattacks, but Hackers Still Use Old Tricks",
+      "title_zh": "AI 讓網路攻擊更快，但駭客仍用老招數",
+      "paragraphs": [
+        "Artificial intelligence has helped drive a record year of cyberattacks in 2026, according to CNBC. The attacks have disrupted supply chains, infrastructure and ordinary businesses. Tianyi Jiang, chief executive of the software firm AvePoint, warned that the situation will get worse before it improves.",
+        "The damage has been easy to see. Principal Financial Group, a large American retirement-plan provider, said an attack disrupted access to customer accounts for about 12 days. A cyberattack brought production at 15 of LG Energy's battery plants to a halt. In Australia, the online shopping service of the supermarket chain Woolworths has been offline since December 8. In Europe, attacks on refrigeration units in hundreds of supermarkets raised temperatures and spoiled food, causing losses of tens of millions of euros.",
+        "Speed is the biggest change. Jason Bilnoski of the FBI's Cyber Division said attacks that once took weeks or months can now happen in under three hours, and he urged organizations to make a shift to machine-speed defenses. Yet the methods are mostly familiar. Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing. Check Point counted a record 1,123 ransomware attacks in November, up 54 percent from a year earlier.",
+        "Experts recommend basic steps. Companies should keep an inventory of who can enter their systems and rotate passwords regularly. Smaller businesses with outdated software face the greatest risk, said Jay Jenkins of Akamai. Governments are also acting. On November 4, European agencies issued a joint statement urging organizations to reduce their exposure, and Britain has promised £60 million for a national Cyber Shield that uses AI for defense."
+      ],
+      "paragraphs_zh": [
+        "根據 CNBC 報導，人工智慧助長了 2026 年創紀錄的網路攻擊。這些攻擊已經干擾了供應鏈、基礎設施和一般企業。軟體公司 AvePoint 的執行長 Tianyi Jiang 警告，情況會先惡化才會好轉。",
+        "災情顯而易見。大型美國退休計畫業者 Principal Financial Group 表示，一起攻擊使客戶帳戶無法正常存取約 12 天。一起網路攻擊使 LG Energy 15 座電池工廠的生產陷入停擺。在澳洲，連鎖超市 Woolworths 的網路購物服務自 12 月 8 日起一直處於離線狀態。在歐洲，針對數百家超市冷藏設備的攻擊使溫度升高、食物腐壞，造成數千萬歐元的損失。",
+        "速度是最大的改變。美國聯邦調查局（FBI）網路部門的 Jason Bilnoski 表示，過去需要數週或數月的攻擊，現在不到三小時就能完成，他並呼籲各機構轉向「機器速度」的防禦。然而，這些手法大多並不新鮮。Okta 本月表示，駭客利用被竊取的登入憑證鎖定晶片製造商和新聞機構，其他攻擊則從網路釣魚郵件開始，而 AI 能讓這類郵件更有說服力。Check Point 統計，11 月出現創紀錄的 1,123 起勒索軟體攻擊，比前一年增加 54%。",
+        "專家建議採取基本措施。企業應該清查誰能進入系統，並定期更換密碼。Akamai 的 Jay Jenkins 表示，使用過時軟體的小型企業面臨的風險最大。各國政府也在採取行動。11 月 4 日，歐洲多個機構發表聯合聲明，呼籲各組織降低自身暴露的風險；英國則承諾投入 6,000 萬英鎊，打造利用 AI 防禦的國家「網路盾牌」。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "supply chain",
+          "pos": "phr.",
+          "zh": "供應鏈",
+          "match": "supply chains",
+          "example": "The attacks have disrupted supply chains, infrastructure and ordinary businesses."
+        },
+        {
+          "word": "refrigeration",
+          "pos": "n.",
+          "zh": "冷藏；冷凍",
+          "match": "refrigeration",
+          "example": "In Europe, attacks on refrigeration units in hundreds of supermarkets raised temperatures and spoiled food, causing losses of tens of millions of euros."
+        },
+        {
+          "word": "spoil",
+          "pos": "v.",
+          "zh": "腐壞",
+          "match": "spoiled",
+          "example": "In Europe, attacks on refrigeration units in hundreds of supermarkets raised temperatures and spoiled food, causing losses of tens of millions of euros."
+        },
+        {
+          "word": "credentials",
+          "pos": "n.",
+          "zh": "登入憑證",
+          "match": "credentials",
+          "example": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing."
+        },
+        {
+          "word": "phishing",
+          "pos": "n.",
+          "zh": "網路釣魚",
+          "match": "phishing",
+          "example": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing."
+        },
+        {
+          "word": "convincing",
+          "pos": "adj.",
+          "zh": "有說服力的",
+          "match": "convincing",
+          "example": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing."
+        },
+        {
+          "word": "ransomware",
+          "pos": "n.",
+          "zh": "勒索軟體",
+          "match": "ransomware",
+          "example": "Check Point counted a record 1,123 ransomware attacks in November, up 54 percent from a year earlier."
+        },
+        {
+          "word": "inventory",
+          "pos": "n.",
+          "zh": "清單；庫存",
+          "match": "inventory",
+          "example": "Companies should keep an inventory of who can enter their systems and rotate passwords regularly."
+        },
+        {
+          "word": "rotate",
+          "pos": "v.",
+          "zh": "輪換；定期更換",
+          "match": "rotate",
+          "example": "Companies should keep an inventory of who can enter their systems and rotate passwords regularly."
+        },
+        {
+          "word": "outdated",
+          "pos": "adj.",
+          "zh": "過時的",
+          "match": "outdated",
+          "example": "Smaller businesses with outdated software face the greatest risk, said Jay Jenkins of Akamai."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx4szzrzi7kq",
+          "word": "issue",
+          "match": "issued",
+          "zh": "發布",
+          "kind": "review"
+        },
+        {
+          "id": "mx4taqdhvhsj",
+          "word": "shift",
+          "match": "shift",
+          "zh": "轉變",
+          "kind": "review"
+        },
+        {
+          "id": "mx21ejk7s856",
+          "word": "halt",
+          "match": "halt",
+          "zh": "停止",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "finland-shoots-down-russian-cruise-missile",
+      "story_date": "2026-12-25",
+      "title": "Finland Says the Object It Shot Down Was a Russian Cruise Missile",
+      "title_zh": "芬蘭稱遭擊落物體是俄羅斯巡弋飛彈",
+      "paragraphs": [
+        "Finland has concluded that the object its air force shot down on Wednesday was very probably a Russian cruise missile, the first such weapon reported intercepted in the Nordic and Baltic region since the war in Ukraine began. President Alexander Stubb disclosed the assessment on Friday, describing the incident as very serious and exceptional while stressing that Finland faces no direct military threat.",
+        "According to Mr Stubb, the missile was armed with explosives and is suspected to have been an air-launched Kh-101. It crossed the border from Russia and was brought down by a Finnish air force aircraft some 30 kilometres from the Haapajärvi ammunition depot, which stores artillery and mortar rounds. The air force chief, Timo Herranen, said that air traffic controllers in St Petersburg had warned Finland shortly beforehand that an unidentified object was heading toward its airspace.",
+        "Helsinki's tone was measured. Mr Stubb said there were no grounds to assume a deliberate attack on Finland, and that the missile was shot down partly because it flew near the depot. Even so, he said that Russia's war in Ukraine has reached Finland's neighbourhood, and he urged Europe to act together to end it. Moscow offered no immediate comment, and the Russian embassy in Helsinki, closed for Christmas, did not respond to a request for one.",
+        "Allied reaction was swift. Ursula von der Leyen praised Finland's response, while Kaja Kallas called the episode the latest in a growing series of reckless provocations by Moscow. NATO's Mark Rutte pledged solidarity and promised to strengthen defences on the alliance's eastern flank. A group of eight Nordic and Baltic states insisted that Russia alone was to blame for security incidents tied to its war.",
+        "The episode has few precedents in the region. Russian cruise missiles crashed in Poland in July and November, but alongside their Baltic neighbours, Nordic countries have mostly endured drone incursions this year, many of them Ukrainian drones that Kyiv says were pushed off course by Russian jamming. Finland, which shares a 1,340-kilometre border with Russia, abandoned decades of neutrality when it joined NATO in 2023."
+      ],
+      "paragraphs_zh": [
+        "芬蘭斷定，其空軍週三擊落的物體極可能是俄羅斯巡弋飛彈，這是自烏克蘭戰爭爆發以來，北歐與波羅的海地區首度傳出攔截此類武器。總統史塔布（Alexander Stubb）週五公布這項判斷，形容此事件「非常嚴重且極不尋常」，同時強調芬蘭並未面臨直接的軍事威脅。",
+        "史塔布表示，這枚飛彈裝有爆裂物，據信是一枚空射型 Kh-101。它從俄羅斯越境而入，在距離 Haapajärvi 彈藥庫約 30 公里處被芬蘭空軍的一架飛機擊落，該彈藥庫存放砲彈與迫擊砲彈。空軍司令 Timo Herranen 表示，在此之前不久，聖彼得堡的空中交通管制單位曾警告芬蘭，有一個不明物體正朝芬蘭領空飛來。",
+        "赫爾辛基的語氣相當克制。史塔布說，沒有理由認定這是針對芬蘭的蓄意攻擊，飛彈之所以被擊落，部分原因是它飛近了該彈藥庫。儘管如此，他說俄羅斯在烏克蘭的戰爭已經蔓延到芬蘭的鄰近地區，並呼籲歐洲團結行動以結束戰爭。莫斯科沒有立即做出評論，而因聖誕節休館的俄羅斯駐赫爾辛基大使館也未回應置評請求。",
+        "盟友的反應迅速。馮德萊恩（Ursula von der Leyen）讚揚芬蘭的應對，卡拉斯（Kaja Kallas）則稱這起事件是莫斯科一連串日益增加的魯莽挑釁中的最新一起。北約的呂特（Mark Rutte）承諾聲援芬蘭，並將強化北約東翼的防務。由八個北歐與波羅的海國家組成的集團堅稱，與這場戰爭有關的安全事件，責任全在俄羅斯。",
+        "這起事件在該地區幾乎沒有先例。俄羅斯巡弋飛彈曾在 7 月和 11 月墜毀於波蘭，但與波羅的海鄰國一樣，北歐國家今年遭遇的多半是無人機闖入，其中不少是烏克蘭無人機，基輔稱它們是被俄羅斯的訊號干擾弄偏了航線。與俄羅斯共享 1,340 公里邊界的芬蘭，在 2023 年加入北約時，結束了數十年的中立。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intercept",
+          "pos": "v.",
+          "zh": "攔截",
+          "match": "intercepted",
+          "example": "Finland has concluded that the object its air force shot down on Wednesday was very probably a Russian cruise missile, the first such weapon reported intercepted in the Nordic and Baltic region since the war in Ukraine began."
+        },
+        {
+          "word": "disclose",
+          "pos": "v.",
+          "zh": "公開；透露",
+          "match": "disclosed",
+          "example": "President Alexander Stubb disclosed the assessment on Friday, describing the incident as very serious and exceptional while stressing that Finland faces no direct military threat."
+        },
+        {
+          "word": "exceptional",
+          "pos": "adj.",
+          "zh": "異常的；極不尋常的",
+          "match": "exceptional",
+          "example": "President Alexander Stubb disclosed the assessment on Friday, describing the incident as very serious and exceptional while stressing that Finland faces no direct military threat."
+        },
+        {
+          "word": "depot",
+          "pos": "n.",
+          "zh": "倉庫；儲存庫",
+          "match": "depot",
+          "example": "It crossed the border from Russia and was brought down by a Finnish air force aircraft some 30 kilometres from the Haapajärvi ammunition depot, which stores artillery and mortar rounds."
+        },
+        {
+          "word": "airspace",
+          "pos": "n.",
+          "zh": "領空",
+          "match": "airspace",
+          "example": "The air force chief, Timo Herranen, said that air traffic controllers in St Petersburg had warned Finland shortly beforehand that an unidentified object was heading toward its airspace."
+        },
+        {
+          "word": "deliberate",
+          "pos": "adj.",
+          "zh": "蓄意的",
+          "match": "deliberate",
+          "example": "Mr Stubb said there were no grounds to assume a deliberate attack on Finland, and that the missile was shot down partly because it flew near the depot."
+        },
+        {
+          "word": "reckless",
+          "pos": "adj.",
+          "zh": "魯莽的",
+          "match": "reckless",
+          "example": "Ursula von der Leyen praised Finland's response, while Kaja Kallas called the episode the latest in a growing series of reckless provocations by Moscow."
+        },
+        {
+          "word": "solidarity",
+          "pos": "n.",
+          "zh": "團結；聲援",
+          "match": "solidarity",
+          "example": "NATO's Mark Rutte pledged solidarity and promised to strengthen defences on the alliance's eastern flank."
+        },
+        {
+          "word": "flank",
+          "pos": "n.",
+          "zh": "側翼",
+          "match": "flank",
+          "example": "NATO's Mark Rutte pledged solidarity and promised to strengthen defences on the alliance's eastern flank."
+        },
+        {
+          "word": "incursion",
+          "pos": "n.",
+          "zh": "闖入；入侵",
+          "match": "incursions",
+          "example": "Russian cruise missiles crashed in Poland in July and November, but alongside their Baltic neighbours, Nordic countries have mostly endured drone incursions this year, many of them Ukrainian drones that Kyiv says were pushed off course by Russian jamming."
+        },
+        {
+          "word": "neutrality",
+          "pos": "n.",
+          "zh": "中立",
+          "match": "neutrality",
+          "example": "Finland, which shares a 1,340-kilometre border with Russia, abandoned decades of neutrality when it joined NATO in 2023."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwu9tz13ecmz",
+          "word": "drone",
+          "match": "drones",
+          "zh": "無人機",
+          "kind": "review"
+        },
+        {
+          "id": "mxfjerbvcir3",
+          "word": "alongside",
+          "match": "alongside",
+          "zh": "與…並列",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxfwwfg4i7a5",
+      "word": "conceal",
+      "pos": "v.",
+      "zh": "隱藏；掩蓋",
+      "match": "conceal",
+      "example": "The company tried to conceal the losses from investors.",
+      "example_zh": "該公司試圖向投資人隱瞞虧損。",
+      "context": "For retailers and households alike, the lesson is that headline averages conceal wide variation.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxfwwi9a0h35",
+      "word": "coexist",
+      "pos": "v.",
+      "zh": "共存；並存",
+      "match": "coexist",
+      "example": "Traditional shops and online stores can coexist in the same market.",
+      "example_zh": "傳統商店與網路商店可以在同一個市場中共存。",
+      "context": "A frugal season for some may therefore coexist with a lavish one for others.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxgadr72b05a",
+      "word": "financially stretched",
+      "pos": "phr.",
+      "zh": "經濟吃緊；手頭拮据",
+      "match": "financially stretched",
+      "example": "Many families feel financially stretched after a year of rising prices.",
+      "example_zh": "物價上漲一整年後，許多家庭覺得經濟吃緊。",
+      "context": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mx08ao7o33mh",
+      "word": "orbit",
+      "pos": "n.",
+      "zh": "軌道；繞行",
+      "match": "orbit",
+      "example": "The satellite entered orbit around the Earth early this morning.",
+      "example_zh": "這顆衛星今天清晨進入環繞地球的軌道。",
+      "context": "SpaceX operates more than 11,000 satellites in low Earth orbit and plans to launch up to 100,000.",
+      "source": "2026-11-27#1"
+    },
+    {
+      "id": "mx0ac1wdmzee",
+      "word": "cite",
+      "pos": "v.",
+      "zh": "援引為理由；引述",
+      "match": "citing",
+      "example": "The airline cancelled the route, citing weak demand.",
+      "example_zh": "該航空公司以需求疲弱為由取消了這條航線。",
+      "context": "Pakistan International Airlines cancelled two flights that Norse was supposed to operate for it, citing an unexpected operational suspension.",
+      "source": "2026-11-27#2"
+    },
+    {
+      "id": "mx4tbw5g2420",
+      "word": "logistics",
+      "pos": "n.",
+      "zh": "物流；後勤",
+      "match": "logistics",
+      "example": "The firm hired a manager to oversee logistics for its new warehouse.",
+      "example_zh": "該公司聘請了一名經理來負責新倉庫的物流。",
+      "context": "Morgan Stanley expects Beijing to emphasize \"Physical AI\" in robotics, manufacturing and logistics, which need affordable, low-latency inference rather than cutting-edge chips.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx8kic2t3bvv",
+      "word": "tide",
+      "pos": "n.",
+      "zh": "潮汐；漲潮",
+      "match": "tide",
+      "example": "A high tide flooded several streets near the harbor.",
+      "example_zh": "漲潮淹沒了港口附近的幾條街道。",
+      "context": "Record-high tides along California's coast brought minor flooding to Southern California over the Thanksgiving holiday, and officials say more are on the way.",
+      "source": "2026-12-04#1"
+    },
+    {
+      "id": "mxe3a5psu09l",
+      "word": "premium",
+      "pos": "n.",
+      "zh": "溢價；加價",
+      "match": "premium",
+      "example": "Investors paid a premium of 20 percent for the shares.",
+      "example_zh": "投資人以 20% 的溢價買下這些股票。",
+      "context": "Sources said they discussed a premium of 10% to 30% on Tesla's share price, but no number satisfied both sides.",
+      "source": "2026-12-08#1"
+    },
+    {
+      "id": "mxe3h7zy1li9",
+      "word": "resume",
+      "pos": "v.",
+      "zh": "恢復；重新開始",
+      "match": "resume",
+      "example": "Talks between the two sides are expected to resume next month.",
+      "example_zh": "雙方的談判預計下個月恢復。",
+      "context": "Former Tesla executive Jon McNeill said the talks could resume in about six months, since both companies are investing heavily in artificial intelligence.",
+      "source": "2026-12-08#1"
+    },
+    {
+      "id": "mxe6ersc6v2z",
+      "word": "atmosphere",
+      "pos": "n.",
+      "zh": "大氣層",
+      "match": "atmosphere",
+      "example": "Scientists are studying the atmosphere of a distant planet.",
+      "example_zh": "科學家正在研究一顆遙遠行星的大氣層。",
+      "context": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere.",
+      "source": "2026-12-08#2"
+    },
+    {
+      "id": "mwnr21pn23y7",
+      "word": "stall",
+      "pos": "v.",
+      "zh": "停滯；陷入僵局",
+      "match": "stalled",
+      "example": "Negotiations stalled when neither side would compromise.",
+      "example_zh": "由於雙方都不肯妥協，談判陷入僵局。",
+      "context": "Analysts said Japan was switching to more expensive American oil as shipments from the Middle East stalled during the Iran war.",
+      "source": "2026-11-19#2"
+    },
+    {
+      "id": "mx8mxi0qzjw7",
+      "word": "stopgap",
+      "pos": "n.",
+      "zh": "權宜之計；臨時措施",
+      "match": "stopgap",
+      "example": "Lawmakers passed a stopgap bill to keep the government open.",
+      "example_zh": "議員通過了一項臨時法案，以維持政府運作。",
+      "context": "The senators want to attach the measure to a stopgap spending bill, which must pass by December 11 to avoid a government shutdown.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mxfioy40ftxu",
+      "word": "troop",
+      "pos": "n.",
+      "zh": "軍隊；部隊",
+      "match": "troops",
+      "example": "The country plans to withdraw thousands of troops from the region.",
+      "example_zh": "該國計畫從該地區撤出數千名部隊。",
+      "context": "President Donald Trump has warned that he could cut military aid to Ukraine and pull American troops out of other countries if Congress fails to pass a funding bill by Friday's deadline.",
+      "source": "2026-12-09#1"
+    },
+    {
+      "id": "mx20f3nsmyzf",
+      "word": "title",
+      "pos": "n.",
+      "zh": "冠軍頭銜；稱號",
+      "match": "title",
+      "example": "She won her second national title this year.",
+      "example_zh": "她今年贏得了第二個全國冠軍頭銜。",
+      "context": "It was Hsu's third title of 2026, after the Taiwan Tengen and the Taiwan Meijin.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20gec34f4q",
+      "word": "edition",
+      "pos": "n.",
+      "zh": "屆；版本",
+      "match": "edition",
+      "example": "The 20th edition of the trade fair opens in Taipei next week.",
+      "example_zh": "第 20 屆貿易展下週在台北開幕。",
+      "context": "Hsu won the last eight editions of that event.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx20ip4qz45f",
+      "word": "trail",
+      "pos": "v.",
+      "zh": "落後；尾隨",
+      "match": "trails",
+      "example": "The home team trails by two points with five minutes left.",
+      "example_zh": "主隊在剩五分鐘時落後兩分。",
+      "context": "In the National Champion Tournament, he trails 1-0 and must win both remaining games to take an eighth straight title.",
+      "source": "2026-11-29#1"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "請同事幫忙",
+      "scenario_zh": "你的電腦突然無法連上公司網路，坐在隔壁的同事走過來關心你。",
+      "role": "Coworker",
+      "opener": "You look worried. Is something wrong with your computer?",
+      "hints": [
+        "I can't connect to ...",
+        "Could you help me ...?",
+        "I think the problem is ..."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "詢問飛機班次",
+      "scenario_zh": "你在機場櫃檯，想把明天的航班改到更早的時間。",
+      "role": "Airline agent",
+      "opener": "Good morning. How can I help you today?",
+      "hints": [
+        "I'd like to change my flight to ...",
+        "Is there an earlier flight?",
+        "Do I need to pay extra?"
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "網路安全經驗",
+      "scenario_zh": "朋友看到 AI 讓網路攻擊變快的新聞，好奇地問你平常怎麼保護自己的帳號。",
+      "role": "Friend",
+      "opener": "Did you read about AI making cyberattacks faster? How do you keep your own accounts safe?",
+      "hints": [
+        "I usually ...",
+        "I always use ...",
+        "I once received a strange email that ..."
+      ]
+    }
+  ]
+}
