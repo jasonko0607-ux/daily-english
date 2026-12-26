@@ -8321,9 +8321,10 @@
       "context": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "有說服力的；可信的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "convincing"
     },
     {
       "id": "my4o9ipruwjt",
@@ -8331,9 +8332,10 @@
       "context": "Check Point counted a record 1,123 ransomware attacks in November, up 54 percent from a year earlier.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "勒索軟體",
+      "pos": "n.",
+      "reviews": [],
+      "base": "ransomware"
     },
     {
       "id": "my4o9xlcmm9e",
@@ -8341,9 +8343,10 @@
       "context": "Companies should keep an inventory of who can enter their systems and rotate passwords regularly.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "清單；盤點清冊",
+      "pos": "n.",
+      "reviews": [],
+      "base": "inventory"
     },
     {
       "id": "my4oa1aczwef",
@@ -8351,9 +8354,10 @@
       "context": "Companies should keep an inventory of who can enter their systems and rotate passwords regularly.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "定期更換；輪替",
+      "pos": "v.",
+      "reviews": [],
+      "base": "rotate"
     },
     {
       "id": "my4oa72exzqs",
@@ -8361,9 +8365,10 @@
       "context": "Smaller businesses with outdated software face the greatest risk, said Jay Jenkins of Akamai.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "過時的；老舊的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "outdated"
     }
   ]
 }
