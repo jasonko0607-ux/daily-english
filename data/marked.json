@@ -3198,7 +3198,15 @@
       "pos": "adj.",
       "reviews": [],
       "base": "observational",
-      "priority": 1
+      "priority": 1,
+      "marks": [
+        {
+          "marked_at": "2026-12-26",
+          "context": "It was observational, so it cannot prove that the drugs caused the lower risk, and other differences between the two groups may have played a part.",
+          "article": "2026-12-26#1"
+        }
+      ],
+      "cycle_start": "2026-12-26"
     },
     {
       "id": "mx2112lk2tom",
