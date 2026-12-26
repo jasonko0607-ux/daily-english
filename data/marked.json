@@ -8139,6 +8139,16 @@
       "reviews": [],
       "base": "general-purpose",
       "priority": 2
+    },
+    {
+      "id": "my4ntpdb9170",
+      "word": "cholesterol",
+      "context": "Doctors usually prescribe statins, drugs that lower cholesterol, to middle-aged and older patients.",
+      "article": "2026-12-26#1",
+      "marked_at": "2026-12-26",
+      "zh": "",
+      "pos": "",
+      "reviews": []
     }
   ]
 }
