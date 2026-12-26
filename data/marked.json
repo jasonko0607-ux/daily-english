@@ -8142,7 +8142,15 @@
       "pos": "n.",
       "reviews": [],
       "base": "infrastructure",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-26",
+          "context": "The attacks have disrupted supply chains, infrastructure and ordinary businesses.",
+          "article": "2026-12-26#2"
+        }
+      ],
+      "cycle_start": "2026-12-26"
     },
     {
       "id": "my393a4iprn1",
