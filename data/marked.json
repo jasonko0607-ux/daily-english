@@ -8280,9 +8280,10 @@
       "context": "Jason Bilnoski of the FBI's Cyber Division said attacks that once took weeks or months can now happen in under three hours, and he urged organizations to make a shift to machine-speed defenses.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "部門；分部；（軍隊）師",
+      "pos": "n.",
+      "reviews": [],
+      "base": "division"
     },
     {
       "id": "my4o8z5hj9t5",
@@ -8290,9 +8291,10 @@
       "context": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "憑證；證件；（復數）資格證明；學歷",
+      "pos": "n.",
+      "reviews": [],
+      "base": "credential"
     },
     {
       "id": "my4o96lyisjp",
@@ -8300,9 +8302,10 @@
       "context": "Okta said this month that hackers used stolen credentials to target chipmakers and news organizations, and other attacks began with phishing emails, which AI can make more convincing.",
       "article": "2026-12-26#2",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "網路釣魚；釣魚詐騙",
+      "pos": "n.",
+      "reviews": [],
+      "base": "phishing"
     },
     {
       "id": "my4o9bswk4k9",
