@@ -4533,7 +4533,15 @@
         "2026-12-14"
       ],
       "base": "clinical trial",
-      "priority": 3
+      "priority": 3,
+      "marks": [
+        {
+          "marked_at": "2026-12-26",
+          "context": "To make a fair comparison, the researchers emulated a clinical trial, comparing statin users with similar people who did not take the drugs.",
+          "article": "2026-12-26#1"
+        }
+      ],
+      "cycle_start": "2026-12-26"
     },
     {
       "id": "mx5tk2q6kjai",
