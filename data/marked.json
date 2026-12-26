@@ -8198,9 +8198,10 @@
       "context": "To make a fair comparison, the researchers emulated a clinical trial, comparing statin users with similar people who did not take the drugs.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "模擬；仿效",
+      "pos": "v.",
+      "reviews": [],
+      "base": "emulate"
     },
     {
       "id": "my4o0n3ew3as",
@@ -8208,9 +8209,10 @@
       "context": "Over five years, those who kept taking statins had a 26 percent lower relative risk of atherosclerotic cardiovascular disease, a group of conditions that includes heart attacks and strokes.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "相對風險；相對危險度",
+      "pos": "phr.",
+      "reviews": [],
+      "base": "relative risk"
     },
     {
       "id": "my4o0taxui3c",
