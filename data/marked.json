@@ -8157,9 +8157,10 @@
       "context": "The team examined the health records of about 19,900 adults aged 18 to 39 in Hong Kong.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "檢視；調查",
+      "pos": "v.",
+      "reviews": [],
+      "base": "examine"
     },
     {
       "id": "my4nyyn023rj",
@@ -8167,9 +8168,10 @@
       "context": "All of them faced a high risk of heart disease, and their LDL cholesterol, often called the bad cholesterol, was at least 100 milligrams per deciliter.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "分升（十分之一公升）",
+      "pos": "n.",
+      "reviews": [],
+      "base": "deciliter"
     },
     {
       "id": "my4nz8kq32ox",
@@ -8177,9 +8179,10 @@
       "context": "People with type 2 diabetes, a chronic condition that damages blood vessels over time, accounted for most of those who started taking statins.",
       "article": "2026-12-26#1",
       "marked_at": "2026-12-26",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "血管；容器",
+      "pos": "n.",
+      "reviews": [],
+      "base": "vessel"
     }
   ]
 }
