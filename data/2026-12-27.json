@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Odd News",
+      "topic": "donut-deaf-cat-loudest-meow-guinness",
+      "story_date": "2026-12-18",
+      "title": "Deaf Cat Donut Sets a World Record for the Loudest Meow",
+      "title_zh": "耳聾貓咪「甜甜圈」創下最響亮喵叫世界紀錄",
+      "paragraphs": [
+        "A deaf cat from Nottingham, England, now owns the loudest meow in the world. Guinness World Records announced on 18 December that the cat, named Donut, produced a meow of 82.7 decibels, the highest ever recorded for a domestic cat.",
+        "The measurement was taken at the family's home in November, but it did not go as planned. When Guinness officials visited to measure the sound, Donut suddenly went quiet. His owners, Liam and Petra, had to record the meow themselves and send it in as evidence. Guinness accepted the recording and confirmed the title.",
+        "To help people imagine 82.7 decibels, news reports compared it to a vacuum cleaner running nearby or a busy restaurant. That is a big sound from such a small animal. Cats are mammals that use many different sounds to communicate with people, and anyone who has a hungry cat knows how well it can demand breakfast at dawn. Donut, however, cannot hear any of his own noise. A vet confirmed that he was deaf a few months after the family decided to adopt him.",
+        "Donut already held another title. He has the Guinness record for the most Instagram followers for a deaf cat, with more than a million fans. He lives with his brother, Pancake. According to his owners, the new record is not even his best effort, because he has louder meows left in him. That means another attempt may come in the future, and the family hopes the next one will be easier to measure."
+      ],
+      "paragraphs_zh": [
+        "一隻來自英國諾丁漢的耳聾貓，現在擁有全世界最響亮的喵叫聲。金氏世界紀錄於 12 月 18 日宣布，這隻名叫「甜甜圈」（Donut）的貓發出了 82.7 分貝的喵叫聲，是家貓有紀錄以來的最高值。",
+        "這項測量是在 11 月於這個家庭的住家完成的，但過程並不如預期。當金氏紀錄的工作人員前來測量聲音時，甜甜圈卻突然安靜下來。牠的主人利亞姆和佩特拉只好自己錄下喵叫聲，並作為證據寄出。金氏世界紀錄接受了這段錄音，並確認了這個頭銜。",
+        "為了讓人們想像 82.7 分貝有多大聲，新聞報導把它比作附近正在運轉的吸塵器，或是一間熱鬧的餐廳。對這麼小的動物來說，這是很大的聲音。貓是哺乳動物，會用許多不同的聲音和人溝通，養過餓貓的人都知道，牠們在黎明時要求早餐的本事有多強。然而，甜甜圈卻聽不到自己發出的任何聲音。在這個家庭決定領養牠幾個月後，獸醫才確認牠是耳聾的。",
+        "甜甜圈早已擁有另一個頭銜。牠保持著金氏紀錄中「耳聾貓咪 Instagram 追蹤者最多」的紀錄，粉絲超過一百萬人。牠和弟弟「鬆餅」（Pancake）住在一起。根據主人的說法，這次的紀錄甚至還不是牠最好的表現，因為牠還有更大聲的喵叫。這表示未來可能還會有另一次挑戰，而這家人希望下一次會更容易測量。"
+      ],
+      "sources": [
+        {
+          "name": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow"
+        },
+        {
+          "name": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/deaf-cat-named-donut-sets-guinness-world-record-with-ear-splitting-meow"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "decibel",
+          "pos": "n.",
+          "zh": "分貝",
+          "match": "decibels",
+          "example": "Guinness World Records announced on 18 December that the cat, named Donut, produced a meow of 82.7 decibels, the highest ever recorded for a domestic cat."
+        },
+        {
+          "word": "domestic",
+          "pos": "adj.",
+          "zh": "家養的；馴養的",
+          "match": "domestic",
+          "example": "Guinness World Records announced on 18 December that the cat, named Donut, produced a meow of 82.7 decibels, the highest ever recorded for a domestic cat."
+        },
+        {
+          "word": "record",
+          "pos": "v.",
+          "zh": "錄下；記錄",
+          "match": "record the meow",
+          "example": "His owners, Liam and Petra, had to record the meow themselves and send it in as evidence."
+        },
+        {
+          "word": "evidence",
+          "pos": "n.",
+          "zh": "證據",
+          "match": "evidence",
+          "example": "His owners, Liam and Petra, had to record the meow themselves and send it in as evidence."
+        },
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "確認；證實",
+          "match": "confirmed",
+          "example": "Guinness accepted the recording and confirmed the title."
+        },
+        {
+          "word": "title",
+          "pos": "n.",
+          "zh": "頭銜；稱號",
+          "match": "title",
+          "example": "Guinness accepted the recording and confirmed the title."
+        },
+        {
+          "word": "communicate",
+          "pos": "v.",
+          "zh": "溝通；傳達",
+          "match": "communicate",
+          "example": "Cats are mammals that use many different sounds to communicate with people, and anyone who has a hungry cat knows how well it can demand breakfast at dawn."
+        },
+        {
+          "word": "demand",
+          "pos": "v.",
+          "zh": "要求；強烈請求",
+          "match": "demand",
+          "example": "Cats are mammals that use many different sounds to communicate with people, and anyone who has a hungry cat knows how well it can demand breakfast at dawn."
+        },
+        {
+          "word": "adopt",
+          "pos": "v.",
+          "zh": "領養；收養",
+          "match": "adopt",
+          "example": "A vet confirmed that he was deaf a few months after the family decided to adopt him."
+        },
+        {
+          "word": "attempt",
+          "pos": "n.",
+          "zh": "嘗試；挑戰",
+          "match": "attempt",
+          "example": "That means another attempt may come in the future, and the family hopes the next one will be easier to measure."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxbczjtfo4y9",
+          "word": "mammal",
+          "match": "mammals",
+          "zh": "哺乳動物",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "taiwan-tfda-glp1-naion-eye-risk-review",
+      "story_date": "2026-12-26",
+      "title": "Taiwan Reviews Five Weight-Loss and Diabetes Drug Ingredients Over Rare Eye Risk",
+      "title_zh": "台灣審查五種減重與糖尿病藥物成分　關注罕見眼疾風險",
+      "paragraphs": [
+        "Taiwan's drug regulator is reviewing five medicines that are used to treat diabetes and to help people manage their weight. The Taiwan Food and Drug Administration (TFDA) said the review covers five active ingredients: dulaglutide, liraglutide, lixisenatide, semaglutide and tirzepatide. Together they appear in 42 marketing authorizations, which are the licenses that let companies sell the drugs in Taiwan.",
+        "The concern is a rare eye condition called NAION, which can cause vision loss. In 2025, the European Medicines Agency concluded that semaglutide medicines can cause it, but only in very rare cases. In June 2026, the TFDA asked the license holders of semaglutide products to add safety information about the condition to their package inserts. Last month, the US Food and Drug Administration also required makers of this type of drug to add warnings.",
+        "Taiwan has collected its own reports as well. As of Wednesday, it had received 14 reports of eye-related side effects involving drugs with semaglutide or tirzepatide. One suspected case of NAION is still being examined by the Drug Injury Relief Review Committee. Research results so far are inconsistent, so it is not yet clear whether some of the ingredients carry a higher risk than others.",
+        "The TFDA expects the review, which is now under way, to finish by the end of March. After that, it will decide whether the package inserts need to be changed or whether other steps are needed to reduce the risk. These medicines have become popular around the world in recent years because they help many people with diabetes and obesity. Patients who have questions should talk to their doctors instead of stopping the medicine on their own."
+      ],
+      "paragraphs_zh": [
+        "台灣的藥品監管機構正在審查五種用於治療糖尿病及協助體重管理的藥物。衛生福利部食品藥物管理署（TFDA）表示，這項審查涵蓋五種有效成分：杜拉糖肽、利拉魯肽、利西拉來、司美格魯肽和替爾泊肽。這些成分共出現在 42 張上市許可證中，也就是讓廠商得以在台灣販售藥品的許可。",
+        "令人擔憂的是一種稱為 NAION 的罕見眼疾，它可能導致視力喪失。2025 年，歐洲藥品管理局曾做出結論，認為含司美格魯肽的藥品可能引發這種疾病，但僅限於極罕見的情況。2026 年 6 月，食藥署要求司美格魯肽產品的許可證持有人，在藥品仿單中加入與此病症相關的安全資訊。上個月，美國食品藥物管理局也要求這類藥物的製造商加入警語。",
+        "台灣也蒐集了自己的通報資料。截至週三，國內已接獲 14 件與含司美格魯肽或替爾泊肽藥物有關的眼部副作用通報。其中一件疑似 NAION 的個案仍由藥害救濟審議委員會審查中。目前的研究結果並不一致，因此尚不清楚是否有某些成分的風險比其他成分更高。",
+        "食藥署預計這項正在進行中的審查將於三月底前完成。之後，食藥署將決定是否需要修改藥品仿單，或採取其他措施來降低風險。這類藥物近年來在全球廣受歡迎，因為它們幫助了許多糖尿病和肥胖症患者。有疑問的患者應該與醫師討論，而不是自行停藥。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612260014"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "marketing authorization",
+          "pos": "phr.",
+          "zh": "上市許可",
+          "match": "marketing authorizations",
+          "example": "Together they appear in 42 marketing authorizations, which are the licenses that let companies sell the drugs in Taiwan."
+        },
+        {
+          "word": "condition",
+          "pos": "n.",
+          "zh": "病症；狀況",
+          "match": "condition",
+          "example": "The concern is a rare eye condition called NAION, which can cause vision loss."
+        },
+        {
+          "word": "vision loss",
+          "pos": "phr.",
+          "zh": "視力喪失",
+          "match": "vision loss",
+          "example": "The concern is a rare eye condition called NAION, which can cause vision loss."
+        },
+        {
+          "word": "conclude",
+          "pos": "v.",
+          "zh": "做出結論",
+          "match": "concluded",
+          "example": "In 2025, the European Medicines Agency concluded that semaglutide medicines can cause it, but only in very rare cases."
+        },
+        {
+          "word": "package insert",
+          "pos": "n.",
+          "zh": "藥品仿單；包裝說明書",
+          "match": "package inserts",
+          "example": "In June 2026, the TFDA asked the license holders of semaglutide products to add safety information about the condition to their package inserts."
+        },
+        {
+          "word": "warning",
+          "pos": "n.",
+          "zh": "警語；警告",
+          "match": "warnings",
+          "example": "Last month, the US Food and Drug Administration also required makers of this type of drug to add warnings."
+        },
+        {
+          "word": "side effect",
+          "pos": "n.",
+          "zh": "副作用",
+          "match": "side effects",
+          "example": "As of Wednesday, it had received 14 reports of eye-related side effects involving drugs with semaglutide or tirzepatide."
+        },
+        {
+          "word": "suspected",
+          "pos": "adj.",
+          "zh": "疑似的",
+          "match": "suspected",
+          "example": "One suspected case of NAION is still being examined by the Drug Injury Relief Review Committee."
+        },
+        {
+          "word": "inconsistent",
+          "pos": "adj.",
+          "zh": "不一致的",
+          "match": "inconsistent",
+          "example": "Research results so far are inconsistent, so it is not yet clear whether some of the ingredients carry a higher risk than others."
+        },
+        {
+          "word": "reduce",
+          "pos": "v.",
+          "zh": "降低；減少",
+          "match": "reduce",
+          "example": "After that, it will decide whether the package inserts need to be changed or whether other steps are needed to reduce the risk."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx21elvnrcdj",
+          "word": "under way",
+          "match": "under way",
+          "zh": "進行中",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7d6s8dvmo",
+          "word": "active ingredient",
+          "match": "active ingredients",
+          "zh": "有效成分",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7cjqcvl15",
+          "word": "regulator",
+          "match": "regulator",
+          "zh": "監管機構",
+          "kind": "review"
+        },
+        {
+          "id": "mxh79nuk83qy",
+          "word": "obesity",
+          "match": "obesity",
+          "zh": "肥胖症",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "wall-street-christmas-eve-santa-rally-trade-truce",
+      "story_date": "2026-12-24",
+      "title": "Wall Street Ends Christmas Eve Higher, but the Santa Rally Has a Poor Recent Record",
+      "title_zh": "華爾街平安夜收高　聖誕老人行情近年表現不佳",
+      "paragraphs": [
+        "Wall Street closed a holiday-shortened Christmas Eve session in good cheer, with the Dow Jones Industrial Average gaining 432.69 points, or 0.86 percent, to 50,539.15. The S&P 500 rose 0.71 percent to 7,430.93, and the Nasdaq Composite added 0.63 percent. About 400 of the S&P 500's stocks advanced, leaving the benchmark up nearly two percent for the week.",
+        "Reuters attributed the strength to megacap shares and to the six-month extension of the truce in the US-China trade dispute. For investors weary of tariff headlines, the agreement was a welcome catalyst, even if it settles nothing permanently.",
+        "The session also opened the so-called Santa Claus rally, the seasonal window in which equities have historically tended to climb. Optimists should temper their enthusiasm, however: by CNBC's tally, the rally failed to materialize for three consecutive years, with the S&P 500 slipping 0.9 percent in 2023, 0.5 percent in 2024 and 0.1 percent in 2025.",
+        "Indeed, the broader picture is riddled with contradiction. Cybersecurity funds have reached record highs, yet Bitcoin, at roughly $48,385, is down nearly half this year. The S&P 500 still sits almost five percent below its record close, while the ten-year Treasury yield, just above five percent, offers a formidable rival to stocks.",
+        "Looking ahead, Macro Risk Advisors expects the S&P 500 to trade between 6,300 and 8,000 in 2027, a range whose breadth betrays the uncertainty. The firm noted that nine of ten historical analogs ended in declines of at least 12 percent. Investors deciding how to deploy fresh cash must therefore weigh whether to chase the rally or to shield their portfolios against a possible drop."
+      ],
+      "paragraphs_zh": [
+        "華爾街在縮短交易時間的平安夜當天以好心情收盤，道瓊工業指數上漲 432.69 點，漲幅 0.86%，收在 50,539.15 點。標普 500 指數上漲 0.71%，收在 7,430.93 點，那斯達克綜合指數則上漲 0.63%。標普 500 指數成分股中約有 400 檔上漲，使該基準指數本週累計上漲近 2%。",
+        "路透社將這波強勢歸因於超大型權值股，以及美中貿易爭端休戰協議延長六個月。對厭倦關稅新聞的投資人而言，這項協議是受歡迎的催化劑，即使它並未永久解決任何問題。",
+        "這個交易日也揭開了所謂「聖誕老人行情」的序幕，也就是股市歷來傾向上漲的季節性時段。不過，樂觀者應該稍微收斂熱情：根據 CNBC 的統計，這波行情已連續三年未能出現，標普 500 指數在 2023 年下跌 0.9%，2024 年下跌 0.5%，2025 年下跌 0.1%。",
+        "事實上，整體局勢充滿矛盾。資安基金已創下歷史新高，但比特幣約為 48,385 美元，今年幾乎腰斬。標普 500 指數仍低於歷史收盤高點近 5%，而十年期美國公債殖利率略高於 5%，成為股市強勁的對手。",
+        "展望未來，Macro Risk Advisors 預期標普 500 指數在 2027 年將在 6,300 至 8,000 點之間波動，這個區間之寬顯示出不確定性。該公司指出，十個歷史類似案例中，有九個最終下跌至少 12%。因此，投資人在決定如何運用新資金時，必須權衡是要追逐這波漲勢，還是保護投資組合免受可能的下跌衝擊。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Kitco (Reuters)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "benchmark",
+          "pos": "n.",
+          "zh": "基準指數；基準",
+          "match": "benchmark",
+          "example": "About 400 of the S&P 500's stocks advanced, leaving the benchmark up nearly two percent for the week."
+        },
+        {
+          "word": "megacap",
+          "pos": "adj.",
+          "zh": "超大型市值的",
+          "match": "megacap",
+          "example": "Reuters attributed the strength to megacap shares and to the six-month extension of the truce in the US-China trade dispute."
+        },
+        {
+          "word": "truce",
+          "pos": "n.",
+          "zh": "休戰；停火協議",
+          "match": "truce",
+          "example": "Reuters attributed the strength to megacap shares and to the six-month extension of the truce in the US-China trade dispute."
+        },
+        {
+          "word": "weary",
+          "pos": "adj.",
+          "zh": "厭倦的；疲憊的",
+          "match": "weary",
+          "example": "For investors weary of tariff headlines, the agreement was a welcome catalyst, even if it settles nothing permanently."
+        },
+        {
+          "word": "materialize",
+          "pos": "v.",
+          "zh": "實現；成為現實",
+          "match": "materialize",
+          "example": "Optimists should temper their enthusiasm, however: by CNBC's tally, the rally failed to materialize for three consecutive years, with the S&P 500 slipping 0.9 percent in 2023, 0.5 percent in 2024 and 0.1 percent in 2025."
+        },
+        {
+          "word": "riddled with",
+          "pos": "phr.",
+          "zh": "充滿（不好的事物）",
+          "match": "riddled with",
+          "example": "Indeed, the broader picture is riddled with contradiction."
+        },
+        {
+          "word": "equities",
+          "pos": "n.",
+          "zh": "股票；股市",
+          "match": "equities",
+          "example": "The session also opened the so-called Santa Claus rally, the seasonal window in which equities have historically tended to climb."
+        },
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "競爭對手",
+          "match": "rival",
+          "example": "The S&P 500 still sits almost five percent below its record close, while the ten-year Treasury yield, just above five percent, offers a formidable rival to stocks."
+        },
+        {
+          "word": "analog",
+          "pos": "n.",
+          "zh": "類似案例",
+          "match": "analogs",
+          "example": "The firm noted that nine of ten historical analogs ended in declines of at least 12 percent."
+        },
+        {
+          "word": "chase",
+          "pos": "v.",
+          "zh": "追逐",
+          "match": "chase",
+          "example": "Investors deciding how to deploy fresh cash must therefore weigh whether to chase the rally or to shield their portfolios against a possible drop."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxbds67t5w52",
+          "word": "catalyst",
+          "match": "catalyst",
+          "zh": "促成因素；催化劑",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7juj7aox0",
+          "word": "contradiction",
+          "match": "contradiction",
+          "zh": "矛盾",
+          "kind": "review"
+        },
+        {
+          "id": "mxbdp147mgq3",
+          "word": "deploy",
+          "match": "deploy",
+          "zh": "運用；配置",
+          "kind": "review"
+        },
+        {
+          "id": "mxbd0shtno5q",
+          "word": "shield",
+          "match": "shield",
+          "zh": "保護；遮蔽",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在上班前走進一家咖啡店，店員正準備為你點餐。你想點一杯飲料和一份早餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Can I get that to go?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "跨年夜計畫",
+      "scenario_zh": "再過幾天就是跨年夜，朋友打電話來問你打算怎麼度過。",
+      "role": "Friend",
+      "opener": "New Year's Eve is almost here. Do you have any plans yet?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "你的寵物故事",
+      "scenario_zh": "你在新朋友家作客，對方看到新聞上那隻最大聲的貓，想聊聊你對寵物的看法與經驗。",
+      "role": "Friend",
+      "opener": "Did you see the news about the cat with the world's loudest meow? Do you have a pet, or would you like to have one?",
+      "hints": [
+        "I have a ...",
+        "I'd love to have ... because ...",
+        "I think pets ..."
+      ],
+      "article": 1
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx21hd0d040z",
+      "word": "beneath",
+      "pos": "adv.",
+      "zh": "在下方",
+      "match": "beneath",
+      "example": "The old pipes run beneath the street, so repairs often block traffic.",
+      "example_zh": "舊水管埋在街道下方，所以維修常常會阻塞交通。",
+      "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx21m08nnsvx",
+      "word": "attribute to",
+      "pos": "phr.",
+      "zh": "歸因於",
+      "match": "attributed",
+      "example": "The company attributed its weaker profit to higher shipping costs.",
+      "example_zh": "公司將獲利下滑歸因於運費上漲。",
+      "context": "The study attributes that reversal to warming caused by humans.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mxbcvzlj67vp",
+      "word": "backer",
+      "pos": "n.",
+      "zh": "出資人；支持者",
+      "match": "backers",
+      "example": "The project's backers promised another $2 million if it meets its goals.",
+      "example_zh": "該計畫的出資人承諾，若達成目標將再投入 200 萬美元。",
+      "context": "The Wallis Annenberg Wildlife Crossing was officially opened on December 2, and its backers describe it as the largest structure of its kind in the world.",
+      "source": "2026-12-06#1"
+    },
+    {
+      "id": "mxbcxaopylxx",
+      "word": "mate",
+      "pos": "n.",
+      "zh": "配偶；伴侶",
+      "match": "mates",
+      "example": "Many birds travel long distances each spring to find mates.",
+      "example_zh": "許多鳥類每年春天長途遷徙以尋找伴侶。",
+      "context": "Mountain lions and other animals in the Santa Monica Mountains need to move north to find food, mates and new territory, but ten lanes of traffic seemingly block the way.",
+      "source": "2026-12-06#1"
+    },
+    {
+      "id": "mxbcxux6yk44",
+      "word": "trap",
+      "pos": "v.",
+      "zh": "使陷入困境；困住",
+      "match": "trapped",
+      "example": "Thousands of passengers were trapped at the airport by the snowstorm.",
+      "example_zh": "暴風雪使數千名旅客受困機場。",
+      "context": "Conservationists have long warned that when animals are trapped in small areas, their populations can become weaker and less healthy over time.",
+      "source": "2026-12-06#1"
+    },
+    {
+      "id": "mxbd8pxmfkc0",
+      "word": "consolidated",
+      "pos": "adj.",
+      "zh": "合併的；綜合的",
+      "match": "consolidated",
+      "example": "The firm's consolidated revenue rose 12 percent last quarter.",
+      "example_zh": "該公司上一季的合併營收成長了 12%。",
+      "context": "Consolidated revenue reached NT$1.26 trillion, or about US$38.1 billion, which was 49.33 percent higher than a year earlier.",
+      "source": "2026-12-06#2"
+    },
+    {
+      "id": "mxbdm04gkfoh",
+      "word": "sweeping",
+      "pos": "adj.",
+      "zh": "廣泛的；全面的",
+      "match": "sweeping",
+      "example": "The government announced sweeping changes to the tax system.",
+      "example_zh": "政府宣布對稅制進行全面改革。",
+      "context": "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdmah6uv54",
+      "word": "legislative",
+      "pos": "adj.",
+      "zh": "立法的",
+      "match": "legislative",
+      "example": "The bill faces a long legislative process before it becomes law.",
+      "example_zh": "這項法案在成為法律之前還需經過漫長的立法程序。",
+      "context": "Argentina's Senate has voted unanimously to impose sweeping limits on online gambling, ending a legislative saga that had dragged on since 2024.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdmwcn5oob",
+      "word": "rescue",
+      "pos": "v.",
+      "zh": "挽救；搶救",
+      "match": "rescued",
+      "example": "A last-minute loan rescued the company from bankruptcy.",
+      "example_zh": "一筆最後一刻的貸款使公司免於破產。",
+      "context": "The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdngsz06a6",
+      "word": "chamber",
+      "pos": "n.",
+      "zh": "議院",
+      "match": "chamber",
+      "example": "The bill passed the lower chamber but is still waiting for the Senate.",
+      "example_zh": "該法案已通過下議院，但仍在等待參議院審議。",
+      "context": "The 72–0 vote, held in late November, rescued a bill that cleared the lower house that year only to languish in the upper chamber.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdosnpq2zs",
+      "word": "oblige",
+      "pos": "v.",
+      "zh": "責成；使有義務",
+      "match": "obliges",
+      "example": "The new rule obliges all employers to report workplace injuries.",
+      "example_zh": "新規定責成所有雇主通報職場傷害。",
+      "context": "The law bars anyone under 18 from betting platforms and obliges operators to deploy biometric checks to verify users' age and identity.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxbdpxbbj66t",
+      "word": "far-reaching",
+      "pos": "adj.",
+      "zh": "影響深遠的",
+      "match": "far-reaching",
+      "example": "The merger could have far-reaching effects on the whole industry.",
+      "example_zh": "這起併購可能對整個產業造成深遠影響。",
+      "context": "It also prohibits the advertising, promotion and sponsorship of online gambling across the internet, social media, television, radio, print and outdoor signage, a measure with far-reaching consequences for sports teams, whose kits have long carried betting logos.",
+      "source": "2026-12-06#3"
+    },
+    {
+      "id": "mxh78j7lvfs6",
+      "word": "late-stage",
+      "pos": "adj.",
+      "zh": "後期的；晚期的",
+      "match": "late-stage",
+      "example": "The drugmaker's late-stage trial involved more than 3,000 patients.",
+      "example_zh": "這家藥廠的後期試驗納入了三千多名患者。",
+      "context": "Eli Lilly said on Monday that its experimental drug retatrutide helped patients lose more weight than Zepbound, the company's existing treatment, in a late-stage trial.",
+      "source": "2026-12-10#1"
+    },
+    {
+      "id": "mxh7d0hiwg3h",
+      "word": "hormone",
+      "pos": "n.",
+      "zh": "荷爾蒙；激素",
+      "match": "hormones",
+      "example": "Stress can change the levels of certain hormones in the body.",
+      "example_zh": "壓力會改變體內某些荷爾蒙的濃度。",
+      "context": "Retatrutide targets three hormones, GLP-1, GIP and glucagon, which has earned it the nickname \"triple G\" drug.",
+      "source": "2026-12-10#1"
+    },
+    {
+      "id": "mxh7ekhzlle3",
+      "word": "nausea",
+      "pos": "n.",
+      "zh": "噁心",
+      "match": "nausea",
+      "example": "Some patients reported mild nausea after taking the medicine.",
+      "example_zh": "有些患者在服藥後出現輕微噁心。",
+      "context": "Nausea affected 34.2 percent of retatrutide patients and 31.8 percent of Zepbound patients, and vomiting affected 18.6 percent against 13.7 percent.",
+      "source": "2026-12-10#1"
+    },
+    {
+      "id": "mxh7en4164mn",
+      "word": "vomiting",
+      "pos": "n.",
+      "zh": "嘔吐",
+      "match": "vomiting",
+      "example": "The study recorded vomiting in a small share of patients.",
+      "example_zh": "這項研究記錄到少數患者出現嘔吐。",
+      "context": "Nausea affected 34.2 percent of retatrutide patients and 31.8 percent of Zepbound patients, and vomiting affected 18.6 percent against 13.7 percent.",
+      "source": "2026-12-10#1"
+    }
+  ]
+}

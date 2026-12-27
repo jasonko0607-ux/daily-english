@@ -3258,7 +3258,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-27"
       ],
       "base": "under way",
       "priority": 2
@@ -3308,7 +3309,8 @@
       "pos": "adv.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-27"
       ],
       "base": "beneath",
       "priority": 2
@@ -3351,7 +3353,8 @@
       "pos": "phr.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-27"
       ],
       "base": "attribute to",
       "priority": 2
@@ -5672,7 +5675,8 @@
       "zh": "出資人；支持者",
       "pos": "n.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ],
       "base": "backer",
       "priority": 2
@@ -5686,7 +5690,8 @@
       "zh": "配偶；伴侶",
       "pos": "n.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ],
       "base": "mate",
       "priority": 2
@@ -5700,7 +5705,8 @@
       "zh": "使陷入困境；困住；捕獲",
       "pos": "v.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ],
       "base": "trap",
       "priority": 2
@@ -5726,7 +5732,8 @@
       "zh": "哺乳動物；哺乳類",
       "pos": "n.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ],
       "base": "mammal",
       "priority": 2
@@ -5740,7 +5747,8 @@
       "zh": "隔離的；受保護的；遮蔽的",
       "pos": "v.",
       "reviews": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ],
       "base": "shield",
       "priority": 2
@@ -5754,7 +5762,8 @@
       "zh": "合併的；綜合的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "consolidated",
       "priority": 2
@@ -5783,7 +5792,8 @@
       "zh": "廣泛的；全面的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "sweeping",
       "priority": 2
@@ -5809,7 +5819,8 @@
       "zh": "立法的；立法機關的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "legislative",
       "priority": 2
@@ -5823,7 +5834,8 @@
       "zh": "挽救；搶救",
       "pos": "v.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "rescue",
       "priority": 2
@@ -5849,7 +5861,8 @@
       "zh": "議院；房間",
       "pos": "n.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "chamber",
       "priority": 2
@@ -5878,7 +5891,8 @@
       "zh": "迫使；責成；使有義務",
       "pos": "v.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "oblige",
       "priority": 2
@@ -5892,7 +5906,8 @@
       "zh": "部署；配置；展開運用",
       "pos": "v.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "deploy",
       "priority": 2
@@ -5918,7 +5933,8 @@
       "zh": "影響深遠的；廣泛的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "far-reaching",
       "priority": 2
@@ -5980,7 +5996,8 @@
       "zh": "促成因素；催化劑",
       "pos": "n.",
       "reviews": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ],
       "base": "catalyst",
       "priority": 2
@@ -6876,7 +6893,9 @@
       "marked_at": "2026-12-10",
       "zh": "後期的；晚期的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "late-stage",
       "priority": 2
     },
@@ -6888,7 +6907,9 @@
       "marked_at": "2026-12-10",
       "zh": "肥胖症；肥胖",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "obesity",
       "priority": 2
     },
@@ -6914,7 +6935,9 @@
       "marked_at": "2026-12-10",
       "zh": "監管機構；監管者",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "regulator",
       "priority": 2
     },
@@ -6926,7 +6949,9 @@
       "marked_at": "2026-12-10",
       "zh": "荷爾蒙；激素",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "hormone",
       "priority": 2
     },
@@ -6938,7 +6963,9 @@
       "marked_at": "2026-12-10",
       "zh": "有效成分；活性成分",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "active ingredient",
       "priority": 2
     },
@@ -6950,7 +6977,9 @@
       "marked_at": "2026-12-10",
       "zh": "噁心；作嘔",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "nausea",
       "priority": 2
     },
@@ -6962,7 +6991,9 @@
       "marked_at": "2026-12-10",
       "zh": "嘔吐",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "vomiting",
       "priority": 2
     },
@@ -6986,7 +7017,9 @@
       "marked_at": "2026-12-10",
       "zh": "矛盾；牴觸",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-27"
+      ],
       "base": "contradiction",
       "priority": 2
     },
@@ -8181,7 +8214,8 @@
       "zh": "膽固醇",
       "pos": "n.",
       "reviews": [],
-      "base": "cholesterol"
+      "base": "cholesterol",
+      "priority": 3
     },
     {
       "id": "my4ny5xiwofi",
@@ -8192,7 +8226,8 @@
       "zh": "檢視；調查",
       "pos": "v.",
       "reviews": [],
-      "base": "examine"
+      "base": "examine",
+      "priority": 2
     },
     {
       "id": "my4nyyn023rj",
@@ -8203,7 +8238,8 @@
       "zh": "分升（十分之一公升）",
       "pos": "n.",
       "reviews": [],
-      "base": "deciliter"
+      "base": "deciliter",
+      "priority": 1
     },
     {
       "id": "my4nz8kq32ox",
@@ -8214,7 +8250,8 @@
       "zh": "血管；容器",
       "pos": "n.",
       "reviews": [],
-      "base": "vessel"
+      "base": "vessel",
+      "priority": 2
     },
     {
       "id": "my4nzuvwepvs",
@@ -8225,7 +8262,8 @@
       "zh": "模擬；仿效",
       "pos": "v.",
       "reviews": [],
-      "base": "emulate"
+      "base": "emulate",
+      "priority": 2
     },
     {
       "id": "my4o0n3ew3as",
@@ -8236,7 +8274,8 @@
       "zh": "相對風險；相對危險度",
       "pos": "phr.",
       "reviews": [],
-      "base": "relative risk"
+      "base": "relative risk",
+      "priority": 2
     },
     {
       "id": "my4o0taxui3c",
@@ -8247,7 +8286,8 @@
       "zh": "心血管的；心臟血管的",
       "pos": "adj.",
       "reviews": [],
-      "base": "cardiovascular"
+      "base": "cardiovascular",
+      "priority": 2
     },
     {
       "id": "my4o1421w4b2",
@@ -8258,7 +8298,8 @@
       "zh": "依從性；遵循",
       "pos": "n.",
       "reviews": [],
-      "base": "adherence"
+      "base": "adherence",
+      "priority": 2
     },
     {
       "id": "my4o3bi0zuyx",
@@ -8269,7 +8310,8 @@
       "zh": "指導原則；準則；指南",
       "pos": "n.",
       "reviews": [],
-      "base": "guideline"
+      "base": "guideline",
+      "priority": 3
     },
     {
       "id": "my4o6jlx5cil",
@@ -8280,7 +8322,8 @@
       "zh": "一般的；普通的",
       "pos": "adj.",
       "reviews": [],
-      "base": "ordinary"
+      "base": "ordinary",
+      "priority": 3
     },
     {
       "id": "my4o899hrtix",
@@ -8291,7 +8334,8 @@
       "zh": "部門；分部；（軍隊）師",
       "pos": "n.",
       "reviews": [],
-      "base": "division"
+      "base": "division",
+      "priority": 2
     },
     {
       "id": "my4o8z5hj9t5",
@@ -8302,7 +8346,8 @@
       "zh": "憑證；證件；（復數）資格證明；學歷",
       "pos": "n.",
       "reviews": [],
-      "base": "credential"
+      "base": "credential",
+      "priority": 2
     },
     {
       "id": "my4o96lyisjp",
@@ -8313,7 +8358,8 @@
       "zh": "網路釣魚；釣魚詐騙",
       "pos": "n.",
       "reviews": [],
-      "base": "phishing"
+      "base": "phishing",
+      "priority": 2
     },
     {
       "id": "my4o9bswk4k9",
@@ -8324,7 +8370,8 @@
       "zh": "有說服力的；可信的",
       "pos": "adj.",
       "reviews": [],
-      "base": "convincing"
+      "base": "convincing",
+      "priority": 3
     },
     {
       "id": "my4o9ipruwjt",
@@ -8335,7 +8382,8 @@
       "zh": "勒索軟體",
       "pos": "n.",
       "reviews": [],
-      "base": "ransomware"
+      "base": "ransomware",
+      "priority": 2
     },
     {
       "id": "my4o9xlcmm9e",
@@ -8346,7 +8394,8 @@
       "zh": "清單；盤點清冊",
       "pos": "n.",
       "reviews": [],
-      "base": "inventory"
+      "base": "inventory",
+      "priority": 3
     },
     {
       "id": "my4oa1aczwef",
@@ -8357,7 +8406,8 @@
       "zh": "定期更換；輪替",
       "pos": "v.",
       "reviews": [],
-      "base": "rotate"
+      "base": "rotate",
+      "priority": 2
     },
     {
       "id": "my4oa72exzqs",
@@ -8368,7 +8418,8 @@
       "zh": "過時的；老舊的",
       "pos": "adj.",
       "reviews": [],
-      "base": "outdated"
+      "base": "outdated",
+      "priority": 3
     }
   ]
 }

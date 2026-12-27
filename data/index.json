@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-27",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Odd News",
+        "topic": "donut-deaf-cat-loudest-meow-guinness",
+        "title": "Deaf Cat Donut Sets a World Record for the Loudest Meow",
+        "title_zh": "耳聾貓咪「甜甜圈」創下最響亮喵叫世界紀錄"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "taiwan-tfda-glp1-naion-eye-risk-review",
+        "title": "Taiwan Reviews Five Weight-Loss and Diabetes Drug Ingredients Over Rare Eye Risk",
+        "title_zh": "台灣審查五種減重與糖尿病藥物成分　關注罕見眼疾風險"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "wall-street-christmas-eve-santa-rally-trade-truce",
+        "title": "Wall Street Ends Christmas Eve Higher, but the Santa Rally Has a Poor Recent Record",
+        "title_zh": "華爾街平安夜收高　聖誕老人行情近年表現不佳"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "reviews": 25,
     "articles": [
