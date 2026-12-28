@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-28",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "wolbachia-mosquitoes-belo-horizonte-dengue-trial",
+        "title": "Brazil Trial Finds Bacteria-Carrying Mosquitoes Cut Dengue by About 68%",
+        "title_zh": "巴西試驗：帶細菌的蚊子使登革熱減少約68%"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "france-sos-medecins-house-calls",
+        "title": "In France, the Doctor Still Comes to Your Door",
+        "title_zh": "在法國，醫師仍會親自上門看診"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "us-cuba-military-pressure-warship-tankers",
+        "title": "Warship Sightings and Tanker Flights Heighten Tension Between the US and Cuba",
+        "title_zh": "軍艦現蹤、加油機飛抵，美古緊張升高"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "reviews": 25,
     "articles": [

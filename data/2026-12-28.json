@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "wolbachia-mosquitoes-belo-horizonte-dengue-trial",
+      "story_date": "2026-12-22",
+      "title": "Brazil Trial Finds Bacteria-Carrying Mosquitoes Cut Dengue by About 68%",
+      "title_zh": "巴西試驗：帶細菌的蚊子使登革熱減少約68%",
+      "paragraphs": [
+        "A large field trial in Brazil has found that releasing mosquitoes carrying a harmless bacterium can sharply reduce the spread of dengue. The study, carried out in the city of Belo Horizonte, found that dengue transmission fell by about 68 percent over the four-year study period. Chikungunya, another virus spread by the same mosquitoes, fell by about 73 percent.",
+        "The method uses a naturally occurring bacterium called Wolbachia. Technicians from the World Mosquito Program put the bacterium into mosquito eggs, and the insects that hatch are less able to pass viruses on to people. The team released these mosquitoes in 29 areas of the city and compared the results with 29 similar areas where none were released. The work ran from 2020 to 2024. In blood tests, only 4 percent of samples from the release areas showed signs of infection with these viruses, compared with 14 percent in the control areas.",
+        "The trial took place at a difficult time. In 2024, Brazil suffered a record outbreak of dengue that made an estimated 6.5 million people ill. That year was a sobering test for any new health tool, and the results suggest that the approach kept working even under heavy pressure.",
+        "Researchers urge caution, however. The figures are preliminary, and a peer-reviewed paper is expected in mid-2027. Scientists also warn that the mosquitoes may adapt over time and become able to carry viruses again. Officials stress that the method complements, but does not replace, traditional measures such as removing standing water and controlling mosquito numbers. For now, the study offers real hope to cities that struggle with mosquito-borne disease every year."
+      ],
+      "paragraphs_zh": [
+        "巴西一項大規模田野試驗發現，釋放帶有無害細菌的蚊子，能大幅減少登革熱的傳播。這項研究在貝洛奧里藏特市進行，發現在為期四年的研究期間，登革熱的傳播率下降約68%。同樣由這些蚊子傳播的另一種病毒——屈公病，則下降約73%。",
+        "這個方法使用一種天然存在的細菌，名為沃爾巴克氏體（Wolbachia）。世界蚊子計畫的技術人員將這種細菌注入蚊卵，孵化出來的蚊子比較不容易把病毒傳給人類。研究團隊在市內29個地區釋放這些蚊子，並與另外29個條件相近、沒有釋放蚊子的地區比較結果。這項工作從2020年進行到2024年。血液檢驗顯示，釋放區只有4%的樣本呈現感染這些病毒的跡象，對照區則為14%。",
+        "這項試驗是在艱困時期進行的。2024年，巴西爆發創紀錄的登革熱疫情，估計有650萬人生病。那一年對任何新的衛生工具都是令人憂心的考驗，而結果顯示，這個方法即使在沉重壓力下仍持續見效。",
+        "不過，研究人員呼籲保持謹慎。這些數據仍屬初步結果，經同儕審查的論文預計在2027年年中發表。科學家也警告，蚊子可能隨時間逐漸適應，再度具備攜帶病毒的能力。官員強調，這個方法是傳統措施的補充而非取代，例如清除積水與控制蚊子數量。目前，這項研究為每年都飽受蚊媒疾病所苦的城市帶來了真正的希望。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/24/how-brazils-mosquitoes-are-helping-to-fight"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sharply",
+          "pos": "adv.",
+          "zh": "大幅地",
+          "match": "sharply",
+          "example": "A large field trial in Brazil has found that releasing mosquitoes carrying a harmless bacterium can sharply reduce the spread of dengue."
+        },
+        {
+          "word": "transmission",
+          "pos": "n.",
+          "zh": "傳播",
+          "match": "transmission",
+          "example": "The study, carried out in the city of Belo Horizonte, found that dengue transmission fell by about 68 percent over the four-year study period."
+        },
+        {
+          "word": "bacterium",
+          "pos": "n.",
+          "zh": "細菌",
+          "match": "bacterium",
+          "example": "A large field trial in Brazil has found that releasing mosquitoes carrying a harmless bacterium can sharply reduce the spread of dengue."
+        },
+        {
+          "word": "hatch",
+          "pos": "v.",
+          "zh": "孵化",
+          "match": "hatch",
+          "example": "Technicians from the World Mosquito Program put the bacterium into mosquito eggs, and the insects that hatch are less able to pass viruses on to people."
+        },
+        {
+          "word": "urge",
+          "pos": "v.",
+          "zh": "呼籲；力勸",
+          "match": "urge",
+          "example": "Researchers urge caution, however."
+        },
+        {
+          "word": "preliminary",
+          "pos": "adj.",
+          "zh": "初步的",
+          "match": "preliminary",
+          "example": "The figures are preliminary, and a peer-reviewed paper is expected in mid-2027."
+        },
+        {
+          "word": "peer-reviewed",
+          "pos": "adj.",
+          "zh": "經同儕審查的",
+          "match": "peer-reviewed",
+          "example": "The figures are preliminary, and a peer-reviewed paper is expected in mid-2027."
+        },
+        {
+          "word": "complement",
+          "pos": "v.",
+          "zh": "補充；與…相輔相成",
+          "match": "complements",
+          "example": "Officials stress that the method complements, but does not replace, traditional measures such as removing standing water and controlling mosquito numbers."
+        },
+        {
+          "word": "mosquito-borne",
+          "pos": "adj.",
+          "zh": "蚊子傳播的",
+          "match": "mosquito-borne",
+          "example": "For now, the study offers real hope to cities that struggle with mosquito-borne disease every year."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5pifvmvko1",
+          "word": "outbreak",
+          "match": "outbreak",
+          "zh": "疫情爆發",
+          "kind": "review"
+        },
+        {
+          "id": "mxh84szzfi0k",
+          "word": "sobering",
+          "match": "sobering",
+          "zh": "令人憂心的",
+          "kind": "review"
+        },
+        {
+          "id": "mxgaedvf976z",
+          "word": "adapt",
+          "match": "adapt",
+          "zh": "適應",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "france-sos-medecins-house-calls",
+      "story_date": "2026-12-26",
+      "title": "In France, the Doctor Still Comes to Your Door",
+      "title_zh": "在法國，醫師仍會親自上門看診",
+      "paragraphs": [
+        "In the United States, a doctor visiting a patient at home is now a rare sight. In France, the idea never went away. A national network called SOS Médecins has been sending doctors to people's homes for about 60 years, and it is still going strong.",
+        "The network is a federation of around 1,300 doctors across the country. Together, they make more than a million house calls every year. The basic idea of a house call is simple. Instead of travelling to a clinic or waiting in a crowded emergency room, a patient who feels too ill to leave home can be seen where they are.",
+        "The contrast with the United States is stark. American doctors once visited homes regularly, but the practice faded as medicine moved into clinics and hospitals. In France, by comparison, house calls remained part of everyday medical life, and the service has become a trusted option for many families.",
+        "Supporters say home visits have clear benefits. For an elderly or very sick person, seeing a doctor without leaving the house can bring real relief. Doctors can also see a patient's living conditions, which may help them understand a problem better. Of course, a visit takes much more of a doctor's time than a short appointment in an office, which is one reason why the model is hard to copy in other countries.",
+        "Still, the story of SOS Médecins shows that a service that looks old-fashioned can survive for decades when people value it. As many countries try to find new ways to deliver care to their aging populations, the French example is attracting fresh interest."
+      ],
+      "paragraphs_zh": [
+        "在美國，醫師到病人家中看診如今已很罕見。在法國，這種做法卻從未消失。一個名為「SOS Médecins」的全國性網絡派醫師到民眾家中看診已約有60年，至今仍運作良好。",
+        "這個網絡是由全國約1,300名醫師組成的聯盟。他們合計每年出診超過一百萬次。出診的基本概念很簡單：病人不必奔波到診所，也不必在擁擠的急診室裡等候，身體不適、無法出門時，就能在自己所在的地方接受診療。",
+        "與美國的對比十分鮮明。美國醫師過去經常到府看診，但隨著醫療轉移到診所與醫院，這種做法逐漸式微。相較之下，在法國，出診仍是日常醫療生活的一部分，這項服務也成為許多家庭信賴的選擇。",
+        "支持者表示，到府看診有明顯的好處。對年長或病重的人來說，不必離開家就能看醫師，可以帶來真正的寬慰。醫師也能看到病人的生活環境，這可能有助於更了解問題。當然，出診比在診間的短暫門診要花費醫師多得多的時間，這也是這種模式難以在其他國家複製的原因之一。",
+        "儘管如此，SOS Médecins的故事顯示，一項看似老派的服務，只要人們重視，就能延續數十年。隨著許多國家設法為高齡化的人口尋找新的醫療提供方式，法國的例子正引起新的關注。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6063561/house-calls-are-rare-in-the-u-s-in-france-theyve-thrived-for-60-years"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "house call",
+          "pos": "phr.",
+          "zh": "出診；到府看診",
+          "match": "house call",
+          "example": "Together, they make more than a million house calls every year."
+        },
+        {
+          "word": "federation",
+          "pos": "n.",
+          "zh": "聯盟；聯合會",
+          "match": "federation",
+          "example": "The network is a federation of around 1,300 doctors across the country."
+        },
+        {
+          "word": "clinic",
+          "pos": "n.",
+          "zh": "診所",
+          "match": "clinic",
+          "example": "Instead of travelling to a clinic or waiting in a crowded emergency room, a patient who feels too ill to leave home can be seen where they are."
+        },
+        {
+          "word": "contrast",
+          "pos": "n.",
+          "zh": "對比；差異",
+          "match": "contrast",
+          "example": "The contrast with the United States is stark."
+        },
+        {
+          "word": "fade",
+          "pos": "v.",
+          "zh": "逐漸消失；式微",
+          "match": "faded",
+          "example": "American doctors once visited homes regularly, but the practice faded as medicine moved into clinics and hospitals."
+        },
+        {
+          "word": "supporter",
+          "pos": "n.",
+          "zh": "支持者",
+          "match": "Supporters",
+          "example": "Supporters say home visits have clear benefits."
+        },
+        {
+          "word": "living conditions",
+          "pos": "phr.",
+          "zh": "生活環境",
+          "match": "living conditions",
+          "example": "Doctors can also see a patient's living conditions, which may help them understand a problem better."
+        },
+        {
+          "word": "old-fashioned",
+          "pos": "adj.",
+          "zh": "老派的；過時的",
+          "match": "old-fashioned",
+          "example": "Still, the story of SOS Médecins shows that a service that looks old-fashioned can survive for decades when people value it."
+        },
+        {
+          "word": "deliver care",
+          "pos": "phr.",
+          "zh": "提供醫療照護",
+          "match": "deliver care",
+          "example": "As many countries try to find new ways to deliver care to their aging populations, the French example is attracting fresh interest."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxh809a5iq70",
+          "word": "stark",
+          "match": "stark",
+          "zh": "鮮明的；強烈的",
+          "kind": "review"
+        },
+        {
+          "id": "mx5kpniqg5y4",
+          "word": "relief",
+          "match": "relief",
+          "zh": "寬慰",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "us-cuba-military-pressure-warship-tankers",
+      "story_date": "2026-12-26",
+      "title": "Warship Sightings and Tanker Flights Heighten Tension Between the US and Cuba",
+      "title_zh": "軍艦現蹤、加油機飛抵，美古緊張升高",
+      "paragraphs": [
+        "Tension between Washington and Havana has climbed sharply over the Christmas period, and nobody outside the American government can say with confidence where it is heading. On Christmas Eve, passengers aboard the cruise ship MS Volendam filmed a US warship, the USS Hershel \"Woody\" Williams, roughly 7.5 miles off a Cuban beach. US Southern Command has offered no explanation for the vessel's presence in the area.",
+        "Other signals have deepened the unease. The Miami Herald, citing flight-tracking data, reported that more than a dozen Air Force refueling tankers landed in Florida on Friday and Saturday, and the Pentagon has not said why. American forces have also carried out maritime and amphibious drills in the Caribbean in recent days, and Havana has updated its own defense plans.",
+        "Behind the military theater lies a political calculation. On Wednesday, the Wall Street Journal reported that President Donald Trump is weighing options to force political change in Cuba, ranging from attacks on military defenses to the killing or capture of senior leaders. Speaking to NBC News on Christmas Eve, Mr. Trump said his administration would decide within about two weeks whether to act, but he gave no details, leaving the conditions for any action undefined.",
+        "The pressure has been building for months. In January, after American forces captured Nicolás Maduro, Washington cut off Venezuelan oil shipments to Cuba, depriving Havana of a longtime ally and deepening an already severe economic crisis. Diplomatic backing for Cuba is also thinning: in October, 130 countries in the UN General Assembly voted to end the American embargo, with 17 against and 25 abstaining, which was the weakest support in two decades.",
+        "Congress is watching with alarm. Senator Bill Cassidy, a Republican, said lawmakers should approve any preemptive strike unless there is an imminent threat, adding that the administration has made \"zero effort\" to show that Cuba poses a serious danger. Democrats say they will introduce legislation to block funding for what they call an \"illegal war.\" How events unfold over the coming fortnight may decide whether this standoff ends in negotiation or in open confrontation."
+      ],
+      "paragraphs_zh": [
+        "華盛頓與哈瓦那之間的緊張情勢在聖誕節期間急遽升高，美國政府以外的人誰也無法肯定事態將走向何方。聖誕夜，郵輪MS Volendam號上的乘客拍到一艘美國軍艦「赫歇爾‧『伍迪』‧威廉斯號」（USS Hershel \"Woody\" Williams）出現在距離古巴一處海灘約7.5英里的海面上。美國南方司令部並未說明該艦為何出現在該海域。",
+        "其他跡象加深了不安。《邁阿密先驅報》引述航班追蹤資料報導，週五和週六有十幾架空軍空中加油機降落在佛羅里達州，五角大廈並未說明原因。美軍近日也在加勒比海進行海上與兩棲演習，哈瓦那也更新了自身的防禦計畫。",
+        "軍事場面的背後是政治盤算。週三，《華爾街日報》報導，美國總統川普正在評估逼使古巴政治變革的各種選項，範圍從攻擊軍事防禦設施，到殺害或逮捕高層領導人。川普在聖誕夜接受NBC新聞訪問時表示，他的政府將在大約兩週內決定是否採取行動，但他沒有說明細節，使採取行動的條件仍不明確。",
+        "這股壓力已累積數月。今年1月，美軍逮捕尼古拉斯‧馬杜洛後，華盛頓切斷了委內瑞拉對古巴的石油輸送，使哈瓦那失去長期盟友，也讓本已嚴重的經濟危機更加惡化。古巴獲得的外交支持也在減少：10月，聯合國大會有130國投票支持終止美國的禁運，17國反對、25國棄權，是二十年來支持度最低的一次。",
+        "國會正憂心地關注事態。共和黨參議員比爾‧卡西迪表示，除非有迫在眉睫的威脅，否則任何先發制人的攻擊都應該獲得國會批准，並指出政府「完全沒有努力」證明古巴構成嚴重危險。民主黨人則表示，他們將提出法案，阻止為他們所稱的「非法戰爭」撥款。未來兩週事態如何發展，可能決定這場對峙會以談判收場，還是演變成公開衝突。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+        },
+        {
+          "name": "WLRN",
+          "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unease",
+          "pos": "n.",
+          "zh": "不安",
+          "match": "unease",
+          "example": "Other signals have deepened the unease."
+        },
+        {
+          "word": "citing",
+          "pos": "phr.",
+          "zh": "引述",
+          "match": "citing",
+          "example": "The Miami Herald, citing flight-tracking data, reported that more than a dozen Air Force refueling tankers landed in Florida on Friday and Saturday, and the Pentagon has not said why."
+        },
+        {
+          "word": "amphibious",
+          "pos": "adj.",
+          "zh": "兩棲的",
+          "match": "amphibious",
+          "example": "American forces have also carried out maritime and amphibious drills in the Caribbean in recent days, and Havana has updated its own defense plans."
+        },
+        {
+          "word": "ranging from",
+          "pos": "phr.",
+          "zh": "範圍從…到…",
+          "match": "ranging from",
+          "example": "On Wednesday, the Wall Street Journal reported that President Donald Trump is weighing options to force political change in Cuba, ranging from attacks on military defenses to the killing or capture of senior leaders."
+        },
+        {
+          "word": "deprive",
+          "pos": "v.",
+          "zh": "使失去；剝奪",
+          "match": "depriving",
+          "example": "In January, after American forces captured Nicolás Maduro, Washington cut off Venezuelan oil shipments to Cuba, depriving Havana of a longtime ally and deepening an already severe economic crisis."
+        },
+        {
+          "word": "embargo",
+          "pos": "n.",
+          "zh": "禁運",
+          "match": "embargo",
+          "example": "Diplomatic backing for Cuba is also thinning: in October, 130 countries in the UN General Assembly voted to end the American embargo, with 17 against and 25 abstaining, which was the weakest support in two decades."
+        },
+        {
+          "word": "abstain",
+          "pos": "v.",
+          "zh": "棄權",
+          "match": "abstaining",
+          "example": "Diplomatic backing for Cuba is also thinning: in October, 130 countries in the UN General Assembly voted to end the American embargo, with 17 against and 25 abstaining, which was the weakest support in two decades."
+        },
+        {
+          "word": "thin",
+          "pos": "v.",
+          "zh": "減少；變得稀薄",
+          "match": "thinning",
+          "example": "Diplomatic backing for Cuba is also thinning: in October, 130 countries in the UN General Assembly voted to end the American embargo, with 17 against and 25 abstaining, which was the weakest support in two decades."
+        },
+        {
+          "word": "preemptive",
+          "pos": "adj.",
+          "zh": "先發制人的",
+          "match": "preemptive",
+          "example": "Senator Bill Cassidy, a Republican, said lawmakers should approve any preemptive strike unless there is an imminent threat, adding that the administration has made \"zero effort\" to show that Cuba poses a serious danger."
+        },
+        {
+          "word": "imminent",
+          "pos": "adj.",
+          "zh": "迫在眉睫的",
+          "match": "imminent",
+          "example": "Senator Bill Cassidy, a Republican, said lawmakers should approve any preemptive strike unless there is an imminent threat, adding that the administration has made \"zero effort\" to show that Cuba poses a serious danger."
+        },
+        {
+          "word": "standoff",
+          "pos": "n.",
+          "zh": "對峙；僵局",
+          "match": "standoff",
+          "example": "How events unfold over the coming fortnight may decide whether this standoff ends in negotiation or in open confrontation."
+        }
+      ],
+      "review": [
+        {
+          "id": "mwu9vdz98rv2",
+          "word": "maritime",
+          "match": "maritime",
+          "zh": "海上的",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7t9ydk8ev",
+          "word": "undefined",
+          "match": "undefined",
+          "zh": "未明確界定的",
+          "kind": "review"
+        },
+        {
+          "id": "mx5joudr0e1n",
+          "word": "ally",
+          "match": "ally",
+          "zh": "盟友",
+          "kind": "review"
+        },
+        {
+          "id": "mxh81eh4z6l8",
+          "word": "unfold",
+          "match": "unfold",
+          "zh": "發展；展開",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你走進一家咖啡店，想點一杯飲料和一份點心。店員正在櫃檯前等你點餐。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... instead?",
+        "Can I pay by card?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "預約看診",
+      "scenario_zh": "你有點喉嚨痛，打電話到診所想預約看醫生。接電話的是診所櫃檯人員。",
+      "role": "Clinic receptionist",
+      "opener": "Thank you for calling the clinic. What day would you like to come in?",
+      "hints": [
+        "I'd like to make an appointment for ...",
+        "I've had a sore throat since ...",
+        "Is there any time available on ...?"
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "醫師到府看診",
+      "scenario_zh": "朋友在聊法國的醫師到府看診服務，想聽聽你的看法。",
+      "role": "Friend",
+      "opener": "I read that doctors in France still make house calls. Would you like a doctor to visit you at home instead of going to a clinic?",
+      "hints": [
+        "I think ... because ...",
+        "In my experience, ...",
+        "The main advantage is ..."
+      ],
+      "article": 2
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxh7kqvg0ulq",
+      "word": "greenhouse gas",
+      "pos": "phr.",
+      "zh": "溫室氣體",
+      "match": "greenhouse gas",
+      "example": "The company promised to cut its greenhouse gas emissions in half by 2035.",
+      "example_zh": "該公司承諾在2035年前將溫室氣體排放量減半。",
+      "context": "China produces about a third of the world's carbon dioxide emissions, mostly from burning fossil fuels, and by 2019 its greenhouse gas emissions were larger than those of the whole developed world combined.",
+      "source": "2026-12-10#2"
+    },
+    {
+      "id": "mxh7lh0al78n",
+      "word": "think tank",
+      "pos": "phr.",
+      "zh": "智庫",
+      "match": "think tank",
+      "example": "A Washington think tank released a report on the future of global trade.",
+      "example_zh": "華盛頓一家智庫發表了一份關於全球貿易未來的報告。",
+      "context": "In September alone, it exported more than $30 billion of solar panels, wind equipment and other green products, according to the think tank Ember.",
+      "source": "2026-12-10#2"
+    },
+    {
+      "id": "mxh7o57w00e8",
+      "word": "plateau",
+      "pos": "v.",
+      "zh": "趨於平穩",
+      "match": "plateau",
+      "example": "Analysts expect sales to plateau next year after a period of rapid growth.",
+      "example_zh": "分析師預期，在一段快速成長期後，銷售額明年將趨於平穩。",
+      "context": "CREA believes the country's emissions began to plateau in March 2024, and the agency expects them to start falling by 2035.",
+      "source": "2026-12-10#2"
+    },
+    {
+      "id": "mxh7qww0l8qq",
+      "word": "coal",
+      "pos": "n.",
+      "zh": "煤炭",
+      "match": "coal",
+      "example": "The city plans to replace its last coal plant with solar power.",
+      "example_zh": "該市計畫以太陽能取代最後一座燃煤電廠。",
+      "context": "But 2026 will probably be another record year for new coal power installations, according to CREA researcher Belinda Schäpe, even though coal plants are running at less than 40 percent of their capacity.",
+      "source": "2026-12-10#2"
+    },
+    {
+      "id": "mxh80owxca9e",
+      "word": "deputy",
+      "pos": "n.",
+      "zh": "副手；副職",
+      "match": "deputy",
+      "example": "The deputy manager will lead the meeting while the director is away.",
+      "example_zh": "主任不在時，副理將主持會議。",
+      "context": "Speaking to CNBC on Tuesday, Jason Bilnoski, a deputy assistant director in the bureau's Cyber Division, said attacks that once unfolded over weeks or months are now reaching the stage of data exfiltration in under three hours.",
+      "source": "2026-12-10#3"
+    },
+    {
+      "id": "mxh86g8uc1lj",
+      "word": "refrigeration",
+      "pos": "n.",
+      "zh": "冷藏設備",
+      "match": "refrigeration",
+      "example": "Poor refrigeration during transport caused the shipment of fish to spoil.",
+      "example_zh": "運送途中冷藏不佳，導致整批魚貨腐壞。",
+      "context": "A cyberattack forced LG Energy Solution, a battery supplier to Tesla, to halt production at plants worldwide on Sunday, while attacks on refrigeration systems at hundreds of European supermarkets spoiled food and caused losses running to tens of millions of euros.",
+      "source": "2026-12-10#3"
+    },
+    {
+      "id": "mxh88rptp7c5",
+      "word": "modernize",
+      "pos": "v.",
+      "zh": "使現代化",
+      "match": "modernize",
+      "example": "The airline is spending millions to modernize its aging fleet.",
+      "example_zh": "這家航空公司正投入數百萬元更新老舊的機隊。",
+      "context": "With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings.",
+      "source": "2026-12-10#3"
+    },
+    {
+      "id": "mxh88u9r5v6j",
+      "word": "outpace",
+      "pos": "v.",
+      "zh": "超越",
+      "match": "outpace",
+      "example": "Online retailers continue to outpace traditional stores in growth.",
+      "example_zh": "網路零售商的成長持續超越傳統商店。",
+      "context": "With attackers stepping up their use of automation, defenders that have not adequately modernized their own tools risk being outpaced, and cybersecurity stocks rallied on the warnings.",
+      "source": "2026-12-10#3"
+    },
+    {
+      "id": "mwu9tsxw78rj",
+      "word": "intercept",
+      "pos": "v.",
+      "zh": "攔截",
+      "match": "intercept",
+      "example": "Customs officers managed to intercept the package before it left the country.",
+      "example_zh": "海關人員成功在包裹出境前將其攔截。",
+      "context": "Earlier that day, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone heading for the west of the country, where key refining and export facilities are located.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mx20brcaozqq",
+      "word": "inaugural",
+      "pos": "adj.",
+      "zh": "首屆的",
+      "match": "inaugural",
+      "example": "The inaugural conference drew more than 2,000 participants from 30 countries.",
+      "example_zh": "首屆研討會吸引了來自30個國家、超過2,000名與會者。",
+      "context": "Hsu Hao-hung, a 25-year-old professional Go player from Taiwan, won the inaugural Xuan Le Cup on Thursday.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx3cgdsq1wna",
+      "word": "coalition",
+      "pos": "n.",
+      "zh": "聯合政府；聯盟",
+      "match": "coalition",
+      "example": "The coalition government collapsed after the two parties failed to agree on the budget.",
+      "example_zh": "兩黨未能就預算達成共識後，聯合政府瓦解。",
+      "context": "Should the two parties form a coalition, it would be the first time the far right has entered government in Spain's modern democratic era.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx5krhw3gogh",
+      "word": "benchmark",
+      "pos": "adj.",
+      "zh": "基準的；指標性的",
+      "match": "benchmark",
+      "example": "The benchmark stock index closed slightly higher on Friday.",
+      "example_zh": "基準股價指數週五收盤小幅上漲。",
+      "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx8mu5ymfy6j",
+      "word": "draft",
+      "pos": "v.",
+      "zh": "起草",
+      "match": "drafting",
+      "example": "Lawyers are drafting a new contract for the merger.",
+      "example_zh": "律師們正在為這樁合併案起草新合約。",
+      "context": "On Wednesday, December 2, three senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, drafted an amendment that would cut off Pentagon money for any use of force against Iran unless Congress approves it.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mx8my8h7lbck",
+      "word": "replenish",
+      "pos": "v.",
+      "zh": "補充",
+      "match": "replenish",
+      "example": "The store must replenish its stock before the holiday rush.",
+      "example_zh": "這家店必須在假期人潮湧入前補貨。",
+      "context": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mx20ew64bues",
+      "word": "territorial",
+      "pos": "adj.",
+      "zh": "領土的；地盤的",
+      "match": "territorial",
+      "example": "The two countries have a long-running territorial dispute over a group of islands.",
+      "example_zh": "兩國因一組島嶼而長期存在領土爭端。",
+      "context": "This time, he judged that White had a clear territorial lead, and he found the position easier to manage.",
+      "source": "2026-11-29#1"
+    },
+    {
+      "id": "mx39xhs4xqbd",
+      "word": "correction",
+      "pos": "n.",
+      "zh": "股市修正；回檔",
+      "match": "correction",
+      "example": "Many investors expect a market correction after months of steady gains.",
+      "example_zh": "許多投資人預期，在連續數月穩定上漲後，市場將出現修正。",
+      "context": "The week before, all three major indexes had fallen into correction territory, a term for a drop of at least 10% from a recent high.",
+      "source": "2026-11-30#1"
+    }
+  ]
+}
