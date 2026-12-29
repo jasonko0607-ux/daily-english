@@ -8557,9 +8557,10 @@
       "context": "Rico Luman, a senior sector economist at ING, called it \"a copycat car\" that is \"doing pretty well, which is scary.\"",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "仿效者；模仿產品的東西",
+      "pos": "n.",
+      "reviews": [],
+      "base": "copycat"
     },
     {
       "id": "my8xoqlaeetc",
@@ -8567,9 +8568,10 @@
       "context": "He added that more cases may follow because product portfolios are now building up.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "產品組合；作品集",
+      "pos": "n.",
+      "reviews": [],
+      "base": "portfolio"
     },
     {
       "id": "my8xpbob781e",
@@ -8577,9 +8579,10 @@
       "context": "In his view, aerodynamics and battery layout have made many mid-sized electric vehicles and hybrid SUVs look remarkably alike, while a brand's identity shows in its technology, cabin and driving feel.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "空氣動力學",
+      "pos": "n.",
+      "reviews": [],
+      "base": "aerodynamics"
     }
   ]
 }
