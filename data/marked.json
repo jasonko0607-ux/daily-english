@@ -8491,9 +8491,10 @@
       "context": "In November, a Dutch court issued a preliminary ruling that provisionally bars the Chinese company BYD from selling the hybrid version of its seven-seat Ti 7 SUV in the European Union.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "混合的；混合動力的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "hybrid"
     },
     {
       "id": "my8xlrpce5bw",
@@ -8501,9 +8502,10 @@
       "context": "In November, a Dutch court issued a preliminary ruling that provisionally bars the Chinese company BYD from selling the hybrid version of its seven-seat Ti 7 SUV in the European Union.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "暫時地；臨時地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "provisionally"
     },
     {
       "id": "my8xm47jgir0",
@@ -8511,9 +8513,10 @@
       "context": "The judges found that the vehicle infringed design rights held by Jaguar Land Rover (JLR) for the Land Rover Defender.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "侵犯；違反",
+      "pos": "v.",
+      "reviews": [],
+      "base": "infringe"
     },
     {
       "id": "my8xmuyp4m0k",
