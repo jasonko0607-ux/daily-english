@@ -1763,7 +1763,15 @@
         "2026-12-14"
       ],
       "base": "lineup",
-      "priority": 2
+      "priority": 2,
+      "marks": [
+        {
+          "marked_at": "2026-12-29",
+          "context": "The report notes that its details were current as of December 11, so lineups and schedules may still change.",
+          "article": "2026-12-29#2"
+        }
+      ],
+      "cycle_start": "2026-12-29"
     },
     {
       "id": "mwtffxk92s2y",
