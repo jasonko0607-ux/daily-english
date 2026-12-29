@@ -8598,9 +8598,10 @@
       "context": "As 2026 comes to an end, cities across Taiwan are preparing countdown parties, concerts, fireworks and drone shows to welcome 2027.",
       "article": "2026-12-29#2",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "倒數計時；倒數",
+      "pos": "n.",
+      "reviews": [],
+      "base": "countdown"
     }
   ]
 }
