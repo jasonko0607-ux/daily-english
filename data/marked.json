@@ -8524,9 +8524,10 @@
       "context": "BYD says it categorically rejects any suggestion that the Ti 7 breaks JLR's intellectual property.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "斷然地；明確地",
+      "pos": "adv.",
+      "reviews": [],
+      "base": "categorically"
     },
     {
       "id": "my8xn46hidw5",
@@ -8534,9 +8535,10 @@
       "context": "BYD says it categorically rejects any suggestion that the Ti 7 breaks JLR's intellectual property.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "智慧財產的；智識的",
+      "pos": "adj.",
+      "reviews": [],
+      "base": "intellectual"
     },
     {
       "id": "my8xnjo4v9eg",
@@ -8544,9 +8546,10 @@
       "context": "JLR says it will protect its designs and take legal action when necessary, but it declined to comment further because the proceedings are continuing.",
       "article": "2026-12-29#1",
       "marked_at": "2026-12-29",
-      "zh": "",
-      "pos": "",
-      "reviews": []
+      "zh": "訴訟程序；訴訟",
+      "pos": "n.",
+      "reviews": [],
+      "base": "proceeding"
     },
     {
       "id": "my8xocb4ut6d",
