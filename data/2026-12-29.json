@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "byd-jlr-defender-design-copycat-cars",
+      "story_date": "2026-12-27",
+      "title": "Design Row Between BYD and Jaguar Land Rover Puts Copycat Cars Under the Spotlight",
+      "title_zh": "比亞迪與捷豹路虎爆設計權糾紛，仿冒車款受關注",
+      "paragraphs": [
+        "A court dispute between two carmakers has raised a new question: how close can one car look to another? In November, a Dutch court issued a preliminary ruling that provisionally bars the Chinese company BYD from selling the hybrid version of its seven-seat Ti 7 SUV in the European Union. The judges found that the vehicle infringed design rights held by Jaguar Land Rover (JLR) for the Land Rover Defender.",
+        "The two firms now clash in more than one place. Earlier this month, BYD filed a case in the London High Court, asking judges to invalidate the design rights that protect the Defender. BYD says it categorically rejects any suggestion that the Ti 7 breaks JLR's intellectual property. JLR says it will protect its designs and take legal action when necessary, but it declined to comment further because the proceedings are continuing.",
+        "Chery's Jaecoo brand entered the British market at the start of 2025, and its mid-sized Jaecoo 7, nicknamed the \"Temu Range Rover,\" costs far less than the Range Rover Evoque. Rico Luman, a senior sector economist at ING, called it \"a copycat car\" that is \"doing pretty well, which is scary.\" He added that more cases may follow because product portfolios are now building up.",
+        "Not everyone sees a problem in similar shapes. Ian Plummer of Autotrader said there are only so many ways to package a modern passenger car. In his view, aerodynamics and battery layout have made many mid-sized electric vehicles and hybrid SUVs look remarkably alike, while a brand's identity shows in its technology, cabin and driving feel.",
+        "The legal fight comes as trade barriers also shape the market. The United States charges a 100% tariff that has effectively shut out Chinese electric vehicles, and the European Union applies duties of up to 35.3% on Chinese-made battery models. Britain charges a standard 10% on foreign cars, and ministers are reportedly weighing an increase. For mainstream carmakers, design rights are becoming another way to defend their share of a contentious market, and for prospective buyers, the outcome may decide which models stay on sale."
+      ],
+      "paragraphs_zh": [
+        "兩家汽車製造商之間的一場法律糾紛，引發了一個新問題：一輛車可以和另一輛車長得多像？去年十一月，荷蘭一家法院做出初步裁定，暫時禁止中國公司比亞迪在歐盟銷售其七人座Ti 7休旅車的油電混合版本。法官認定，這款車侵害了捷豹路虎（JLR）持有的路虎衛士（Defender）設計權。",
+        "這兩家公司如今在不只一個地方對簿公堂。本月稍早，比亞迪在倫敦高等法院提起訴訟，請求法官宣告保護衛士的設計權無效。比亞迪表示，斷然否認Ti 7侵犯JLR智慧財產權的任何說法。JLR則表示將保護自己的設計，必要時採取法律行動，但因訴訟程序仍在進行，不願進一步置評。",
+        "奇瑞旗下的捷途（Jaecoo）品牌在2025年初進入英國市場，其中型車款捷途7被戲稱為「拼多多版路虎」（Temu Range Rover），價格遠低於路虎極光。荷蘭國際集團（ING）資深產業經濟學家盧曼（Rico Luman）稱它是「一輛仿冒車」，而且「賣得相當好，這很可怕」。他補充說，由於產品組合正逐漸累積，未來可能出現更多案例。",
+        "並非每個人都認為相似的外形有問題。Autotrader的普魯默（Ian Plummer）表示，包裝一輛現代乘用車的方式就那麼幾種。他認為，空氣動力學與電池配置，使許多中型電動車和油電混合休旅車看起來非常相似，而品牌的特色則體現在技術、車內設計和駕駛感受上。",
+        "這場法律戰的同時，貿易壁壘也在左右市場。美國課徵100%的關稅，實際上已把中國電動車擋在門外；歐盟則對中國製造的純電車款課徵最高35.3%的關稅。英國對外國汽車課徵標準的10%，部長們據報正考慮提高。對主流車廠來說，設計權正成為在這個充滿爭議的市場中捍衛市占的另一種方式；而對未來的購車者來說，判決結果可能決定哪些車款能繼續銷售。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "preliminary",
+          "pos": "adj.",
+          "zh": "初步的；預備的",
+          "match": "preliminary",
+          "example": "In November, a Dutch court issued a preliminary ruling that provisionally bars the Chinese company BYD from selling the hybrid version of its seven-seat Ti 7 SUV in the European Union."
+        },
+        {
+          "word": "infringe",
+          "pos": "v.",
+          "zh": "侵害（權利）",
+          "match": "infringed",
+          "example": "The judges found that the vehicle infringed design rights held by Jaguar Land Rover (JLR) for the Land Rover Defender."
+        },
+        {
+          "word": "invalidate",
+          "pos": "v.",
+          "zh": "使無效",
+          "match": "invalidate",
+          "example": "Earlier this month, BYD filed a case in the London High Court, asking judges to invalidate the design rights that protect the Defender."
+        },
+        {
+          "word": "categorically",
+          "pos": "adv.",
+          "zh": "斷然地；絕對地",
+          "match": "categorically",
+          "example": "BYD says it categorically rejects any suggestion that the Ti 7 breaks JLR's intellectual property."
+        },
+        {
+          "word": "proceedings",
+          "pos": "n.",
+          "zh": "訴訟程序",
+          "match": "proceedings",
+          "example": "JLR says it will protect its designs and take legal action when necessary, but it declined to comment further because the proceedings are continuing."
+        },
+        {
+          "word": "copycat",
+          "pos": "n.",
+          "zh": "仿冒者；抄襲品",
+          "match": "copycat",
+          "example": "Rico Luman, a senior sector economist at ING, called it \"a copycat car\" that is \"doing pretty well, which is scary.\""
+        },
+        {
+          "word": "portfolio",
+          "pos": "n.",
+          "zh": "產品組合",
+          "match": "portfolios",
+          "example": "He added that more cases may follow because product portfolios are now building up."
+        },
+        {
+          "word": "shut out",
+          "pos": "phr.",
+          "zh": "把…擋在門外",
+          "match": "shut out",
+          "example": "The United States charges a 100% tariff that has effectively shut out Chinese electric vehicles, and the European Union applies duties of up to 35.3% on Chinese-made battery models."
+        },
+        {
+          "word": "tariff",
+          "pos": "n.",
+          "zh": "關稅",
+          "match": "tariff",
+          "example": "The United States charges a 100% tariff that has effectively shut out Chinese electric vehicles, and the European Union applies duties of up to 35.3% on Chinese-made battery models."
+        },
+        {
+          "word": "weigh",
+          "pos": "v.",
+          "zh": "權衡；考慮",
+          "match": "weighing",
+          "example": "Britain charges a standard 10% on foreign cars, and ministers are reportedly weighing an increase."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3cp0vgx5eb",
+          "word": "clash",
+          "match": "clash",
+          "zh": "衝突；對立",
+          "kind": "review"
+        },
+        {
+          "id": "mx3ch07eg1jq",
+          "word": "mainstream",
+          "match": "mainstream",
+          "zh": "主流的",
+          "kind": "review"
+        },
+        {
+          "id": "mx3d0jnbbpjf",
+          "word": "contentious",
+          "match": "contentious",
+          "zh": "有爭議的",
+          "kind": "review"
+        },
+        {
+          "id": "mx3d0mpz2n4r",
+          "word": "prospective",
+          "match": "prospective",
+          "zh": "未來的；潛在的",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Lifestyle",
+      "topic": "taiwan-new-years-eve-2027-countdown-events",
+      "story_date": "2026-12-28",
+      "title": "Fireworks, Drones and Pop Stars: How Taiwan Will Welcome 2027",
+      "title_zh": "煙火、無人機與流行歌手：台灣各地迎接2027",
+      "paragraphs": [
+        "As 2026 comes to an end, cities across Taiwan are preparing countdown parties, concerts, fireworks and drone shows to welcome 2027. Most events take place on December 31, and many begin in the early evening. The report notes that its details were current as of December 11, so lineups and schedules may still change.",
+        "In Taipei, the party starts at 7 pm at City Hall Square, where singers such as A-Lin, Crowd Lu and the band 5566 are due to perform. The Taipei 101 fireworks, themed \"Light Up the Future Together,\" will last six minutes in five segments, which puts the skyscraper in the spotlight again.",
+        "Other cities offer different styles. In New Taipei, fireworks over the Tamsui River begin at 8:27 pm, hours before midnight, and last 13 minutes and 14 seconds. In Kaohsiung, the E-Da World resort will hold a seven-minute drone show starting at 11:52 pm, followed by a fireworks display lasting 999 seconds at midnight. There will be no live music there, but at Dream Mall the Japanese rock band Flow will play together with the Taiwanese band Trash.",
+        "Big names will help the events draw a crowd in other places too. Tainan's party starts at 6 pm near City Hall and includes Solar, a member of the South Korean group Mamamoo. Taichung's Central Park event runs from 6 pm until 1 am on January 1, while Hualien's party starts at 8 pm next to Dongdamen Night Market. If you plan to go, check the latest schedule, arrive early and expect busy roads and crowded public transport."
+      ],
+      "paragraphs_zh": [
+        "2026年即將結束，台灣各地正籌備跨年倒數派對、演唱會、煙火和無人機表演，迎接2027年。大多數活動在12月31日舉行，許多從傍晚就開始。報導指出，相關資訊截至12月11日為止，因此卡司與時程仍可能更動。",
+        "在台北，派對晚上7點在市政府廣場開始，A-Lin、盧廣仲和五五六六樂團等歌手將登台演出。台北101煙火以「一起點亮未來」為主題，將持續六分鐘、分五段施放，再度讓這棟摩天大樓成為焦點。",
+        "其他城市則有不同的風格。在新北，淡水河上的煙火於晚上8點27分開始，比午夜早好幾個小時，持續13分14秒。在高雄，義大世界度假區將於晚上11點52分起舉辦七分鐘的無人機表演，隨後在午夜施放長達999秒的煙火。那裡沒有現場音樂，不過在夢時代購物中心，日本搖滾樂團Flow將與台灣樂團Trash同台演出。",
+        "大牌藝人也將幫助其他地方的活動吸引人潮。台南的派對晚上6點在市政府附近開始，演出者包括南韓團體Mamamoo的成員Solar。台中中央公園的活動從晚上6點進行到1月1日凌晨1點，花蓮的派對則在晚上8點於東大門夜市旁開始。如果你打算前往，請確認最新時程、提早抵達，並預期道路壅塞、大眾運輸擁擠。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/society/202612285001"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "countdown",
+          "pos": "n.",
+          "zh": "倒數計時",
+          "match": "countdown",
+          "example": "As 2026 comes to an end, cities across Taiwan are preparing countdown parties, concerts, fireworks and drone shows to welcome 2027."
+        },
+        {
+          "word": "take place",
+          "pos": "phr.",
+          "zh": "舉行；發生",
+          "match": "take place",
+          "example": "Most events take place on December 31, and many begin in the early evening."
+        },
+        {
+          "word": "lineup",
+          "pos": "n.",
+          "zh": "陣容；卡司",
+          "match": "lineups",
+          "example": "The report notes that its details were current as of December 11, so lineups and schedules may still change."
+        },
+        {
+          "word": "be due to",
+          "pos": "phr.",
+          "zh": "預定；將要",
+          "match": "are due to",
+          "example": "In Taipei, the party starts at 7 pm at City Hall Square, where singers such as A-Lin, Crowd Lu and the band 5566 are due to perform."
+        },
+        {
+          "word": "segment",
+          "pos": "n.",
+          "zh": "段落；部分",
+          "match": "segments",
+          "example": "The Taipei 101 fireworks, themed \"Light Up the Future Together,\" will last six minutes in five segments, which puts the skyscraper in the spotlight again."
+        },
+        {
+          "word": "skyscraper",
+          "pos": "n.",
+          "zh": "摩天大樓",
+          "match": "skyscraper",
+          "example": "The Taipei 101 fireworks, themed \"Light Up the Future Together,\" will last six minutes in five segments, which puts the skyscraper in the spotlight again."
+        },
+        {
+          "word": "drone show",
+          "pos": "phr.",
+          "zh": "無人機表演",
+          "match": "drone show",
+          "example": "As 2026 comes to an end, cities across Taiwan are preparing countdown parties, concerts, fireworks and drone shows to welcome 2027."
+        },
+        {
+          "word": "resort",
+          "pos": "n.",
+          "zh": "度假村",
+          "match": "resort",
+          "example": "In Kaohsiung, the E-Da World resort will hold a seven-minute drone show starting at 11:52 pm, followed by a fireworks display lasting 999 seconds at midnight."
+        },
+        {
+          "word": "public transport",
+          "pos": "phr.",
+          "zh": "大眾運輸",
+          "match": "public transport",
+          "example": "If you plan to go, check the latest schedule, arrive early and expect busy roads and crowded public transport."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3c4lw3bm6d",
+          "word": "draw a crowd",
+          "match": "draw a crowd",
+          "zh": "吸引人群",
+          "kind": "review"
+        },
+        {
+          "id": "mxdiyrporskv",
+          "word": "spotlight",
+          "match": "spotlight",
+          "zh": "備受矚目",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "trump-attacks-fed-most-dangerous-enemy-warsh",
+      "story_date": "2026-12-28",
+      "title": "Trump Calls the Fed America's \"Most Dangerous Enemy\" as the Rate Row Escalates",
+      "title_zh": "川普稱聯準會是美國「最危險的敵人」，利率之爭升溫",
+      "paragraphs": [
+        "President Donald Trump has escalated his long-running quarrel with the Federal Reserve, branding the central bank the country's \"most dangerous enemy\" in a Truth Social post on Sunday night. The Fed, he wrote, poses a greater threat than China, Russia or anyone else. He accused it of destroying American wealth and stopping the economy from doing its job, and he renewed his call for lower interest rates.",
+        "The timing is telling. On December 9, at its final meeting of the year, the Fed raised its benchmark rate by 25 basis points, to a range of 4% to 4.25%. Chairman Kevin Warsh defended the decision, arguing that inflation remained too high, although he did not believe conditions were deteriorating. Inflation stood at 3.7% in November, well above the Fed's 2% target.",
+        "The president buttressed his case by comparing American borrowing costs with those abroad, claiming that Switzerland, Japan and the euro zone were \"substantially subsidized\" by the United States and were less creditworthy. His figures did not entirely hold up. He understated the Bank of Japan's rate, which is 1.5% rather than 1.25%, and the European Central Bank's, which is 2.75% rather than 2.5%. Moreover, Switzerland holds a higher credit rating than the United States from all three major agencies.",
+        "Behind the rhetoric lies a genuine fiscal worry. The president called interest the nation's \"number one cost,\" ahead of the military, and the numbers are striking. Interest payments in the fiscal year that ended in September reached $1.05 trillion, the third-largest federal outlay after Social Security and Medicare. That sum comfortably surpassed national defense spending of $965 billion. Whether leaning on the Fed can lighten that burden is another matter, and investors will watch closely, given reports earlier this month that a presidential aide emailed Fed board members to demand cuts."
+      ],
+      "paragraphs_zh": [
+        "美國總統川普升高了他與聯準會長期以來的口角，週日晚間在Truth Social貼文中，將這家中央銀行稱為國家「最危險的敵人」。他寫道，聯準會構成的威脅比中國、俄羅斯或任何其他對象都來得大。他指控聯準會正在摧毀美國的財富、阻礙經濟發揮應有的功能，並再度呼籲降息。",
+        "這個時間點耐人尋味。12月9日，在今年最後一次會議上，聯準會將基準利率調升25個基點，至4%至4.25%的區間。主席華許（Kevin Warsh）為這項決定辯護，稱通膨仍然過高，不過他不認為情勢正在惡化。11月通膨率為3.7%，遠高於聯準會2%的目標。",
+        "總統藉由比較美國與海外的借貸成本來強化他的論點，聲稱瑞士、日本與歐元區「在很大程度上受到美國補貼」，且信用較差。他的數字並非全然站得住腳。他低估了日本央行的利率，實際是1.5%而非1.25%；也低估了歐洲央行的利率，實際是2.75%而非2.5%。此外，三大主要評等機構給瑞士的信用評等都高於美國。",
+        "在這番言論背後，是一項真實的財政憂慮。總統稱利息是國家的「頭號支出」，高於軍事支出，而這些數字確實驚人。截至9月的財政年度，利息支出達1.05兆美元，是僅次於社會安全與聯邦醫療保險的第三大聯邦支出。這筆金額輕易超過了9,650億美元的國防支出。向聯準會施壓是否能減輕這項負擔仍是未知數，投資人將密切關注，因為本月稍早有報導指出，總統的一名助理曾發電子郵件給聯準會理事，要求降息。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "escalate",
+          "pos": "v.",
+          "zh": "使升高；使惡化",
+          "match": "escalated",
+          "example": "President Donald Trump has escalated his long-running quarrel with the Federal Reserve, branding the central bank the country's \"most dangerous enemy\" in a Truth Social post on Sunday night."
+        },
+        {
+          "word": "brand",
+          "pos": "v.",
+          "zh": "將…定性為；貼上標籤",
+          "match": "branding",
+          "example": "President Donald Trump has escalated his long-running quarrel with the Federal Reserve, branding the central bank the country's \"most dangerous enemy\" in a Truth Social post on Sunday night."
+        },
+        {
+          "word": "benchmark",
+          "pos": "adj.",
+          "zh": "基準的",
+          "match": "benchmark",
+          "example": "On December 9, at its final meeting of the year, the Fed raised its benchmark rate by 25 basis points, to a range of 4% to 4.25%."
+        },
+        {
+          "word": "deteriorate",
+          "pos": "v.",
+          "zh": "惡化",
+          "match": "deteriorating",
+          "example": "Chairman Kevin Warsh defended the decision, arguing that inflation remained too high, although he did not believe conditions were deteriorating."
+        },
+        {
+          "word": "buttress",
+          "pos": "v.",
+          "zh": "加強；支持",
+          "match": "buttressed",
+          "example": "The president buttressed his case by comparing American borrowing costs with those abroad, claiming that Switzerland, Japan and the euro zone were \"substantially subsidized\" by the United States and were less creditworthy."
+        },
+        {
+          "word": "creditworthy",
+          "pos": "adj.",
+          "zh": "信用良好的",
+          "match": "creditworthy",
+          "example": "The president buttressed his case by comparing American borrowing costs with those abroad, claiming that Switzerland, Japan and the euro zone were \"substantially subsidized\" by the United States and were less creditworthy."
+        },
+        {
+          "word": "understate",
+          "pos": "v.",
+          "zh": "低估；輕描淡寫",
+          "match": "understated",
+          "example": "He understated the Bank of Japan's rate, which is 1.5% rather than 1.25%, and the European Central Bank's, which is 2.75% rather than 2.5%."
+        },
+        {
+          "word": "rhetoric",
+          "pos": "n.",
+          "zh": "言論；修辭",
+          "match": "rhetoric",
+          "example": "Behind the rhetoric lies a genuine fiscal worry."
+        },
+        {
+          "word": "fiscal",
+          "pos": "adj.",
+          "zh": "財政的",
+          "match": "fiscal",
+          "example": "Behind the rhetoric lies a genuine fiscal worry."
+        },
+        {
+          "word": "outlay",
+          "pos": "n.",
+          "zh": "支出；開銷",
+          "match": "outlay",
+          "example": "Interest payments in the fiscal year that ended in September reached $1.05 trillion, the third-largest federal outlay after Social Security and Medicare."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx3cn1eqb14z",
+          "word": "subsidized",
+          "match": "subsidized",
+          "zh": "有補助的；補貼的",
+          "kind": "review"
+        },
+        {
+          "id": "mwkri3l4xj7e",
+          "word": "surpass",
+          "match": "surpassed",
+          "zh": "超越",
+          "kind": "casual"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "早上上班前，你走進一家咖啡店，店員問你想喝什麼。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I have ... with ...?",
+        "Do you have ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "跨年計畫",
+      "scenario_zh": "年底前，朋友在聊天時問你打算怎麼跨年。",
+      "role": "Friend",
+      "opener": "New Year's Eve is almost here. What are you planning to do?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "I'll probably just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "車子長得太像？",
+      "scenario_zh": "同事讀到比亞迪與捷豹路虎的設計權糾紛，想聽聽你的看法。",
+      "role": "Coworker",
+      "opener": "Did you see the story about BYD and Land Rover? Do you think some cars look too similar?",
+      "hints": [
+        "I think ...",
+        "In my opinion ...",
+        "When I buy a car, I care about ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx3bo078ojlq",
+      "word": "poll",
+      "pos": "v.",
+      "zh": "調查意見；投票",
+      "match": "polled",
+      "example": "The agency polled 1,000 voters about the new tax plan.",
+      "example_zh": "該機構就新稅制方案調查了一千名選民的意見。",
+      "context": "The November jobs report is due on Friday, and economists polled by FactSet expect 85,000 new jobs.",
+      "source": "2026-11-30#1"
+    },
+    {
+      "id": "mx3c4fywgy4c",
+      "word": "parade",
+      "pos": "n.",
+      "zh": "遊行",
+      "match": "parade",
+      "example": "A holiday parade closed the main street to traffic on Saturday.",
+      "example_zh": "週六的節慶遊行讓主要街道封閉不通車。",
+      "context": "Taipei Zoo is adding more penguin parades after its first one drew a larger crowd than expected.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cbi0ubhvz",
+      "word": "enrichment",
+      "pos": "n.",
+      "zh": "環境豐富化；充實生活",
+      "match": "enrichment",
+      "example": "The company offers language classes as a form of employee enrichment.",
+      "example_zh": "公司提供語言課程，作為充實員工生活的一種方式。",
+      "context": "According to the zoo, walking outdoors gives them exercise and enrichment, and it keeps them from standing still for long periods.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cc5omsdxw",
+      "word": "disinfect",
+      "pos": "v.",
+      "zh": "消毒",
+      "match": "disinfect",
+      "example": "Cleaners must disinfect every meeting room before the conference starts.",
+      "example_zh": "清潔人員必須在會議開始前為每間會議室消毒。",
+      "context": "Staff will disinfect the route beforehand and train the penguins to get used to the entrances and their surroundings.",
+      "source": "2026-11-30#2"
+    },
+    {
+      "id": "mx3cfnie5u5a",
+      "word": "absolute majority",
+      "pos": "phr.",
+      "zh": "絕對多數；過半數",
+      "match": "absolute majority",
+      "example": "The ruling party won an absolute majority in the national parliament.",
+      "example_zh": "執政黨在國會取得絕對多數席次。",
+      "context": "The far-right Vox party took 53, up from 33 in 2023, and together the PP and Vox command an absolute majority.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3chc3i4lz2",
+      "word": "conservative",
+      "pos": "n.",
+      "zh": "保守派人士",
+      "match": "Conservatives",
+      "example": "Conservatives in the party opposed the plan to raise taxes.",
+      "example_zh": "黨內保守派人士反對加稅的計畫。",
+      "context": "The outcome is therefore a litmus test of whether Europe's mainstream conservatives will share power with parties further to their right.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3clva32u32",
+      "word": "evict",
+      "pos": "v.",
+      "zh": "驅逐；強制遷出",
+      "match": "evicted",
+      "example": "The tenants were evicted after the building was sold to a developer.",
+      "example_zh": "大樓賣給開發商後，房客被強制遷出。",
+      "context": "Public anger intensified in September, when an 87-year-old woman died two weeks after being evicted from her Madrid flat, triggering nationwide protests.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cm70qztvs",
+      "word": "snap election",
+      "pos": "phr.",
+      "zh": "提前選舉",
+      "match": "snap election",
+      "example": "The prime minister called a snap election to win a stronger mandate.",
+      "example_zh": "首相宣布提前舉行選舉，以爭取更強的民意授權。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cmee4gx9g",
+      "word": "decree",
+      "pos": "n.",
+      "zh": "法令；政令",
+      "match": "decree",
+      "example": "The government issued a decree banning single-use plastic bags.",
+      "example_zh": "政府頒布法令，禁用一次性塑膠袋。",
+      "context": "Sánchez then called a snap election after lawmakers rejected two of his housing decrees.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mx3cmpqqcfzb",
+      "word": "repeal",
+      "pos": "v.",
+      "zh": "廢除；撤銷",
+      "match": "repeal",
+      "example": "Lawmakers voted to repeal the outdated import regulation.",
+      "example_zh": "立法委員投票廢除過時的進口規定。",
+      "context": "Both the PP and Vox have pledged to repeal the 2023 housing law, although Vox would also give Spanish citizens priority for subsidized homes.",
+      "source": "2026-11-30#3"
+    },
+    {
+      "id": "mxdegikp9533",
+      "word": "counterattack",
+      "pos": "n.",
+      "zh": "反擊；反攻",
+      "match": "counterattack",
+      "example": "The firm launched a counterattack with a cheaper product line.",
+      "example_zh": "該公司以較便宜的產品線展開反擊。",
+      "context": "She fought more aggressively than usual, taking the initiative instead of relying mainly on single punches and counterattacks.",
+      "source": "2026-12-07#1"
+    },
+    {
+      "id": "mxdhud015sma",
+      "word": "transcript",
+      "pos": "n.",
+      "zh": "文字記錄；謄本",
+      "match": "transcript",
+      "example": "The company published a full transcript of the CEO's speech.",
+      "example_zh": "公司公布了執行長演講的完整文字記錄。",
+      "context": "A 253-page transcript of his closed-door testimony was released on Friday.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdiaywr4las",
+      "word": "affiliate",
+      "pos": "n.",
+      "zh": "關係企業；附屬公司",
+      "match": "affiliates",
+      "example": "The bank and its affiliates will pay a fine of two million dollars.",
+      "example_zh": "該銀行及其關係企業將支付兩百萬美元罰款。",
+      "context": "He could not say how many graphics chips Megaspeed and its affiliates had bought, or who Nvidia's largest commercial customer in Southeast Asia was.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdicsxzo998",
+      "word": "skirt",
+      "pos": "v.",
+      "zh": "規避；鑽空子",
+      "match": "skirt",
+      "example": "Some importers try to skirt the rules by changing the labels on their goods.",
+      "example_zh": "一些進口商試圖透過更改商品標籤來規避規定。",
+      "context": "Lawmakers raised concerns in October 2025 that Megaspeed might be skirting those rules.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdint2cschj",
+      "word": "diversion",
+      "pos": "n.",
+      "zh": "轉移；分流；改道",
+      "match": "diversion",
+      "example": "Police announced a traffic diversion around the stadium.",
+      "example_zh": "警方宣布體育場周邊進行交通改道。",
+      "context": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdinvnax81z",
+      "word": "smuggling",
+      "pos": "n.",
+      "zh": "走私；偷運",
+      "match": "smuggling",
+      "example": "Customs officers arrested two men for smuggling cigarettes.",
+      "example_zh": "海關人員因走私香菸逮捕兩名男子。",
+      "context": "However, he acknowledged that \"chip diversion and smuggling\" into China does happen, and he said he learned of evidence of it in early 2026.",
+      "source": "2026-12-07#2"
+    },
+    {
+      "id": "mxdj2oc1ljtf",
+      "word": "containment",
+      "pos": "n.",
+      "zh": "遏制；圍堵",
+      "match": "containment",
+      "example": "Health officials focused on the containment of the outbreak.",
+      "example_zh": "衛生官員把重點放在疫情的遏制上。",
+      "context": "The figures underline how stubbornly the epidemic has resisted containment.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj36pwgc7c",
+      "word": "epidemic",
+      "pos": "n.",
+      "zh": "疫情；流行病",
+      "match": "epidemic",
+      "example": "The flu epidemic forced several factories to cut production.",
+      "example_zh": "流感疫情迫使數家工廠減產。",
+      "context": "The strain responsible is the Bundibugyo virus, a less common relative of the Zaire species that caused the devastating West African epidemic of 2014 to 2016.",
+      "source": "2026-12-07#3"
+    }
+  ]
+}

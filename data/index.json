@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-29",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "byd-jlr-defender-design-copycat-cars",
+        "title": "Design Row Between BYD and Jaguar Land Rover Puts Copycat Cars Under the Spotlight",
+        "title_zh": "比亞迪與捷豹路虎爆設計權糾紛，仿冒車款受關注"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Lifestyle",
+        "topic": "taiwan-new-years-eve-2027-countdown-events",
+        "title": "Fireworks, Drones and Pop Stars: How Taiwan Will Welcome 2027",
+        "title_zh": "煙火、無人機與流行歌手：台灣各地迎接2027"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Business",
+        "topic": "trump-attacks-fed-most-dangerous-enemy-warsh",
+        "title": "Trump Calls the Fed America's \"Most Dangerous Enemy\" as the Rate Row Escalates",
+        "title_zh": "川普稱聯準會是美國「最危險的敵人」，利率之爭升溫"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "reviews": 25,
     "articles": [
