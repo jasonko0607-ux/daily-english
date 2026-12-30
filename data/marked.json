@@ -1443,7 +1443,8 @@
       "reviews": [
         "2026-11-26",
         "2026-11-30",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "probe",
       "priority": 2,
@@ -2423,7 +2424,8 @@
       "reviews": [
         "2026-12-01",
         "2026-12-09",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-30"
       ],
       "base": "streak",
       "priority": 2,
@@ -3157,7 +3159,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-06",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-30"
       ],
       "base": "dementia",
       "priority": 2,
@@ -4657,7 +4660,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-09",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-30"
       ],
       "base": "context",
       "priority": 3
@@ -4717,7 +4721,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-09",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-30"
       ],
       "base": "subject",
       "priority": 3
@@ -4731,7 +4736,8 @@
       "zh": "試驗；嘗試",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "trial",
       "priority": 2,
@@ -4870,7 +4876,8 @@
       "zh": "利用；濫用",
       "pos": "v.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "exploit",
       "priority": 2,
@@ -4893,7 +4900,8 @@
       "pos": "n.",
       "reviews": [
         "2026-12-09",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-30"
       ],
       "base": "vulnerability",
       "priority": 3
@@ -4950,7 +4958,8 @@
       "pos": "v.",
       "reviews": [
         "2026-12-09",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-30"
       ],
       "base": "route",
       "priority": 3
@@ -6276,7 +6285,8 @@
       "zh": "構成；被認定為",
       "pos": "v.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "constitute",
       "priority": 2
@@ -6290,7 +6300,8 @@
       "zh": "重申；再次確認",
       "pos": "v.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "reaffirm",
       "priority": 2
@@ -6304,7 +6315,8 @@
       "zh": "震央；中心；策源地",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "epicenter",
       "priority": 2
@@ -6318,7 +6330,8 @@
       "zh": "隔離；檢疫",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "quarantine",
       "priority": 2
@@ -6332,7 +6345,8 @@
       "zh": "核對；調和；使一致",
       "pos": "v.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "reconcile",
       "priority": 2
@@ -6970,7 +6984,8 @@
       "zh": "臨界值；門檻",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "threshold",
       "priority": 3
@@ -7160,7 +7175,8 @@
       "zh": "靈活性；彈性",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "flexibility",
       "priority": 3
@@ -7266,7 +7282,8 @@
       "zh": "框架；架構",
       "pos": "n.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "framework",
       "priority": 3
@@ -7280,7 +7297,8 @@
       "zh": "合法的；正當的",
       "pos": "adj.",
       "reviews": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "base": "legitimate",
       "priority": 3
@@ -7375,7 +7393,9 @@
       "marked_at": "2026-12-11",
       "zh": "俯衝的；猛撲的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "swoop",
       "priority": 2
     },
@@ -7387,7 +7407,9 @@
       "marked_at": "2026-12-11",
       "zh": "未受傷的；安然無恙的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "unharmed",
       "priority": 2
     },
@@ -7423,7 +7445,9 @@
       "marked_at": "2026-12-11",
       "zh": "受驚的；心神不定",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "shaken",
       "priority": 2
     },
@@ -7477,7 +7501,9 @@
       "marked_at": "2026-12-11",
       "zh": "失（球）；讓步",
       "pos": "v.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "concede",
       "priority": 2
     },
@@ -7489,7 +7515,9 @@
       "marked_at": "2026-12-11",
       "zh": "日益增加的；攀升的",
       "pos": "adj.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "mount",
       "priority": 2
     },
@@ -7501,7 +7529,9 @@
       "marked_at": "2026-12-11",
       "zh": "安慰；慰藉",
       "pos": "n.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "consolation",
       "priority": 2
     },
@@ -7513,7 +7543,9 @@
       "marked_at": "2026-12-11",
       "zh": "承受主要衝擊；首當其衝",
       "pos": "phr.",
-      "reviews": [],
+      "reviews": [
+        "2026-12-30"
+      ],
       "base": "bear the brunt",
       "priority": 2
     },
@@ -8502,7 +8534,8 @@
       "zh": "混合的；混合動力的",
       "pos": "adj.",
       "reviews": [],
-      "base": "hybrid"
+      "base": "hybrid",
+      "priority": 2
     },
     {
       "id": "my8xlrpce5bw",
@@ -8513,7 +8546,8 @@
       "zh": "暫時地；臨時地",
       "pos": "adv.",
       "reviews": [],
-      "base": "provisionally"
+      "base": "provisionally",
+      "priority": 2
     },
     {
       "id": "my8xm47jgir0",
@@ -8524,7 +8558,8 @@
       "zh": "侵犯；違反",
       "pos": "v.",
       "reviews": [],
-      "base": "infringe"
+      "base": "infringe",
+      "priority": 2
     },
     {
       "id": "my8xmuyp4m0k",
@@ -8535,7 +8570,8 @@
       "zh": "斷然地；明確地",
       "pos": "adv.",
       "reviews": [],
-      "base": "categorically"
+      "base": "categorically",
+      "priority": 2
     },
     {
       "id": "my8xn46hidw5",
@@ -8546,7 +8582,8 @@
       "zh": "智慧財產的；智識的",
       "pos": "adj.",
       "reviews": [],
-      "base": "intellectual"
+      "base": "intellectual",
+      "priority": 3
     },
     {
       "id": "my8xnjo4v9eg",
@@ -8557,7 +8594,8 @@
       "zh": "訴訟程序；訴訟",
       "pos": "n.",
       "reviews": [],
-      "base": "proceeding"
+      "base": "proceeding",
+      "priority": 2
     },
     {
       "id": "my8xocb4ut6d",
@@ -8568,7 +8606,8 @@
       "zh": "仿效者；模仿產品的東西",
       "pos": "n.",
       "reviews": [],
-      "base": "copycat"
+      "base": "copycat",
+      "priority": 2
     },
     {
       "id": "my8xoqlaeetc",
@@ -8579,7 +8618,8 @@
       "zh": "產品組合；作品集",
       "pos": "n.",
       "reviews": [],
-      "base": "portfolio"
+      "base": "portfolio",
+      "priority": 3
     },
     {
       "id": "my8xpbob781e",
@@ -8590,7 +8630,8 @@
       "zh": "空氣動力學",
       "pos": "n.",
       "reviews": [],
-      "base": "aerodynamics"
+      "base": "aerodynamics",
+      "priority": 1
     },
     {
       "id": "my8y7d3nfvg4",
@@ -8601,7 +8642,8 @@
       "zh": "倒數計時；倒數",
       "pos": "n.",
       "reviews": [],
-      "base": "countdown"
+      "base": "countdown",
+      "priority": 3
     }
   ]
 }

@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Culture",
+      "topic": "vienna-philharmonic-concert-sokhiev-josef-strauss",
+      "story_date": "2026-12-29",
+      "title": "Vienna Welcomes 2027 With a New Conductor and a Ballet-Meets-Swimming Film",
+      "title_zh": "維也納新年音樂會迎來新指揮，並推出芭蕾結合花式游泳的短片",
+      "paragraphs": [
+        "Every year on January 1, millions of people around the world watch the Vienna Philharmonic play its New Year's Concert. The 2027 concert will take place on Friday in the Golden Hall of the Musikverein in Vienna. This time the orchestra will be led by Tugan Sokhiev, a Russian conductor who takes over from Yannick Nézet-Séguin and will conduct the event for the first time.",
+        "The programme has a clear framework: 2027 marks the 200th anniversary of the birth of Josef Strauss, the younger brother of the waltz king Johann Strauss II. Because of this, the repertoire focuses on the Strauss family and other composers of their era. The concert opens with the Patriotic March, which the two brothers wrote together, and it also includes Josef's waltz Delirien and Johann's Sophien-Quadrille.",
+        "A special film will also be shown to viewers worldwide. For the first time in the history of the broadcast, it combines classical ballet with synchronized swimming. The film is a tribute to the Sofiensäle, a famous Vienna dance hall for which Johann Strauss II wrote the Sophien-Quadrille. The hall was known for its flexibility, because in winter its swimming pool could be covered with a wooden floor and turned into a ballroom.",
+        "The concert will also reach Taiwan. On the evening of January 1, a live satellite broadcast will be screened at the outdoor theater of the Weiwuying National Kaohsiung Center for the Arts, and it will also air on the television channel ETTV. Before the screening, a Taiwanese music group called A_Root will perform for one hour as a warm-up. For many fans, it is a pleasant way to begin the new year with classical music, even if they cannot travel to Vienna."
+      ],
+      "paragraphs_zh": [
+        "每年1月1日，全世界有數百萬人收看維也納愛樂演奏新年音樂會。2027年的音樂會將於星期五在維也納音樂協會的金廳舉行。這一次，樂團將由俄羅斯指揮家圖岡．索基耶夫帶領，他接替楊尼克．涅澤-賽金，首次指揮這場盛會。",
+        "本次節目有清楚的架構：2027年是約瑟夫．史特勞斯誕辰200週年，他是「圓舞曲之王」小約翰．史特勞斯的弟弟。因此，曲目以史特勞斯家族及同時代的作曲家為主。音樂會以兩兄弟共同創作的《愛國進行曲》揭開序幕，也包括約瑟夫的圓舞曲《狂亂》及小約翰的《蘇菲四對舞曲》。",
+        "全球觀眾還將看到一支特別短片。這是轉播史上第一次，短片將古典芭蕾與花式游泳結合在一起。這部短片是向索菲恩廳致敬；索菲恩廳是維也納著名的舞廳，小約翰．史特勞斯正是為它寫下《蘇菲四對舞曲》。這座大廳以靈活多用著稱，因為冬天時，它的游泳池可以蓋上木地板，變成舞廳。",
+        "這場音樂會也將傳到台灣。1月1日晚上，衛武營國家藝術文化中心的戶外劇場將放映衛星實況轉播，同時也會在電視頻道ETTV播出。放映前，一個名為「同根生」的台灣音樂團體將表演一小時暖場。對許多樂迷來說，即使無法親赴維也納，這也是以古典音樂迎接新年的愉快方式。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/culture/202612290020"
+        },
+        {
+          "name": "Vienna Philharmonic",
+          "url": "https://www.wienerphilharmoniker.at/en/magazin/the-new-years-concert-2027-will-be-conducted-by-tugan-sokhiev/6227"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "take over",
+          "pos": "phr.",
+          "zh": "接替；接任",
+          "match": "takes over",
+          "example": "This time the orchestra will be led by Tugan Sokhiev, a Russian conductor who takes over from Yannick Nézet-Séguin and will conduct the event for the first time."
+        },
+        {
+          "word": "anniversary",
+          "pos": "n.",
+          "zh": "週年紀念",
+          "match": "anniversary",
+          "example": "The programme has a clear framework: 2027 marks the 200th anniversary of the birth of Josef Strauss, the younger brother of the waltz king Johann Strauss II."
+        },
+        {
+          "word": "repertoire",
+          "pos": "n.",
+          "zh": "曲目；演出劇目",
+          "match": "repertoire",
+          "example": "Because of this, the repertoire focuses on the Strauss family and other composers of their era."
+        },
+        {
+          "word": "era",
+          "pos": "n.",
+          "zh": "時代",
+          "match": "era",
+          "example": "Because of this, the repertoire focuses on the Strauss family and other composers of their era."
+        },
+        {
+          "word": "synchronized",
+          "pos": "adj.",
+          "zh": "同步的；協調一致的",
+          "match": "synchronized",
+          "example": "For the first time in the history of the broadcast, it combines classical ballet with synchronized swimming."
+        },
+        {
+          "word": "tribute",
+          "pos": "n.",
+          "zh": "致敬；頌揚",
+          "match": "tribute",
+          "example": "The film is a tribute to the Sofiensäle, a famous Vienna dance hall for which Johann Strauss II wrote the Sophien-Quadrille."
+        },
+        {
+          "word": "screen",
+          "pos": "v.",
+          "zh": "放映",
+          "match": "screened",
+          "example": "On the evening of January 1, a live satellite broadcast will be screened at the outdoor theater of the Weiwuying National Kaohsiung Center for the Arts, and it will also air on the television channel ETTV."
+        },
+        {
+          "word": "warm-up",
+          "pos": "n.",
+          "zh": "暖場；熱身",
+          "match": "warm-up",
+          "example": "Before the screening, a Taiwanese music group called A_Root will perform for one hour as a warm-up."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxh82bxtc7kz",
+          "word": "framework",
+          "match": "framework",
+          "zh": "框架；架構",
+          "kind": "review"
+        },
+        {
+          "id": "mxh7shxxasnz",
+          "word": "flexibility",
+          "match": "flexibility",
+          "zh": "靈活性；彈性",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "taiwan-severe-flu-season-h1n1-cdc-dec-29",
+      "story_date": "2026-12-29",
+      "title": "Taiwan Faces One of Its Worst Flu Seasons in a Decade",
+      "title_zh": "台灣面臨十年來最嚴重的流感季之一",
+      "paragraphs": [
+        "Taiwan is going through one of its worst flu seasons in a decade, according to the Centers for Disease Control (CDC). At a regular briefing on Tuesday, officials said that 1,125 people have developed severe flu and 281 have died since October 1. Last week alone there were 81 severe cases and 22 deaths, mostly involving the A(H1N1) virus.",
+        "The numbers show who is most at risk. People aged 65 and older constituted 69.3 percent of the severe cases, and 85.6 percent of patients had chronic conditions. About 90 percent had not received a flu shot this season. CDC Director-General Lo Yi-chun said that in the past ten years, only the first three months of 2016, during an exceptionally strong cold spell, had more severe cases in a similar period. To put this in context, that earlier period recorded more than 1,700 cases.",
+        "Officials expect the situation to get worse before it improves. Flu activity is likely to rise after New Year and peak around Lunar New Year, which increases the vulnerability of unvaccinated seniors. Outpatient and emergency visits fell last week to 88,263 from 92,134, but the CDC said this was mainly because clinics were closed during the long Constitution Day weekend.",
+        "To protect older people, the government will widen access to enhanced-dose vaccines. From January 5, 2027, everyone aged 65 and older who has not yet had a flu shot this season will be eligible for the free vaccine. Until now, only residents of long-term care and nursing facilities could receive it, and it would normally cost NT$2,000. By December 28, about 6.55 million publicly funded doses had been given. The government hopes the change will build immunity among older adults and ease pressure on the health care system during the Lunar New Year holiday."
+      ],
+      "paragraphs_zh": [
+        "根據疾病管制署，台灣正經歷十年來最嚴重的流感季之一。在週二的例行記者會上，官員表示，自10月1日以來，已有1,125人罹患重症、281人死亡。光是上週就有81例重症和22人死亡，多數與A(H1N1)病毒有關。",
+        "這些數字顯示誰的風險最高。65歲以上民眾占重症病例的69.3%，85.6%的患者有慢性病。約九成的人本季沒有接種流感疫苗。疾管署署長羅一鈞表示，過去十年中，只有2016年的前三個月，在異常強烈的寒流期間，同樣時間內出現過更多重症病例。若要對照來看，那段時期有超過1,700例。",
+        "官員預期情況會先惡化再好轉。流感活動在新年後可能上升，並在農曆新年前後達到高峰，這使未接種疫苗的長者更為脆弱。上週門急診就診人次從92,134降至88,263，但疾管署表示，這主要是因為行憲紀念日連假期間診所休診。",
+        "為保護長者，政府將擴大高劑量流感疫苗的接種對象。自2027年1月5日起，所有65歲以上、本季尚未接種流感疫苗的民眾，都可以接種這項免費疫苗。在此之前，只有長期照護及護理機構的住民可以接種，而這種疫苗原本要價新台幣2,000元。截至12月28日，已施打約655萬劑公費疫苗。政府希望這項調整能建立長者的免疫力，並在農曆新年假期期間減輕醫療體系的壓力。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612290017"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "briefing",
+          "pos": "n.",
+          "zh": "簡報會；記者會",
+          "match": "briefing",
+          "example": "At a regular briefing on Tuesday, officials said that 1,125 people have developed severe flu and 281 have died since October 1."
+        },
+        {
+          "word": "severe",
+          "pos": "adj.",
+          "zh": "嚴重的；重症的",
+          "match": "severe",
+          "example": "At a regular briefing on Tuesday, officials said that 1,125 people have developed severe flu and 281 have died since October 1."
+        },
+        {
+          "word": "at risk",
+          "pos": "phr.",
+          "zh": "有風險的",
+          "match": "at risk",
+          "example": "The numbers show who is most at risk."
+        },
+        {
+          "word": "chronic",
+          "pos": "adj.",
+          "zh": "慢性的",
+          "match": "chronic",
+          "example": "People aged 65 and older constituted 69.3 percent of the severe cases, and 85.6 percent of patients had chronic conditions."
+        },
+        {
+          "word": "exceptionally",
+          "pos": "adv.",
+          "zh": "異常地；特別地",
+          "match": "exceptionally",
+          "example": "CDC Director-General Lo Yi-chun said that in the past ten years, only the first three months of 2016, during an exceptionally strong cold spell, had more severe cases in a similar period."
+        },
+        {
+          "word": "peak",
+          "pos": "v.",
+          "zh": "達到高峰",
+          "match": "peak",
+          "example": "Flu activity is likely to rise after New Year and peak around Lunar New Year, which increases the vulnerability of unvaccinated seniors."
+        },
+        {
+          "word": "outpatient",
+          "pos": "adj.",
+          "zh": "門診的",
+          "match": "Outpatient",
+          "example": "Outpatient and emergency visits fell last week to 88,263 from 92,134, but the CDC said this was mainly because clinics were closed during the long Constitution Day weekend."
+        },
+        {
+          "word": "widen",
+          "pos": "v.",
+          "zh": "擴大；放寬",
+          "match": "widen",
+          "example": "To protect older people, the government will widen access to enhanced-dose vaccines."
+        },
+        {
+          "word": "eligible",
+          "pos": "adj.",
+          "zh": "符合資格的",
+          "match": "eligible",
+          "example": "From January 5, 2027, everyone aged 65 and older who has not yet had a flu shot this season will be eligible for the free vaccine."
+        },
+        {
+          "word": "immunity",
+          "pos": "n.",
+          "zh": "免疫力",
+          "match": "immunity",
+          "example": "The government hopes the change will build immunity among older adults and ease pressure on the health care system during the Lunar New Year holiday."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxdj3e93fes8",
+          "word": "constitute",
+          "match": "constituted",
+          "zh": "占；構成",
+          "kind": "review"
+        },
+        {
+          "id": "mx6xc80hcads",
+          "word": "context",
+          "match": "context",
+          "zh": "背景資訊；前後脈絡",
+          "kind": "review"
+        },
+        {
+          "id": "mx6ym9gjgfmu",
+          "word": "vulnerability",
+          "match": "vulnerability",
+          "zh": "脆弱；易受傷害",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "hormuz-tanker-mines-us-iran-blockade-talks",
+      "story_date": "2026-12-29",
+      "title": "Iran Says Tankers Hit Mines as Trump Claims Control of Hormuz",
+      "title_zh": "伊朗稱油輪觸雷，川普卻宣稱掌控荷莫茲海峽",
+      "paragraphs": [
+        "The Strait of Hormuz, through which a large share of the world's oil normally passes, remains the most precarious flashpoint in a war that began in February. On Monday, President Donald Trump told reporters at Mar-a-Lago that the United States had \"total control\" of the strait and that Iran was in its \"final period\". He added that the two countries were \"not fighting now\" and had not fought \"for months\".",
+        "Events at sea are difficult to reconcile with that picture. Iran's Revolutionary Guard Navy said on Tuesday that three oil tankers had struck mines, causing explosions and fires, a claim relayed by the Tasnim news agency that has not been independently verified. The UK Maritime Trade Operations has issued four alerts about tanker attacks since Sunday, and the BBC reported that at least 13 vessels, mostly oil tankers, were attacked in and around the strait between December 14 and 20, the heaviest weekly toll since the war began. US Central Command, for its part, said it had destroyed an Iranian sea drone suspected of trying to lay mines.",
+        "Behind the military manoeuvring, a diplomatic impasse persists. Axios reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent Tehran a proposal for direct talks through intermediaries earlier this month. Iran's foreign ministry spokesman confirmed that the message had arrived, but insisted that Tehran would not negotiate unless Washington addressed its sanctions and its naval blockade of Iranian ports. Mr Trump, for his part, has said that fresh strikes are unlikely if talks make progress, and on December 22 he said there was \"no immediate plan\" for new military action.",
+        "Security analysts warn that the blockade, by squeezing Iran's oil revenue, could tempt Tehran to escalate its attacks on regional shipping. Tanker crews have already borne the brunt of the recent violence, and with mounting pressure on Iran's finances, the dangers in the strait may grow rather than recede."
+      ],
+      "paragraphs_zh": [
+        "荷莫茲海峽平時是全球大量石油的通道，至今仍是這場2月爆發的戰爭中最不穩定的引爆點。週一，美國總統川普在海湖莊園告訴記者，美國「完全掌控」該海峽，而伊朗已進入「最後階段」。他還說，雙方「現在沒有在交戰」，而且「已經好幾個月沒打了」。",
+        "海上的情勢很難與這幅景象相互調和。伊朗革命衛隊海軍週二表示，三艘油輪觸雷，引發爆炸和火災；這項說法由塔斯尼姆通訊社轉述，尚未獲得獨立查證。英國海事貿易行動辦公室自週日以來已針對油輪遇襲發出四次警報；英國廣播公司則報導，12月14日至20日間，海峽內及周邊至少有13艘船隻遭到攻擊，多為油輪，是戰爭爆發以來單週傷亡最嚴重的一週。另一方面，美國中央司令部表示，已摧毀一艘疑似企圖布雷的伊朗海上無人艇。",
+        "在軍事角力的背後，外交僵局依然持續。Axios報導，副總統范斯與財政部長貝森特本月稍早透過中間人，向德黑蘭傳達了直接會談的提議。伊朗外交部發言人證實已收到該訊息，但堅稱除非華府處理對伊朗的制裁及對伊朗港口的海上封鎖，否則德黑蘭不會談判。川普則表示，若會談有進展，新的攻擊不太可能發生，並在12月22日說「目前沒有立即計畫」採取新的軍事行動。",
+        "安全分析師警告，封鎖使伊朗的石油收入受到擠壓，可能促使德黑蘭升級對區域航運的攻擊。油輪船員已在近期的暴力事件中首當其衝，而隨著伊朗財政壓力日增，海峽的危險可能不減反增。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "precarious",
+          "pos": "adj.",
+          "zh": "不穩定的；危險的",
+          "match": "precarious",
+          "example": "The Strait of Hormuz, through which a large share of the world's oil normally passes, remains the most precarious flashpoint in a war that began in February."
+        },
+        {
+          "word": "flashpoint",
+          "pos": "n.",
+          "zh": "引爆點；衝突點",
+          "match": "flashpoint",
+          "example": "The Strait of Hormuz, through which a large share of the world's oil normally passes, remains the most precarious flashpoint in a war that began in February."
+        },
+        {
+          "word": "independently verified",
+          "pos": "phr.",
+          "zh": "獨立查證",
+          "match": "independently verified",
+          "example": "Iran's Revolutionary Guard Navy said on Tuesday that three oil tankers had struck mines, causing explosions and fires, a claim relayed by the Tasnim news agency that has not been independently verified."
+        },
+        {
+          "word": "toll",
+          "pos": "n.",
+          "zh": "傷亡人數；損失",
+          "match": "toll",
+          "example": "The UK Maritime Trade Operations has issued four alerts about tanker attacks since Sunday, and the BBC reported that at least 13 vessels, mostly oil tankers, were attacked in and around the strait between December 14 and 20, the heaviest weekly toll since the war began."
+        },
+        {
+          "word": "manoeuvring",
+          "pos": "n.",
+          "zh": "角力；調動",
+          "match": "manoeuvring",
+          "example": "Behind the military manoeuvring, a diplomatic impasse persists."
+        },
+        {
+          "word": "impasse",
+          "pos": "n.",
+          "zh": "僵局",
+          "match": "impasse",
+          "example": "Behind the military manoeuvring, a diplomatic impasse persists."
+        },
+        {
+          "word": "intermediary",
+          "pos": "n.",
+          "zh": "中間人；斡旋者",
+          "match": "intermediaries",
+          "example": "Axios reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent Tehran a proposal for direct talks through intermediaries earlier this month."
+        },
+        {
+          "word": "blockade",
+          "pos": "n.",
+          "zh": "封鎖",
+          "match": "blockade",
+          "example": "Iran's foreign ministry spokesman confirmed that the message had arrived, but insisted that Tehran would not negotiate unless Washington addressed its sanctions and its naval blockade of Iranian ports."
+        },
+        {
+          "word": "squeeze",
+          "pos": "v.",
+          "zh": "擠壓；壓縮",
+          "match": "squeezing",
+          "example": "Security analysts warn that the blockade, by squeezing Iran's oil revenue, could tempt Tehran to escalate its attacks on regional shipping."
+        },
+        {
+          "word": "escalate",
+          "pos": "v.",
+          "zh": "升級；惡化",
+          "match": "escalate",
+          "example": "Security analysts warn that the blockade, by squeezing Iran's oil revenue, could tempt Tehran to escalate its attacks on regional shipping."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxdj90pgrvny",
+          "word": "reconcile",
+          "match": "reconcile",
+          "zh": "使一致；調和",
+          "kind": "review"
+        },
+        {
+          "id": "mxj5fdluyw2k",
+          "word": "bear the brunt",
+          "match": "borne the brunt",
+          "zh": "首當其衝",
+          "kind": "review"
+        },
+        {
+          "id": "mxj4w943kkub",
+          "word": "mount",
+          "match": "mounting",
+          "zh": "日益增加的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "跨年夜計畫",
+      "scenario_zh": "跨年前一天，朋友打電話問你要在哪裡迎接新年。",
+      "role": "Friend",
+      "opener": "Hey, New Year's Eve is almost here. What are you planning to do?",
+      "hints": [
+        "I'm planning to ...",
+        "I might go to ...",
+        "I'd like to stay home and ..."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "向醫生說明症狀",
+      "scenario_zh": "你覺得喉嚨痛又發燒，到診所向醫生描述你的情況。",
+      "role": "Doctor",
+      "opener": "Good morning. What seems to be the problem today?",
+      "hints": [
+        "I've had a ... since ...",
+        "I feel ...",
+        "Should I ...?"
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 1,
+      "title_zh": "你的新年儀式",
+      "scenario_zh": "朋友看了維也納新年音樂會的報導，好奇你都怎麼迎接新年。",
+      "role": "Friend",
+      "opener": "Millions of people watch the Vienna New Year's Concert every year. How do you usually welcome the new year?",
+      "hints": [
+        "I usually ...",
+        "Every year, my family ...",
+        "I think it's a nice way to ..."
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxdj3l747lyr",
+      "word": "reaffirm",
+      "pos": "v.",
+      "zh": "重申；再次確認",
+      "match": "reaffirmed",
+      "example": "The central bank reaffirmed its commitment to keeping inflation under control.",
+      "example_zh": "央行重申其控制通膨的承諾。",
+      "context": "The WHO determined in May that the outbreak constituted a public health emergency of international concern, its highest level of alert, and its emergency committee reaffirmed that status in August.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj6tbja9ig",
+      "word": "epicenter",
+      "pos": "n.",
+      "zh": "震央；中心",
+      "match": "epicenter",
+      "example": "The financial district became the epicenter of the protests.",
+      "example_zh": "金融區成為抗議活動的中心。",
+      "context": "Ituri province, in the northeast, remains the epicenter, with more than 8,000 cases reported as of late November.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxdj72xc28t4",
+      "word": "quarantine",
+      "pos": "n.",
+      "zh": "隔離；檢疫",
+      "match": "quarantine",
+      "example": "Travelers arriving from the region must complete a seven-day quarantine.",
+      "example_zh": "來自該地區的旅客必須完成七天隔離。",
+      "context": "A single case reported in Nigeria in October prompted officials to monitor 62 contacts, all of whom completed a 21-day quarantine by mid-November, a relief to health authorities.",
+      "source": "2026-12-07#3"
+    },
+    {
+      "id": "mxj3t40t71dp",
+      "word": "swoop",
+      "pos": "adj.",
+      "zh": "俯衝的；猛撲的",
+      "match": "swooping",
+      "example": "Residents were frightened by the swooping attacks of a large bird near the park.",
+      "example_zh": "居民被公園附近大型鳥類的俯衝攻擊嚇壞了。",
+      "context": "On Tuesday, December 8, officials captured a barred owl that they believe was behind a series of swooping attacks near Griggs Park.",
+      "source": "2026-12-11#1"
+    },
+    {
+      "id": "mxj3vhtb4i7l",
+      "word": "unharmed",
+      "pos": "adj.",
+      "zh": "未受傷的",
+      "match": "unharmed",
+      "example": "The driver walked away unharmed after the truck overturned.",
+      "example_zh": "卡車翻覆後，駕駛毫髮無傷地走開。",
+      "context": "It was unharmed.",
+      "source": "2026-12-11#1"
+    },
+    {
+      "id": "mxj3xcwyflhy",
+      "word": "shaken",
+      "pos": "adj.",
+      "zh": "受驚的",
+      "match": "shaken",
+      "example": "Employees were shaken by the sudden announcement of layoffs.",
+      "example_zh": "員工對突然宣布的裁員感到震驚。",
+      "context": "The attacks left people shaken, but nobody was seriously hurt, and the injuries reported were minor.",
+      "source": "2026-12-11#1"
+    },
+    {
+      "id": "mxj4re6a8p5a",
+      "word": "concede",
+      "pos": "v.",
+      "zh": "失（球）；讓步",
+      "match": "conceded",
+      "example": "The home team conceded two goals in the final ten minutes.",
+      "example_zh": "主隊在最後十分鐘失了兩球。",
+      "context": "He added that Arsenal gave the game away through the goals they conceded.",
+      "source": "2026-12-11#2"
+    },
+    {
+      "id": "mxj4xsz4lxu8",
+      "word": "consolation",
+      "pos": "n.",
+      "zh": "安慰；慰藉",
+      "match": "consolation",
+      "example": "It was small consolation that the delay lasted only an hour.",
+      "example_zh": "延誤只持續一小時，這只算是微不足道的安慰。",
+      "context": "Thursday's inflation data offered investors little consolation: consumer prices slipped 0.1 percent in November, but the annual rate remained at an uncomfortable 3.7 percent, and core inflation also rose.",
+      "source": "2026-12-11#3"
+    },
+    {
+      "id": "mwrxybk307ho",
+      "word": "probe",
+      "pos": "n.",
+      "zh": "探測器",
+      "match": "probe",
+      "example": "The space probe sent back its first images of the distant moon.",
+      "example_zh": "太空探測器傳回了遙遠衛星的第一批影像。",
+      "context": "The probe passed the mark at about 5:16 a.m.",
+      "source": "2026-11-22#1"
+    },
+    {
+      "id": "mwxq7s91jwr8",
+      "word": "streak",
+      "pos": "n.",
+      "zh": "連續紀錄；連勝",
+      "match": "streak",
+      "example": "The team extended its winning streak to eight games.",
+      "example_zh": "這支球隊的連勝紀錄延長到八場。",
+      "context": "That number is a little below last year's, so it ends a three-year streak of record Thanksgiving travel that began in 2023.",
+      "source": "2026-11-26#2"
+    },
+    {
+      "id": "mx20m08rf0u7",
+      "word": "dementia",
+      "pos": "n.",
+      "zh": "失智症",
+      "match": "dementia",
+      "example": "Doctors say regular exercise may lower the risk of dementia.",
+      "example_zh": "醫師表示，規律運動可能降低罹患失智症的風險。",
+      "context": "A large French study suggests that older people who feel lonely for many years may face a higher risk of dementia.",
+      "source": "2026-11-29#2"
+    },
+    {
+      "id": "mx6xldnkd5s6",
+      "word": "subject",
+      "pos": "n.",
+      "zh": "主題；題材",
+      "match": "subject",
+      "example": "Climate policy was the main subject of the minister's speech.",
+      "example_zh": "氣候政策是部長演說的主要主題。",
+      "context": "Personalized cancer vaccines, which are made for one patient at a time, were the subject of an NPR report on Wednesday.",
+      "source": "2026-12-03#2"
+    },
+    {
+      "id": "mx6xlkrps0sk",
+      "word": "trial",
+      "pos": "n.",
+      "zh": "試驗",
+      "match": "trials",
+      "example": "The company is running clinical trials of a new vaccine.",
+      "example_zh": "該公司正在進行一種新疫苗的臨床試驗。",
+      "context": "The report described new breakthroughs in mRNA technology, several experimental trials and growing investor backing, all of which suggest that medicine may be about to change.",
+      "source": "2026-12-03#2"
+    },
+    {
+      "id": "mx6ym644lg1u",
+      "word": "exploit",
+      "pos": "v.",
+      "zh": "利用；濫用",
+      "match": "exploited",
+      "example": "Hackers exploited a flaw in the software to steal customer data.",
+      "example_zh": "駭客利用軟體的漏洞竊取客戶資料。",
+      "context": "Lawmakers and regulators have scrutinized open models, partly because some of the strongest, such as Kimi and DeepSeek, come from Chinese companies, and security professionals fear they could be exploited for hacking or to create vulnerabilities.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mx6ypuusdd8r",
+      "word": "route",
+      "pos": "v.",
+      "zh": "分派；導向",
+      "match": "routes",
+      "example": "The new system routes each customer call to the most suitable agent.",
+      "example_zh": "新系統會把每通客戶來電導向最適合的客服人員。",
+      "context": "A separate product, Nemotron Decision, is the company's first \"decision model\": it speeds up frontier systems by routing each task to the most suitable model or, as Briski put it, by telling them not to overthink it.",
+      "source": "2026-12-03#3"
+    },
+    {
+      "id": "mxh7brxkfypr",
+      "word": "threshold",
+      "pos": "n.",
+      "zh": "臨界值；門檻",
+      "match": "threshold",
+      "example": "Sales passed the threshold needed to trigger the bonus.",
+      "example_zh": "銷售額超過了發放獎金所需的門檻。",
+      "context": "By the end of the trial, about half of the retatrutide group no longer met the threshold for obesity, a body mass index of 30 or higher, compared with 32.7 percent of the Zepbound group.",
+      "source": "2026-12-10#1"
+    },
+    {
+      "id": "mxh82yze3q8r",
+      "word": "legitimate",
+      "pos": "adj.",
+      "zh": "合法的；正當的",
+      "match": "legitimate",
+      "example": "The firm said the payment was a legitimate business expense.",
+      "example_zh": "該公司表示這筆款項是正當的業務支出。",
+      "context": "Tools of this kind were built for legitimate security work, yet attackers are exploiting them to probe networks at a sheer speed that no human team could match.",
+      "source": "2026-12-10#3"
+    }
+  ]
+}
