@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-31",
+    "reviews": 25,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Science",
+        "topic": "les-pradelles-neanderthal-cut-marks-not-cannibalism",
+        "title": "Ancient Bones Suggest Neanderthals May Not Have Been the Cannibals We Thought",
+        "title_zh": "古老骨骼顯示，尼安德塔人或許不是我們以為的食人族"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Technology",
+        "topic": "anthropic-claude-desktop-undisclosed-test-backlash",
+        "title": "Anthropic Ends Undisclosed Claude Desktop Test After User Backlash",
+        "title_zh": "Anthropic在使用者反彈後終止未公開的Claude Desktop測試"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "Lifestyle",
+        "topic": "luxury-collectibles-downturn-emotional-yield",
+        "title": "Luxury Investments Are Slumping, but Owners Still Collect an \"Emotional Yield\"",
+        "title_zh": "奢華投資走弱，但藏家仍享有「情感收益」"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "reviews": 25,
     "articles": [

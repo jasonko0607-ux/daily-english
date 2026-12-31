@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Science",
+      "topic": "les-pradelles-neanderthal-cut-marks-not-cannibalism",
+      "story_date": "2026-12-16",
+      "title": "Ancient Bones Suggest Neanderthals May Not Have Been the Cannibals We Thought",
+      "title_zh": "古老骨骼顯示，尼安德塔人或許不是我們以為的食人族",
+      "paragraphs": [
+        "A new study suggests that Neanderthals may not have eaten their dead as often as scientists once believed. Published in the journal Science Advances on December 16, the research looks at bones from Les Pradelles, a cave site in southwestern France. The remains are about 57,000 years old.",
+        "For decades, researchers have debated whether Neanderthals practiced cannibalism. Cut marks on old bones were often taken as proof that the dead were eaten. In this study, the team compared 13 Neanderthal long-bone fragments with reindeer bones found at the same site during the excavation. Cut marks appeared on all but one of the Neanderthal fragments, or 92 percent, and on 59 percent of the reindeer fragments.",
+        "The patterns, however, were different. The reindeer bones often showed cuts along their length, which are linked to removing muscle, and they were more often smashed open to reach the fatty marrow inside. The Neanderthal bones carried more cut marks on each fragment, and they were broken up less. Separately, the researchers noted that no lengthwise cuts of that kind appeared on the Neanderthal bones.",
+        "The authors argue that this points to a reason other than food for the way the bodies were treated. They do not say what the reason was. It could have been a form of ritual, and one author has suggested that both ritual cannibalism and the removal of flesh without eating it may have happened. Other experts point out that cut marks show what was done, not why. The sample is small, and the study cannot rule out cannibalism at this site or elsewhere.",
+        "The study will not end the debate. Still, it suggests that a single, universal explanation for how early humans treated their dead may be too simple, and that careful comparison with animal bones can change old ideas."
+      ],
+      "paragraphs_zh": [
+        "新研究指出，尼安德塔人吃掉死者的頻率，可能不如科學家過去所認為的那麼高。這項研究刊登於12月16日出版的《科學進展》期刊，探討的是法國西南部萊普拉德爾（Les Pradelles）洞穴遺址出土的骨骼。這些遺骸約有5萬7000年的歷史。",
+        "數十年來，研究人員一直在爭論尼安德塔人是否有食人行為。古老骨骼上的切割痕跡，常被視為死者遭到食用的證據。在這項研究中，研究團隊將13塊尼安德塔人的長骨碎片，與開挖期間在同一遺址發現的馴鹿骨骼加以比較。除了一塊之外，所有尼安德塔人的碎片都有切割痕跡，比例為92%；馴鹿碎片上的比例則為59%。",
+        "然而，兩者的模式並不相同。馴鹿骨骼上經常出現沿著骨頭長軸方向的切痕，這與剔除肌肉有關，而且牠們的骨頭更常被敲碎，以取得裡面富含脂肪的骨髓。尼安德塔人的骨頭每塊碎片上的切割痕跡較多，被敲碎的程度則較低。另外，研究人員指出，尼安德塔人的骨頭上並沒有出現那種沿著長軸方向的切痕。",
+        "作者們主張，這顯示對待遺體的方式背後，原因不在於食物。他們並未說明原因究竟為何。那可能是某種儀式，且有一位作者認為，儀式性食人與剔除肉卻不食用這兩種情況都可能發生過。其他專家則指出，切割痕跡只能顯示做了什麼，無法說明為什麼。樣本數很少，這項研究也無法排除此處或其他地方曾有食人行為。",
+        "這項研究不會終結這場爭論。不過，它顯示，要用單一、通用的說法來解釋早期人類如何對待死者，可能過於簡化，而仔細比對動物骨骼，也能改變舊有的看法。"
+      ],
+      "sources": [
+        {
+          "name": "Live Science",
+          "url": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cannibalism",
+          "pos": "n.",
+          "zh": "食人行為",
+          "match": "cannibalism",
+          "example": "For decades, researchers have debated whether Neanderthals practiced cannibalism."
+        },
+        {
+          "word": "debate",
+          "pos": "v.",
+          "zh": "爭論；辯論",
+          "match": "debated",
+          "example": "For decades, researchers have debated whether Neanderthals practiced cannibalism."
+        },
+        {
+          "word": "fragment",
+          "pos": "n.",
+          "zh": "碎片",
+          "match": "fragments",
+          "example": "In this study, the team compared 13 Neanderthal long-bone fragments with reindeer bones found at the same site during the excavation."
+        },
+        {
+          "word": "marrow",
+          "pos": "n.",
+          "zh": "骨髓",
+          "match": "marrow",
+          "example": "The reindeer bones often showed cuts along their length, which are linked to removing muscle, and they were more often smashed open to reach the fatty marrow inside."
+        },
+        {
+          "word": "point to",
+          "pos": "phr.",
+          "zh": "顯示；指向",
+          "match": "points to",
+          "example": "The authors argue that this points to a reason other than food for the way the bodies were treated."
+        },
+        {
+          "word": "ritual",
+          "pos": "n.",
+          "zh": "儀式",
+          "match": "ritual",
+          "example": "It could have been a form of ritual, and one author has suggested that both ritual cannibalism and the removal of flesh without eating it may have happened."
+        },
+        {
+          "word": "point out",
+          "pos": "phr.",
+          "zh": "指出",
+          "match": "point out",
+          "example": "Other experts point out that cut marks show what was done, not why."
+        },
+        {
+          "word": "sample",
+          "pos": "n.",
+          "zh": "樣本",
+          "match": "sample",
+          "example": "The sample is small, and the study cannot rule out cannibalism at this site or elsewhere."
+        },
+        {
+          "word": "rule out",
+          "pos": "phr.",
+          "zh": "排除",
+          "match": "rule out",
+          "example": "The sample is small, and the study cannot rule out cannibalism at this site or elsewhere."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx45g2rfnsfx",
+          "word": "excavation",
+          "match": "excavation",
+          "zh": "挖掘；開挖",
+          "kind": "review"
+        },
+        {
+          "id": "mxh87p23v6l6",
+          "word": "separately",
+          "match": "Separately",
+          "zh": "另外",
+          "kind": "review"
+        },
+        {
+          "id": "mx4tkkeuurmw",
+          "word": "universal",
+          "match": "universal",
+          "zh": "普遍的；通用的",
+          "kind": "review"
+        },
+        {
+          "id": "mxe39elzkkqq",
+          "word": "form",
+          "match": "form",
+          "zh": "形式；種類",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Technology",
+      "topic": "anthropic-claude-desktop-undisclosed-test-backlash",
+      "story_date": "2026-12-30",
+      "title": "Anthropic Ends Undisclosed Claude Desktop Test After User Backlash",
+      "title_zh": "Anthropic在使用者反彈後終止未公開的Claude Desktop測試",
+      "paragraphs": [
+        "Anthropic has ended a test in its Claude Desktop app after users criticized the company for not telling them about it. The test ran from December 15 to December 27 and reached fewer than 10 percent of accounts on the Free, Pro, Max and Ultra plans, according to CNBC.",
+        "Anthropic said the goal was to find people who created fake accounts in large numbers and then resold access to Claude. To do this, the test collected details about each device, such as whether its disk was encrypted and whether a VPN was in use. The company said it did not read chats, documents or anything users typed. However, it admitted that the code could have reached more data than it actually collected.",
+        "Anthropic's notice did not say whether users were warned in advance or could opt out. The company promised to delete the data it had collected, unless the law requires it to keep it. It also disclosed a similar test in its iOS and Android apps and said it would remove that code in a future update.",
+        "The reaction was sharp. Some business leaders and experts said they were reconsidering their use of Anthropic products, and Axios reported that some users canceled their subscriptions. A cybersecurity consultant said that going after resellers was a fair goal but asked why such a broad device check was needed, and he called for an independent audit. One chief executive warned that incidents involving consent and transparency erode trust over time. That matters because Anthropic sells its safety record to businesses and governments, customers who prize reliability.",
+        "CNBC also noted that this was the second time in about six months that outside researchers found data-collection code from the company. In July, Anthropic removed code from Claude Code after a security researcher found it was monitoring users in China, according to Ars Technica."
+      ],
+      "paragraphs_zh": [
+        "在使用者批評Anthropic沒有告知這項測試後，該公司已終止其Claude Desktop應用程式中的一項測試。根據CNBC報導，這項測試從12月15日進行到12月27日，涵蓋不到10%的Free、Pro、Max及Ultra方案帳號。",
+        "Anthropic表示，目標是找出大量建立假帳號、再轉售Claude使用權的人。為此，這項測試蒐集了每台裝置的資料，例如硬碟是否加密、是否使用VPN。該公司表示，並未讀取聊天內容、文件或使用者輸入的任何內容。不過，該公司承認，這段程式碼能夠存取的資料，可能比實際蒐集的更多。",
+        "Anthropic的通知並未說明使用者是否事先獲得警告，或是否能選擇退出。該公司承諾刪除已蒐集的資料，除非法律要求保留。該公司也揭露，其iOS與Android應用程式中有類似的測試，並表示將在未來的更新中移除該段程式碼。",
+        "外界反應強烈。一些企業領袖和專家表示，他們正重新考慮是否使用Anthropic的產品；Axios也報導，有些使用者已取消訂閱。一位資安顧問表示，追查轉售者是正當的目標，但他質疑為何需要如此廣泛的裝置檢查，並呼籲進行獨立稽核。一位執行長警告，涉及同意與透明度的事件會隨著時間逐漸削弱信任。這很重要，因為Anthropic向企業與政府推銷其安全紀錄，而這些客戶重視可靠性。",
+        "CNBC也指出，這是約六個月內第二次有外部研究人員發現該公司的資料蒐集程式碼。根據Ars Technica報導，7月時，在一位資安研究人員發現Claude Code的一段程式碼會監控中國的使用者後，Anthropic已將該段程式碼移除。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "resell",
+          "pos": "v.",
+          "zh": "轉售",
+          "match": "resold",
+          "example": "Anthropic said the goal was to find people who created fake accounts in large numbers and then resold access to Claude."
+        },
+        {
+          "word": "encrypt",
+          "pos": "v.",
+          "zh": "加密",
+          "match": "encrypted",
+          "example": "To do this, the test collected details about each device, such as whether its disk was encrypted and whether a VPN was in use."
+        },
+        {
+          "word": "admit",
+          "pos": "v.",
+          "zh": "承認",
+          "match": "admitted",
+          "example": "However, it admitted that the code could have reached more data than it actually collected."
+        },
+        {
+          "word": "opt out",
+          "pos": "phr.",
+          "zh": "選擇退出",
+          "match": "opt out",
+          "example": "Anthropic's notice did not say whether users were warned in advance or could opt out."
+        },
+        {
+          "word": "disclose",
+          "pos": "v.",
+          "zh": "揭露；公開",
+          "match": "disclosed",
+          "example": "It also disclosed a similar test in its iOS and Android apps and said it would remove that code in a future update."
+        },
+        {
+          "word": "reconsider",
+          "pos": "v.",
+          "zh": "重新考慮",
+          "match": "reconsidering",
+          "example": "Some business leaders and experts said they were reconsidering their use of Anthropic products, and Axios reported that some users canceled their subscriptions."
+        },
+        {
+          "word": "subscription",
+          "pos": "n.",
+          "zh": "訂閱",
+          "match": "subscriptions",
+          "example": "Some business leaders and experts said they were reconsidering their use of Anthropic products, and Axios reported that some users canceled their subscriptions."
+        },
+        {
+          "word": "audit",
+          "pos": "n.",
+          "zh": "稽核",
+          "match": "audit",
+          "example": "A cybersecurity consultant said that going after resellers was a fair goal but asked why such a broad device check was needed, and he called for an independent audit."
+        },
+        {
+          "word": "consent",
+          "pos": "n.",
+          "zh": "同意",
+          "match": "consent",
+          "example": "One chief executive warned that incidents involving consent and transparency erode trust over time."
+        },
+        {
+          "word": "transparency",
+          "pos": "n.",
+          "zh": "透明度",
+          "match": "transparency",
+          "example": "One chief executive warned that incidents involving consent and transparency erode trust over time."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx4t2zkecrge",
+          "word": "prize",
+          "match": "prize",
+          "zh": "重視；珍視",
+          "kind": "review"
+        },
+        {
+          "id": "mxex33h59t9r",
+          "word": "erode",
+          "match": "erode",
+          "zh": "逐漸削弱；侵蝕",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Lifestyle",
+      "topic": "luxury-collectibles-downturn-emotional-yield",
+      "story_date": "2026-12-30",
+      "title": "Luxury Investments Are Slumping, but Owners Still Collect an \"Emotional Yield\"",
+      "title_zh": "奢華投資走弱，但藏家仍享有「情感收益」",
+      "paragraphs": [
+        "For those who bought fine wine, rare whisky or flawless diamonds as a store of wealth, 2026 has been a sobering year. High-end diamond prices fell to record lows, partly because lab-grown stones have gained popularity, and wine has surrendered the strong gains it made between 2020 and 2022. Whisky, classic cars and contemporary art have also struggled amid higher interest rates and a retreat of Chinese buyers, according to CNBC.",
+        "Headline-grabbing auctions have masked the weakness. A museum paid $7.2 million for Princess Diana's so-called revenge dress, and an art dealer bought a Van Gogh for $190 million. Yet such sales are the exception. Knight Frank's Liam Bailey says the market boomed around 2020 and 2021, when people redirected money they could not spend during lockdowns, before rising costs and inflation dragged prices down from 2023.",
+        "An academic study published in April offers a candid explanation of why collectors accept such results. Analyzing up to 110 years of price data, the authors compared 30 collectible indexes with portfolios of stocks and bonds matched for broad market risk, and the collectibles lagged in 24 cases. They attribute the shortfall to what they call an \"emotional yield\": the sheer pleasure of owning a beautiful object. The median estimate is about 2.5 percent a year, although it varies widely, from 12.59 percent for eighteenth-century English furniture to 5.29 percent for diamonds.",
+        "Elroy Dimson of Cambridge Judge Business School, a co-author, says rare collectibles beat an index fund only occasionally. Blue-chip paintings and classic cars did outperform, partly because of unexpected surges in popularity. \"The gap between the two is a yield that is not financial, it's pleasure,\" he told CNBC.",
+        "The findings carry a warning for fractional ownership platforms, which sell financial stakes in collectibles without the pleasure of possession. Investors who cannot enjoy the object may be left with below-market returns. The authors suggest that such platforms try to monetize the emotional yield, for instance through corporate leasing or museum rentals. For anyone hoping to maximize returns, the lesson is blunt: buy art because you love it, not because you expect it to beat the stock market."
+      ],
+      "paragraphs_zh": [
+        "對於那些把頂級葡萄酒、稀有威士忌或完美無瑕的鑽石當作保值資產的人來說，2026年是令人清醒的一年。高檔鑽石價格跌至歷史新低，部分原因是人造鑽石日益受歡迎；葡萄酒則吐回了2020至2022年間的大幅漲幅。根據CNBC報導，威士忌、經典車與當代藝術在利率走高以及中國買家退場的情況下，同樣表現不佳。",
+        "引人注目的拍賣會掩蓋了市場的疲弱。一家博物館以720萬美元買下黛安娜王妃所謂的「復仇洋裝」，一位藝術品經紀人則以1.9億美元買下一幅梵谷畫作。然而，這類交易只是特例。Knight Frank的利安・貝利（Liam Bailey）表示，市場在2020和2021年前後大幅暢旺，當時人們把封城期間無法花掉的錢轉投入其中，之後成本上升與通膨使價格自2023年起下滑。",
+        "4月發表的一項學術研究，為收藏家為何接受這樣的結果提供了坦率的解釋。這份研究分析了長達110年的價格資料，將30種收藏品指數與風險水準相當的股票與債券投資組合比較，結果收藏品在24個案例中表現落後。作者將這個差距歸因於他們所謂的「情感收益」：擁有一件美麗物品所帶來的純粹愉悅。其估計中位數約為每年2.5%，不過差異很大，從18世紀英國家具的12.59%，到鑽石的5.29%不等。",
+        "劍橋賈吉商學院（Cambridge Judge Business School）的共同作者艾爾羅伊・迪姆森（Elroy Dimson）表示，稀有收藏品只有偶爾才能勝過指數型基金。藍籌畫作與經典車的確表現較佳，部分原因是人氣意外暴增。他告訴CNBC：「兩者之間的差距是一種非財務性的收益，那就是愉悅。」",
+        "這些研究結果對碎片化所有權平台是一項警示，這類平台出售收藏品的財務份額，卻沒有擁有實物的樂趣。無法享受實物的投資人，最後可能只得到低於市場水準的報酬。作者建議，這類平台可嘗試將情感收益變現，例如透過企業租賃或博物館出租。對於希望將報酬最大化的人來說，教訓很直白：買藝術品是因為你愛它，而不是因為你預期它能打敗股市。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sobering",
+          "pos": "adj.",
+          "zh": "令人清醒的；嚴峻的",
+          "match": "sobering",
+          "example": "For those who bought fine wine, rare whisky or flawless diamonds as a store of wealth, 2026 has been a sobering year."
+        },
+        {
+          "word": "flawless",
+          "pos": "adj.",
+          "zh": "完美無瑕的",
+          "match": "flawless",
+          "example": "For those who bought fine wine, rare whisky or flawless diamonds as a store of wealth, 2026 has been a sobering year."
+        },
+        {
+          "word": "store of wealth",
+          "pos": "phr.",
+          "zh": "保值資產",
+          "match": "store of wealth",
+          "example": "For those who bought fine wine, rare whisky or flawless diamonds as a store of wealth, 2026 has been a sobering year."
+        },
+        {
+          "word": "retreat",
+          "pos": "n.",
+          "zh": "退場；撤退",
+          "match": "retreat",
+          "example": "Whisky, classic cars and contemporary art have also struggled amid higher interest rates and a retreat of Chinese buyers, according to CNBC."
+        },
+        {
+          "word": "headline-grabbing",
+          "pos": "adj.",
+          "zh": "吸引眼球的",
+          "match": "Headline-grabbing",
+          "example": "Headline-grabbing auctions have masked the weakness."
+        },
+        {
+          "word": "mask",
+          "pos": "v.",
+          "zh": "掩蓋",
+          "match": "masked",
+          "example": "Headline-grabbing auctions have masked the weakness."
+        },
+        {
+          "word": "candid",
+          "pos": "adj.",
+          "zh": "坦率的",
+          "match": "candid",
+          "example": "An academic study published in April offers a candid explanation of why collectors accept such results."
+        },
+        {
+          "word": "lag",
+          "pos": "v.",
+          "zh": "落後",
+          "match": "lagged",
+          "example": "Analyzing up to 110 years of price data, the authors compared 30 collectible indexes with portfolios of stocks and bonds matched for broad market risk, and the collectibles lagged in 24 cases."
+        },
+        {
+          "word": "attribute",
+          "pos": "v.",
+          "zh": "把…歸因於",
+          "match": "attribute",
+          "example": "They attribute the shortfall to what they call an \"emotional yield\": the sheer pleasure of owning a beautiful object."
+        },
+        {
+          "word": "outperform",
+          "pos": "v.",
+          "zh": "表現優於",
+          "match": "outperform",
+          "example": "Blue-chip paintings and classic cars did outperform, partly because of unexpected surges in popularity."
+        },
+        {
+          "word": "monetize",
+          "pos": "v.",
+          "zh": "變現；貨幣化",
+          "match": "monetize",
+          "example": "The authors suggest that such platforms try to monetize the emotional yield, for instance through corporate leasing or museum rentals."
+        },
+        {
+          "word": "blunt",
+          "pos": "adj.",
+          "zh": "直白的",
+          "match": "blunt",
+          "example": "For anyone hoping to maximize returns, the lesson is blunt: buy art because you love it, not because you expect it to beat the stock market."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx4tkmzh9z4x",
+          "word": "surrender",
+          "match": "surrendered",
+          "zh": "回吐",
+          "kind": "review"
+        },
+        {
+          "id": "mx4t34sr20dc",
+          "word": "sheer",
+          "match": "sheer",
+          "zh": "純粹的；絕對的",
+          "kind": "review"
+        },
+        {
+          "id": "mx4t956cu7mm",
+          "word": "maximize",
+          "match": "maximize",
+          "zh": "使最大化",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx44d4vte4lp",
+      "word": "advocate",
+      "pos": "n.",
+      "zh": "倡導者；擁護者",
+      "match": "advocates",
+      "example": "Consumer advocates welcomed the new rule on hidden fees.",
+      "example_zh": "消費者權益倡導者歡迎這項關於隱藏費用的新規定。",
+      "context": "Consumer advocates often caution that the habit can make it easy to lose track of how much money you owe.",
+      "source": "2026-12-01#1"
+    },
+    {
+      "id": "mx45gg3vrt3d",
+      "word": "bury",
+      "pos": "v.",
+      "zh": "掩埋；埋葬",
+      "match": "buried",
+      "example": "Heavy snow buried several cars along the mountain road.",
+      "example_zh": "大雪把山路沿線的幾輛車子掩埋了。",
+      "context": "The workers were buried in different places, so rescuers had to find them one by one.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45i968z4m1",
+      "word": "rescuer",
+      "pos": "n.",
+      "zh": "救援人員；救難人員",
+      "match": "Rescuers",
+      "example": "Rescuers worked through the night to reach the trapped miners.",
+      "example_zh": "救援人員徹夜工作，設法接觸被困的礦工。",
+      "context": "The workers were buried in different places, so rescuers had to find them one by one.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45j4b23i5y",
+      "word": "task force",
+      "pos": "phr.",
+      "zh": "專案小組；特遣部隊",
+      "match": "task force",
+      "example": "The ministry formed a task force to investigate the data leak.",
+      "example_zh": "部會成立了專案小組來調查這起資料外洩事件。",
+      "context": "The city will set up a task force and ask a professional association to examine the cause of the accident and decide who is responsible.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mnm8txr4",
+      "word": "prosecutor",
+      "pos": "n.",
+      "zh": "檢察官",
+      "match": "prosecutor",
+      "example": "The prosecutor said the company had misled investors.",
+      "example_zh": "檢察官表示，該公司誤導了投資人。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45mpj4lumi",
+      "word": "suspicion",
+      "pos": "n.",
+      "zh": "嫌疑；懷疑",
+      "match": "suspicion",
+      "example": "The regulator opened an inquiry on suspicion of price fixing.",
+      "example_zh": "主管機關因涉嫌操縱價格而展開調查。",
+      "context": "The case will also be sent to prosecutors on suspicion of negligent homicide.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx45n0kexn5e",
+      "word": "occupational",
+      "pos": "adj.",
+      "zh": "職業的；職業上的",
+      "match": "Occupational",
+      "example": "Hearing loss is a common occupational hazard in factories.",
+      "example_zh": "聽力受損是工廠中常見的職業危害。",
+      "context": "The operator could be fined up to NT$3 million, or about US$91,000, under the Occupational Safety and Health Act.",
+      "source": "2026-12-01#2"
+    },
+    {
+      "id": "mx4ndyx4iea7",
+      "word": "institute",
+      "pos": "n.",
+      "zh": "研究機構；學會",
+      "match": "institute",
+      "example": "A research institute in Taipei published the survey results.",
+      "example_zh": "台北的一家研究機構發布了這項調查結果。",
+      "context": "According to data from the Institute for Progress cited by the bank Natixis, more than one-fifth of the country's AI computing capacity in 2026 came from overseas, and that share could have approached one-third had Washington not tightened its restrictions.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tabgl7l56",
+      "word": "integration",
+      "pos": "n.",
+      "zh": "整合；融合",
+      "match": "integration",
+      "example": "The merger depends on the smooth integration of the two sales teams.",
+      "example_zh": "這項合併取決於兩個業務團隊能否順利整合。",
+      "context": "Goldman Sachs expects a shift away from maximizing the scale of pre-training toward efficiency, the pooling of resources and tighter integration of the domestic technology stack.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tq04phdel",
+      "word": "adequately",
+      "pos": "adv.",
+      "zh": "充分地；適當地",
+      "match": "adequately",
+      "example": "Many small firms are not adequately prepared for a cyberattack.",
+      "example_zh": "許多小型企業並未為網路攻擊做好充分準備。",
+      "context": "The U.S. Trade Representative plans to raise tariffs on a group of countries including China, starting at a proposed 20% and potentially rising to 40% if China is found not to have adequately addressed American forced-labor concerns.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mx4tr2gqhamk",
+      "word": "multilateral",
+      "pos": "adj.",
+      "zh": "多邊的；多國的",
+      "match": "multilateral",
+      "example": "The leaders called for multilateral action on climate change.",
+      "example_zh": "領袖們呼籲就氣候變遷採取多邊行動。",
+      "context": "On the diplomatic front, Premier Li Qiang is due to hold a \"1+10\" dialogue in Xiamen on December 2 with the heads of multilateral organizations, including the World Bank, the IMF and the WTO.",
+      "source": "2026-12-01#3"
+    },
+    {
+      "id": "mxe38mdfs5xt",
+      "word": "standalone",
+      "pos": "adj.",
+      "zh": "獨立的；單獨的",
+      "match": "standalone",
+      "example": "The company will sell the software as a standalone product.",
+      "example_zh": "該公司將把這套軟體當作獨立產品銷售。",
+      "context": "Tesla said it had terminated discussions, and SpaceX said it will now focus on its own standalone strategy.",
+      "source": "2026-12-08#1"
+    },
+    {
+      "id": "mxe5tksqhrp3",
+      "word": "transit",
+      "pos": "n.",
+      "zh": "凌日；通過",
+      "match": "transit",
+      "example": "Astronomers watched the planet's transit across the face of its star.",
+      "example_zh": "天文學家觀測了這顆行星橫越其恆星表面的凌日現象。",
+      "context": "Scientists call each crossing a transit, and transits are one of the best tools for measuring a planet's size and studying its atmosphere.",
+      "source": "2026-12-08#2"
+    },
+    {
+      "id": "mxex0g6icr3b",
+      "word": "labour",
+      "pos": "n.",
+      "zh": "勞資；勞工",
+      "match": "labour",
+      "example": "The labour dispute delayed the launch of the new service.",
+      "example_zh": "勞資糾紛延後了新服務的推出。",
+      "context": "A long-simmering labour dispute at EVA Air has spilled into the open, with the pilots' union calling on the government to take a harder line.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex2vmelx9e",
+      "word": "expatriate",
+      "pos": "adj.",
+      "zh": "外派的；僑居海外的",
+      "match": "expatriate",
+      "example": "The firm pays expatriate staff a housing allowance.",
+      "example_zh": "這家公司為外派員工提供住房津貼。",
+      "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex31gp7cdk",
+      "word": "lapse",
+      "pos": "n.",
+      "zh": "疏失；失職",
+      "match": "lapse",
+      "example": "A lapse in security allowed the hackers to enter the network.",
+      "example_zh": "一次安全上的疏失讓駭客得以進入網路。",
+      "context": "The union contends that the airline has breached labour law by disregarding the first three-plus years of employment of some expatriate aviators, a lapse that could erode their retirement benefits, paid leave and prospects for promotion.",
+      "source": "2026-12-08#3"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "跨年夜計畫",
+      "scenario_zh": "今天是12月31日，朋友傳訊息問你今晚打算怎麼跨年。",
+      "role": "Friend",
+      "opener": "Tomorrow is a new year! What are you doing tonight to celebrate?",
+      "hints": [
+        "I'm planning to ...",
+        "I might go to ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "在飯店辦理入住",
+      "scenario_zh": "你抵達飯店櫃檯，想辦理入住，並詢問早餐時間。",
+      "role": "Hotel receptionist",
+      "opener": "Good evening, welcome to our hotel. Do you have a reservation with us?",
+      "hints": [
+        "Yes, I booked a room under ...",
+        "I'd like to ask about ...",
+        "What time is ...?"
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "你的隱私與App",
+      "scenario_zh": "同事看到Anthropic測試的新聞，想知道你對App蒐集個人資料的看法。",
+      "role": "Coworker",
+      "opener": "Did you see the news about the Claude Desktop test? How do you feel about apps collecting data from your device?",
+      "hints": [
+        "I think companies should ...",
+        "I would be worried if ...",
+        "Personally, I always ..."
+      ],
+      "article": 2
+    }
+  ]
+}
