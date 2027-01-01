@@ -1,0 +1,628 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Sports",
+      "topic": "liverpool-villa-5-2-comeback-mings-red-card",
+      "story_date": "2026-12-30",
+      "title": "Liverpool Storm Back From Two Goals Down to Beat Villa 5-2",
+      "title_zh": "利物浦先落後兩球 逆轉5比2擊敗維拉",
+      "paragraphs": [
+        "Liverpool pulled off one of the most remarkable comebacks in Premier League history on Wednesday night. They were losing 2-0 at Aston Villa, but they won the match 5-2. According to the data company Opta, no team had ever won an away league game by three goals or more after falling two goals behind. Supporters will remember this match for a long time.",
+        "The turning point came just before half-time. The referee, Andy Madley, initially showed Villa defender Tyrone Mings a yellow card for a high and late tackle on Alexis Mac Allister. The decision was then changed to a red card in the 40th minute. Playing with ten men, Villa suddenly looked far weaker.",
+        "Liverpool stepped up their game straight away. Midfielder Trey Nyoni scored his first Premier League goal for the club before the break. Substitutes Federico Chiesa and Lewis Koumas also scored, and the visitors finished the night with five goals. Such a turnaround is rare, because a team that leads by two goals usually controls the rest of the match.",
+        "The result ended Villa's run of 13 consecutive league matches without defeat. Liverpool moved up to fourth place in the table, while Villa dropped to eighth. The win was more than a record, because it also helped Liverpool secure three valuable points.",
+        "Villa have appealed against the red card, and they are trying to avoid a three-match ban for Mings. Some people called the decision highly questionable. However, manager Unai Emery admitted that his player probably deserved to be sent off."
+      ],
+      "paragraphs_zh": [
+        "利物浦在週三晚上締造了英超史上最驚人的逆轉勝之一。他們在阿斯頓維拉作客時一度以0比2落後，最後卻以5比2贏球。根據數據公司Opta的資料，從來沒有球隊在落後兩球之後，還能在客場以三球或更多的差距贏下聯賽。球迷將長久記得這場比賽。",
+        "轉折點出現在上半場結束前不久。裁判安迪·馬德利起初因為對亞歷克西斯·麥卡利斯特的高位且過晚的鏟球，向維拉後衛泰隆·明斯出示黃牌。這項判決隨後改為紅牌，時間是第40分鐘。少了一人的維拉，頓時顯得弱了許多。",
+        "利物浦隨即加強攻勢。中場球員特雷·尼奧尼在中場休息前打進他為球隊效力以來的英超首球。替補球員費德里科·基耶薩和路易斯·庫馬斯也先後進球，客隊當晚總共進了五球。這樣的大逆轉相當罕見，因為領先兩球的球隊通常能掌控剩下的比賽。",
+        "這場比賽終結了維拉連續13場聯賽不敗的紀錄。利物浦升上積分榜第四，維拉則跌至第八。這場勝利不只是一項紀錄，也幫助利物浦拿下了三分寶貴的積分。",
+        "維拉已就這張紅牌提出申訴，並試圖讓明斯避免遭到三場禁賽。有些人認為這項判決相當有爭議。不過，總教練烏奈·埃梅里承認，他的球員可能確實該被罰下場。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879194"
+        },
+        {
+          "name": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/how-liverpool-history-aston-villa-trey-nyoni-lewis-koumas-goals_sto23368625/story.shtml"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/aston-villa-appeal-tyrone-mings-193357056.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "remarkable",
+          "pos": "adj.",
+          "zh": "非凡的；驚人的",
+          "match": "remarkable",
+          "example": "Liverpool pulled off one of the most remarkable comebacks in Premier League history on Wednesday night."
+        },
+        {
+          "word": "comeback",
+          "pos": "n.",
+          "zh": "逆轉勝；捲土重來",
+          "match": "comebacks",
+          "example": "Liverpool pulled off one of the most remarkable comebacks in Premier League history on Wednesday night."
+        },
+        {
+          "word": "turning point",
+          "pos": "phr.",
+          "zh": "轉折點",
+          "match": "turning point",
+          "example": "The turning point came just before half-time."
+        },
+        {
+          "word": "initially",
+          "pos": "adv.",
+          "zh": "起初；最初",
+          "match": "initially",
+          "example": "The referee, Andy Madley, initially showed Villa defender Tyrone Mings a yellow card for a high and late tackle on Alexis Mac Allister."
+        },
+        {
+          "word": "tackle",
+          "pos": "n.",
+          "zh": "鏟球；搶斷",
+          "match": "tackle",
+          "example": "The referee, Andy Madley, initially showed Villa defender Tyrone Mings a yellow card for a high and late tackle on Alexis Mac Allister."
+        },
+        {
+          "word": "substitute",
+          "pos": "n.",
+          "zh": "替補球員",
+          "match": "Substitutes",
+          "example": "Substitutes Federico Chiesa and Lewis Koumas also scored, and the visitors finished the night with five goals."
+        },
+        {
+          "word": "turnaround",
+          "pos": "n.",
+          "zh": "大逆轉；轉變",
+          "match": "turnaround",
+          "example": "Such a turnaround is rare, because a team that leads by two goals usually controls the rest of the match."
+        },
+        {
+          "word": "defeat",
+          "pos": "n.",
+          "zh": "敗北；失利",
+          "match": "defeat",
+          "example": "The result ended Villa's run of 13 consecutive league matches without defeat."
+        },
+        {
+          "word": "appeal",
+          "pos": "v.",
+          "zh": "上訴；申訴",
+          "match": "appealed",
+          "example": "Villa have appealed against the red card, and they are trying to avoid a three-match ban for Mings."
+        },
+        {
+          "word": "questionable",
+          "pos": "adj.",
+          "zh": "有疑問的；有爭議的",
+          "match": "questionable",
+          "example": "Some people called the decision highly questionable."
+        },
+        {
+          "word": "deserve",
+          "pos": "v.",
+          "zh": "應得；理應",
+          "match": "deserved",
+          "example": "However, manager Unai Emery admitted that his player probably deserved to be sent off."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxj4n89p85o2",
+          "word": "consecutive",
+          "match": "consecutive",
+          "zh": "連續的；接連的",
+          "kind": "review"
+        },
+        {
+          "id": "mxj4qn26kz8v",
+          "word": "secure",
+          "match": "secure",
+          "zh": "確保；取得",
+          "kind": "review"
+        },
+        {
+          "id": "mx8n0suibzi6",
+          "word": "step up",
+          "match": "stepped up",
+          "zh": "加強；加劇",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Environment",
+      "topic": "taiwan-third-warmest-year-2026-cwa-el-nino",
+      "story_date": "2026-12-31",
+      "title": "Taiwan Records Its Third-Warmest Year as a Strong El Niño Lingers",
+      "title_zh": "強聖嬰持續 台灣2026年成史上第三暖年",
+      "paragraphs": [
+        "Taiwan has just lived through its third-warmest year since records began in 1897. The Central Weather Administration (CWA) announced the finding at its year-end press conference. Six weather stations that are more than a century old recorded an average temperature of 24.9 degrees Celsius as of December 29, which is 1.59 degrees above the historical average. Only 2020 and 2024 were warmer.",
+        "Huang Chun-hsi, director of the CWA's Weather Forecast Center, attributed the warmth to a strong El Niño. Most stations ranked among their ten warmest years, with Alishan and Dawu as exceptions. Taiwan had no extreme heat in summer, but the warmth stayed stubbornly high late in the year, and some areas even reached 30 degrees in December. Globally, the average from January to November was 1.23 degrees above the 20th-century average, the second-highest level since 1850.",
+        "Rainfall was close to normal overall, at about 97 percent of the long-term average, but its timing was unusual. The year had 119.9 rainy days, the fifth-fewest since 1951. Early in the year only 57.3 millimeters of rain fell, just 27 percent of the usual amount, before heavy rain arrived in June and August. The year also brought 10 typhoons, the second-highest number in almost 30 years, and the storms tended to form farther east than usual.",
+        "Looking ahead, Huang said the El Niño is expected to last through spring 2027 and then return to normal during the plum rain season and summer. A shift toward La Niña later is possible, and he warned that “uncertainty remains high.” For the first quarter of 2027, temperatures are expected to be normal or above normal. Many scientists describe long-term warming as a climate crisis, which is why year-end figures like these are watched closely.",
+        "In a separate finding, the CWA counted 333 felt earthquakes this year. That was half of last year's total and the fewest in a decade. Two of the quakes had a magnitude of 6 or higher."
+      ],
+      "paragraphs_zh": [
+        "台灣剛經歷了自1897年有紀錄以來第三暖的一年。中央氣象署在年終記者會上公布了這項發現。六個設站超過百年的氣象站，截至12月29日的平均氣溫為攝氏24.9度，比歷史平均高出1.59度。只有2020年和2024年比今年更暖。",
+        "氣象署預報中心主任黃椿喜將這波暖熱歸因於強聖嬰現象。多數測站的氣溫排名落在有紀錄以來最暖的前十名之內，阿里山和大武則是例外。台灣夏季沒有出現極端高溫，但年底的暖意仍持續居高不下，部分地區甚至在12月就達到30度。全球方面，1月至11月的平均氣溫比20世紀平均高出1.23度，為1850年以來第二高。",
+        "整體而言，降雨量接近正常，約為長期平均的97%，但降雨的時間分布不尋常。今年的降雨日數為119.9天，是1951年以來第五少。年初僅下了57.3毫米的雨，只有平常水量的27%，之後在6月和8月才出現豪雨。今年也有10個颱風生成，是近30年來第二多，而且這些風暴形成的位置往往比平常更偏東。",
+        "展望未來，黃椿喜表示，聖嬰現象預計持續到2027年春季，接著在梅雨季和夏季回到正常狀態。之後有可能轉向反聖嬰現象，他並警告「不確定性仍然很高」。2027年第一季，氣溫預期為正常至偏高。許多科學家將長期暖化視為一場氣候危機，這也是為什麼大家都密切關注這類年終數據。",
+        "另外，氣象署統計今年共有333次有感地震，只有去年總數的一半，也是十年來最少。其中兩次地震規模達6或以上。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202612310015"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "finding",
+          "pos": "n.",
+          "zh": "研究結果；發現",
+          "match": "finding",
+          "example": "The Central Weather Administration (CWA) announced the finding at its year-end press conference."
+        },
+        {
+          "word": "historical",
+          "pos": "adj.",
+          "zh": "歷史的；過去的",
+          "match": "historical",
+          "example": "Six weather stations that are more than a century old recorded an average temperature of 24.9 degrees Celsius as of December 29, which is 1.59 degrees above the historical average."
+        },
+        {
+          "word": "attribute",
+          "pos": "v.",
+          "zh": "把…歸因於",
+          "match": "attributed",
+          "example": "Huang Chun-hsi, director of the CWA's Weather Forecast Center, attributed the warmth to a strong El Niño."
+        },
+        {
+          "word": "exception",
+          "pos": "n.",
+          "zh": "例外",
+          "match": "exceptions",
+          "example": "Most stations ranked among their ten warmest years, with Alishan and Dawu as exceptions."
+        },
+        {
+          "word": "extreme",
+          "pos": "adj.",
+          "zh": "極端的",
+          "match": "extreme",
+          "example": "Taiwan had no extreme heat in summer, but the warmth stayed stubbornly high late in the year, and some areas even reached 30 degrees in December."
+        },
+        {
+          "word": "overall",
+          "pos": "adv.",
+          "zh": "整體而言",
+          "match": "overall",
+          "example": "Rainfall was close to normal overall, at about 97 percent of the long-term average, but its timing was unusual."
+        },
+        {
+          "word": "unusual",
+          "pos": "adj.",
+          "zh": "不尋常的",
+          "match": "unusual",
+          "example": "Rainfall was close to normal overall, at about 97 percent of the long-term average, but its timing was unusual."
+        },
+        {
+          "word": "uncertainty",
+          "pos": "n.",
+          "zh": "不確定性",
+          "match": "uncertainty",
+          "example": "A shift toward La Niña later is possible, and he warned that “uncertainty remains high.”"
+        },
+        {
+          "word": "long-term",
+          "pos": "adj.",
+          "zh": "長期的",
+          "match": "long-term",
+          "example": "Many scientists describe long-term warming as a climate crisis, which is why year-end figures like these are watched closely."
+        },
+        {
+          "word": "magnitude",
+          "pos": "n.",
+          "zh": "（地震）規模；量級",
+          "match": "magnitude",
+          "example": "Two of the quakes had a magnitude of 6 or higher."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx97hp482jfv",
+          "word": "crisis",
+          "match": "crisis",
+          "zh": "危機；困境",
+          "kind": "review"
+        },
+        {
+          "id": "mxdj2ltjmte7",
+          "word": "stubbornly",
+          "match": "stubbornly",
+          "zh": "頑固地；執拗地",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "Business",
+      "topic": "bitcoin-2026-slump-2027-forecasts",
+      "story_date": "2026-12-30",
+      "title": "Bitcoin Ends a Bruising Year as Analysts Rethink Their 2027 Forecasts",
+      "title_zh": "比特幣結束慘澹一年 分析師重新評估2027年預測",
+      "paragraphs": [
+        "Bitcoin closes 2026 as a chastening reminder that even the most confident forecasters can be badly wrong. The cryptocurrency began the year at about $87,562 and was trading at $48,799 on December 30, a fall of roughly 44 percent. In CNBC's roundup of predictions for 2026, nearly all commentators had expected fresh all-time highs; none materialised.",
+        "Several headwinds conspired against the asset. CNBC cited a theft of more than $6 billion from the exchange Binance, rising interest rates, a migration of investor money towards artificial-intelligence stocks, and anxiety that advances in quantum computing could one day undermine bitcoin's cryptography. Sid Powell, chief executive of Maple Finance, whose call for 2026 was $175,000, candidly conceded: “I was wrong, by a lot.” He blamed the Iran war, higher rates and a stalled crypto bill, the Clarity Act.",
+        "This year's forecasts for 2027 are broadly consistent in tone: chastened, and far more modest than last year's. Powell expects a peak of about $150,000 before the price settles near $120,000. Neil Steinhardt of Nexo predicts a range of $70,000 to $95,000, describing 2027 as “a base-building year rather than a sprint” instead of an immediate recovery. James Butterfill of CoinShares foresees $60,000 to $90,000, arguing that restrictive monetary policy will cap the upside until inflation subsides.",
+        "The bleakest view belongs to Carol Alexander, a professor of finance at the University of Sussex, who sees a range of $25,000 to $75,000. She argues that bitcoin “generates no income”, a serious drawback when interest rates are high, and says the Binance hack has “severely undermined” confidence in crypto. Standard Chartered's Geoff Kendrick, by contrast, has cut his target from $200,000 to $100,000, yet still anticipates “structural inflows from institutions over time.”",
+        "For ordinary investors the lesson is a familiar one. Price targets are educated guesses, and the analysts themselves admit how often they miss."
+      ],
+      "paragraphs_zh": [
+        "比特幣為2026年畫下句點，這是一記令人警醒的提醒：即使是最有自信的預測者，也可能錯得離譜。這種加密貨幣年初約為87,562美元，12月30日的交易價為48,799美元，跌幅約44%。在CNBC對2026年預測的彙整中，幾乎所有評論者都預期會創下新的歷史高點，結果一個也沒有實現。",
+        "多項逆風共同對這項資產不利。CNBC列舉了幣安交易所遭竊逾60億美元、利率上升、投資人資金轉向人工智慧股票，以及對量子運算進步可能有朝一日動搖比特幣密碼學基礎的憂慮。Maple Finance執行長席德·鮑威爾當初預測2026年為17.5萬美元，他坦率地承認：「我錯了，而且錯得很離譜。」他將原因歸咎於伊朗戰爭、利率走高，以及停滯不前的加密貨幣法案《Clarity法案》。",
+        "今年對2027年的預測，在基調上大致相符：態度趨於謹慎，而且比去年保守許多。鮑威爾預期價格將攀上約15萬美元的高點，之後回落至約12萬美元左右。Nexo的尼爾·史坦哈特預測區間為7萬至9.5萬美元，並形容2027年是「打底的一年，而不是衝刺的一年」，而非立即的復甦。CoinShares的詹姆斯·巴特菲爾德預期為6萬至9萬美元，他認為緊縮的貨幣政策將壓抑上漲空間，直到通膨降溫為止。",
+        "最悲觀的看法來自英國薩塞克斯大學的金融學教授卡蘿·亞歷山大，她預測區間為2.5萬至7.5萬美元。她主張，比特幣「不會產生收益」，在高利率環境下是個嚴重缺點，並表示幣安遭駭「嚴重損害」了市場對加密貨幣的信心。相較之下，渣打銀行的傑夫·肯德里克雖然已將目標價從20萬美元下調至10萬美元，仍預期「隨著時間推移，機構將帶來結構性資金流入」。",
+        "對一般投資人而言，這個教訓並不陌生。目標價只是有根據的猜測，而分析師自己也承認，他們常常猜錯。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "chastening",
+          "pos": "adj.",
+          "zh": "令人警醒的；使人收斂的",
+          "match": "chastening",
+          "example": "Bitcoin closes 2026 as a chastening reminder that even the most confident forecasters can be badly wrong."
+        },
+        {
+          "word": "materialise",
+          "pos": "v.",
+          "zh": "實現；成為現實",
+          "match": "materialised",
+          "example": "In CNBC's roundup of predictions for 2026, nearly all commentators had expected fresh all-time highs; none materialised."
+        },
+        {
+          "word": "headwind",
+          "pos": "n.",
+          "zh": "逆風；不利因素",
+          "match": "headwinds",
+          "example": "Several headwinds conspired against the asset."
+        },
+        {
+          "word": "undermine",
+          "pos": "v.",
+          "zh": "動搖；削弱",
+          "match": "undermine",
+          "example": "CNBC cited a theft of more than $6 billion from the exchange Binance, rising interest rates, a migration of investor money towards artificial-intelligence stocks, and anxiety that advances in quantum computing could one day undermine bitcoin's cryptography."
+        },
+        {
+          "word": "candidly",
+          "pos": "adv.",
+          "zh": "坦率地",
+          "match": "candidly",
+          "example": "Sid Powell, chief executive of Maple Finance, whose call for 2026 was $175,000, candidly conceded: “I was wrong, by a lot.”"
+        },
+        {
+          "word": "concede",
+          "pos": "v.",
+          "zh": "承認；讓步",
+          "match": "conceded",
+          "example": "Sid Powell, chief executive of Maple Finance, whose call for 2026 was $175,000, candidly conceded: “I was wrong, by a lot.”"
+        },
+        {
+          "word": "chastened",
+          "pos": "adj.",
+          "zh": "受教而收斂的；謙遜的",
+          "match": "chastened",
+          "example": "This year's forecasts for 2027 are broadly consistent in tone: chastened, and far more modest than last year's."
+        },
+        {
+          "word": "restrictive",
+          "pos": "adj.",
+          "zh": "限制性的；緊縮的",
+          "match": "restrictive",
+          "example": "James Butterfill of CoinShares foresees $60,000 to $90,000, arguing that restrictive monetary policy will cap the upside until inflation subsides."
+        },
+        {
+          "word": "upside",
+          "pos": "n.",
+          "zh": "上漲空間；有利面",
+          "match": "upside",
+          "example": "James Butterfill of CoinShares foresees $60,000 to $90,000, arguing that restrictive monetary policy will cap the upside until inflation subsides."
+        },
+        {
+          "word": "bleak",
+          "pos": "adj.",
+          "zh": "悲觀的；黯淡的",
+          "match": "bleakest",
+          "example": "The bleakest view belongs to Carol Alexander, a professor of finance at the University of Sussex, who sees a range of $25,000 to $75,000."
+        },
+        {
+          "word": "drawback",
+          "pos": "n.",
+          "zh": "缺點；不利條件",
+          "match": "drawback",
+          "example": "She argues that bitcoin “generates no income”, a serious drawback when interest rates are high, and says the Binance hack has “severely undermined” confidence in crypto."
+        },
+        {
+          "word": "structural",
+          "pos": "adj.",
+          "zh": "結構性的",
+          "match": "structural",
+          "example": "Standard Chartered's Geoff Kendrick, by contrast, has cut his target from $200,000 to $100,000, yet still anticipates “structural inflows from institutions over time.”"
+        }
+      ],
+      "review": [
+        {
+          "id": "mxex6i23s5py",
+          "word": "broadly consistent",
+          "match": "broadly consistent",
+          "zh": "大致相符；大體一致",
+          "kind": "review"
+        },
+        {
+          "id": "mxoy6cpoom25",
+          "word": "immediate",
+          "match": "immediate",
+          "zh": "立即的；即時的",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mxex4yd4l81h",
+      "word": "retaliation",
+      "pos": "n.",
+      "zh": "報復；報復行為",
+      "match": "retaliation",
+      "example": "Workers said they were afraid to complain for fear of retaliation by their employer.",
+      "example_zh": "員工表示，他們擔心遭到雇主報復而不敢抱怨。",
+      "context": "Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex5te4zn6c",
+      "word": "refusal",
+      "pos": "n.",
+      "zh": "拒絕",
+      "match": "refusal",
+      "example": "The company's refusal to renew the contract surprised its partners.",
+      "example_zh": "公司拒絕續約，讓合作夥伴感到意外。",
+      "context": "Only about 20 foreign pilots belong to the union, and a board member, Anny Lee, said many are reluctant to speak out for fear of retaliation, including a refusal to renew their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex6di0wnge",
+      "word": "dispatch",
+      "pos": "n.",
+      "zh": "勞務派遣",
+      "match": "dispatch",
+      "example": "The court ruled that the arrangement was direct employment rather than dispatch work.",
+      "example_zh": "法院裁定，這項安排屬於直接僱用，而非勞務派遣。",
+      "context": "The matter went to mediation in Taoyuan, where, according to the union, all three mediators concluded that the arrangement appeared to amount to direct employment rather than dispatch work.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex7ofjwgx7",
+      "word": "enroll",
+      "pos": "v.",
+      "zh": "登記加保",
+      "match": "enrolled",
+      "example": "The firm enrolled all its staff in the national health insurance program.",
+      "example_zh": "公司為全體員工辦理了全民健保加保。",
+      "context": "The ministry's own findings were broadly consistent with the pilots' account: it noted that EVA had enrolled all nine pilots in the mediation case in labour insurance from their claimed start dates and had been named as their employer on their permits.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mxex8edwdw8i",
+      "word": "seniority",
+      "pos": "n.",
+      "zh": "年資；資歷",
+      "match": "seniority",
+      "example": "Promotions at the factory depend partly on seniority.",
+      "example_zh": "這家工廠的升遷有部分取決於年資。",
+      "context": "The nub of the disagreement is whether stints served through overseas agencies should count towards seniority.",
+      "source": "2026-12-08#3"
+    },
+    {
+      "id": "mwu9soj0kft9",
+      "word": "hostilities",
+      "pos": "n.",
+      "zh": "敵對行動；衝突",
+      "match": "hostilities",
+      "example": "Oil prices jumped as hostilities in the region intensified.",
+      "example_zh": "隨著該地區的敵對行動升級，油價跳升。",
+      "context": "Yemen's Houthi movement, which is aligned with Iran, said on Sunday that it had attacked an oil refinery in Saudi Arabia, adding to a weekend of rising hostilities in the Gulf region.",
+      "source": "2026-11-24#1"
+    },
+    {
+      "id": "mx21gyr6m8mg",
+      "word": "retreat",
+      "pos": "v.",
+      "zh": "後退；退縮",
+      "match": "retreated",
+      "example": "Glaciers in the region have retreated sharply over the past decade.",
+      "example_zh": "過去十年，該地區的冰川大幅後退。",
+      "context": "As the ice retreats, it exposes dead plants that were once buried beneath it.",
+      "source": "2026-11-29#3"
+    },
+    {
+      "id": "mx8mvargr9h5",
+      "word": "blockade",
+      "pos": "n.",
+      "zh": "封鎖",
+      "match": "blockade",
+      "example": "The naval blockade cut off supplies to the port.",
+      "example_zh": "海上封鎖切斷了該港口的補給。",
+      "context": "The amendment would treat the enforcement of the American naval blockade of Iranian ports as a use of force.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mxfiqfx0pz6y",
+      "word": "federal",
+      "pos": "adj.",
+      "zh": "聯邦的",
+      "match": "Federal",
+      "example": "Federal agencies may close if lawmakers fail to pass a budget.",
+      "example_zh": "若議員無法通過預算，聯邦機構可能關門。",
+      "context": "Lawmakers are racing to avoid a partial shutdown of federal agencies before the year-end holidays.",
+      "source": "2026-12-09#1"
+    },
+    {
+      "id": "mxfiyz62jk3t",
+      "word": "offensive",
+      "pos": "adj.",
+      "zh": "進攻的；攻擊性的",
+      "match": "offensive",
+      "example": "The army launched an offensive operation at dawn.",
+      "example_zh": "軍隊在黎明發動了攻勢行動。",
+      "context": "Republicans and Democrats clash over it: Republicans want to replenish depleted munitions, while Democrats want to bar funding for offensive operations without approval from Congress.",
+      "source": "2026-12-09#1"
+    },
+    {
+      "id": "mxj4mimla5cq",
+      "word": "set up",
+      "pos": "phr.",
+      "zh": "助攻",
+      "match": "set up",
+      "example": "Her pass set up the winning goal in the final minute.",
+      "example_zh": "她的傳球在最後一分鐘助攻了致勝球。",
+      "context": "Mbappé has now scored or set up a goal in 12 Champions League games in a row, which is more than any player has managed before.",
+      "source": "2026-12-11#2"
+    },
+    {
+      "id": "mxoxx1nhkyt4",
+      "word": "library",
+      "pos": "n.",
+      "zh": "圖書館",
+      "match": "library",
+      "example": "The city opened a new library near the train station.",
+      "example_zh": "市政府在火車站附近開設了一座新圖書館。",
+      "context": "Other ideas include joining morning reading sessions at school and visiting libraries and bookstores together.",
+      "source": "2026-12-15#1"
+    },
+    {
+      "id": "mx5jmyo3j9n5",
+      "word": "brutal",
+      "pos": "adj.",
+      "zh": "殘酷的；嚴酷的",
+      "match": "brutal",
+      "example": "The region suffered a brutal winter this year.",
+      "example_zh": "該地區今年經歷了嚴酷的寒冬。",
+      "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jn49oirmo",
+      "word": "aggression",
+      "pos": "n.",
+      "zh": "侵略",
+      "match": "aggression",
+      "example": "The government condemned the act of aggression.",
+      "example_zh": "政府譴責這項侵略行為。",
+      "context": "A Houthi military spokesperson, Yahya Saree, said it was revenge for what he called \"brutal Saudi aggression\" against gas stations and civilian buildings in Yemen.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jrtiim8vm",
+      "word": "pull in",
+      "pos": "phr.",
+      "zh": "被捲入",
+      "match": "pulled in",
+      "example": "Several neighboring countries were pulled in as the dispute widened.",
+      "example_zh": "隨著爭端擴大，數個鄰國被捲入其中。",
+      "context": "It began in late February, when the United States and Israel attacked Iran, and Gulf countries have been pulled in since then.",
+      "source": "2026-12-02#1"
+    },
+    {
+      "id": "mx5jxq4tynx1",
+      "word": "doping",
+      "pos": "n.",
+      "zh": "禁藥使用",
+      "match": "doping",
+      "example": "The athlete was banned for two years after failing a doping test.",
+      "example_zh": "這名運動員因藥檢未過而被禁賽兩年。",
+      "context": "Taiwan's para table tennis player Tian Shiau-wen has lost two medals from this year's Asian Para Games after a doping case.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5jz7m0y5iq",
+      "word": "stimulant",
+      "pos": "n.",
+      "zh": "興奮劑",
+      "match": "stimulant",
+      "example": "The supplement contained a banned stimulant.",
+      "example_zh": "該補充品含有一種違禁興奮劑。",
+      "context": "According to the committee's finding, one tablet from a nutritional supplement that Tian took contained DMBA, a banned stimulant.",
+      "source": "2026-12-02#2"
+    },
+    {
+      "id": "mx5k0sdravz1",
+      "word": "provisional",
+      "pos": "adj.",
+      "zh": "暫時的",
+      "match": "provisional",
+      "example": "The player accepted a provisional suspension while the case was reviewed.",
+      "example_zh": "球員在案件審查期間接受了暫時停賽。",
+      "context": "She also agreed to a provisional suspension that started on November 20, and the committee's decision recognizes that period.",
+      "source": "2026-12-02#2"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "請同事幫忙",
+      "scenario_zh": "你正在準備一份下午要交的報告，但Excel表格出了問題。隔壁的同事走過來問你需不需要幫忙。",
+      "role": "Coworker",
+      "opener": "You look stressed. Is there anything I can help you with?",
+      "hints": [
+        "Could you take a look at ...",
+        "I'm having trouble with ...",
+        "I need to finish this by ..."
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "在機場辦理登機",
+      "scenario_zh": "你在機場櫃檯準備辦理登機手續，櫃檯人員正在確認你的座位和行李。",
+      "role": "Airline check-in agent",
+      "opener": "Good morning! May I see your passport, and would you prefer a window or an aisle seat?",
+      "hints": [
+        "I'd like a ...",
+        "Can I check in ...?",
+        "Is it possible to ...?"
+      ]
+    },
+    {
+      "kind": "article",
+      "title_zh": "你愛看哪種運動？",
+      "scenario_zh": "朋友剛看完利物浦逆轉勝的比賽，想聽聽你對運動賽事的看法與經驗。",
+      "role": "Friend",
+      "opener": "Did you hear about Liverpool's 5-2 comeback? Do you like watching sports, and what was the most exciting game you have ever seen?",
+      "hints": [
+        "I really enjoy ...",
+        "The most exciting game was ...",
+        "I think comebacks are ..."
+      ],
+      "article": 1
+    }
+  ]
+}
