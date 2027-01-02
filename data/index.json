@@ -1,5 +1,35 @@
 [
   {
+    "date": "2027-01-02",
+    "reviews": 26,
+    "articles": [
+      {
+        "n": 1,
+        "level": "600–800",
+        "category": "Health",
+        "topic": "uk-smokefree-generation-tobacco-ban-takes-effect",
+        "title": "UK Bans Tobacco Sales to Anyone Born in 2009 or Later",
+        "title_zh": "英國禁止向 2009 年後出生者販售菸草"
+      },
+      {
+        "n": 2,
+        "level": "600–800",
+        "category": "Taiwan",
+        "topic": "cwa-orange-cold-alert-continental-air-mass-snow",
+        "title": "Taiwan Shivers as a Strong Cold Air Mass Brings Alerts and Mountain Snow",
+        "title_zh": "強烈冷氣團來襲 台灣低溫特報、高山恐降雪"
+      },
+      {
+        "n": 3,
+        "level": "800+",
+        "category": "International",
+        "topic": "russia-ukraine-new-year-truce-violations-pow-swap",
+        "title": "New Year Truce Ends in Ukraine as Each Side Cries Foul",
+        "title_zh": "烏俄新年停火落幕 雙方互指違規"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "reviews": 25,
     "articles": [

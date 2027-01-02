@@ -1,0 +1,618 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "level": "600–800",
+      "category": "Health",
+      "topic": "uk-smokefree-generation-tobacco-ban-takes-effect",
+      "story_date": "2027-01-01",
+      "title": "UK Bans Tobacco Sales to Anyone Born in 2009 or Later",
+      "title_zh": "英國禁止向 2009 年後出生者販售菸草",
+      "paragraphs": [
+        "On 1 January 2027, a new law took effect in the United Kingdom that makes it illegal for shops to sell tobacco to anyone born on or after 1 January 2009. The measure is part of the Tobacco and Vapes Act, which received Royal Assent in April 2026. Supporters call it the start of a \"smokefree generation.\"",
+        "The rule works in an unusual way. Instead of raising the legal age for everyone, the law uses a fixed cut-off date, so the group of people who can never legally buy cigarettes grows a little every year. Adults who already smoke are not affected. The ban covers cigarettes, cigars, rolling tobacco, shisha and heated tobacco products, and it is also an offence for an adult to buy them on behalf of someone born after the cut-off date. Reusable vapes and nicotine pouches stay available to people over 18.",
+        "Enforcement will be in the hands of local Trading Standards officers, who can issue on-the-spot fines or bring prosecutions against shops that break the rules. Officials hope the risk of a penalty will deter retailers from selling to young people, and many shops have been bracing for the change since they were urged to prepare months ago. The main mechanism is simple: a shop assistant must ask for proof of age and refuse the sale if the customer was born too recently.",
+        "The UK is not the first country to try this idea. New Zealand passed a comparable law in 2022 but repealed it before it could work. Campaigners see the British version as a way to phase out smoking one generation at a time, and the group ASH says it will protect about four million young people from tobacco addiction within five years. The next step is a ban on advertising and sponsorship of vapes and nicotine products, due in June 2027."
+      ],
+      "paragraphs_zh": [
+        "2027 年 1 月 1 日，英國一項新法律生效，禁止商店將菸草販售給 2009 年 1 月 1 日（含）以後出生的任何人。這項措施屬於《菸草與電子菸法》的一部分，該法已於 2026 年 4 月獲得御准。支持者稱這是「無菸世代」的開端。",
+        "這項規定的運作方式很特別。法律並非提高所有人的法定年齡，而是採用固定的截止日期，因此永遠無法合法購買香菸的人口每年都會增加一些。已經吸菸的成年人不受影響。禁令涵蓋香菸、雪茄、自捲菸草、水菸和加熱菸草製品，成年人替截止日期之後出生的人代購這些產品同樣屬於違法。超過 18 歲的人仍可購買可重複使用的電子菸和尼古丁袋。",
+        "執法工作將由地方的貿易標準官員負責，他們可以當場開罰，或對違規店家提起訴訟。官員希望受罰的風險能嚇阻零售商向年輕人販售，許多店家自從數月前被敦促做好準備以來，一直在為這項改變作準備。主要的機制很簡單：店員必須要求出示年齡證明，若顧客出生時間太晚就必須拒絕販售。",
+        "英國並不是第一個嘗試這個構想的國家。紐西蘭在 2022 年通過了類似的法律，但在它實際運作之前就廢除了。倡議人士將英國版視為一代接一代逐步淘汰吸菸的方式，團體 ASH 表示，這項法律將在五年內保護約四百萬名年輕人免於菸癮。下一步是禁止電子菸與尼古丁產品的廣告和贊助，預計於 2027 年 6 月實施。"
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/22/new-uk-bill-bans-anyone-born-after-2008-from-buying-tobacco"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "take effect",
+          "pos": "phr.",
+          "zh": "生效",
+          "match": "took effect",
+          "example": "On 1 January 2027, a new law took effect in the United Kingdom that makes it illegal for shops to sell tobacco to anyone born on or after 1 January 2009."
+        },
+        {
+          "word": "cut-off",
+          "pos": "adj.",
+          "zh": "截止的",
+          "match": "cut-off",
+          "example": "Instead of raising the legal age for everyone, the law uses a fixed cut-off date, so the group of people who can never legally buy cigarettes grows a little every year."
+        },
+        {
+          "word": "offence",
+          "pos": "n.",
+          "zh": "違法行為；罪行",
+          "match": "offence",
+          "example": "The ban covers cigarettes, cigars, rolling tobacco, shisha and heated tobacco products, and it is also an offence for an adult to buy them on behalf of someone born after the cut-off date."
+        },
+        {
+          "word": "on behalf of",
+          "pos": "phr.",
+          "zh": "代表；替",
+          "match": "on behalf of",
+          "example": "The ban covers cigarettes, cigars, rolling tobacco, shisha and heated tobacco products, and it is also an offence for an adult to buy them on behalf of someone born after the cut-off date."
+        },
+        {
+          "word": "enforcement",
+          "pos": "n.",
+          "zh": "執法；強制執行",
+          "match": "Enforcement",
+          "example": "Enforcement will be in the hands of local Trading Standards officers, who can issue on-the-spot fines or bring prosecutions against shops that break the rules."
+        },
+        {
+          "word": "on-the-spot",
+          "pos": "adj.",
+          "zh": "當場的",
+          "match": "on-the-spot",
+          "example": "Enforcement will be in the hands of local Trading Standards officers, who can issue on-the-spot fines or bring prosecutions against shops that break the rules."
+        },
+        {
+          "word": "prosecution",
+          "pos": "n.",
+          "zh": "起訴；訴訟",
+          "match": "prosecutions",
+          "example": "Enforcement will be in the hands of local Trading Standards officers, who can issue on-the-spot fines or bring prosecutions against shops that break the rules."
+        },
+        {
+          "word": "retailer",
+          "pos": "n.",
+          "zh": "零售商",
+          "match": "retailers",
+          "example": "Officials hope the risk of a penalty will deter retailers from selling to young people, and many shops have been bracing for the change since they were urged to prepare months ago."
+        },
+        {
+          "word": "proof",
+          "pos": "n.",
+          "zh": "證明；證據",
+          "match": "proof",
+          "example": "The main mechanism is simple: a shop assistant must ask for proof of age and refuse the sale if the customer was born too recently."
+        },
+        {
+          "word": "repeal",
+          "pos": "v.",
+          "zh": "廢除",
+          "match": "repealed",
+          "example": "New Zealand passed a comparable law in 2022 but repealed it before it could work."
+        },
+        {
+          "word": "sponsorship",
+          "pos": "n.",
+          "zh": "贊助",
+          "match": "sponsorship",
+          "example": "The next step is a ban on advertising and sponsorship of vapes and nicotine products, due in June 2027."
+        }
+      ],
+      "review": [
+        {
+          "id": "mxao7e4oaa81",
+          "word": "mechanism",
+          "match": "mechanism",
+          "zh": "機制；手段",
+          "kind": "review"
+        },
+        {
+          "id": "mxfj1ndl23wp",
+          "word": "deter",
+          "match": "deter",
+          "zh": "嚇阻；阻止",
+          "kind": "review"
+        },
+        {
+          "id": "mx5kxx9bc2a8",
+          "word": "brace for",
+          "match": "bracing for",
+          "zh": "為…做準備",
+          "kind": "review"
+        },
+        {
+          "id": "mxao47p0g2pz",
+          "word": "comparable",
+          "match": "comparable",
+          "zh": "類似的；可相比的",
+          "kind": "review"
+        },
+        {
+          "id": "mwlxpy4iak9u",
+          "word": "phase out",
+          "match": "phase out",
+          "zh": "逐步淘汰",
+          "kind": "casual"
+        }
+      ]
+    },
+    {
+      "level": "600–800",
+      "category": "Taiwan",
+      "topic": "cwa-orange-cold-alert-continental-air-mass-snow",
+      "story_date": "2027-01-01",
+      "title": "Taiwan Shivers as a Strong Cold Air Mass Brings Alerts and Mountain Snow",
+      "title_zh": "強烈冷氣團來襲 台灣低溫特報、高山恐降雪",
+      "paragraphs": [
+        "Taiwan began 2027 with a cold snap. On Friday, 1 January, the Central Weather Administration (CWA) issued cold-weather alerts for several parts of the island and warned that temperatures could fall below 10°C over the next two days. Forecasters said the cold air mass had been upgraded to a strong continental cold air mass, which means it comes from the large landmass to the north.",
+        "The most serious warning was an orange alert for \"very cold conditions\" in New Taipei, Taipei, Taoyuan, Hsinchu County and Yilan County. In those areas, temperatures could drop below 6°C, or stay at or below 12°C for a full 24 hours. A yellow alert for \"cold conditions\" covered Keelung, Miaoli County and Kinmen County, where the temperature may dip under 10°C.",
+        "On Saturday, lows are forecast to hover between 11 and 14°C north of Tainan and in Yilan, although a few northern and northeastern areas could still fall below 10°C. Early on Sunday, radiative cooling, a process in which the ground loses heat quickly at night, could push temperatures under 10°C in parts of the north, centre and northeast. Scattered rain is expected in the north and east, on the Hengchun Peninsula and in the central mountains until Saturday daytime.",
+        "Snow may fall on mountains above 3,000 metres in central and northern Taiwan, as well as in the Yilan and Hualien area, on Saturday and Sunday. The cold spell will not last long, however. The air mass is expected to weaken on Monday, 4 January, when daytime highs should reach 20 to 24°C across the island, although the mornings will stay chilly. Until then, it is wise to wear warm layers, especially for older relatives and young children."
+      ],
+      "paragraphs_zh": [
+        "台灣以一波寒流揭開 2027 年的序幕。1 月 1 日星期五，中央氣象署針對全島數個地區發布低溫特報，並警告未來兩天氣溫可能降到 10°C 以下。預報人員表示，這股冷空氣已升級為強烈大陸冷氣團，意思是它來自北方的廣大陸地。",
+        "最嚴重的警示是針對新北、台北、桃園、新竹縣和宜蘭縣發布的「非常寒冷」橙色燈號。在這些地區，氣溫可能降到 6°C 以下，或連續 24 小時維持在 12°C 以下（含）。針對基隆、苗栗縣和金門縣發布的「寒冷」黃色燈號，氣溫可能降到 10°C 以下。",
+        "週六，台南以北和宜蘭的低溫預計在 11 至 14°C 之間徘徊，不過少數北部和東北部地區仍可能降到 10°C 以下。週日清晨，輻射冷卻（一種夜間地面快速散失熱量的現象）可能讓北部、中部和東北部部分地區氣溫降到 10°C 以下。北部、東部、恆春半島和中部山區預計到週六白天都會有零星降雨。",
+        "週六和週日，中部與北部海拔 3,000 公尺以上的山區，以及宜蘭和花蓮一帶可能降雪。不過，這波寒冷不會持續太久。冷氣團預計在 1 月 4 日星期一減弱，屆時全島白天高溫可達 20 至 24°C，但早晨仍會偏冷。在那之前，穿上保暖的多層衣物是明智之舉，尤其是家中的長輩和幼童。"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/society/202701010019"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cold snap",
+          "pos": "n.",
+          "zh": "寒流；短暫寒冷天氣",
+          "match": "cold snap",
+          "example": "Taiwan began 2027 with a cold snap."
+        },
+        {
+          "word": "alert",
+          "pos": "n.",
+          "zh": "警報；特報",
+          "match": "alerts",
+          "example": "On Friday, 1 January, the Central Weather Administration (CWA) issued cold-weather alerts for several parts of the island and warned that temperatures could fall below 10°C over the next two days."
+        },
+        {
+          "word": "upgrade",
+          "pos": "v.",
+          "zh": "升級",
+          "match": "upgraded",
+          "example": "Forecasters said the cold air mass had been upgraded to a strong continental cold air mass, which means it comes from the large landmass to the north."
+        },
+        {
+          "word": "continental",
+          "pos": "adj.",
+          "zh": "大陸的",
+          "match": "continental",
+          "example": "Forecasters said the cold air mass had been upgraded to a strong continental cold air mass, which means it comes from the large landmass to the north."
+        },
+        {
+          "word": "dip",
+          "pos": "v.",
+          "zh": "下降；下滑",
+          "match": "dip",
+          "example": "A yellow alert for \"cold conditions\" covered Keelung, Miaoli County and Kinmen County, where the temperature may dip under 10°C."
+        },
+        {
+          "word": "forecast",
+          "pos": "v.",
+          "zh": "預報",
+          "match": "forecast",
+          "example": "On Saturday, lows are forecast to hover between 11 and 14°C north of Tainan and in Yilan, although a few northern and northeastern areas could still fall below 10°C."
+        },
+        {
+          "word": "radiative cooling",
+          "pos": "n.",
+          "zh": "輻射冷卻",
+          "match": "radiative cooling",
+          "example": "Early on Sunday, radiative cooling, a process in which the ground loses heat quickly at night, could push temperatures under 10°C in parts of the north, centre and northeast."
+        },
+        {
+          "word": "scattered",
+          "pos": "adj.",
+          "zh": "零星的；分散的",
+          "match": "Scattered",
+          "example": "Scattered rain is expected in the north and east, on the Hengchun Peninsula and in the central mountains until Saturday daytime."
+        },
+        {
+          "word": "weaken",
+          "pos": "v.",
+          "zh": "減弱",
+          "match": "weaken",
+          "example": "The air mass is expected to weaken on Monday, 4 January, when daytime highs should reach 20 to 24°C across the island, although the mornings will stay chilly."
+        },
+        {
+          "word": "layer",
+          "pos": "n.",
+          "zh": "（衣物的）一層",
+          "match": "layers",
+          "example": "Until then, it is wise to wear warm layers, especially for older relatives and young children."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5kz1z1hjbj",
+          "word": "hover",
+          "match": "hover",
+          "zh": "徘徊；維持在附近",
+          "kind": "review"
+        }
+      ]
+    },
+    {
+      "level": "800+",
+      "category": "International",
+      "topic": "russia-ukraine-new-year-truce-violations-pow-swap",
+      "story_date": "2027-01-01",
+      "title": "New Year Truce Ends in Ukraine as Each Side Cries Foul",
+      "title_zh": "烏俄新年停火落幕 雙方互指違規",
+      "paragraphs": [
+        "The two-day New Year ceasefire between Russia and Ukraine expired on Friday much as it began: amid mutual accusations. The pause, which started at 23:01 Kyiv time on 30 December and was due to run until the same hour on 1 January, was the second of several holiday truces brokered with American mediation. For many civilians it offered a rare respite from the usual barrages of drones and missiles, yet it did little to dispel the suspicion on both sides.",
+        "The rival tallies of breaches are as telling as the lull itself. Ukraine's General Staff said Russia had violated the truce 5,726 times, including 4,681 drone attacks, and reported six civilians killed and 15 wounded. Russia's Defence Ministry first alleged 420 Ukrainian violations, then raised the figure to 4,007. Neither set of numbers can be independently verified, and the gulf between them underscores how little trust remains almost five years into the war.",
+        "Against this backdrop, Volodymyr Zelensky argued that Vladimir Putin treats such pauses as a ploy to keep the United States onside, saying that the killing resumes in the gaps between truces. One genuinely humanitarian result did emerge: the truce window also saw the final stage of an exchange of 700 prisoners of war from each side, described as the largest swap of the conflict.",
+        "The harder question is whether the lulls can become something more durable. Broader American-led negotiations to end the war have stalled, and a Kremlin aide, Yuri Ushakov, said a new round could take place as early as January. A US official was more guarded, saying that discussions on further talks were continuing but that nothing was confirmed. With more holiday pauses still planned, the truces may keep alleviating civilian suffering, yet they have not eased the deeper unease over whether diplomacy can finally end the fighting."
+      ],
+      "paragraphs_zh": [
+        "俄羅斯與烏克蘭為期兩天的新年停火於週五結束，與開始時如出一轍：在雙方互相指控中落幕。這次停火從基輔時間 12 月 30 日 23 時 01 分開始，原訂持續到 1 月 1 日的同一時間，是在美國斡旋下達成的數次假期停火中的第二次。對許多平民來說，這讓他們得以暫時擺脫無人機和飛彈的例行猛烈攻擊，但對化解雙方的猜疑幾乎沒有幫助。",
+        "雙方各自公布的違規次數，和停火本身的平靜同樣說明問題。烏克蘭總參謀部表示，俄方違反停火 5,726 次，其中包括 4,681 次無人機攻擊，並通報六名平民死亡、15 人受傷。俄羅斯國防部起初指控烏方違規 420 次，後來將數字上調至 4,007 次。這兩組數字都無法獨立查證，而兩者之間的巨大落差，凸顯了戰爭近五年後雙方幾乎已無互信。",
+        "在這樣的背景下，澤倫斯基指稱，普丁把這類停火當成討好美國的伎倆，並說在兩次停火之間的空檔，殺戮又會繼續。不過確實出現了一項人道成果：停火期間也完成了雙方各 700 名戰俘交換的最後階段，據稱是這場衝突中規模最大的一次交換。",
+        "更困難的問題是，這些平靜能否變成更持久的局面。美國主導、旨在結束戰爭的更廣泛談判已陷入停滯，克里姆林宮助理烏沙科夫表示，新一輪談判最快可能在 1 月舉行。一名美方官員的說法則較為保守，表示有關進一步會談的討論仍在進行，但尚未確認任何事項。由於仍計畫舉行更多假期停火，這些停火或許能持續減輕平民的苦難，但並未化解外界對外交能否終結戰事的深層不安。"
+      ],
+      "sources": [
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "broker",
+          "pos": "v.",
+          "zh": "斡旋；居中促成",
+          "match": "brokered",
+          "example": "The pause, which started at 23:01 Kyiv time on 30 December and was due to run until the same hour on 1 January, was the second of several holiday truces brokered with American mediation."
+        },
+        {
+          "word": "respite",
+          "pos": "n.",
+          "zh": "喘息；暫時緩解",
+          "match": "respite",
+          "example": "For many civilians it offered a rare respite from the usual barrages of drones and missiles, yet it did little to dispel the suspicion on both sides."
+        },
+        {
+          "word": "barrage",
+          "pos": "n.",
+          "zh": "猛烈攻擊；連續砲擊",
+          "match": "barrages",
+          "example": "For many civilians it offered a rare respite from the usual barrages of drones and missiles, yet it did little to dispel the suspicion on both sides."
+        },
+        {
+          "word": "tally",
+          "pos": "n.",
+          "zh": "統計數字；計數",
+          "match": "tallies",
+          "example": "The rival tallies of breaches are as telling as the lull itself."
+        },
+        {
+          "word": "breach",
+          "pos": "n.",
+          "zh": "違反；破壞",
+          "match": "breaches",
+          "example": "The rival tallies of breaches are as telling as the lull itself."
+        },
+        {
+          "word": "lull",
+          "pos": "n.",
+          "zh": "（戰事等的）暫時平靜",
+          "match": "lull",
+          "example": "The rival tallies of breaches are as telling as the lull itself."
+        },
+        {
+          "word": "underscore",
+          "pos": "v.",
+          "zh": "凸顯；強調",
+          "match": "underscores",
+          "example": "Neither set of numbers can be independently verified, and the gulf between them underscores how little trust remains almost five years into the war."
+        },
+        {
+          "word": "ploy",
+          "pos": "n.",
+          "zh": "伎倆；策略",
+          "match": "ploy",
+          "example": "Against this backdrop, Volodymyr Zelensky argued that Vladimir Putin treats such pauses as a ploy to keep the United States onside, saying that the killing resumes in the gaps between truces."
+        },
+        {
+          "word": "durable",
+          "pos": "adj.",
+          "zh": "持久的",
+          "match": "durable",
+          "example": "The harder question is whether the lulls can become something more durable."
+        },
+        {
+          "word": "guarded",
+          "pos": "adj.",
+          "zh": "謹慎的；保守的",
+          "match": "guarded",
+          "example": "A US official was more guarded, saying that discussions on further talks were continuing but that nothing was confirmed."
+        },
+        {
+          "word": "alleviate",
+          "pos": "v.",
+          "zh": "減輕；緩和",
+          "match": "alleviating",
+          "example": "With more holiday pauses still planned, the truces may keep alleviating civilian suffering, yet they have not eased the deeper unease over whether diplomacy can finally end the fighting."
+        }
+      ],
+      "review": [
+        {
+          "id": "mx5kpr7pwcgv",
+          "word": "backdrop",
+          "match": "backdrop",
+          "zh": "背景",
+          "kind": "review"
+        },
+        {
+          "id": "mx5klv7n6yjr",
+          "word": "dispel",
+          "match": "dispel",
+          "zh": "驅散；消除",
+          "kind": "review"
+        },
+        {
+          "id": "mwnr21pn23y7",
+          "word": "stall",
+          "match": "stalled",
+          "zh": "陷入停滯",
+          "kind": "review"
+        },
+        {
+          "id": "mx5km5y8jav1",
+          "word": "unease",
+          "match": "unease",
+          "zh": "不安；憂慮",
+          "kind": "review"
+        }
+      ]
+    }
+  ],
+  "review_cards": [
+    {
+      "id": "mx5klm44b5ls",
+      "word": "claw back",
+      "pos": "phr.",
+      "zh": "回升；挽回（損失）",
+      "match": "clawed back",
+      "example": "Shares clawed back half of Monday's losses by the close of trading.",
+      "example_zh": "股價在收盤前挽回了週一一半的跌幅。",
+      "context": "Wall Street clawed back some ground on Tuesday, but the rally did little to dispel a sense of unease.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5krebuecey",
+      "word": "Treasury",
+      "pos": "n.",
+      "zh": "美國公債",
+      "match": "Treasury",
+      "example": "Demand for Treasury bonds rose as investors looked for safer assets.",
+      "example_zh": "投資人尋求更安全的資產，使得對美國公債的需求上升。",
+      "context": "Meanwhile, the yield on the benchmark 10-year Treasury note climbed back above 5%, last changing hands at about 5.06%.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5l1a5185oq",
+      "word": "wild card",
+      "pos": "phr.",
+      "zh": "不確定因素；變數",
+      "match": "wild card",
+      "example": "Exchange rates remain a wild card for exporters planning next year's budget.",
+      "example_zh": "對於規劃明年預算的出口商而言，匯率仍是一個變數。",
+      "context": "Oil prices also jumped on attacks on shipping in the Middle East, a reminder that energy costs remain a wild card.",
+      "source": "2026-12-02#3"
+    },
+    {
+      "id": "mx5pi54yyfj4",
+      "word": "republic",
+      "pos": "n.",
+      "zh": "共和國",
+      "match": "republic",
+      "example": "The company plans to open a new factory in the Czech Republic.",
+      "example_zh": "該公司計畫在捷克共和國開設新工廠。",
+      "context": "Taiwan's Centers for Disease Control said on Tuesday that it will extend temporary border controls on the Democratic Republic of the Congo for another 90 days, until February 26, 2027.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx5pj81w636k",
+      "word": "fatality rate",
+      "pos": "phr.",
+      "zh": "致死率",
+      "match": "fatality rate",
+      "example": "Doctors said the fatality rate of the disease fell sharply after the new treatment was introduced.",
+      "example_zh": "醫師表示，新療法問世後，這種疾病的致死率大幅下降。",
+      "context": "More than 11,000 cases have been reported, and more than 5,000 people have died, so the fatality rate is close to 50 percent.",
+      "source": "2026-11-25#1"
+    },
+    {
+      "id": "mx5tk2q6kjai",
+      "word": "plot",
+      "pos": "n.",
+      "zh": "情節；劇情",
+      "match": "plot",
+      "example": "Critics praised the film's acting but said the plot was hard to follow.",
+      "example_zh": "影評稱讚這部電影的演技，但表示劇情很難跟上。",
+      "context": "Netflix's new drama The Altruists, released on November 19, has set off an argument that has little to do with its plot.",
+      "source": "2026-11-25#2"
+    },
+    {
+      "id": "mx5tkp6f2k9x",
+      "word": "portray",
+      "pos": "v.",
+      "zh": "描繪；刻畫",
+      "match": "portrayed",
+      "example": "The documentary portrayed the founder as both a genius and a risk-taker.",
+      "example_zh": "這部紀錄片把創辦人刻畫成既是天才又是冒險家。",
+      "context": "The eight-episode series retells the collapse of the crypto exchange FTX, and several well-known figures in the crypto world are unhappy with the way it portrays them.",
+      "source": "2026-11-25#2"
+    },
+    {
+      "id": "mx8mydaf2f2c",
+      "word": "munitions",
+      "pos": "n.",
+      "zh": "彈藥；軍需物資",
+      "match": "munitions",
+      "example": "The government approved extra funding to rebuild its stocks of munitions.",
+      "example_zh": "政府核准了額外經費，以重建彈藥庫存。",
+      "context": "Reuters, citing Pentagon data, reported that it had passed $47 billion by late October, and more than $29 billion is expected to be needed to replenish munitions.",
+      "source": "2026-12-04#2"
+    },
+    {
+      "id": "mxfjf1yy98v4",
+      "word": "chronological",
+      "pos": "adj.",
+      "zh": "按時間順序的",
+      "match": "chronological",
+      "example": "The report lists the company's product launches in chronological order.",
+      "example_zh": "這份報告按時間順序列出公司的產品發表。",
+      "context": "Instead of following chronological order, the galleries are organised around subjects such as abstraction, popular culture, land, language and storytelling.",
+      "source": "2026-12-09#2"
+    },
+    {
+      "id": "mxfkj562w02s",
+      "word": "methodology",
+      "pos": "n.",
+      "zh": "研究方法；方法論",
+      "match": "methodology",
+      "example": "Economists questioned the methodology behind the survey.",
+      "example_zh": "經濟學家質疑這項調查背後的研究方法。",
+      "context": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxfkjdops293",
+      "word": "strikingly",
+      "pos": "adv.",
+      "zh": "明顯地；引人注目地",
+      "match": "strikingly",
+      "example": "Sales in the two regions were strikingly different last quarter.",
+      "example_zh": "上一季兩個地區的銷售額出現明顯差異。",
+      "context": "Surveys published this autumn paint strikingly divergent pictures, and the gap says as much about methodology as about mood.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxfwwfg4i7a5",
+      "word": "conceal",
+      "pos": "v.",
+      "zh": "隱藏；掩蓋",
+      "match": "conceal",
+      "example": "The firm was fined for trying to conceal the defect from regulators.",
+      "example_zh": "該公司因試圖向主管機關隱瞞瑕疵而被罰款。",
+      "context": "For retailers and households alike, the lesson is that headline averages conceal wide variation.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxfwwi9a0h35",
+      "word": "coexist",
+      "pos": "v.",
+      "zh": "共存；並存",
+      "match": "coexist",
+      "example": "Traditional shops and online stores can coexist if each serves different customers.",
+      "example_zh": "如果各自服務不同的顧客，傳統商店與網路商店是可以共存的。",
+      "context": "A frugal season for some may therefore coexist with a lavish one for others.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxfwx3mjl1fw",
+      "word": "variation",
+      "pos": "n.",
+      "zh": "變化；差異",
+      "match": "variation",
+      "example": "There is wide variation in rent prices between the city centre and the suburbs.",
+      "example_zh": "市中心與郊區的租金價格差異很大。",
+      "context": "For retailers and households alike, the lesson is that headline averages conceal wide variation.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxgadr72b05a",
+      "word": "financially stretched",
+      "pos": "phr.",
+      "zh": "經濟吃緊；手頭拮据",
+      "match": "financially stretched",
+      "example": "Many families feel financially stretched after a year of rising prices.",
+      "example_zh": "經過一年的物價上漲，許多家庭感到經濟吃緊。",
+      "context": "NerdWallet's Kim Palmer attributes the pullback chiefly to inflation and higher prices, and a separate poll found that 53.9 percent of American adults feel financially stretched heading into December.",
+      "source": "2026-12-09#3"
+    },
+    {
+      "id": "mxanz7fmrsv4",
+      "word": "workforce",
+      "pos": "n.",
+      "zh": "員工總數；勞動力",
+      "match": "workforce",
+      "example": "The company said it would not cut its workforce despite the slowdown.",
+      "example_zh": "該公司表示，儘管景氣放緩，仍不會裁減員工。",
+      "context": "In other words, people who prefer the office full time account for a very small part of the respondents, who are not the whole workforce but still a large group.",
+      "source": "2026-12-05#2"
+    }
+  ],
+  "practice": [
+    {
+      "kind": "daily",
+      "title_zh": "在咖啡店點餐",
+      "scenario_zh": "你在一家咖啡店的櫃檯前，店員正準備幫你點餐。你想點一杯熱飲和一份點心。",
+      "role": "Barista",
+      "opener": "Good morning! What can I get for you today?",
+      "hints": [
+        "I'd like a ...",
+        "Could I also have ...?",
+        "Is it possible to ...?"
+      ]
+    },
+    {
+      "kind": "daily",
+      "title_zh": "週末計畫",
+      "scenario_zh": "星期五下班前，同事在茶水間問你這個週末有什麼打算。",
+      "role": "Coworker",
+      "opener": "Any big plans for the weekend?",
+      "hints": [
+        "I'm planning to ...",
+        "I might ...",
+        "Nothing special, just ..."
+      ]
+    },
+    {
+      "kind": "article",
+      "article": 2,
+      "title_zh": "寒流來襲怎麼辦",
+      "scenario_zh": "台灣正值寒流，朋友傳訊息問你天氣這麼冷都怎麼過。",
+      "role": "Friend",
+      "opener": "It's so cold this week! How do you usually stay warm when a cold snap hits?",
+      "hints": [
+        "I usually wear ...",
+        "When it's cold, I like to ...",
+        "Personally, I prefer ..."
+      ]
+    }
+  ]
+}
